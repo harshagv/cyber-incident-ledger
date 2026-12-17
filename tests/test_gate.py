@@ -36,3 +36,18 @@ def test_writes_github_output(tmp_path, monkeypatch):
     monkeypatch.setenv("FORCE", "true")
     gate.main(["--data", str(tmp_path)])
     assert out.read_text().splitlines()[-1] == "run=true"
+
+
+def test_gate_needs_only_the_standard_library():
+    """The update workflow runs the gate before installing dependencies."""
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+    code = (
+        "import sys; sys.modules['yaml'] = None; sys.modules['httpx'] = None; "
+        "sys.modules['jsonschema'] = None; import pipeline.gate"
+    )
+    done = subprocess.run([sys.executable, "-c", code], cwd=root, capture_output=True, text=True)
+    assert done.returncode == 0, done.stderr
