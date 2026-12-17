@@ -1,0 +1,62 @@
+---
+import Base from "../../layouts/Base.astro";
+import { guide, type GuideDoc } from "../../lib/guide";
+
+export function getStaticPaths() {
+  return guide.map((doc) => ({
+    params: { slug: doc.route.replace(/^\/response\/?/, "").replace(/\/$/, "") || undefined },
+    props: { doc },
+  }));
+}
+
+interface Props { doc: GuideDoc }
+const { doc } = Astro.props;
+const repo = "https://github.com/harshagv/cyber-incident-ledger";
+const groups: { name: string; items: GuideDoc[] }[] = [
+  { name: "Guide", items: guide.filter((d) => d.group === "guide") },
+  { name: "Templates", items: guide.filter((d) => d.group === "templates") },
+  { name: "Example", items: guide.filter((d) => d.group === "examples") },
+];
+const isIndex = doc.key === "README";
+const download = doc.group === "templates" ? `/response/${doc.key}.md` : null;
+const navLabel = (d: GuideDoc) => (d.key === "README" ? "Overview" : d.title.replace(/^Worked example: /, ""));
+---
+<Base title={isIndex ? "Incident response guide" : `${doc.title} · Incident response guide`} description={doc.description}>
+  <div class="wrap guide">
+    {!isIndex && (
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/response/">Incident response guide</a> / {doc.group === "guide" ? "Guide" : doc.group === "templates" ? "Templates" : "Example"}
+      </nav>
+    )}
+    <header class="page-head">
+      <h1>{doc.title}</h1>
+      {download && (
+        <p class="guide-actions">
+          <a class="btn btn-secondary" href={download} download>Download Markdown</a>
+          <span class="muted small">Copy it into your own document system at the start of an incident.</span>
+        </p>
+      )}
+    </header>
+    <div class="guide-layout">
+      <article class="prose guide-body">
+        <doc.Content />
+        <p class="small muted guide-source">
+          This page is generated from <a href={`${repo}/blob/main/${doc.source}`}>{doc.source}</a>.
+          Suggest an improvement with a <a href={`${repo}/edit/main/${doc.source}`}>pull request</a>.
+        </p>
+      </article>
+      <nav class="guide-nav" aria-label="Incident response guide">
+        {groups.filter((g) => g.items.length).map((g) => (
+          <section>
+            <h2>{g.name}</h2>
+            <ul>
+              {g.items.map((d) => (
+                <li><a href={d.route} aria-current={d.route === doc.route ? "page" : undefined}>{navLabel(d)}</a></li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </nav>
+    </div>
+  </div>
+</Base>

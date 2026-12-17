@@ -284,6 +284,13 @@ code,
   .nav a.nav-home {
     display: none;
   }
+  .nav {
+    gap: 0;
+  }
+  .nav a {
+    padding-inline: 0.3rem;
+    font-size: 0.8rem;
+  }
 }
 
 /* ---------- Footer ---------- */
@@ -1267,4 +1274,92 @@ mark {
   color: inherit;
   border-radius: 3px;
   padding: 0 0.1em;
+}
+
+/* ---------- Incident response guide ---------- */
+
+.guide-layout {
+  display: grid;
+  gap: 2.5rem;
+}
+.guide-layout > * {
+  min-width: 0; /* let wide tables scroll inside the column instead of widening the page */
+}
+@media (min-width: 960px) {
+  .guide-layout {
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    align-items: start;
+  }
+  .guide-nav {
+    position: sticky;
+    top: 5.5rem;
+  }
+}
+.guide-nav {
+  font-size: 0.9rem;
+  border-left: 1px solid var(--line-soft);
+  padding-left: 1.25rem;
+}
+.guide-nav h2 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-2);
+  margin: 0 0 0.5rem;
+}
+.guide-nav section + section {
+  margin-top: 1.5rem;
+}
+.guide-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.guide-nav li {
+  margin: 0;
+}
+.guide-nav a {
+  display: block;
+  padding: 0.35rem 0;
+  color: var(--text);
+}
+.guide-nav a[aria-current="page"] {
+  font-weight: 600;
+  color: var(--accent);
+}
+.guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 1rem;
+}
+.guide-body h3 {
+  margin-top: 2.25rem;
+}
+.guide-body {
+  overflow-wrap: anywhere; /* long source URLs must wrap on phones */
+}
+.guide-body table {
+  overflow-wrap: normal;
+}
+.guide-body li > input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+.guide-body ul:has(> li > input[type="checkbox"]) {
+  list-style: none;
+  padding-left: 0.25rem;
+}
+.guide-source {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line-soft);
+}
+td.center,
+th.center {
+  text-align: center;
+}
+.playbook-links {
+  margin: 0;
+  padding-left: 1.25rem;
 }

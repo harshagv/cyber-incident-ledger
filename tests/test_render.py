@@ -146,3 +146,59 @@ def test_render_main_is_idempotent(tmp_path):
     assert before == {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
     data = json.loads((tmp_path / "data" / "incidents.json").read_text())
     assert data["count"] == 3 and data["license"].startswith("CC BY 4.0")
+
+
+# an entry line starts with its date at the entry's precision: 2026-11-10, 2026-11 or 2026
+LEDGER_DATE = r"^- \*\*(\d{4}(?:-\d{2}){0,2})\*\*"
+
+
+def _rendered_root(tmp_path):
+    from pipeline import store
+
+    (tmp_path / "data" / "incidents").mkdir(parents=True)
+    for inc in incidents().values():
+        store.write(copy.deepcopy(inc), tmp_path / "data" / "incidents")
+    (tmp_path / "data" / ".last_run").write_text("2026-12-17T16:55:09Z\n")
+    (tmp_path / "ledger.yaml").write_text(
+        "site_url: https://ledger.example\nrepo_url: https://github.com/x/y\n"
+        "incidents_md: {sort: asc, split_bytes: 1000000, latest_limit: 50}\nfeed: {limit: 50}\n"
+    )
+    assert render.main(["--root", str(tmp_path)]) == 0
+    return tmp_path
+
+
+def test_check_passes_when_generated_files_match(tmp_path):
+    root = _rendered_root(tmp_path)
+    before = {p: p.read_bytes() for p in root.rglob("*") if p.is_file()}
+    assert render.main(["--root", str(root), "--check"]) == 0
+    assert before == {p: p.read_bytes() for p in root.rglob("*") if p.is_file()}
+
+
+@pytest.mark.parametrize("target", ["INCIDENTS.md", "feed.xml", "data/incidents.json"])
+def test_check_fails_on_hand_edits_and_writes_nothing(tmp_path, target):
+    root = _rendered_root(tmp_path)
+    path = root / target
+    path.write_text(path.read_text() + "hand edit\n")
+    edited = path.read_bytes()
+    assert render.main(["--root", str(root), "--check"]) == 1
+    assert path.read_bytes() == edited
+
+
+def test_check_fails_when_an_entry_changes(tmp_path):
+    from pipeline import store
+
+    root = _rendered_root(tmp_path)
+    path = next((root / "data" / "incidents").rglob("*.yaml"))
+    inc = store.load_file(path)
+    inc["impact_summary"] = "A corrected summary written for this test."
+    store.write(inc, root / "data" / "incidents")
+    assert render.main(["--root", str(root), "--check"]) == 1
+
+
+def test_ledger_is_in_chronological_order(tmp_path):
+    root = _rendered_root(tmp_path)
+    dates = re.findall(LEDGER_DATE, (root / "INCIDENTS.md").read_text(), flags=re.M)
+    assert dates and dates == sorted(dates)
+    data = json.loads((root / "data" / "incidents.json").read_text())
+    keys = [(i["date_disclosed"], i["id"]) for i in data["incidents"]]
+    assert keys == sorted(keys)

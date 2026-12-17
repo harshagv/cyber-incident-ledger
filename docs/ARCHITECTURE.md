@@ -57,6 +57,18 @@ Victim names are normalised by folding to ASCII and lower case, removing punctua
 
 **Merging** adds new sources (at most 30 per entry, at most 5 of them news), keeps the earliest disclosure date (except for curated landmark entries), fills empty fields, unions CVEs, victims, products, actors and types, and upgrades `alleged → confirmed` when a confirming record arrives. It never downgrades and never changes a `disputed` entry. News figures never overwrite a confirmed entry's record count. When the disclosure date moves to another month the entry id is renamed to match. Every create, merge, upgrade and rename is appended to `data/merge_log.jsonl`.
 
+### Dataset checks before publication
+
+The pipeline's merge rules decide what happens to new records. `python -m pipeline.validate` then checks the whole dataset, and CI and the update workflow refuse to publish if it reports anything:
+
+- every entry against the JSON schema, plus rules the schema cannot express: the id matches the disclosure month, no future dates, `date_occurred` is not after `date_disclosed`, `first_seen` is not after `last_updated`, sources are unique and use safe URLs, the severity matches the computed score, and the criteria are consistent;
+- no two files share an id;
+- **possible duplicates across files**: the same normalised title and date; the same set of CVEs and an overlapping incident type within 30 days; or a matching victim name variant and an overlapping incident type within 30 days.
+
+When a flagged pair really is two incidents (for example, a second, separate breach at the same company), add it to `data/distinct_incidents.yaml` with the reason, and the check stops reporting it. Entries that share a CVE but are years apart, such as a worm and a later KEV listing of the flaw it used, are not flagged.
+
+`python -m pipeline.render --check` renders `INCIDENTS.md`, `data/incidents.json` and `feed.xml` in memory and exits 1 if any file on disk differs, so a hand edit to a generated file fails CI. The tests also check that the ledger and the JSON are in chronological order and that every relative link and `#anchor` in the documentation resolves.
+
 ## Landmark seed
 
 `data/seed/landmarks.yaml` holds the hand-curated C8 entries. Each run imports it first (`pipeline/seed.py`; `python -m pipeline.seed` imports seed edits on their own, without collecting): the seed's curated fields win over stored values, while sources and EPSS scores that collectors added are kept. Severity and criteria are computed, never curated. The seed's CVEs are passed to the EPSS collector so their scores stay current.
@@ -112,4 +124,4 @@ Off by default. With the repository variable `ENABLE_LLM_SUMMARY=true` and the s
 
 ## Website
 
-`site/` is an Astro site with static output and no server code. `npm run build` copies the rendered files into `site/public/`, builds one page per incident plus the timeline, explorer, stats, search and about pages, indexes the incident pages with Pagefind, and finally runs `scripts/check-dist.mjs`, which fails the build if any page has an inline script or style, a style attribute, an off-site resource or no Content Security Policy. Page text from the dataset is always inserted as text, never as HTML. The about page renders `docs/INCLUSION_CRITERIA.md` at build time.
+`site/` is an Astro site with static output and no server code. `npm run build` copies the rendered files into `site/public/`, builds one page per incident plus the timeline, explorer, stats, search and about pages, indexes the incident pages with Pagefind, and finally runs `scripts/check-dist.mjs`, which fails the build if any page has an inline script or style, a style attribute, an off-site resource or no Content Security Policy. Page text from the dataset is always inserted as text, never as HTML. The about page renders `docs/INCLUSION_CRITERIA.md` at build time, and `/response/` renders every file in `docs/incident-response/` (the Markdown stays the only copy). `src/lib/docs-plugin.mjs` rewrites links between guide files to their site pages, and the templates are copied into `public/response/templates/` so each template page offers a Markdown download. Each incident page links to the playbook for its incident type. The build check also follows every internal link and `#anchor` on every page and fails if any target is missing.

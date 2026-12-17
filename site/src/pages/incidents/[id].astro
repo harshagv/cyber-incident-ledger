@@ -4,6 +4,7 @@ import Badges from "../../components/Badges.astro";
 import {
   countryName, CRITERIA, displayDate, sectorLabel, typeLabel, formatNumber, incidents, isWebUrl, label, TIER_LABEL, type Incident,
 } from "../../lib/data";
+import { PLAYBOOK } from "../../lib/guide";
 
 export function getStaticPaths() {
   return incidents.map((inc, i) => ({
@@ -23,6 +24,8 @@ const day = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "n
 // two decimals at either end, so 0.99993 does not round up to "100.0%"
 const pct = (n: number | null | undefined) => (n == null ? "–" : `${(n * 100).toFixed(n < 0.01 || n > 0.99 ? 2 : 1)}%`);
 const attack = (t: string) => `https://attack.mitre.org/techniques/${t.replace(".", "/")}/`;
+// one link per playbook section, in the order the entry lists its types
+const playbooks = [...new Map(inc.incident_types.filter((t) => PLAYBOOK[t]).map((t) => [PLAYBOOK[t].anchor, PLAYBOOK[t]])).values()];
 const confidence: Record<string, string> = { high: "high confidence", medium: "medium confidence", low: "low confidence" };
 ---
 <Base title={inc.title} description={inc.impact_summary}>
@@ -129,6 +132,17 @@ const confidence: Record<string, string> = { high: "high confidence", medium: "m
       </ul>
       <p class="small muted">See the <a href="/about/">inclusion criteria and scoring rules</a>.</p>
     </section>
+
+    {playbooks.length > 0 && (
+      <section class="panel" aria-labelledby="respond" data-pagefind-ignore>
+        <h2 id="respond">If this happened to you</h2>
+        <p>First steps for an incident of this kind, from the incident response guide:</p>
+        <ul class="playbook-links">
+          {playbooks.map((p) => <li><a href={`/response/playbooks/#${p.anchor}`}>{p.label} playbook</a></li>)}
+        </ul>
+        <p class="small muted">See also the <a href="/response/lifecycle/">response lifecycle</a> and <a href="/response/templates/incident-record/">incident record template</a>.</p>
+      </section>
+    )}
 
     <section class="panel" aria-labelledby="sources" data-pagefind-ignore>
       <h2 id="sources">Sources</h2>

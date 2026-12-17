@@ -23,6 +23,8 @@ sources that support it. The data is open (CC BY 4.0) and updates itself from of
 | `data/run_report.json`, `data/source_health.json` | What the last run found, and the state of each source. |
 | `sources.yaml` | Every source: tier, terms of use, rate limit, and whether it is enabled. Described in [docs/SOURCES.md](docs/SOURCES.md). |
 | `collectors/`, `pipeline/` | The Python pipeline that collects, deduplicates, scores, validates and renders. |
+| `data/distinct_incidents.yaml` | Pairs of entries a maintainer has checked and confirmed are separate incidents, so the duplicate check stops flagging them. |
+| `docs/incident-response/` | An incident response guide: policy, roles, severity, lifecycle, evidence, communications, playbooks, post-incident review, checklists and templates. Published on the site at [/response/](https://cyber-incident-ledger.harshagv.me/response/). |
 | `site/` | The Astro and Pagefind static site. |
 
 Each entry has a headline, the dates it occurred and was disclosed, victims (organisations only),
@@ -80,6 +82,27 @@ sites or dumps; paywalled content; vulnerabilities with no evidence of exploitat
    by the workflow's own token do not trigger other workflows, so the call is explicit.)
 
 The architecture is described in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Incident response guide
+
+The ledger records what happened to other organisations. [docs/incident-response/](docs/incident-response/README.md)
+is a practical, vendor-neutral guide for when it happens to yours, aligned with NIST SP 800-61 Rev. 3:
+
+- [policy](docs/incident-response/policy.md), [roles](docs/incident-response/roles.md) and
+  [classification and severity](docs/incident-response/classification.md) (SEV1 to SEV4);
+- the [response lifecycle](docs/incident-response/lifecycle.md) from report and triage through
+  containment, eradication and recovery to closure;
+- [evidence handling](docs/incident-response/evidence.md) and
+  [communication and escalation](docs/incident-response/communications.md), including notification deadlines;
+- [playbooks](docs/incident-response/playbooks.md) for each common incident type, with ledger entries as examples;
+- [post-incident review](docs/incident-response/post-incident-review.md), a
+  [readiness checklist](docs/incident-response/preparation-checklist.md),
+  [templates](docs/incident-response/templates/incident-record.md) and a
+  [worked example](docs/incident-response/examples/example-incident-record.md).
+
+The same files are published on the site at
+[/response/](https://cyber-incident-ledger.harshagv.me/response/), and every incident page links to
+the playbook for its type.
 
 ## Running locally
 

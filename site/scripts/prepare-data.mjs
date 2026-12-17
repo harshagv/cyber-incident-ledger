@@ -1,5 +1,6 @@
-// Copy the generated dataset files into public/ so the footer download links work.
-import { copyFileSync, existsSync, mkdirSync } from "node:fs";
+// Copy the generated dataset files into public/ so the footer download links work, and the
+// incident response templates so their guide pages can offer them as downloads.
+import { copyFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -20,4 +21,10 @@ for (const [from, to] of files) {
   }
   copyFileSync(src, join(site, "public", to));
 }
-console.log(`copied ${files.length} files into public/`);
+// the incident response templates, offered as Markdown downloads on their guide pages
+const templates = join(root, "docs", "incident-response", "templates");
+const out = join(site, "public", "response", "templates");
+mkdirSync(out, { recursive: true });
+const names = readdirSync(templates).filter((f) => f.endsWith(".md"));
+for (const name of names) copyFileSync(join(templates, name), join(out, name));
+console.log(`copied ${files.length} data files and ${names.length} templates into public/`);
