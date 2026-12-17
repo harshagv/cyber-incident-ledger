@@ -3,7 +3,7 @@
   <id>https://cyber-incident-ledger.harshagv.me/feed.xml</id>
   <title>Cyber Incident Ledger: new additions</title>
   <subtitle>Major cybersecurity incidents, each with sources. Data licensed CC BY 4.0.</subtitle>
-  <updated>2026-12-17T16:55:09Z</updated>
+  <updated>2026-12-17T21:33:51Z</updated>
   <link rel="self" href="https://cyber-incident-ledger.harshagv.me/feed.xml" type="application/atom+xml" />
   <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/" type="text/html" />
   <rights>Dataset CC BY 4.0. Linked sources keep their own rights.</rights>
@@ -14,7 +14,7 @@
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2017-04-shadow-brokers-exploit-release</id>
     <title type="text">Shadow Brokers release Windows exploits including EternalBlue</title>
     <published>2026-12-17T17:49:23Z</published>
-    <updated>2026-12-17T17:49:23Z</updated>
+    <updated>2026-12-17T21:33:51Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2017-04-shadow-brokers-exploit-release/" type="text/html" />
     <link rel="related" href="https://www.microsoft.com/en-us/msrc/blog/2017/04/protecting-customers-and-evaluating-risk" title="Microsoft MSRC: Protecting customers and evaluating risk" />
     <link rel="related" href="https://www.cisa.gov/news-events/alerts/2017/07/01/petya-ransomware" title="CISA: Petya ransomware (EternalBlue, MS17-010)" />
@@ -27,7 +27,7 @@
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2008-01-conficker-worm</id>
     <title type="text">Conficker (Downadup) worm</title>
     <published>2026-12-17T17:49:23Z</published>
-    <updated>2026-12-17T17:49:23Z</updated>
+    <updated>2026-12-17T21:33:51Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2008-01-conficker-worm/" type="text/html" />
     <link rel="related" href="https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Worm:Win32/Conficker.B" title="Microsoft: Worm:Win32/Conficker.B" />
     <link rel="related" href="https://learn.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-067" title="Microsoft Security Bulletin MS08-067" />

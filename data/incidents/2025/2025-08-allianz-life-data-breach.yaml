@@ -25,5 +25,11 @@ sources:
   tier: 2
   kind: breach-dataset
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident fe699781: Allianz Life'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/FE699781-7B5F-42FD-9771-B288C55E82F4.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T21:33:51Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T21:33:51Z'

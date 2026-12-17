@@ -345,3 +345,6 @@
 {"action": "create", "criteria": ["C8"], "id": "2017-04-shadow-brokers-exploit-release", "origin": "seed", "ts": "2026-12-17T17:49:23Z"}
 {"action": "correction", "field": "sources", "id": "2025-10-conduent-business-services-llc-health-data-breach", "note": "VCDB link pointed at a shared incident_id; now the record's own file", "ts": "2026-12-17T18:51:39Z"}
 {"action": "correction", "field": "sources", "id": "2025-10-vietnam-airlines-data-breach", "note": "VCDB link pointed at a shared incident_id; now the record's own file", "ts": "2026-12-17T18:51:39Z"}
+{"action": "seed-refresh", "id": "2008-01-conficker-worm", "origin": "seed", "ts": "2026-12-17T21:33:51Z"}
+{"action": "seed-refresh", "id": "2017-04-shadow-brokers-exploit-release", "origin": "seed", "ts": "2026-12-17T21:33:51Z"}
+{"action": "merge", "fields": ["sources"], "id": "2025-08-allianz-life-data-breach", "reason": "same victim (100)", "source": "vcdb", "source_url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/FE699781-7B5F-42FD-9771-B288C55E82F4.json", "ts": "2026-12-17T21:33:51Z"}
