@@ -1,0 +1,40 @@
+id: 2026-05-malicious-code-in-guardrails-ai-0-10-1-supply-chain
+title: Malicious code in guardrails-ai 0.10.1 (supply chain compromise)
+date_disclosed: '2026-05-19'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: pip
+  product: guardrails-ai
+- vendor: PyPI
+  product: guardrails-ai
+incident_types:
+- supply-chain
+- malware
+threat_actors: []
+cves:
+- CVE-2026-45758
+cve_metrics:
+- id: CVE-2026-45758
+  cvss: 9.6
+  cvss_version: '3.1'
+  epss: 0.00276
+  epss_percentile: 0.2099
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into guardrails-ai on pip (CVE-2026-45758),
+  published 19 May 2026. Anyone who installed the affected versions should treat the host and its credentials
+  as compromised.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: 'GHSA-xmpw-2vmm-p4p6: Malicious code in guardrails-ai 0.10.1 (supply chain compromise)'
+  url: https://github.com/advisories/GHSA-xmpw-2vmm-p4p6
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

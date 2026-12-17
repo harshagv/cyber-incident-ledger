@@ -1,0 +1,35 @@
+id: 2026-04-mcgraw-hill-data-breach
+title: McGraw Hill data breach
+date_disclosed: '2026-04-16'
+date_occurred: '2026-04-10'
+date_precision: day
+victims:
+- name: McGraw Hill
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 13500136
+impact_summary: >-
+  Have I Been Pwned added a breach of McGraw Hill covering 13,500,136 accounts on 16 April 2026; exposed
+  data included email addresses, names and phone numbers. The breach dates from 10 April 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: McGraw Hill'
+  url: https://haveibeenpwned.com/Breach/McGrawHill
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident ce79d5b0: McGraw Hill'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/CE79D5B0-049E-47BB-B347-21F4FBBB727C.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

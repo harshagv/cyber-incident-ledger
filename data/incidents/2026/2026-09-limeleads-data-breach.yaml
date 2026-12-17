@@ -1,0 +1,29 @@
+id: 2026-09-limeleads-data-breach
+title: LimeLeads data breach
+date_disclosed: '2026-09-22'
+date_occurred: '2019-08-01'
+date_precision: day
+victims:
+- name: LimeLeads
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 17838396
+impact_summary: >-
+  Have I Been Pwned added a breach of LimeLeads covering 17,838,396 accounts on 22 September 2026; exposed
+  data included email addresses, employers and geographic locations. The breach dates from 1 August 2019.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: LimeLeads'
+  url: https://haveibeenpwned.com/Breach/LimeLeads
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

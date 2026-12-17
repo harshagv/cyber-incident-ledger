@@ -1,0 +1,29 @@
+id: 2025-02-storenvy-data-breach
+title: Storenvy data breach
+date_disclosed: '2025-02-16'
+date_occurred: '2019-04-04'
+date_precision: day
+victims:
+- name: Storenvy
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 11052071
+impact_summary: >-
+  Have I Been Pwned added a breach of Storenvy covering 11,052,071 accounts on 16 February 2025; exposed
+  data included dates of birth, email addresses and genders. The breach dates from 4 April 2019.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Storenvy'
+  url: https://haveibeenpwned.com/Breach/Storenvy
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

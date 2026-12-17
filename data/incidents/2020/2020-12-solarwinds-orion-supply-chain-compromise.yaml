@@ -1,0 +1,62 @@
+id: 2020-12-solarwinds-orion-supply-chain-compromise
+title: SolarWinds Orion supply-chain compromise (SUNBURST)
+date_disclosed: '2020-12-13'
+date_occurred: null
+date_precision: day
+victims:
+- name: SolarWinds
+  sector: technology
+  country_iso2: US
+- name: US federal agencies and other Orion customers
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: SolarWinds
+  product: Orion
+incident_types:
+- supply-chain
+- espionage
+threat_actors:
+- name: SVR (Russian Foreign Intelligence Service)
+  aliases: []
+  attribution_source_url: https://www.ncsc.gov.uk/news/uk-and-us-call-out-russia-for-solarwinds-compromise
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  Attackers inserted a backdoor into SolarWinds Orion updates; up to 18,000 customers installed affected
+  versions and a smaller set of government and corporate networks were then exploited. CISA issued an
+  emergency directive, and the UK and US attributed the campaign to Russia's SVR.
+severity: critical
+status: confirmed
+criteria_met:
+- C3
+- C4
+- C6
+- C7
+- C8
+sources:
+- name: 'CISA Emergency Directive 21-01: SolarWinds Orion code compromise'
+  url: >-
+    https://www.cisa.gov/news-events/directives/ed-21-01-mitigate-solarwinds-orion-code-compromise
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'NCSC: UK and US call out Russia for SolarWinds compromise'
+  url: https://www.ncsc.gov.uk/news/uk-and-us-call-out-russia-for-solarwinds-compromise
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: SolarWinds SEC Form 8-K (14 December 2020)
+  url: https://www.sec.gov/Archives/edgar/data/1739942/000162828020017451/swi-20201214.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Mandiant: SUNBURST backdoor analysis'
+  url: >-
+    https://cloud.google.com/blog/topics/threat-intelligence/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,261 @@
+"""Duplicate detection and merging.
+
+Two records describe the same incident when any of these holds:
+
+1. **Same source item**: the new record's main source URL is already attached
+   to exactly one entry (re-running a collector is idempotent).
+2. **Shared CVE**, disclosed within 30 days of each other (or the record's own
+   wider window).
+3. **Same victim**: a normalised victim name matches (rapidfuzz token-sort
+   ratio >= 90, or an exact match of a name variant such as the brand in
+   parentheses), they share an incident type (or one is typed "other"), and
+   the disclosure dates are within +/-7 days (or the record's wider window,
+   used for SEC amendments and VCDB).
+4. **Same title**: normalised titles match (token-sort ratio >= 90) within
+   +/-7 days, and the victims do not contradict each other.
+
+Merging adds sources, keeps the earliest disclosure date, fills gaps, unions
+lists and upgrades `alleged` to `confirmed` when a confirming record arrives.
+It never downgrades a status and never touches `disputed`. Every merge is
+written to data/merge_log.jsonl.
+"""
+
+from __future__ import annotations
+
+import copy
+import json
+from collections import defaultdict
+from datetime import date
+from pathlib import Path
+
+from rapidfuzz import fuzz
+
+from .normalise import Record, clamp, iso, name_variants, norm_name, norm_title, ordered
+
+VICTIM_THRESHOLD = 90
+TITLE_THRESHOLD = 90
+CVE_WINDOW_DAYS = 30
+MAX_SOURCES = 30
+MAX_NEWS_SOURCES = 5
+# URLs shared by many entries identify nothing
+GENERIC_URLS = {"https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"}
+NEWS_SUFFIX = "Not yet confirmed by an authoritative source."
+
+
+def _d(s: str) -> date:
+    return date.fromisoformat(s)
+
+
+def days_apart(a: dict, b: dict) -> int:
+    return abs((_d(a["date_disclosed"]) - _d(b["date_disclosed"])).days)
+
+
+def victim_similarity(a: dict, b: dict) -> int:
+    best = 0
+    for va in a.get("victims", []):
+        for vb in b.get("victims", []):
+            xa, xb = name_variants(va["name"]), name_variants(vb["name"])
+            if xa & xb:
+                return 100
+            for x in xa:
+                for y in xb:
+                    best = max(best, int(fuzz.token_sort_ratio(x, y)))
+    return best
+
+
+def types_compatible(a: dict, b: dict) -> bool:
+    ta, tb = set(a.get("incident_types", [])), set(b.get("incident_types", []))
+    return bool(ta & tb) or "other" in ta or "other" in tb
+
+
+class Index:
+    def __init__(self, entries: dict[str, dict]):
+        self.entries = entries
+        self.by_url: dict[str, set[str]] = defaultdict(set)
+        self.by_cve: dict[str, set[str]] = defaultdict(set)
+        self.by_victim: dict[str, set[str]] = defaultdict(set)
+        for inc in entries.values():
+            self.add(inc)
+
+    def add(self, inc: dict) -> None:
+        for s in inc.get("sources", []):
+            self.by_url[s["url"]].add(inc["id"])
+        for c in inc.get("cves", []):
+            self.by_cve[c].add(inc["id"])
+        for v in inc.get("victims", []):
+            for n in name_variants(v["name"]):
+                self.by_victim[n[:4]].add(inc["id"])
+
+    def remove(self, inc: dict) -> None:
+        for bucket in (self.by_url, self.by_cve, self.by_victim):
+            for ids in bucket.values():
+                ids.discard(inc["id"])
+
+    def match(self, rec: Record) -> tuple[str, str] | None:
+        """Return (entry_id, reason) for the best existing match, or None."""
+        new = rec.incident
+        main_url = new["sources"][0]["url"] if new["sources"] else None
+        if main_url and main_url not in GENERIC_URLS:
+            hits = self.by_url.get(main_url, set())
+            if len(hits) == 1:
+                return next(iter(hits)), "same source item"
+
+        window = max(rec.window, 7)
+        cve_hits: dict[str, int] = defaultdict(int)
+        for c in new.get("cves", []):
+            for eid in self.by_cve.get(c, ()):
+                cve_hits[eid] += 1
+        for eid, _n in sorted(cve_hits.items(), key=lambda kv: -kv[1]):
+            if days_apart(self.entries[eid], new) <= max(CVE_WINDOW_DAYS, rec.window):
+                return eid, "shared CVE"
+
+        candidates = set()
+        for v in new.get("victims", []):
+            for n in name_variants(v["name"]):
+                candidates |= self.by_victim.get(n[:4], set())
+        best: tuple[int, str] | None = None
+        for eid in candidates:
+            old = self.entries[eid]
+            if days_apart(old, new) > window or not types_compatible(old, new):
+                continue
+            sim = victim_similarity(old, new)
+            if sim >= VICTIM_THRESHOLD and (best is None or sim > best[0]):
+                best = (sim, eid)
+        if best:
+            return best[1], f"same victim ({best[0]})"
+
+        nt = norm_title(new["title"])
+        for eid, old in self.entries.items():
+            if days_apart(old, new) > 7:
+                continue
+            if fuzz.token_sort_ratio(nt, norm_title(old["title"])) < TITLE_THRESHOLD:
+                continue
+            if old.get("victims") and new.get("victims") and victim_similarity(old, new) < 70:
+                continue
+            return eid, "same title"
+        return None
+
+
+def _merge_list(old: list, new: list, key) -> tuple[list, bool]:
+    seen = {key(x) for x in old}
+    added = [x for x in new if key(x) not in seen]
+    return old + added, bool(added)
+
+
+def merge(existing: dict, rec: Record, now) -> list[str]:
+    """Merge `rec` into `existing` in place. Returns the list of changed fields."""
+    new = rec.incident
+    before = copy.deepcopy(existing)
+    changed: list[str] = []
+
+    # sources (news capped)
+    news_count = sum(1 for s in existing["sources"] if s["kind"] == "news")
+    for s in new["sources"]:
+        if any(s["url"] == o["url"] for o in existing["sources"]):
+            continue
+        if len(existing["sources"]) >= MAX_SOURCES:
+            break
+        if s["kind"] == "news":
+            if news_count >= MAX_NEWS_SOURCES:
+                continue
+            news_count += 1
+        existing["sources"].append(s)
+        if "sources" not in changed:
+            changed.append("sources")
+
+    # earliest disclosure date
+    if new["date_disclosed"] < existing["date_disclosed"] and rec.role != "corroboration":
+        existing["date_disclosed"] = new["date_disclosed"]
+        existing["date_precision"] = new["date_precision"]
+        changed.append("date_disclosed")
+
+    # status upgrade
+    upgraded = False
+    if existing["status"] == "alleged" and rec.candidate_status == "confirmed":
+        existing["status"] = "confirmed"
+        changed.append("status")
+        upgraded = True
+
+    # gaps and lists
+    # news figures never fill a confirmed entry's count
+    may_fill = rec.tier <= 2 or existing["status"] != "confirmed"
+    if (existing.get("records_affected") is None and new.get("records_affected") and may_fill) or (
+        (new.get("records_affected") or 0) > (existing.get("records_affected") or 0)
+        and rec.tier <= 2
+        and rec.role == "primary"
+    ):
+        existing["records_affected"] = new["records_affected"]
+        changed.append("records_affected")
+    if existing.get("date_occurred") is None and new.get("date_occurred"):
+        existing["date_occurred"] = new["date_occurred"]
+        changed.append("date_occurred")
+
+    metrics = {m["id"]: m for m in existing.get("cve_metrics", [])}
+    for m in new.get("cve_metrics", []):
+        cur = metrics.setdefault(m["id"], {"id": m["id"]})
+        for k, v in m.items():
+            if v is not None and cur.get(k) is None:
+                cur[k] = v
+                if "cve_metrics" not in changed:
+                    changed.append("cve_metrics")
+    if metrics:
+        existing["cve_metrics"] = [metrics[k] for k in sorted(metrics)]
+
+    if rec.role != "corroboration":
+        for field, key in (
+            ("cves", lambda x: x),
+            ("mitre_attack", lambda x: x),
+            ("victims", lambda v: norm_name(v["name"])),
+            ("affected_products", lambda p: (p["vendor"].lower(), p["product"].lower())),
+            ("threat_actors", lambda a: a["name"].lower()),
+        ):
+            merged, did = _merge_list(existing.get(field, []), new.get(field, []), key)
+            if did:
+                existing[field] = merged
+                changed.append(field)
+        types, did = _merge_list(existing["incident_types"], new["incident_types"], lambda x: x)
+        if did:
+            if len(types) > 1 and "other" in types:
+                types.remove("other")
+            existing["incident_types"] = types
+            changed.append("incident_types")
+
+    # a news-written title and summary give way to a confirming source's own
+    if upgraded and existing["impact_summary"].endswith(NEWS_SUFFIX):
+        existing["impact_summary"] = new["impact_summary"]
+        existing["title"] = new["title"]
+        changed += ["impact_summary", "title"]
+
+    if changed:
+        clamp(existing)  # list caps can undo an addition; only real differences count
+        changed = [f for f in changed if existing.get(f) != before.get(f)]
+    if changed:
+        existing["last_updated"] = iso(now)
+        tidy = ordered(existing)
+    else:
+        tidy = before
+    existing.clear()
+    existing.update(tidy)
+    return changed
+
+
+class MergeLog:
+    def __init__(self, path: Path, now):
+        self.path, self.now, self.lines = path, now, []
+
+    def write(self, action: str, entry_id: str, rec: Record | None = None, **extra) -> None:
+        line = {"ts": iso(self.now), "action": action, "id": entry_id}
+        if rec is not None:
+            line["source"] = rec.origin
+            line["source_url"] = rec.incident["sources"][0]["url"] if rec.incident["sources"] else None
+        line.update(extra)
+        self.lines.append(line)
+
+    def flush(self) -> None:
+        if not self.lines:
+            return
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with self.path.open("a", encoding="utf-8") as fh:
+            for line in self.lines:
+                fh.write(json.dumps(line, sort_keys=True, ensure_ascii=False) + "\n")
+        self.lines = []

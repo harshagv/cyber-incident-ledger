@@ -1,0 +1,40 @@
+name: Suggest an incident
+description: A major incident that meets an inclusion criterion but is missing.
+labels: [new-incident]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check [the inclusion criteria](https://github.com/harshagv/cyber-incident-ledger/blob/main/docs/INCLUSION_CRITERIA.md) first.
+        News alone keeps an entry `alleged` until a government source, regulator filing or the
+        victim's own statement confirms it. Never link to leaked data or leak sites.
+  - type: input
+    id: what
+    attributes:
+      label: Incident
+      description: Organisation affected (or product, for a vulnerability) and what happened.
+    validations:
+      required: true
+  - type: dropdown
+    id: criteria
+    attributes:
+      label: Criteria it meets
+      multiple: true
+      options:
+        - C1 data breach of 1,000,000+ people or records
+        - C2 KEV vulnerability, CVSS 9.0+, widely deployed product
+        - C3 government advisory about an active campaign
+        - C4 supply-chain compromise
+        - C5 destructive attack causing a public outage
+        - C6 attributed nation-state espionage
+        - C7 material incident disclosed to a regulator
+        - C8 landmark historical incident
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Public URLs, one per line. Say which are official (government, regulator, victim).
+    validations:
+      required: true

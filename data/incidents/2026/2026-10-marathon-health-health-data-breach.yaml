@@ -1,0 +1,36 @@
+id: 2026-10-marathon-health-health-data-breach
+title: Marathon Health health data breach
+date_disclosed: '2026-10-29'
+date_occurred: '2026-08-24'
+date_precision: day
+victims:
+- name: Marathon Health
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 5687724
+impact_summary: >-
+  Marathon Health, a business associate, reported a breach affecting 5,687,724 people to the US health
+  regulator (HHS OCR) on 29 October 2026. The report lists the breach type as hacking/it incident.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: Marathon Health'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident fa359f85: Marathon Health'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/FA359F85-EB6E-4A0D-A8C4-11636711DA0E.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

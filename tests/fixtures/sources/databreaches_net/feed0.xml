@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>DataBreaches.Net</title>
+	<atom:link href="https://databreaches.net/feed/" rel="self" type="application/rss+xml" />
+	<link>https://databreaches.net</link>
+	<description>[text removed from fixture]</description>
+	<lastBuildDate>Wed, 16 Dec 2026 22:54:34 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://databreaches.net/wp-content/uploads/databreach2-150x150.png</url>
+	<title>DataBreaches.Net</title>
+	<link>https://databreaches.net</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs</title>
+		<link>https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/</link>
+					<comments>https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/#respond</comments>
+		
+		<dc:creator><![CDATA[Dissent]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 22:54:34 +0000</pubDate>
+				<category><![CDATA[Breach Incidents]]></category>
+		<category><![CDATA[Education Sector]]></category>
+		<category><![CDATA[Subcontractors/Vendors]]></category>
+		<category><![CDATA[U.S.]]></category>
+		<category><![CDATA[Huffman High School]]></category>
+		<category><![CDATA[infostealer]]></category>
+		<category><![CDATA[PowerSchool]]></category>
+		<category><![CDATA[Wellsville USD289]]></category>
+		<guid isPermaLink="false">https://databreaches.net/?p=131352</guid>
+
+					<description>[text removed from fixture]</description>
+		
+					<wfw:commentRss>https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>EU and UK issue fresh cyber sanctions</title>
+		<link>https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/</link>
+					<comments>https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/#respond</comments>
+		
+		<dc:creator><![CDATA[Dissent]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:09:04 +0000</pubDate>
+				<category><![CDATA[Commentaries and Analyses]]></category>
+		<category><![CDATA[cyberwar]]></category>
+		<guid isPermaLink="false">https://databreaches.net/?p=131369</guid>
+
+					<description>[text removed from fixture]</description>
+		
+					<wfw:commentRss>https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data</title>
+		<link>https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/</link>
+					<comments>https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/#respond</comments>
+		
+		<dc:creator><![CDATA[Dissent]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:02:29 +0000</pubDate>
+				<category><![CDATA[Business Sector]]></category>
+		<category><![CDATA[Exposure]]></category>
+		<category><![CDATA[Hack]]></category>
+		<guid isPermaLink="false">https://databreaches.net/?p=131361</guid>
+
+					<description>[text removed from fixture]</description>
+		
+					<wfw:commentRss>https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>UK: Scottish health board warned twice before hackers stole two decades of patient data</title>
+		<link>https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/</link>
+					<comments>https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/#respond</comments>
+		
+		<dc:creator><![CDATA[Dissent]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:02:19 +0000</pubDate>
+				<category><![CDATA[Commentaries and Analyses]]></category>
+		<category><![CDATA[Health Data]]></category>
+		<category><![CDATA[Malware/Ransomware]]></category>
+		<category><![CDATA[Non-U.S.]]></category>
+		<guid isPermaLink="false">https://databreaches.net/?p=131354</guid>
+
+					<description>[text removed from fixture]</description>
+		
+					<wfw:commentRss>https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Almost 150,000 hit in latest data leak through VodafoneZiggo&#8217;s vendor</title>
+		<link>https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/</link>
+					<comments>https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/#respond</comments>
+		
+		<dc:creator><![CDATA[Dissent]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:02:01 +0000</pubDate>
+				<category><![CDATA[Business Sector]]></category>
+		<category><![CDATA[Hack]]></category>
+		<category><![CDATA[Non-U.S.]]></category>
+		<category><![CDATA[Subcontractors/Vendors]]></category>
+		<guid isPermaLink="false">https://databreaches.net/?p=131367</guid>
+
+					<description>[text removed from fixture]</description>
+		
+					<wfw:commentRss>https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach</title>
+		<link>https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/</link>
+					<comments>https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/#respond</comments>
+		
+		<dc:creator><![CDATA[Dissent]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 15:01:43 +0000</pubDate>
+				<category><![CDATA[Business Sector]]></category>
+		<category><![CDATA[Hack]]></category>
+		<category><![CDATA[Non-U.S.]]></category>
+		<guid isPermaLink="false">https://databreaches.net/?p=131359</guid>
+
+					<description>[text removed from fixture]</description>
+		
+					<wfw:commentRss>https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		
+		
+		
+		
+	</channel>
+</rss>
+
+<!-- plugin=object-cache-pro client=phpredis metric#hits=1363 metric#misses=9 metric#hit-ratio=99.3 metric#bytes=368033 metric#prefetches=89 metric#store-reads=21 metric#store-writes=2 metric#store-hits=98 metric#store-misses=4 metric#sql-queries=24 metric#ms-total=227.86 metric#ms-cache=8.67 metric#ms-cache-avg=0.3940 metric#ms-cache-ratio=3.8 -->

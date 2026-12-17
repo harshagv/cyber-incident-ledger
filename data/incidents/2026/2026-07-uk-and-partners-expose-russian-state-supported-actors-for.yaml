@@ -1,0 +1,38 @@
+id: 2026-07-uk-and-partners-expose-russian-state-supported-actors-for
+title: >-
+  UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting
+  Western organisations
+date_disclosed: '2026-07-23'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: Russia state-sponsored actors
+  aliases: []
+  attribution_source_url: >-
+    https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  NCSC-UK published an advisory on 23 July 2026 about a state-linked intrusion campaign: “UK and partners
+  expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations”.
+  The advisory attributes the activity to Russia-linked actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C6
+sources:
+- name: >-
+    UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting
+    Western…
+  url: >-
+    https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

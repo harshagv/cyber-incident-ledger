@@ -1,0 +1,50 @@
+id: 2025-03-stopransomware-medusa-ransomware
+title: '#StopRansomware: Medusa Ransomware'
+date_disclosed: '2025-03-12'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- ransomware
+threat_actors:
+- name: Medusa
+  aliases: []
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a
+  confidence: high
+cves:
+- CVE-2024-1709
+- CVE-2023-48788
+- CVE-2025-10035
+- CVE-2026-1731
+cve_metrics:
+- id: CVE-2023-48788
+  epss: 0.98446
+  epss_percentile: 0.99918
+- id: CVE-2024-1709
+  epss: 0.9998
+  epss_percentile: 0.99979
+- id: CVE-2025-10035
+  cvss: 9.8
+  cvss_version: '3.1'
+  epss: 0.99829
+  epss_percentile: 0.9996
+- id: CVE-2026-1731
+  cvss: 9.9
+  cvss_version: '4.0'
+  epss: 0.94482
+  epss_percentile: 0.99855
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 12 March 2025 about ransomware activity: “#StopRansomware: Medusa Ransomware”.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+sources:
+- name: '#StopRansomware: Medusa Ransomware'
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

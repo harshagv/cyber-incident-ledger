@@ -1,0 +1,29 @@
+id: 2026-11-careers360-data-breach
+title: Careers360 data breach
+date_disclosed: '2026-11-20'
+date_occurred: '2026-11-14'
+date_precision: day
+victims:
+- name: Careers360
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 3609421
+impact_summary: >-
+  Have I Been Pwned added a breach of Careers360 covering 3,609,421 accounts on 20 November 2026; exposed
+  data included academic records, castes and email addresses. The breach dates from 14 November 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Careers360'
+  url: https://haveibeenpwned.com/Breach/Careers360
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

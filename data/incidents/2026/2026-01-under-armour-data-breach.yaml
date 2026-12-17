@@ -1,0 +1,35 @@
+id: 2026-01-under-armour-data-breach
+title: Under Armour data breach
+date_disclosed: '2026-01-21'
+date_occurred: '2025-11-17'
+date_precision: day
+victims:
+- name: Under Armour
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 72742892
+impact_summary: >-
+  Have I Been Pwned added a breach of Under Armour covering 72,742,892 accounts on 21 January 2026; exposed
+  data included dates of birth, email addresses and genders. The breach dates from 17 November 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Under Armour'
+  url: https://haveibeenpwned.com/Breach/UnderArmour
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident d1972bae: Under Armour, Inc.'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D1972BAE-8FAA-4D62-8FB2-8E31DB75F925.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

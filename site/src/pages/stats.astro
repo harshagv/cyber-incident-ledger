@@ -1,0 +1,80 @@
+---
+import Base from "../layouts/Base.astro";
+import ColumnChart from "../components/ColumnChart.astro";
+import BarChart from "../components/BarChart.astro";
+import Icon from "../components/Icon.astro";
+import { incidents, label, sectorLabel, SEVERITIES, typeLabel } from "../lib/data";
+
+const count = <T extends string>(values: T[]) => {
+  const m = new Map<T, number>();
+  for (const v of values) m.set(v, (m.get(v) ?? 0) + 1);
+  return m;
+};
+const firstYear = Number(incidents[0].date_disclosed.slice(0, 4));
+const lastYear = Number(incidents[incidents.length - 1].date_disclosed.slice(0, 4));
+const perYear = count(incidents.map((i) => i.date_disclosed.slice(0, 4)));
+const years = Array.from({ length: lastYear - firstYear + 1 }, (_, k) => String(firstYear + k)).map((y) => ({ label: y, value: perYear.get(y) ?? 0 }));
+
+const types = [...count(incidents.flatMap((i) => i.incident_types))]
+  .map(([k, v]) => ({ label: typeLabel(k), value: v, key: k }))
+  .sort((a, b) => b.value - a.value || a.label.localeCompare(b.label));
+// "Other" always goes last, whatever its size
+const typeData = [...types.filter((t) => t.key !== "other"), ...types.filter((t) => t.key === "other")];
+
+const withVictims = incidents.filter((i) => i.victims.length > 0);
+const sectorCounts = [...count(withVictims.flatMap((i) => [...new Set(i.victims.map((v) => v.sector))]))]
+  .map(([k, v]) => ({ label: sectorLabel(k), value: v, key: k }))
+  .sort((a, b) => b.value - a.value || a.label.localeCompare(b.label));
+const named = sectorCounts.filter((s) => s.key !== "other");
+const sectorData = [...named.slice(0, 8), ...sectorCounts.filter((s) => s.key === "other")];
+const sev = count(incidents.map((i) => i.severity));
+const collected = incidents.filter((i) => !i.criteria_met.includes("C8")).length;
+const firstCollected = incidents.filter((i) => !i.criteria_met.includes("C8")).map((i) => i.date_disclosed).sort()[0]?.slice(0, 4);
+---
+<Base title="Stats" description="Incidents per year, the mix of incident types and the most affected sectors.">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Stats</h1>
+      <p class="lede">
+        What the ledger holds, by year, type and sector. Older years contain only landmark incidents;
+        automated collection covers {firstCollected} onwards, so recent years are not comparable with earlier ones.
+      </p>
+    </header>
+
+    <div class="figures">
+      <p class="figure"><span class="figure-num">{incidents.length}</span><span class="figure-label">incidents in total</span></p>
+      {SEVERITIES.map((s) => (
+        <p class="figure">
+          <span class="figure-num">{sev.get(s) ?? 0}</span>
+          <span class="figure-label"><span class={`badge sev-${s}`}><Icon name={s} />{label(s)}</span></span>
+        </p>
+      ))}
+    </div>
+
+    <ColumnChart
+      id="per-year"
+      title="Incidents per year"
+      note={`By year of disclosure. ${incidents.length - collected} landmark incidents span ${firstYear}–${lastYear}; the other ${collected} come from automated collection.`}
+      data={years}
+      unit={["incident", "incidents"]}
+      tickEvery={5}
+    />
+    <BarChart
+      id="types"
+      title="Mix of incident types"
+      note="An incident can have more than one type, so the bars add up to more than the number of incidents."
+      data={typeData}
+      column="Type"
+    />
+    <BarChart
+      id="sectors"
+      title="Top sectors"
+      note={`Incidents with at least one named victim in each sector (${withVictims.length} of ${incidents.length} incidents name a victim; vulnerability entries usually do not). "Other" covers sectors without their own category.`}
+      data={sectorData}
+      column="Sector"
+    />
+  </div>
+  <script>
+    import "../scripts/charts.js";
+  </script>
+</Base>

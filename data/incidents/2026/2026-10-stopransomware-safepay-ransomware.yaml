@@ -1,0 +1,50 @@
+id: 2026-10-stopransomware-safepay-ransomware
+title: '#StopRansomware: SafePay Ransomware'
+date_disclosed: '2026-10-19'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- ransomware
+threat_actors:
+- name: SafePay
+  aliases: []
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a
+  confidence: high
+cves:
+- CVE-2020-3259
+- CVE-2023-20269
+- CVE-2023-27532
+- CVE-2024-40711
+- CVE-2024-40766
+cve_metrics:
+- id: CVE-2020-3259
+  epss: 0.715
+  epss_percentile: 0.99437
+- id: CVE-2023-20269
+  epss: 0.24335
+  epss_percentile: 0.97959
+- id: CVE-2023-27532
+  epss: 0.80599
+  epss_percentile: 0.99637
+- id: CVE-2024-40711
+  epss: 0.97834
+  epss_percentile: 0.99906
+- id: CVE-2024-40766
+  epss: 0.2201
+  epss_percentile: 0.97769
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 19 October 2026 about ransomware activity: “#StopRansomware: SafePay Ransomware”.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+sources:
+- name: '#StopRansomware: SafePay Ransomware'
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,40 @@
+id: 2026-05-malicious-code-in-beproduct-nestjs-auth-0-1-2-through-0-1-19
+title: Malicious code in @beproduct/nestjs-auth (0.1.2 through 0.1.19) — Mini Shai-Hulud worm
+date_disclosed: '2026-05-19'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: npm
+  product: '@beproduct/nestjs-auth'
+incident_types:
+- supply-chain
+- malware
+threat_actors: []
+cves:
+- CVE-2026-46412
+cve_metrics:
+- id: CVE-2026-46412
+  cvss: 10.0
+  cvss_version: '3.1'
+  epss: 0.00424
+  epss_percentile: 0.38506
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into @beproduct/nestjs-auth on npm (CVE-2026-46412),
+  published 19 May 2026. Anyone who installed the affected versions should treat the host and its credentials
+  as compromised.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: >-
+    GHSA-6xwp-cp5h-q856: Malicious code in @beproduct/nestjs-auth (0.1.2 through 0.1.19) — Mini Shai-Hulud
+    worm
+  url: https://github.com/advisories/GHSA-6xwp-cp5h-q856
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

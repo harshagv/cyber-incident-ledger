@@ -1,0 +1,38 @@
+id: 2026-10-china-linked-malicious-actors-called-out-by-uk-and
+title: >-
+  China-linked malicious actors called out by UK and international partners for targeting sensitive data
+  globally
+date_disclosed: '2026-10-08'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: China state-sponsored actors
+  aliases: []
+  attribution_source_url: >-
+    https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  NCSC-UK published an advisory on 8 October 2026 about a state-linked intrusion campaign: “China-linked
+  malicious actors called out by UK and international partners for targeting sensitive data globally”.
+  The advisory attributes the activity to China-linked actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C6
+sources:
+- name: >-
+    China-linked malicious actors called out by UK and international partners for targeting sensitive
+    data globally
+  url: >-
+    https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

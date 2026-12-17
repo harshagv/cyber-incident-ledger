@@ -1,0 +1,30 @@
+id: 2024-12-young-living-essential-oils-data-breach
+title: Young Living Essential Oils data breach
+date_disclosed: '2024-12-19'
+date_occurred: '2024-12-11'
+date_precision: day
+victims:
+- name: Young Living Essential Oils
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1128951
+impact_summary: >-
+  Have I Been Pwned added a breach of Young Living Essential Oils covering 1,128,951 accounts on 19 December
+  2024; exposed data included dates of birth, email addresses and geographic locations. The breach dates
+  from 11 December 2024.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Young Living Essential Oils'
+  url: https://haveibeenpwned.com/Breach/YoungLivingEssentialOils
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

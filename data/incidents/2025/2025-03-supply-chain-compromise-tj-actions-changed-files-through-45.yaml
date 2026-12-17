@@ -1,0 +1,60 @@
+id: 2025-03-supply-chain-compromise-tj-actions-changed-files-through-45
+title: >-
+  Supply-chain compromise: tj-actions changed-files through 45.0.7 allows remote attackers to discover
+  secrets by reading actions logs.
+date_disclosed: '2025-03-15'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: actions
+  product: tj-actions/changed-files
+- vendor: GitHub Actions
+  product: tj-actions/changed-files
+- vendor: tj-actions
+  product: changed-files GitHub Action
+incident_types:
+- supply-chain
+- malware
+- exploited-vulnerability
+threat_actors: []
+cves:
+- CVE-2025-30066
+cve_metrics:
+- id: CVE-2025-30066
+  cvss: 8.6
+  cvss_version: '3.1'
+  epss: 0.74573
+  epss_percentile: 0.99513
+  kev: true
+  kev_date_added: '2025-03-18'
+  kev_ransomware_use: Unknown
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into tj-actions/changed-files on actions
+  (CVE-2025-30066), published 15 March 2025. Anyone who installed the affected versions should treat the
+  host and its credentials as compromised.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: >-
+    GHSA-mrrh-fwg8-r2c3: tj-actions changed-files through 45.0.7 allows remote attackers to discover secrets
+    by reading…
+  url: https://github.com/advisories/GHSA-mrrh-fwg8-r2c3
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'CISA KEV: CVE-2025-30066'
+  url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-30066
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'NVD: CVE-2025-30066'
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-30066
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

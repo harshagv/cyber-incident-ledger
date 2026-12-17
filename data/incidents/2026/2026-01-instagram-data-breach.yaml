@@ -1,0 +1,30 @@
+id: 2026-01-instagram-data-breach
+title: Instagram data breach
+date_disclosed: '2026-01-11'
+date_occurred: '2026-01-07'
+date_precision: day
+victims:
+- name: Instagram
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 6215150
+impact_summary: >-
+  Have I Been Pwned added a breach of Instagram covering 6,215,150 accounts on 11 January 2026; exposed
+  data included display names, email addresses and geographic locations. The breach dates from 7 January
+  2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Instagram'
+  url: https://haveibeenpwned.com/Breach/Instagram
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

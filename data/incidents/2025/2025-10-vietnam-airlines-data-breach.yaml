@@ -1,0 +1,36 @@
+id: 2025-10-vietnam-airlines-data-breach
+title: Vietnam Airlines data breach
+date_disclosed: '2025-10-11'
+date_occurred: '2025-06-20'
+date_precision: day
+victims:
+- name: Vietnam Airlines
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 7316915
+impact_summary: >-
+  Have I Been Pwned added a breach of Vietnam Airlines covering 7,316,915 accounts on 11 October 2025;
+  exposed data included dates of birth, email addresses and loyalty program details. The breach dates
+  from 20 June 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Vietnam Airlines'
+  url: https://haveibeenpwned.com/Breach/VietnamAirlines
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 03c65528: Vietnam Airlines'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/03C65528-E57E-44DD-988F-B8D7458209E5.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T18:51:39Z'

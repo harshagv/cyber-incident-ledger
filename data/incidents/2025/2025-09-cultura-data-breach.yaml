@@ -1,0 +1,29 @@
+id: 2025-09-cultura-data-breach
+title: Cultura data breach
+date_disclosed: '2025-09-25'
+date_occurred: '2024-09-06'
+date_precision: day
+victims:
+- name: Cultura
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1462025
+impact_summary: >-
+  Have I Been Pwned added a breach of Cultura covering 1,462,025 accounts on 25 September 2025; exposed
+  data included email addresses, names and phone numbers. The breach dates from 6 September 2024.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Cultura'
+  url: https://haveibeenpwned.com/Breach/Cultura
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

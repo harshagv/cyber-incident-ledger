@@ -1,0 +1,37 @@
+id: 2026-07-unlimited-technology-systems-llc-health-data-breach
+title: Unlimited Technology Systems, LLC health data breach
+date_disclosed: '2026-07-21'
+date_occurred: '2025-10-05'
+date_precision: day
+victims:
+- name: Unlimited Technology Systems, LLC
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 3803750
+impact_summary: >-
+  Unlimited Technology Systems, LLC, a business associate, reported a breach affecting 3,803,750 people
+  to the US health regulator (HHS OCR) on 21 July 2026. The report lists the breach type as hacking/it
+  incident.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: Unlimited Technology Systems, LLC'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 70f36dbe: Unlimited Technology Systems, LLC'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/70F36DBE-C375-45C6-9D0F-82663BB8A1BB.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

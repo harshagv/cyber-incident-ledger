@@ -1,0 +1,34 @@
+id: 2026-01-soundcloud-data-breach
+title: SoundCloud data breach
+date_disclosed: '2026-01-27'
+date_occurred: '2025-12-15'
+date_precision: day
+victims:
+- name: SoundCloud
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 29815722
+impact_summary: >-
+  Have I Been Pwned added a breach of SoundCloud covering 29,815,722 accounts on 27 January 2026; exposed
+  data included avatars, email addresses and geographic locations. The breach dates from 15 December 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: SoundCloud'
+  url: https://haveibeenpwned.com/Breach/SoundCloud
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: SoundCloud disclosure
+  url: https://soundcloud.com/playbook-articles/protecting-our-users-and-our-service
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

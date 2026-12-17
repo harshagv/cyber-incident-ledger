@@ -1,0 +1,43 @@
+id: 2021-05-colonial-pipeline-ransomware
+title: Colonial Pipeline ransomware attack
+date_disclosed: '2021-05-01'
+date_occurred: 2021-05
+date_precision: month
+victims:
+- name: Colonial Pipeline Company
+  sector: energy
+  country_iso2: US
+affected_products: []
+incident_types:
+- ransomware
+threat_actors:
+- name: DarkSide
+  aliases: []
+  attribution_source_url: >-
+    https://www.fbi.gov/news/press-releases/fbi-statement-on-compromise-of-colonial-pipeline-networks
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  DarkSide ransomware led Colonial Pipeline to take critical fuel pipeline infrastructure out of operation.
+  The company paid a ransom on 8 May 2021, part of which the US Justice Department later seized.
+severity: high
+status: confirmed
+criteria_met:
+- C5
+- C8
+sources:
+- name: FBI statement on compromise of Colonial Pipeline networks
+  url: >-
+    https://www.fbi.gov/news/press-releases/fbi-statement-on-compromise-of-colonial-pipeline-networks
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US DOJ: seizure of cryptocurrency paid to DarkSide'
+  url: >-
+    https://www.justice.gov/archives/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

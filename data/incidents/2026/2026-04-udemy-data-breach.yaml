@@ -1,0 +1,29 @@
+id: 2026-04-udemy-data-breach
+title: Udemy data breach
+date_disclosed: '2026-04-26'
+date_occurred: '2026-04-24'
+date_precision: day
+victims:
+- name: Udemy
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1401259
+impact_summary: >-
+  Have I Been Pwned added a breach of Udemy covering 1,401,259 accounts on 26 April 2026; exposed data
+  included email addresses, employers and job titles. The breach dates from 24 April 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Udemy'
+  url: https://haveibeenpwned.com/Breach/Udemy
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,22 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base title="Search" description="Search the Cyber Incident Ledger.">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Search</h1>
+      <p class="lede">Search every incident by victim, product, CVE, threat actor or keyword. Search runs in your browser; nothing is sent to a server.</p>
+    </header>
+    <form class="search-box" id="search-form" role="search" action="/search/" method="get">
+      <label class="visually-hidden" for="search-q">Search incidents</label>
+      <input class="field-input" id="search-q" name="q" type="search" autocomplete="off" spellcheck="false" maxlength="200" placeholder="For example: MOVEit, Log4j, healthcare" />
+      <button class="btn btn-primary" type="submit">Search</button>
+    </form>
+    <p id="search-status" class="muted" aria-live="polite"></p>
+    <ol class="search-results" id="search-results"></ol>
+    <noscript><p>Search needs JavaScript. You can still <a href="/explore/">browse and filter every incident</a>.</p></noscript>
+  </div>
+  <script>
+    import "../scripts/search.js";
+  </script>
+</Base>

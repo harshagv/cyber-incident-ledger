@@ -1,0 +1,18 @@
+---
+// Small decorative icons; always paired with visible text.
+interface Props { name: "critical" | "high" | "notable" | "confirmed" | "alleged" | "disputed" | "sun" | "moon" | "search" | "download" | "arrow" }
+const { name } = Astro.props;
+---
+<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" class={`icon-${name}`} fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  {name === "critical" && <><circle cx="8" cy="8" r="6.2" /><path d="M8 4.8v3.6M8 11.1v.1" stroke-width="2.1" /></>}
+  {name === "high" && <path d="m3.5 10 4.5-4.5 4.5 4.5" stroke-width="2.2" />}
+  {name === "notable" && <circle cx="8" cy="8" r="3.2" fill="currentColor" stroke="none" />}
+  {name === "confirmed" && <path d="m3.2 8.4 3 3 6.6-6.8" stroke-width="2" />}
+  {name === "alleged" && <><path d="M6 6a2 2 0 1 1 2.8 1.8c-.5.3-.8.7-.8 1.3v.4" /><path d="M8 12.2v.1" stroke-width="2.2" /></>}
+  {name === "disputed" && <path d="M4 4l8 8M12 4l-8 8" />}
+  {name === "sun" && <><circle cx="8" cy="8" r="3" /><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1" /></>}
+  {name === "moon" && <path d="M13.5 9.5A5.8 5.8 0 0 1 6.5 2.5a5.8 5.8 0 1 0 7 7Z" />}
+  {name === "search" && <><circle cx="7" cy="7" r="4.6" /><path d="m10.5 10.5 3.8 3.8" /></>}
+  {name === "download" && <path d="M8 2v8.5M4.5 7.2 8 10.7l3.5-3.5M2.5 13.5h11" />}
+  {name === "arrow" && <path d="M3 8h10M9 4l4 4-4 4" />}
+</svg>

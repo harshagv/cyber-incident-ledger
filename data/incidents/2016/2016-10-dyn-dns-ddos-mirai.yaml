@@ -1,0 +1,32 @@
+id: 2016-10-dyn-dns-ddos-mirai
+title: Mirai botnet DDoS attack on Dyn DNS
+date_disclosed: '2016-10-21'
+date_occurred: '2016-10-21'
+date_precision: day
+victims:
+- name: Dyn
+  sector: technology
+  country_iso2: US
+affected_products: []
+incident_types:
+- ddos
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Floods of traffic from Mirai-infected internet-of-things devices overwhelmed the DNS provider Dyn, making
+  many popular websites unreachable for parts of the day. It showed how insecure consumer devices could
+  be turned against core internet services.
+severity: high
+status: confirmed
+criteria_met:
+- C8
+sources:
+- name: 'Dyn: analysis summary of the 21 October attack (archived copy)'
+  url: >-
+    https://web.archive.org/web/2016/https://dyn.com/blog/dyn-analysis-summary-of-friday-october-21-attack/
+  tier: 2
+  kind: archive
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

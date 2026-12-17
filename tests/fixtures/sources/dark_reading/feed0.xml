@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="https://www.darkreading.com"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:media="http://search.yahoo.com/mrss/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>darkreading</title>
+        <link>https://www.darkreading.com</link>
+        <description>[text removed from fixture]</description>
+                <language>en</language>
+        <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
+                 <item>
+            <title><![CDATA[UAE, Saudi Institutions Targeted by Hackers for Hire]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire]]></link>
+                        <description>[text removed from fixture]</description>
+                                                        <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+                                                                <dc:creator>Nate Nelson</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">Saudi_money-Mohamed_Alhamami-Getty.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks]]></link>
+                        <description>[text removed from fixture]</description>
+                                                        <pubDate>Wed, 16 Dec 2026 22:23:17 GMT</pubDate>
+                                                                <dc:creator>Jai Vijayan</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">cybertarget_Chayanit_shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[RandReaper UEFI Wiper Targets Israeli Security Ecosystem]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem]]></link>
+                        <description>[text removed from fixture]</description>
+                                                        <pubDate>Wed, 16 Dec 2026 20:38:20 GMT</pubDate>
+                                                                <dc:creator>Alexander Culafi</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA['Operation Fake Badge' Targets Israelis for Remote System Takeover]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover]]></link>
+                        <description>[text removed from fixture]</description>
+                                                        <pubDate>Wed, 16 Dec 2026 15:48:55 GMT</pubDate>
+                                                                <dc:creator>Elizabeth Montalbano</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">GettyImages-2226845743.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[Privacy Is Hard. NIST Updates Framework to Make It Easier]]></title>
+            <link><![CDATA[https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help]]></link>
+                        <description>[text removed from fixture]</description>
+                                                        <pubDate>Wed, 16 Dec 2026 14:46:24 GMT</pubDate>
+                                                                <dc:creator>Arielle Waldman</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt88a6b3a94b3c40f4/6b22d0f105416f2bf214ad0f/private-1647769_1920_pixabay_RESIZED.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt88a6b3a94b3c40f4/6b22d0f105416f2bf214ad0f/private-1647769_1920_pixabay_RESIZED.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">private-1647769_1920_pixabay_RESIZED.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses]]></link>
+                        <description>[text removed from fixture]</description>
+                                                        <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+                                                                <dc:creator>Robert Lemos</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">building-with-LG-logo-Kittyfly-shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>                                                                                                                                                                                                                                                                                                                                                                    </channel>
+</rss>

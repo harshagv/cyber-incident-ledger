@@ -1,0 +1,45 @@
+id: 2024-07-crowdstrike-falcon-update-outage
+title: CrowdStrike Falcon update causes global Windows outage
+date_disclosed: '2024-07-19'
+date_occurred: '2024-07-19'
+date_precision: day
+victims:
+- name: CrowdStrike customers running Windows
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: CrowdStrike
+  product: Falcon sensor for Windows
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  A faulty content update to CrowdStrike's Falcon sensor crashed about 8.5 million Windows devices worldwide.
+  It was not a cyberattack, but it is included as a landmark for showing how one security vendor's update
+  could halt critical services.
+severity: high
+status: confirmed
+criteria_met:
+- C8
+sources:
+- name: 'CISA: Widespread IT outage due to CrowdStrike update'
+  url: >-
+    https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'CrowdStrike: Falcon content update remediation and guidance hub'
+  url: https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/
+  tier: 2
+  kind: vendor-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Microsoft: Helping our customers through the CrowdStrike outage'
+  url: >-
+    https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

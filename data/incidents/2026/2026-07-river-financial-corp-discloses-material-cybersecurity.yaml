@@ -1,0 +1,48 @@
+id: 2026-07-river-financial-corp-discloses-material-cybersecurity
+title: River Financial Corp discloses material cybersecurity incident
+date_disclosed: '2026-07-06'
+date_occurred: null
+date_precision: day
+victims:
+- name: River Financial Corp
+  sector: finance
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  River Financial Corp told the US Securities and Exchange Commission about a material cybersecurity incident
+  in a Form 8-K/A filed 6 July 2026 under Item 1.05, the rule for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K/A (Item 1.05): River Financial Corp'
+  url: >-
+    https://www.sec.gov/Archives/edgar/data/1641601/000119312526295704/ck0001641601-20260619.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K/A (Item 1.05): River Financial Corp'
+  url: >-
+    https://www.sec.gov/Archives/edgar/data/1641601/000119312526300763/ck0001641601-20260619.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K/A (Item 1.05): River Financial Corp'
+  url: >-
+    https://www.sec.gov/Archives/edgar/data/1641601/000119312526307288/ck0001641601-20260619.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K/A (Item 1.05): River Financial Corp'
+  url: >-
+    https://www.sec.gov/Archives/edgar/data/1641601/000119312526325324/ck0001641601-20260619.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

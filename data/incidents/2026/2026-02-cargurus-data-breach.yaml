@@ -1,0 +1,35 @@
+id: 2026-02-cargurus-data-breach
+title: CarGurus data breach
+date_disclosed: '2026-02-22'
+date_occurred: '2026-02-14'
+date_precision: day
+victims:
+- name: CarGurus
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 12461887
+impact_summary: >-
+  Have I Been Pwned added a breach of CarGurus covering 12,461,887 accounts on 22 February 2026; exposed
+  data included email addresses, ip addresses and names. The breach dates from 14 February 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: CarGurus'
+  url: https://haveibeenpwned.com/Breach/CarGurus
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 538a88dd: CarGurus'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/538A88DD-DF72-43F1-B747-2342347CB9CC.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

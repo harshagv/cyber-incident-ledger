@@ -1,0 +1,51 @@
+id: 2003-01-sql-slammer-sapphire-worm
+title: SQL Slammer (Sapphire) worm
+date_disclosed: '2003-01-25'
+date_occurred: '2003-01-25'
+date_precision: day
+victims:
+- name: Microsoft SQL Server hosts
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: Microsoft
+  product: SQL Server 2000
+incident_types:
+- malware
+- exploited-vulnerability
+threat_actors: []
+cves:
+- CVE-2002-0649
+cve_metrics:
+- id: CVE-2002-0649
+  cvss: 7.5
+  cvss_version: '2.0'
+  kev: false
+  epss: 0.9258
+  epss_percentile: 0.99831
+records_affected: null
+impact_summary: >-
+  A single-packet worm hit SQL Server's resolution service and infected about 75,000 hosts, most within
+  ten minutes. The traffic it generated disrupted networks, cash machines and airline flights.
+severity: high
+status: confirmed
+criteria_met:
+- C8
+sources:
+- name: 'CAIDA: The Spread of the Sapphire/Slammer Worm'
+  url: https://www.caida.org/catalog/papers/2003_sapphire/
+  tier: 2
+  kind: academic
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: Microsoft Security Bulletin MS02-039
+  url: https://learn.microsoft.com/en-us/security-updates/securitybulletins/2002/ms02-039
+  tier: 2
+  kind: vendor-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'NVD: CVE-2002-0649'
+  url: https://nvd.nist.gov/vuln/detail/CVE-2002-0649
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

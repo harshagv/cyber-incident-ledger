@@ -1,0 +1,31 @@
+id: 2026-09-china-based-artificial-intelligence-companies-conducting
+title: >-
+  China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against
+  U.S. AI Companies
+date_disclosed: '2026-09-04'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 4 September 2026 about a compromise involving data theft: “China-Based
+  Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI
+  Companies”.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+sources:
+- name: >-
+    China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against
+    U.S. AI…
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

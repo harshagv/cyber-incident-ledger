@@ -1,0 +1,45 @@
+---
+import type { Incident } from "../lib/data";
+import { countryName, displayDate, sectorLabel, shortDate } from "../lib/data";
+import Badges from "./Badges.astro";
+interface Props { inc: Incident; mode: "timeline" | "explorer" }
+const { inc, mode } = Astro.props;
+const feature = mode === "timeline" && (inc.criteria_met.includes("C8") || inc.severity === "critical");
+const showSummary = feature || mode === "explorer";
+const victims = inc.victims.map((v) => v.name);
+const sectors = [...new Set(inc.victims.map((v) => v.sector))];
+const countries = [...new Set(inc.victims.map((v) => v.country_iso2).filter((c): c is string => !!c))];
+const actors = inc.threat_actors.map((a) => a.name);
+const facts = [
+  victims.length ? victims.slice(0, 3).join(", ") + (victims.length > 3 ? ` +${victims.length - 3}` : "") : null,
+  inc.records_affected ? `${inc.records_affected.toLocaleString("en-GB")} records` : null,
+  actors.length ? `Actor: ${actors.join(", ")}` : null,
+  inc.cves.length ? inc.cves.slice(0, 3).join(", ") + (inc.cves.length > 3 ? ` +${inc.cves.length - 3}` : "") : null,
+].filter(Boolean);
+const data = mode === "explorer"
+  ? {
+      "data-date": inc.date_disclosed,
+      "data-id": inc.id,
+      "data-year": inc.date_disclosed.slice(0, 4),
+      "data-types": inc.incident_types.join(" "),
+      "data-sectors": sectors.join("|"),
+      "data-countries": countries.join("|"),
+      "data-severity": inc.severity,
+      "data-status": inc.status,
+      "data-actors": actors.join("|"),
+      "data-cves": inc.cves.join(" "),
+    }
+  : {};
+---
+<li class:list={["row", { "row-feature": feature, reveal: mode === "timeline" }]} {...data}>
+  <time class="row-date" datetime={inc.date_disclosed}>{mode === "timeline" ? shortDate(inc) : displayDate(inc)}</time>
+  <div>
+    <p class="row-title"><a href={`/incidents/${inc.id}/`}>{inc.title}</a></p>
+    {showSummary && <p class="row-summary">{inc.impact_summary}</p>}
+    <Badges inc={inc} />
+    {facts.length > 0 && <p class="row-facts">{facts.join(" · ")}</p>}
+    {mode === "explorer" && (sectors.length > 0 || countries.length > 0) && (
+      <span hidden>{sectors.map(sectorLabel).join(", ")} {countries.map(countryName).join(", ")}</span>
+    )}
+  </div>
+</li>

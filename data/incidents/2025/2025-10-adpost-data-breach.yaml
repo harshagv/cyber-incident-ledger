@@ -1,0 +1,35 @@
+id: 2025-10-adpost-data-breach
+title: Adpost data breach
+date_disclosed: '2025-10-07'
+date_occurred: '2025-02-14'
+date_precision: day
+victims:
+- name: Adpost
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 3339512
+impact_summary: >-
+  Have I Been Pwned added a breach of Adpost covering 3,339,512 accounts on 7 October 2025; exposed data
+  included email addresses, names and usernames. The breach dates from 14 February 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Adpost'
+  url: https://haveibeenpwned.com/Breach/Adpost
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: Adpost disclosure
+  url: >-
+    https://www.adpost.com/article/security-update-regarding-the-february-2025-adpost-data-breach
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

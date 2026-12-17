@@ -1,0 +1,45 @@
+id: 2024-06-snowflake-customer-data-theft-unc5537
+title: Data theft from Snowflake customer accounts (UNC5537)
+date_disclosed: '2024-06-02'
+date_occurred: null
+date_precision: day
+victims:
+- name: Snowflake customer organisations
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: Snowflake
+  product: Snowflake Data Cloud
+incident_types:
+- data-breach
+threat_actors:
+- name: UNC5537
+  aliases: []
+  attribution_source_url: >-
+    https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  A financially motivated group used credentials stolen by infostealer malware to log in to Snowflake
+  customer accounts without multi-factor authentication, then stole and extorted data from about 165 organisations.
+severity: high
+status: confirmed
+criteria_met:
+- C3
+- C8
+sources:
+- name: 'CISA: Snowflake recommends customers take steps to prevent unauthorized access'
+  url: >-
+    https://www.cisa.gov/news-events/alerts/2024/06/03/snowflake-recommends-customers-take-steps-prevent-unauthorized-access
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Mandiant: UNC5537 targets Snowflake customer instances'
+  url: >-
+    https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,31 @@
+id: 2023-03-latitude-financial-data-breach
+title: Latitude Financial data breach
+date_disclosed: '2023-03-01'
+date_occurred: null
+date_precision: month
+victims:
+- name: Latitude Financial Services
+  sector: finance
+  country_iso2: AU
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 7900000
+impact_summary: >-
+  The Australian and New Zealand consumer lender reported that attackers stole customer and applicant
+  data, including about 7.9 million driver licence numbers and about 103,000 copies of identity documents.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C8
+sources:
+- name: 'Latitude Financial: cyber incident information and support'
+  url: https://www.latitudefinancial.com.au/latitude-cyber-incident/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

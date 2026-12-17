@@ -1,0 +1,35 @@
+id: 2026-08-carhartt-data-breach
+title: Carhartt data breach
+date_disclosed: '2026-08-25'
+date_occurred: '2026-08-13'
+date_precision: day
+victims:
+- name: Carhartt
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 12933413
+impact_summary: >-
+  Have I Been Pwned added a breach of Carhartt covering 12,933,413 accounts on 25 August 2026; exposed
+  data included email addresses, names and phone numbers. The breach dates from 13 August 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Carhartt'
+  url: https://haveibeenpwned.com/Breach/Carhartt
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident dd4608f4: Carhartt'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/DD4608F4-EC2A-456B-B01B-CF730E53B3D5.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

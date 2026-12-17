@@ -1,0 +1,44 @@
+---
+import Base from "../layouts/Base.astro";
+import { Content as Criteria } from "../../../docs/INCLUSION_CRITERIA.md";
+import { incidents } from "../lib/data";
+const repo = "https://github.com/harshagv/cyber-incident-ledger";
+---
+<Base title="About and methodology" description="How incidents are chosen, scored and sourced, and how to correct an entry.">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>About and methodology</h1>
+      <p class="lede">
+        The Cyber Incident Ledger is an open, sourced record of major cybersecurity incidents. It currently holds
+        {incidents.length} entries, each tied to at least one source you can check.
+      </p>
+    </header>
+    <div class="prose">
+      <h2>How it works</h2>
+      <p>
+        A daily job reads official feeds (CISA's Known Exploited Vulnerabilities catalog, national CERT and
+        cyber-security agency advisories, regulator breach notices, SEC filings and vulnerability databases),
+        keeps what meets the criteria below, merges duplicates and publishes the result here, in
+        <a href="/INCIDENTS.md">INCIDENTS.md</a> and in <a href="/incidents.json">incidents.json</a>.
+        Landmark incidents from before automated collection were added by hand, each with checked sources.
+      </p>
+      <p>
+        The ledger stores only a headline, a short summary written in its own words and links. It never copies
+        article text, never links to leaked data or leak sites, and never names private individuals. A claim seen
+        only in the news stays <em>alleged</em> until an official source or the victim confirms it.
+      </p>
+      <h2>Correcting an entry</h2>
+      <p>
+        Every incident page has a <em>Suggest a correction</em> link that opens its data file on GitHub. Change
+        the file, cite a source for the change and open a pull request; the checks validate it against the schema
+        before a maintainer reviews it. You can also <a href={`${repo}/issues/new`}>open an issue</a>.
+      </p>
+      <h2>Licences</h2>
+      <p>
+        Code is MIT licensed and the dataset is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+        Linked sources keep their own rights.
+      </p>
+      <Criteria />
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,8 @@
+[
+  {"_comment": "SYNTHETIC fixture: field names follow the public API v2; victims and groups are made up.",
+   "victim": "Example Regional Hospital", "group": "examplelocker", "discovered": "2026-12-10 08:00:00",
+   "attackdate": "2026-12-08", "country": "US", "activity": "Healthcare", "claim_url": "http://exampleleak.onion/post/1",
+   "description": ""},
+  {"victim": "Old Victim Ltd", "group": "examplelocker", "discovered": "2019-01-01 00:00:00", "country": "GB"},
+  {"victim": "", "group": "nogroup", "discovered": "2026-12-01 00:00:00"}
+]

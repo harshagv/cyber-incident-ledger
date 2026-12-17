@@ -1,0 +1,29 @@
+id: 2026-06-sysco-data-breach
+title: Sysco data breach
+date_disclosed: '2026-06-28'
+date_occurred: '2026-06-15'
+date_precision: day
+victims:
+- name: Sysco
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 2691852
+impact_summary: >-
+  Have I Been Pwned added a breach of Sysco covering 2,691,852 accounts on 28 June 2026; exposed data
+  included customer feedback, email addresses and employers. The breach dates from 15 June 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Sysco'
+  url: https://haveibeenpwned.com/Breach/Sysco
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,35 @@
+id: 2026-01-panera-bread-data-breach
+title: Panera Bread data breach
+date_disclosed: '2026-01-31'
+date_occurred: '2026-01-07'
+date_precision: day
+victims:
+- name: Panera Bread
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 5112502
+impact_summary: >-
+  Have I Been Pwned added a breach of Panera Bread covering 5,112,502 accounts on 31 January 2026; exposed
+  data included email addresses, names and phone numbers. The breach dates from 7 January 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Panera Bread'
+  url: https://haveibeenpwned.com/Breach/PaneraBread
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 7b018d8f: Panera Bread'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/7B018D8F-30D8-4679-B9E0-3A1154A7A449.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

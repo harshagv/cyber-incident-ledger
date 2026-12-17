@@ -1,0 +1,29 @@
+id: 2026-06-alert-ncsc-issues-advice-following-global-targeting-of
+title: >-
+  Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways
+date_disclosed: '2026-06-18'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  NCSC-UK published an advisory on 18 June 2026 about malicious cyber activity: “Alert: NCSC issues advice
+  following global targeting of Fortinet firewalls and VPN gateways”.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+sources:
+- name: >-
+    Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways
+  url: >-
+    https://www.ncsc.gov.uk/news/advice-following-global-targeting-of-fortinet-firewalls-and-vpn-gateways
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

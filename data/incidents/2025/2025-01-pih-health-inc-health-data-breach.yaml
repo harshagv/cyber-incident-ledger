@@ -1,0 +1,30 @@
+id: 2025-01-pih-health-inc-health-data-breach
+title: PIH Health, Inc. health data breach
+date_disclosed: '2025-01-31'
+date_occurred: null
+date_precision: day
+victims:
+- name: PIH Health, Inc.
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 2947264
+impact_summary: >-
+  PIH Health, Inc., a healthcare provider, reported a breach affecting 2,947,264 people to the US health
+  regulator (HHS OCR) on 31 January 2025. The report lists the breach type as hacking/it incident.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: PIH Health, Inc.'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,386 @@
+{
+ "type": "bundle",
+ "id": "bundle--334dd54f-ac9f-4990-9d9e-e51ecfff5430",
+ "objects": [
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--174279b4-399f-4ddb-966e-5efedd1dd5f2",
+   "created": "2023-07-27T20:35:46.206Z",
+   "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "revoked": false,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/groups/G1017",
+     "external_id": "G1017"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-07-31T18:47:38.941Z",
+   "name": "Volt Typhoon",
+   "description": "[text removed from fixture]",
+   "aliases": [
+    "Volt Typhoon",
+    "BRONZE SILHOUETTE",
+    "Vanguard Panda",
+    "DEV-0391",
+    "UNC3236",
+    "Voltzite",
+    "Insidious Taurus",
+    "DazedToad"
+   ],
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_domains": [
+    "enterprise-attack"
+   ],
+   "x_mitre_version": "2.0",
+   "x_mitre_attack_spec_version": "3.3.0",
+   "x_mitre_contributors": [
+    "Ai Kimura, NEC Corporation",
+    "Manikantan Srinivasan, NEC Corporation India",
+    "Phyo Paing Htun (ChiLai), I-Secure Co.,Ltd",
+    "Pooja Natarajan, NEC Corporation India",
+    "Vlad Shumaher, Palo Alto Networks"
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--381fcf73-60f6-4ab2-9991-6af3cbc35192",
+   "created": "2017-05-31T21:32:04.588Z",
+   "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "revoked": false,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/groups/G0034",
+     "external_id": "G0034"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-07-31T20:48:32.342Z",
+   "name": "Sandworm Team",
+   "description": "[text removed from fixture]",
+   "aliases": [
+    "Sandworm Team",
+    "ELECTRUM",
+    "Telebots",
+    "IRON VIKING",
+    "BlackEnergy (Group)",
+    "Quedagh",
+    "Voodoo Bear",
+    "IRIDIUM",
+    "Seashell Blizzard",
+    "FROZENBARENTS",
+    "APT44"
+   ],
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_domains": [
+    "enterprise-attack",
+    "ics-attack",
+    "mobile-attack"
+   ],
+   "x_mitre_version": "4.2",
+   "x_mitre_attack_spec_version": "3.3.0",
+   "x_mitre_contributors": [
+    "Dragos Threat Intelligence",
+    "Hakan KARABACAK"
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--44d37b89-a739-4810-9111-0d2617a8939b",
+   "created": "2023-07-05T17:54:54.789Z",
+   "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "revoked": false,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/groups/G1015",
+     "external_id": "G1015"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-09-11T19:37:15.760Z",
+   "name": "Scattered Spider",
+   "description": "[text removed from fixture]",
+   "aliases": [
+    "Scattered Spider",
+    "Roasted 0ktapus",
+    "Octo Tempest",
+    "Storm-0875",
+    "UNC3944"
+   ],
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_domains": [
+    "enterprise-attack",
+    "mobile-attack"
+   ],
+   "x_mitre_version": "3.0",
+   "x_mitre_attack_spec_version": "3.3.0"
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--899ce53f-13a0-479b-a0e4-67d46e241542",
+   "created": "2017-05-31T21:31:52.748Z",
+   "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "revoked": false,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/groups/G0016",
+     "external_id": "G0016"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-07-31T18:48:06.517Z",
+   "name": "APT29",
+   "description": "[text removed from fixture]",
+   "aliases": [
+    "APT29",
+    "IRON RITUAL",
+    "IRON HEMLOCK",
+    "NobleBaron",
+    "Dark Halo",
+    "NOBELIUM",
+    "UNC2452",
+    "YTTRIUM",
+    "The Dukes",
+    "Cozy Bear",
+    "CozyDuke",
+    "SolarStorm",
+    "Blue Kitsune",
+    "UNC3524",
+    "Midnight Blizzard"
+   ],
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_domains": [
+    "enterprise-attack"
+   ],
+   "x_mitre_version": "6.2",
+   "x_mitre_attack_spec_version": "3.3.0",
+   "x_mitre_contributors": [
+    "Daniyal Naeem, BT Security",
+    "Matt Brenton, Zurich Insurance Group",
+    "Katie Nickels, Red Canary",
+    "Joe Gumke, U.S. Bank",
+    "Liran Ravich, CardinalOps",
+    "Vicky Ray, RayvenX"
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--bef4c620-0787-42a8-a96d-b7eb6e85917c",
+   "created": "2017-05-31T21:31:48.664Z",
+   "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "revoked": false,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/groups/G0007",
+     "external_id": "G0007"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-07-31T20:48:44.067Z",
+   "name": "APT28",
+   "description": "[text removed from fixture]",
+   "aliases": [
+    "APT28",
+    "IRON TWILIGHT",
+    "SNAKEMACKEREL",
+    "Swallowtail",
+    "Group 74",
+    "Sednit",
+    "Sofacy",
+    "Pawn Storm",
+    "Fancy Bear",
+    "STRONTIUM",
+    "Tsar Team",
+    "Threat Group-4127",
+    "TG-4127",
+    "Forest Blizzard",
+    "FROZENLAKE",
+    "GruesomeLarch"
+   ],
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_domains": [
+    "enterprise-attack",
+    "mobile-attack"
+   ],
+   "x_mitre_version": "5.3",
+   "x_mitre_attack_spec_version": "3.3.0",
+   "x_mitre_contributors": [
+    "Drew Church, Splunk",
+    "Emily Ratliff, IBM",
+    "Richard Gold, Digital Shadows",
+    "S\u00e9bastien Ruel, CGI"
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--c93fccb1-e8e8-42cf-ae33-2ad1d183913a",
+   "created": "2017-05-31T21:32:03.807Z",
+   "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "revoked": false,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/groups/G0032",
+     "external_id": "G0032"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-07-31T20:48:46.106Z",
+   "name": "Lazarus Group",
+   "description": "[text removed from fixture]",
+   "aliases": [
+    "Lazarus Group",
+    "Labyrinth Chollima",
+    "HIDDEN COBRA",
+    "Guardians of Peace",
+    "ZINC",
+    "NICKEL ACADEMY",
+    "Diamond Sleet"
+   ],
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_domains": [
+    "enterprise-attack",
+    "ics-attack"
+   ],
+   "x_mitre_version": "5.0",
+   "x_mitre_attack_spec_version": "3.3.0",
+   "x_mitre_contributors": [
+    "Kyaw Pyiyt Htet, @KyawPyiytHtet",
+    "Dragos Threat Intelligence",
+    "MyungUk Han, ASEC",
+    "Jun Hirata, NEC Corporation",
+    "Manikantan Srinivasan, NEC Corporation India",
+    "Pooja Natarajan, NEC Corporation India"
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--68ba94ab-78b8-43e7-83e2-aed3466882c6",
+   "created": "2018-01-16T16:13:52.465Z",
+   "revoked": true,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/groups/G0057",
+     "external_id": "G0057"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-07-31T20:48:36.792Z",
+   "name": "APT34",
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_version": "1.0",
+   "x_mitre_attack_spec_version": "3.2.0",
+   "x_mitre_domains": [
+    "enterprise-attack",
+    "ics-attack"
+   ],
+   "description": "[text removed from fixture]"
+  },
+  {
+   "type": "campaign",
+   "spec_version": "2.1",
+   "id": "campaign--0257b35b-93ef-4a70-80dd-ad5258e6045b",
+   "created": "2023-03-17T13:37:42.596Z",
+   "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "revoked": false,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/campaigns/C0022",
+     "external_id": "C0022"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-07-31T21:14:21.859Z",
+   "name": "Operation Dream Job",
+   "description": "[text removed from fixture]",
+   "aliases": [
+    "Operation Dream Job",
+    "Operation North Star",
+    "Operation Interception"
+   ],
+   "first_seen": "2019-09-01T04:00:00.000Z",
+   "last_seen": "2020-08-01T04:00:00.000Z",
+   "x_mitre_first_seen_citation": "(Citation: ESET Lazarus Jun 2020)",
+   "x_mitre_last_seen_citation": "(Citation: ClearSky Lazarus Aug 2020)",
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_version": "1.2",
+   "x_mitre_attack_spec_version": "3.3.0",
+   "x_mitre_domains": [
+    "enterprise-attack"
+   ]
+  },
+  {
+   "type": "campaign",
+   "spec_version": "2.1",
+   "id": "campaign--0c259854-4044-4f6c-ac49-118d484b3e3b",
+   "created": "2024-06-10T18:57:09.920Z",
+   "created_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "revoked": false,
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "url": "https://attack.mitre.org/campaigns/C0035",
+     "external_id": "C0035"
+    }
+   ],
+   "object_marking_refs": [
+    "marking-definition--fa42a846-8d90-4e51-bc29-71d5b4802168"
+   ],
+   "modified": "2026-07-31T18:47:16.890Z",
+   "name": "KV Botnet Activity",
+   "description": "[text removed from fixture]",
+   "aliases": [
+    "KV Botnet Activity"
+   ],
+   "first_seen": "2022-10-01T04:00:00.000Z",
+   "last_seen": "2024-01-01T05:00:00.000Z",
+   "x_mitre_first_seen_citation": "(Citation: Lumen KVBotnet 2023)",
+   "x_mitre_last_seen_citation": "(Citation: DOJ KVBotnet 2024)",
+   "x_mitre_modified_by_ref": "identity--c78cb6e5-0c4b-4611-8297-d1b8b55e40b5",
+   "x_mitre_deprecated": false,
+   "x_mitre_domains": [
+    "enterprise-attack"
+   ],
+   "x_mitre_version": "1.0",
+   "x_mitre_attack_spec_version": "3.3.0"
+  }
+ ]
+}

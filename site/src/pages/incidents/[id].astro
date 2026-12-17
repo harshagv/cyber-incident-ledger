@@ -1,0 +1,155 @@
+---
+import Base from "../../layouts/Base.astro";
+import Badges from "../../components/Badges.astro";
+import {
+  countryName, CRITERIA, displayDate, sectorLabel, typeLabel, formatNumber, incidents, isWebUrl, label, TIER_LABEL, type Incident,
+} from "../../lib/data";
+
+export function getStaticPaths() {
+  return incidents.map((inc, i) => ({
+    params: { id: inc.id },
+    props: { inc, prev: incidents[i - 1] ?? null, next: incidents[i + 1] ?? null },
+  }));
+}
+
+interface Props { inc: Incident; prev: Incident | null; next: Incident | null }
+const { inc, prev, next } = Astro.props;
+const repo = "https://github.com/harshagv/cyber-incident-ledger";
+const yamlPath = `data/incidents/${inc.date_disclosed.slice(0, 4)}/${inc.id}.yaml`;
+const metrics = new Map((inc.cve_metrics ?? []).map((m) => [m.id, m]));
+const occurredText = inc.date_occurred ? displayDate({ date_disclosed: inc.date_occurred, date_precision: inc.date_precision }) : null;
+const occurred = occurredText && occurredText !== displayDate(inc) ? occurredText : null;
+const day = (iso: string) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+// two decimals at either end, so 0.99993 does not round up to "100.0%"
+const pct = (n: number | null | undefined) => (n == null ? "–" : `${(n * 100).toFixed(n < 0.01 || n > 0.99 ? 2 : 1)}%`);
+const attack = (t: string) => `https://attack.mitre.org/techniques/${t.replace(".", "/")}/`;
+const confidence: Record<string, string> = { high: "high confidence", medium: "medium confidence", low: "low confidence" };
+---
+<Base title={inc.title} description={inc.impact_summary}>
+  <article class="wrap" data-pagefind-body>
+    <nav class="crumbs" aria-label="Breadcrumb" data-pagefind-ignore><a href="/explore/">Explore</a> / {inc.date_disclosed.slice(0, 4)}</nav>
+    <header class="incident-head">
+      <p class="incident-date"><time datetime={inc.date_disclosed}>{displayDate(inc)}</time></p>
+      <h1>{inc.title}</h1>
+      <Badges inc={inc} />
+      <p class="incident-summary">{inc.impact_summary}</p>
+    </header>
+
+    <section class="panel" aria-labelledby="facts">
+      <h2 id="facts">Key facts</h2>
+      <dl class="facts">
+        <dt>Disclosed</dt>
+        <dd>{displayDate(inc)}{inc.date_precision !== "day" && <span class="muted small"> ({inc.date_precision} precision)</span>}</dd>
+        {occurred && (<><dt>Occurred</dt><dd>{occurred}</dd></>)}
+        <dt>Type</dt>
+        <dd>{inc.incident_types.map(typeLabel).join(", ")}</dd>
+        <dt>Severity</dt>
+        <dd>{label(inc.severity)}{inc.severity_override_reason && <span class="muted small"> (set by a maintainer: {inc.severity_override_reason})</span>}</dd>
+        <dt>Status</dt>
+        <dd>
+          {label(inc.status)}
+          <span class="muted small">
+            {inc.status === "confirmed" && " (confirmed by an official source, regulator, vendor or the victim)"}
+            {inc.status === "alleged" && " (reported but not yet confirmed by an official source or the victim)"}
+            {inc.status === "disputed" && " (contradicted by a credible source)"}
+          </span>
+        </dd>
+        {inc.records_affected != null && (<><dt>Records affected</dt><dd>{formatNumber(inc.records_affected)}</dd></>)}
+        {inc.victims.length > 0 && (
+          <>
+            <dt>{inc.victims.length === 1 ? "Victim" : "Victims"}</dt>
+            <dd><ul>{inc.victims.map((v) => <li>{v.name} <span class="muted small">· {sectorLabel(v.sector)}{v.country_iso2 && ` · ${countryName(v.country_iso2)}`}</span></li>)}</ul></dd>
+          </>
+        )}
+        {(inc.affected_products?.length ?? 0) > 0 && (
+          <>
+            <dt>Affected products</dt>
+            <dd><ul>{inc.affected_products!.map((p) => <li>{p.vendor} {p.product}</li>)}</ul></dd>
+          </>
+        )}
+        {inc.threat_actors.length > 0 && (
+          <>
+            <dt>Threat actors</dt>
+            <dd>
+              <ul>
+                {inc.threat_actors.map((a) => (
+                  <li>
+                    {a.name}
+                    {a.aliases.length > 0 && <span class="muted small"> (also {a.aliases.join(", ")})</span>}
+                    <span class="muted small"> · {confidence[a.confidence] ?? a.confidence}
+                      {isWebUrl(a.attribution_source_url) && <> · <a href={a.attribution_source_url} rel="noopener noreferrer external">attribution source</a></>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </dd>
+          </>
+        )}
+        {(inc.mitre_attack?.length ?? 0) > 0 && (
+          <>
+            <dt>ATT&CK techniques</dt>
+            <dd>{inc.mitre_attack!.map((t, i) => <>{i > 0 && ", "}<a href={attack(t)} rel="noopener noreferrer external" class="mono">{t}</a></>)}</dd>
+          </>
+        )}
+      </dl>
+    </section>
+
+    {inc.cves.length > 0 && (
+      <section class="panel" aria-labelledby="cves">
+        <h2 id="cves">Vulnerabilities</h2>
+        <div class="table-scroll">
+          <table class="cve-table">
+            <thead>
+              <tr><th scope="col">CVE</th><th scope="col" class="num">CVSS</th><th scope="col" class="num">EPSS</th><th scope="col">In CISA KEV</th><th scope="col">Known ransomware use</th></tr>
+            </thead>
+            <tbody>
+              {inc.cves.map((id) => {
+                const m = metrics.get(id);
+                return (
+                  <tr>
+                    <th scope="row"><a class="mono" href={`https://nvd.nist.gov/vuln/detail/${id}`} rel="noopener noreferrer external">{id}</a></th>
+                    <td class="num">{m?.cvss != null ? `${m.cvss.toFixed(1)}${m.cvss_version ? ` (v${m.cvss_version})` : ""}` : "–"}</td>
+                    <td class="num">{pct(m?.epss)}</td>
+                    <td>{m?.kev ? (m.kev_date_added ? `Yes, added ${day(m.kev_date_added)}` : "Yes") : "No"}</td>
+                    <td>{m?.kev_ransomware_use ?? "–"}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <p class="muted small">EPSS is the estimated probability of exploitation in the next 30 days, from FIRST.</p>
+      </section>
+    )}
+
+    <section class="panel" aria-labelledby="why" data-pagefind-ignore>
+      <h2 id="why">Why it is in the ledger</h2>
+      <ul class="criteria-list">
+        {inc.criteria_met.map((c) => <li><strong>{c}</strong> {CRITERIA[c] ?? c}</li>)}
+      </ul>
+      <p class="small muted">See the <a href="/about/">inclusion criteria and scoring rules</a>.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="sources" data-pagefind-ignore>
+      <h2 id="sources">Sources</h2>
+      <ol class="sources">
+        {inc.sources.map((s) => (
+          <li>
+            {isWebUrl(s.url) ? <a class="source-name" href={s.url} rel="noopener noreferrer external">{s.name}</a> : <span class="source-name">{s.name}</span>}
+            <br /><span class="muted small">{TIER_LABEL[s.tier] ?? `Tier ${s.tier}`} · {label(s.kind)} · retrieved {day(s.retrieved_at)}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="small muted">
+        First recorded {day(inc.first_seen)} · last updated {day(inc.last_updated)} ·
+        <a href={`${repo}/blob/main/${yamlPath}`}>View the data</a> ·
+        <a href={`${repo}/edit/main/${yamlPath}`}>Suggest a correction</a>
+      </p>
+    </section>
+
+    <nav class="pager" aria-label="Neighbouring incidents" data-pagefind-ignore>
+      {prev && <a class="prev" href={`/incidents/${prev.id}/`}><span>← Earlier</span>{prev.title}</a>}
+      {next && <a class="next" href={`/incidents/${next.id}/`}><span>Later →</span>{next.title}</a>}
+    </nav>
+  </article>
+</Base>

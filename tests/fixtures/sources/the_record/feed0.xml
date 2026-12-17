@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>The Record from Recorded Future News</title>
+        <link>https://therecord.media/feed</link>
+        <description>[text removed from fixture]</description>
+        <lastBuildDate>Thu, 17 Dec 2026 10:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>The Record from Recorded Future News</generator>
+        <language>en</language>
+        <copyright>Copyright © 2026 | The Record from Recorded Future News</copyright>
+        <item>
+            <title><![CDATA[Scammers deploy new Android and iOS malware to target victims’ crypto savings]]></title>
+            <link>https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker</link>
+            <guid>https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker</guid>
+            <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
+            <description>[text removed from fixture]</description>
+            <category>Cybercrime</category>
+            <category>Malware</category>
+            <category>News</category>
+            <enclosure url="http://cms.therecord.media/uploads/crypto_mobile_brian_j_tromp_unsplash_a06a23e7ce.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Switzerland warns of surge in cyberattacks on its critical infrastructure]]></title>
+            <link>https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure</link>
+            <guid>https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description>[text removed from fixture]</description>
+            <category>Government</category>
+            <category>News</category>
+            <enclosure url="http://cms.therecord.media/uploads/Screenshot_2026_12_17_at_10_40_21_d1e1293c80.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Warner plans AI focus as Senate Intel Committee chair]]></title>
+            <link>https://therecord.media/warner-senate-intelligence-ai</link>
+            <guid>https://therecord.media/warner-senate-intelligence-ai</guid>
+            <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
+            <description>[text removed from fixture]</description>
+            <category>News</category>
+            <category>Government</category>
+            <category>Leadership</category>
+            <enclosure url="http://cms.therecord.media/uploads/G_Npbefu_Wo_AAN_48_C_214f0dd26d.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug]]></title>
+            <link>https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS</link>
+            <guid>https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS</guid>
+            <pubDate>Wed, 16 Dec 2026 20:52:00 GMT</pubDate>
+            <description>[text removed from fixture]</description>
+            <category>Cybercrime</category>
+            <category>Government</category>
+            <category>News</category>
+            <enclosure url="http://cms.therecord.media/uploads/lock_ransomware_1a1309f188.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Australia grapples with dozens of cyberattacks as PM blames AI]]></title>
+            <link>https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai</link>
+            <guid>https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai</guid>
+            <pubDate>Wed, 16 Dec 2026 20:43:00 GMT</pubDate>
+            <description>[text removed from fixture]</description>
+            <category>Cybercrime</category>
+            <category>Government</category>
+            <category>Industry</category>
+            <category>Leadership</category>
+            <category>News</category>
+            <enclosure url="http://cms.therecord.media/uploads/planet_volumes_6_Qz_FT_Wra_AZI_unsplash_8af60cdb43.jpg" length="0" type="image/jpg"/>
+        </item>
+    </channel>
+</rss><!-- generated at 2026-12-17T11:59:53.287Z -->

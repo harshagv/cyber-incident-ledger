@@ -1,0 +1,36 @@
+id: 2025-09-bouygues-telecom-data-breach
+title: Bouygues Telecom data breach
+date_disclosed: '2025-09-24'
+date_occurred: '2025-08-04'
+date_precision: day
+victims:
+- name: Bouygues Telecom
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 5685771
+impact_summary: >-
+  Have I Been Pwned added a breach of Bouygues Telecom covering 5,685,771 accounts on 24 September 2025;
+  exposed data included bank account numbers, dates of birth and email addresses. The breach dates from
+  4 August 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Bouygues Telecom'
+  url: https://haveibeenpwned.com/Breach/BouyguesTelecom
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: Bouygues Telecom disclosure
+  url: >-
+    https://www.corporate.bouyguestelecom.fr/wp-content/uploads/2025/08/CP-20250806-Bouygues-Telecom-annonce-avoir-ete-victime-dune-cyberattaque.pdf
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

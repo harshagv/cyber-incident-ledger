@@ -1,0 +1,30 @@
+id: 2026-08-oz-hair-and-beauty-data-breach
+title: Oz Hair and Beauty data breach
+date_disclosed: '2026-08-19'
+date_occurred: '2026-08-15'
+date_precision: day
+victims:
+- name: Oz Hair and Beauty
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1988331
+impact_summary: >-
+  Have I Been Pwned added a breach of Oz Hair and Beauty covering 1,988,331 accounts on 19 August 2026;
+  exposed data included email addresses, geographic locations and names. The breach dates from 15 August
+  2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Oz Hair and Beauty'
+  url: https://haveibeenpwned.com/Breach/OzHairAndBeauty
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

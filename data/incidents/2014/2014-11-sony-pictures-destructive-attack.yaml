@@ -1,0 +1,44 @@
+id: 2014-11-sony-pictures-destructive-attack
+title: Destructive attack on Sony Pictures Entertainment
+date_disclosed: '2014-11-01'
+date_occurred: 2014-11
+date_precision: month
+victims:
+- name: Sony Pictures Entertainment
+  sector: media
+  country_iso2: US
+affected_products: []
+incident_types:
+- wiper
+- data-breach
+threat_actors:
+- name: Lazarus Group
+  aliases: []
+  attribution_source_url: >-
+    https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  Attackers rendered thousands of Sony Pictures computers inoperable and stole data in retaliation for
+  a film mocking North Korea's leader. The FBI attributed the attack to the North Korean government, and
+  US prosecutors later charged a member of the Lazarus Group.
+severity: high
+status: confirmed
+criteria_met:
+- C6
+- C8
+sources:
+- name: 'FBI: Update on Sony investigation'
+  url: https://www.fbi.gov/news/press-releases/update-on-sony-investigation
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US DOJ: North Korean regime-backed programmer charged'
+  url: >-
+    https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

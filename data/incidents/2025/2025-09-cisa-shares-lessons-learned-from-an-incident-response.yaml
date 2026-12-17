@@ -1,0 +1,35 @@
+id: 2025-09-cisa-shares-lessons-learned-from-an-incident-response
+title: CISA Shares Lessons Learned from an Incident Response Engagement
+date_disclosed: '2025-09-23'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- exploited-vulnerability
+threat_actors: []
+cves:
+- CVE-2024-36401
+- CVE-2016-5195
+cve_metrics:
+- id: CVE-2016-5195
+  epss: 0.83524
+  epss_percentile: 0.9969
+- id: CVE-2024-36401
+  epss: 0.99813
+  epss_percentile: 0.99959
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 23 September 2025 about active exploitation of a vulnerability: “CISA
+  Shares Lessons Learned from an Incident Response Engagement”.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+sources:
+- name: CISA Shares Lessons Learned from an Incident Response Engagement
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-266a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

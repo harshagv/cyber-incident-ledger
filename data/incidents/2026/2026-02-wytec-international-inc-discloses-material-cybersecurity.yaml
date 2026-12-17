@@ -1,0 +1,29 @@
+id: 2026-02-wytec-international-inc-discloses-material-cybersecurity
+title: Wytec International Inc discloses material cybersecurity incident
+date_disclosed: '2026-02-03'
+date_occurred: null
+date_precision: day
+victims:
+- name: Wytec International Inc
+  sector: telecommunications
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Wytec International Inc told the US Securities and Exchange Commission about a material cybersecurity
+  incident in a Form 8-K/A filed 3 February 2026 under Item 1.05, the rule for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K/A (Item 1.05): Wytec International Inc'
+  url: https://www.sec.gov/Archives/edgar/data/1560143/000168316826000732/wytec_8ka1.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

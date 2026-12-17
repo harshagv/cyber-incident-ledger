@@ -1,0 +1,90 @@
+<rss version="2.0">
+    <channel>
+        <title>Latest publications of type Threat Intelligence</title>
+        <link>https://cert.europa.eu/publications/threat-intelligence/</link>
+        <description>RSS feed for the latest 10 publications of type Threat Intelligence.</description>
+        <ttl>1440</ttl>
+        <language>en-gb</language>
+        <item>
+            <title>Cyber Brief 26-12 - November 2026</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cb26-12/
+            </link>
+            <description>Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief can be provided upon request. Cyber Briefs are TLP:CLEAR.</description>
+            <pubDate>Tue, 01 Dec 2026 15:10:00 CET</pubDate>
+            <guid>threat-intelligence-10168</guid>
+        </item><item>
+            <title>Cyber Brief 26-11 - October 2026</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cb26-11/
+            </link>
+            <description>Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief can be provided upon request. Cyber Briefs are TLP:CLEAR.</description>
+            <pubDate>Fri, 06 Nov 2026 15:00:00 CET</pubDate>
+            <guid>threat-intelligence-10167</guid>
+        </item><item>
+            <title>Cyber Brief 26-10 - September 2026</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cb26-10/
+            </link>
+            <description>Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief can be provided upon request. Cyber Briefs are TLP:CLEAR.</description>
+            <pubDate>Fri, 02 Oct 2026 17:00:00 CEST</pubDate>
+            <guid>threat-intelligence-10166</guid>
+        </item><item>
+            <title>Cyber Brief 26-09 - August 2026</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cb26-09/
+            </link>
+            <description>Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief can be provided upon request. Cyber Briefs are TLP:CLEAR.</description>
+            <pubDate>Thu, 03 Sep 2026 14:00:00 CEST</pubDate>
+            <guid>threat-intelligence-10165</guid>
+        </item><item>
+            <title>Cyber Brief 26-08 - July 2026</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cb26-08/
+            </link>
+            <description>Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief can be provided upon request. Cyber Briefs are TLP:CLEAR.</description>
+            <pubDate>Mon, 03 Aug 2026 17:00:00 CEST</pubDate>
+            <guid>threat-intelligence-10164</guid>
+        </item><item>
+            <title>Cyber Brief 26-07 - June 2026</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cb26-07/
+            </link>
+            <description>Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief can be provided upon request. Cyber Briefs are TLP:CLEAR.</description>
+            <pubDate>Wed, 01 Jul 2026 16:00:00 CEST</pubDate>
+            <guid>threat-intelligence-10163</guid>
+        </item><item>
+            <title>Cyber Brief 26-06 - May 2026</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cb26-06/
+            </link>
+            <description>Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief can be provided upon request. Cyber Briefs are TLP:CLEAR.</description>
+            <pubDate>Tue, 02 Jun 2026 18:00:00 CEST</pubDate>
+            <guid>threat-intelligence-10162</guid>
+        </item><item>
+            <title>Cyber Brief 26-05 - April 2026</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cb26-05/
+            </link>
+            <description>Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief can be provided upon request. Cyber Briefs are TLP:CLEAR.</description>
+            <pubDate>Mon, 04 May 2026 17:00:00 CEST</pubDate>
+            <guid>threat-intelligence-10160</guid>
+        </item><item>
+            <title>Threat Landscape Report 2025 - A Year In Review</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/tlr2025/
+            </link>
+            <description>CERT-EU Cyber Threat Landscape Report for 2025 - Year Review</description>
+            <pubDate>Wed, 08 Apr 2026 18:00:00 CEST</pubDate>
+            <guid>threat-intelligence-10159</guid>
+        </item><item>
+            <title>Cyber Threat Intelligence Framework</title>
+            <link>
+                https://cert.europa.eu/publications/threat-intelligence/cyber-threat-intelligence-framework/
+            </link>
+            <description>Cyber Threat Intelligence Framework</description>
+            <pubDate>Wed, 08 Apr 2026 18:00:00 CEST</pubDate>
+            <guid>threat-intelligence-10155</guid>
+        </item>
+    </channel>
+</rss>

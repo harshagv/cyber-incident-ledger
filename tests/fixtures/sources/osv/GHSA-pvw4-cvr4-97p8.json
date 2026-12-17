@@ -1,0 +1,122 @@
+{
+ "id": "GHSA-pvw4-cvr4-97p8",
+ "summary": " Supply chain compromise via malicious package versions (@cap-js/sqlite,  @cap-js/postgres, @cap-js/db-service)",
+ "details": "[text removed from fixture]",
+ "aliases": [
+  "CVE-2026-46421"
+ ],
+ "modified": "2026-09-10T03:51:06.701340290Z",
+ "published": "2026-05-20T15:33:04Z",
+ "database_specific": {
+  "severity": "CRITICAL",
+  "github_reviewed": true,
+  "github_reviewed_at": "2026-05-20T15:33:04Z",
+  "nvd_published_at": null,
+  "cwe_ids": [
+   "CWE-506"
+  ]
+ },
+ "references": [
+  {
+   "type": "WEB",
+   "url": "https://github.com/cap-js/cds-dbs/security/advisories/GHSA-pvw4-cvr4-97p8"
+  },
+  {
+   "type": "PACKAGE",
+   "url": "https://github.com/cap-js/cds-dbs"
+  },
+  {
+   "type": "WEB",
+   "url": "https://me.sap.com/notes/3747787"
+  },
+  {
+   "type": "WEB",
+   "url": "https://www.sap.com/documents/2026/05/8203a8b9-4d7f-0010-bca6-c68f7e60039b.html"
+  },
+  {
+   "type": "WEB",
+   "url": "https://www.stepsecurity.io/blog/a-mini-shai-hulud-has-appeared"
+  }
+ ],
+ "affected": [
+  {
+   "package": {
+    "name": "@cap-js/sqlite",
+    "ecosystem": "npm",
+    "purl": "pkg:npm/%40cap-js/sqlite"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "2.2.2"
+      },
+      {
+       "fixed": "2.3.0"
+      }
+     ]
+    }
+   ],
+   "versions": [
+    "2.2.2"
+   ],
+   "database_specific": {
+    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/05/GHSA-pvw4-cvr4-97p8/GHSA-pvw4-cvr4-97p8.json"
+   }
+  },
+  {
+   "package": {
+    "name": "@cap-js/postgres",
+    "ecosystem": "npm",
+    "purl": "pkg:npm/%40cap-js/postgres"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "2.2.2"
+      },
+      {
+       "fixed": "2.3.0"
+      }
+     ]
+    }
+   ],
+   "versions": [
+    "2.2.2"
+   ],
+   "database_specific": {
+    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/05/GHSA-pvw4-cvr4-97p8/GHSA-pvw4-cvr4-97p8.json"
+   }
+  },
+  {
+   "package": {
+    "name": "@cap-js/db-service",
+    "ecosystem": "npm",
+    "purl": "pkg:npm/%40cap-js/db-service"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "2.10.1"
+      },
+      {
+       "fixed": "2.11.0"
+      }
+     ]
+    }
+   ],
+   "versions": [
+    "2.10.1"
+   ],
+   "database_specific": {
+    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/05/GHSA-pvw4-cvr4-97p8/GHSA-pvw4-cvr4-97p8.json"
+   }
+  }
+ ],
+ "schema_version": "1.9.0"
+}

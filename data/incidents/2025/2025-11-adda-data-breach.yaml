@@ -1,0 +1,29 @@
+id: 2025-11-adda-data-breach
+title: ADDA data breach
+date_disclosed: '2025-11-23'
+date_occurred: '2025-03-24'
+date_precision: day
+victims:
+- name: ADDA
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1829314
+impact_summary: >-
+  Have I Been Pwned added a breach of ADDA covering 1,829,314 accounts on 23 November 2025; exposed data
+  included email addresses, names and passwords. The breach dates from 24 March 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: ADDA'
+  url: https://haveibeenpwned.com/Breach/ADDA
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

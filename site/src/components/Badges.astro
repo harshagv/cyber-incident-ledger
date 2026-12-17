@@ -1,0 +1,14 @@
+---
+import type { Incident } from "../lib/data";
+import { label, typeLabel } from "../lib/data";
+import Icon from "./Icon.astro";
+interface Props { inc: Incident; types?: boolean }
+const { inc, types = true } = Astro.props;
+const landmark = inc.criteria_met.includes("C8");
+---
+<div class="badges" data-pagefind-ignore>
+  <span class={`badge sev-${inc.severity}`}><Icon name={inc.severity} />{label(inc.severity)}<span class="visually-hidden"> severity</span></span>
+  <span class={`badge status status-${inc.status}`}><Icon name={inc.status} />{label(inc.status)}</span>
+  {landmark && <span class="badge tag tag-landmark">Landmark</span>}
+  {types && inc.incident_types.map((t) => <span class="badge tag">{typeLabel(t)}</span>)}
+</div>

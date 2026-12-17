@@ -1,0 +1,42 @@
+id: 2026-05-compromise-of-pytorch-lightning-pypi-package-versions
+title: Compromise of PyTorch Lightning PyPi Package Versions
+date_disclosed: '2026-05-07'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: pip
+  product: pytorch-lightning
+- vendor: PyPI
+  product: pytorch-lightning
+- vendor: PyPI
+  product: pytorch-lightning
+incident_types:
+- supply-chain
+- malware
+threat_actors: []
+cves:
+- CVE-2026-44484
+cve_metrics:
+- id: CVE-2026-44484
+  cvss: 9.8
+  cvss_version: '3.1'
+  epss: 0.00399
+  epss_percentile: 0.36077
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into pytorch-lightning on pip (CVE-2026-44484),
+  published 7 May 2026. Anyone who installed the affected versions should treat the host and its credentials
+  as compromised.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: 'GHSA-w37p-236h-pfx3: Compromise of PyTorch Lightning PyPi Package Versions'
+  url: https://github.com/advisories/GHSA-w37p-236h-pfx3
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

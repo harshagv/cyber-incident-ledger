@@ -1,0 +1,82 @@
+---
+import Base from "../layouts/Base.astro";
+import IncidentRow from "../components/IncidentRow.astro";
+import { countryName, incidents, label, sectorLabel, SEVERITIES, STATUSES, typeLabel } from "../lib/data";
+
+const sortText = (a: string, b: string) => a.localeCompare(b);
+const years = [...new Set(incidents.map((i) => i.date_disclosed.slice(0, 4)))].sort().reverse();
+const types = [...new Set(incidents.flatMap((i) => i.incident_types))].sort(sortText);
+const sectors = [...new Set(incidents.flatMap((i) => i.victims.map((v) => v.sector)))].sort(sortText);
+const countries = [...new Set(incidents.flatMap((i) => i.victims.map((v) => v.country_iso2)).filter((c): c is string => !!c))]
+  .map((c) => ({ code: c, name: countryName(c) }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+const actors = [...new Set(incidents.flatMap((i) => i.threat_actors.map((a) => a.name)))].sort(sortText);
+const cves = [...new Set(incidents.flatMap((i) => i.cves))].sort().reverse();
+const newestFirst = [...incidents].reverse();
+---
+<Base title="Explore" description="Filter major cyber incidents by year, type, sector, country, severity, status, threat actor and CVE.">
+  <div class="wrap explorer">
+    <header class="page-head">
+      <h1>Explore</h1>
+      <p class="lede">Filter all {incidents.length} incidents. Your filters are kept in the address bar, so you can share or bookmark a view.</p>
+    </header>
+
+    <form class="filters" id="filters" role="search" aria-label="Filter incidents">
+      <div class="filter-grid">
+        <div class="field field-wide">
+          <label for="f-q">Contains text</label>
+          <input id="f-q" name="q" type="search" autocomplete="off" placeholder="Victim, product, actor or keyword" />
+        </div>
+        <div class="field">
+          <label for="f-year">Year</label>
+          <select id="f-year" name="year"><option value="">All years</option>{years.map((y) => <option>{y}</option>)}</select>
+        </div>
+        <div class="field">
+          <label for="f-type">Type</label>
+          <select id="f-type" name="type"><option value="">All types</option>{types.map((t) => <option value={t}>{typeLabel(t)}</option>)}</select>
+        </div>
+        <div class="field">
+          <label for="f-sector">Sector</label>
+          <select id="f-sector" name="sector"><option value="">All sectors</option>{sectors.map((s) => <option value={s}>{sectorLabel(s)}</option>)}</select>
+        </div>
+        <div class="field">
+          <label for="f-country">Country</label>
+          <select id="f-country" name="country"><option value="">All countries</option>{countries.map((c) => <option value={c.code}>{c.name}</option>)}</select>
+        </div>
+        <div class="field">
+          <label for="f-severity">Severity</label>
+          <select id="f-severity" name="severity"><option value="">All severities</option>{SEVERITIES.map((s) => <option value={s}>{label(s)}</option>)}</select>
+        </div>
+        <div class="field">
+          <label for="f-status">Status</label>
+          <select id="f-status" name="status"><option value="">All statuses</option>{STATUSES.map((s) => <option value={s}>{label(s)}</option>)}</select>
+        </div>
+        <div class="field">
+          <label for="f-actor">Threat actor</label>
+          <select id="f-actor" name="actor"><option value="">All actors</option>{actors.map((a) => <option>{a}</option>)}</select>
+        </div>
+        <div class="field">
+          <label for="f-cve">CVE</label>
+          <input id="f-cve" name="cve" list="cve-list" autocomplete="off" placeholder="CVE-2021-44228" spellcheck="false" />
+          <datalist id="cve-list">{cves.map((c) => <option value={c} />)}</datalist>
+        </div>
+        <div class="field">
+          <label for="f-sort">Order</label>
+          <select id="f-sort" name="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select>
+        </div>
+      </div>
+      <div class="filter-actions">
+        <p class="result-count" id="count" aria-live="polite">Showing all {incidents.length} incidents</p>
+        <button class="btn btn-secondary" type="reset">Clear filters</button>
+      </div>
+    </form>
+
+    <ol class="rows" id="results">
+      {newestFirst.map((inc) => <IncidentRow inc={inc} mode="explorer" />)}
+    </ol>
+    <p class="empty" id="empty" hidden>No incidents match these filters. Try removing one.</p>
+  </div>
+  <script>
+    import "../scripts/explorer.js";
+  </script>
+</Base>

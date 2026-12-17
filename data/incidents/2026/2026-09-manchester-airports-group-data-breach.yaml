@@ -1,0 +1,41 @@
+id: 2026-09-manchester-airports-group-data-breach
+title: Manchester Airports Group data breach
+date_disclosed: '2026-09-02'
+date_occurred: '2026-08-27'
+date_precision: day
+victims:
+- name: Manchester Airports Group
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 8849657
+impact_summary: >-
+  Have I Been Pwned added a breach of Manchester Airports Group covering 8,849,657 accounts on 2 September
+  2026; exposed data included browser user agent details, email addresses and geographic locations. The
+  breach dates from 27 August 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Manchester Airports Group'
+  url: https://haveibeenpwned.com/Breach/ManchesterAirportsGroup
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: Manchester Airports Group disclosure
+  url: https://mediacentre.magairports.com/mag-statement-on-cyber-security-incident/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 02fbb5d3: Manchester Airports Group'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/02FBB5D3-1884-43D2-8374-688D4733A966.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+public/incidents.json
+public/INCIDENTS.md
+public/feed.xml
+public/CNAME

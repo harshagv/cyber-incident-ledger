@@ -1,0 +1,29 @@
+id: 2026-05-addi-data-breach
+title: Addi data breach
+date_disclosed: '2026-05-18'
+date_occurred: '2026-03-25'
+date_precision: day
+victims:
+- name: Addi
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 34532941
+impact_summary: >-
+  Have I Been Pwned added a breach of Addi covering 34,532,941 accounts on 18 May 2026; exposed data included
+  age groups, credit scores and device information. The breach dates from 25 March 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Addi'
+  url: https://haveibeenpwned.com/Breach/ADDI
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

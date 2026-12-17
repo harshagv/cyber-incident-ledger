@@ -1,0 +1,43 @@
+id: 2026-07-russian-state-supported-cyber-actors-conduct-phishing
+title: >-
+  Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration
+  Suite
+date_disclosed: '2026-07-21'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: Russia state-sponsored actors
+  aliases: []
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a
+  confidence: high
+cves:
+- CVE-2025-66376
+cve_metrics:
+- id: CVE-2025-66376
+  cvss: 6.1
+  cvss_version: '3.1'
+  epss: 0.20296
+  epss_percentile: 0.97593
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 21 July 2026 about a state-linked intrusion campaign: “Russian State-Supported
+  Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite”. The advisory
+  attributes the activity to Russia-linked actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C6
+sources:
+- name: >-
+    Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration
+    Suite
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

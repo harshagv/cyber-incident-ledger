@@ -1,0 +1,42 @@
+id: 2016-09-yahoo-account-data-theft
+title: Yahoo discloses theft of at least 500 million user accounts
+date_disclosed: '2016-09-22'
+date_occurred: 2014-12
+date_precision: day
+victims:
+- name: Yahoo! Inc.
+  sector: technology
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors:
+- name: State-sponsored actor (per Yahoo)
+  aliases: []
+  attribution_source_url: https://www.sec.gov/Archives/edgar/data/1011006/000119312516717056/d260014dex991.htm
+  confidence: low
+cves: []
+records_affected: 500000000
+impact_summary: >-
+  Yahoo said account data for at least 500 million users, including names, email addresses and hashed
+  passwords, had been stolen in late 2014. The SEC later fined the company, by then Altaba, 35 million
+  dollars for not disclosing the breach for about two years.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+- C8
+sources:
+- name: Yahoo press release, SEC Form 8-K exhibit 99.1 (22 September 2016)
+  url: https://www.sec.gov/Archives/edgar/data/1011006/000119312516717056/d260014dex991.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'SEC: Altaba, formerly Yahoo, charged with failing to disclose breach'
+  url: https://www.sec.gov/news/press-release/2018-71
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

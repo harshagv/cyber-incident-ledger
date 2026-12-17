@@ -1,0 +1,462 @@
+# Source registry for the collectors.
+#
+# Every source has:
+#   name          stable id, also the collector module name under collectors/
+#   title         human-readable name
+#   tier          1 authoritative/structured, 2 breach & regulatory, 3 news
+#   url           endpoint the collector fetches (or base URL for APIs)
+#   type          json-api | rss | git | html
+#   format        what the response must look like: json | rss | rdf | atom | stix | sitemap | html
+#   parser        collector module under collectors/ (fetch -> parse -> candidates)
+#   role          primary (creates entries) | enrichment (adds data to existing
+#                 entries) | corroboration (adds sources / upgrades status) |
+#                 discovery (creates alleged entries only)
+#   rate_limit    { requests, per_seconds } - the collector never exceeds this
+#   needs_key     true if the source needs a key or a contact header to work
+#   key_env       name of the environment variable / GitHub secret, if any
+#   enabled       false turns the source off; disabled_reason says why
+#   terms_url     where the terms of use live
+#   probe         result of the last manual endpoint check (the pipeline writes
+#                 live results to data/source_health.json on every run)
+#
+# A source that moves, changes format or starts requiring a paid key is set to
+# enabled: false with a reason, and the run carries on without it.
+
+version: 1
+
+defaults:
+  user_agent: "cyber-incident-ledger/0.1 (+https://github.com/harshagv/cyber-incident-ledger)"
+  timeout_seconds: 30
+  max_response_bytes: 20000000   # 20 MB unless a source overrides it
+  retries: 3
+  backoff_base_seconds: 2
+  lookback_months: 24
+
+sources:
+
+  # ---------------------------------------------------------------- Tier 1
+  - name: cisa_kev
+    title: CISA Known Exploited Vulnerabilities catalog
+    tier: 1
+    url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+    type: json-api
+    format: json
+    parser: collectors.cisa_kev
+    role: primary
+    criteria: [C2]
+    rate_limit: { requests: 1, per_seconds: 60 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    probe: { date: 2026-12-17, result: "200 application/json, catalogVersion 2026.12.16" }
+
+  - name: nvd
+    title: NIST National Vulnerability Database CVE API 2.0
+    tier: 1
+    url: https://services.nvd.nist.gov/rest/json/cves/2.0
+    type: json-api
+    format: json
+    parser: collectors.nvd
+    role: enrichment          # CVSS scores for KEV and advisory CVEs
+    criteria: [C2]
+    rate_limit: { requests: 5, per_seconds: 30 }   # 50 / 30 s with a key
+    needs_key: false
+    key_env: NVD_API_KEY      # optional; raises the rate limit
+    enabled: true
+    terms_url: https://nvd.nist.gov/developers/terms-of-use
+    probe: { date: 2026-12-17, result: "200 application/json, NVD_CVE 2.0" }
+
+  - name: github_advisories
+    title: GitHub Advisory Database (REST /advisories)
+    tier: 1
+    url: https://api.github.com/advisories
+    type: json-api
+    format: json
+    parser: collectors.github_advisories
+    role: primary             # malware / supply-chain advisories (C4); enrichment for CVEs
+    criteria: [C2, C4]
+    rate_limit: { requests: 60, per_seconds: 3600 }  # 1000/h with GITHUB_TOKEN in Actions
+    needs_key: false
+    key_env: GITHUB_TOKEN     # optional; provided automatically in Actions
+    enabled: true
+    terms_url: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+    probe: { date: 2026-12-17, result: "200 application/json" }
+
+  - name: osv
+    title: OSV.dev vulnerability API
+    tier: 1
+    url: https://api.osv.dev/v1
+    type: json-api
+    format: json
+    parser: collectors.osv
+    role: enrichment          # affected packages, malicious-package (MAL-) records for C4
+    criteria: [C4]
+    rate_limit: { requests: 5, per_seconds: 1 }
+    needs_key: false
+    enabled: true
+    terms_url: https://google.github.io/osv.dev/faq/
+    probe: { date: 2026-12-17, result: "200 application/json" }
+
+  - name: epss
+    title: FIRST Exploit Prediction Scoring System API
+    tier: 1
+    url: https://api.first.org/data/v1/epss
+    type: json-api
+    format: json
+    parser: collectors.epss
+    role: enrichment          # epss / epss_percentile for every CVE
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 1 }    # 100 CVEs per request
+    needs_key: false
+    enabled: true
+    terms_url: https://www.first.org/about/policies/terms
+    probe: { date: 2026-12-17, result: "200 application/json, access public" }
+
+  - name: cisa_advisories
+    title: CISA cybersecurity advisories (RSS)
+    tier: 1
+    url: https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml
+    type: rss
+    format: rss
+    parser: collectors.cisa_advisories
+    role: primary
+    criteria: [C3, C6]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.cisa.gov/privacy-policy
+    probe: { date: 2026-12-17, result: "200 application/rss+xml (all.xml also live; this feed excludes ICS bulletins)" }
+
+  - name: acsc
+    title: ACSC / cyber.gov.au alerts and advisories (RSS)
+    tier: 1
+    url: https://www.cyber.gov.au/rss/alerts
+    extra_urls:
+      - https://www.cyber.gov.au/rss/advisories
+    type: rss
+    format: rss
+    parser: collectors.acsc
+    role: primary
+    criteria: [C3, C6]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.cyber.gov.au/about-us/about-this-website/copyright
+    probe: { date: 2026-12-17, result: "TIMEOUT from the build machine (HTTP/2 stream reset, homepage too). Kept enabled; the runtime health check decides." }
+
+  - name: ncsc_uk
+    title: NCSC-UK news and reports (RSS)
+    tier: 1
+    url: https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml
+    extra_urls:
+      - https://www.ncsc.gov.uk/api/1/services/v1/report-rss-feed.xml
+    type: rss
+    format: rss
+    parser: collectors.ncsc_uk
+    role: primary
+    criteria: [C3, C6]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.ncsc.gov.uk/section/about-this-website/terms-and-conditions
+    probe: { date: 2026-12-17, result: "200 application/rss+xml (both feeds)" }
+
+  - name: cert_eu
+    title: CERT-EU security advisories and threat intelligence (RSS)
+    tier: 1
+    url: https://cert.europa.eu/publications/security-advisories-rss
+    extra_urls:
+      - https://cert.europa.eu/publications/threat-intelligence-rss
+    type: rss
+    format: rss
+    parser: collectors.cert_eu
+    role: primary
+    criteria: [C3, C6]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://cert.europa.eu/legal-notice
+    probe: { date: 2026-12-17, result: "200 text/xml (both feeds)" }
+
+  - name: enisa
+    title: ENISA publications and news (sitemap)
+    tier: 1
+    url: https://www.enisa.europa.eu/sitemap.xml
+    type: html
+    format: sitemap
+    parser: collectors.enisa
+    role: corroboration       # ENISA publishes few incident-specific items
+    criteria: [C3]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.enisa.europa.eu/about-enisa/legal-notice
+    probe: { date: 2026-12-17, result: "Old RSS URLs return 404 after the site rebuild; sitemap.xml is 200 and lists /publications/ and /news/ with lastmod" }
+
+  - name: jpcert
+    title: JPCERT/CC English alerts (RSS 1.0)
+    tier: 1
+    url: https://www.jpcert.or.jp/english/rss/jpcert-en.rdf
+    type: rss
+    format: rdf
+    parser: collectors.jpcert
+    role: primary
+    criteria: [C3]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.jpcert.or.jp/english/  # terms page not found by probe; review manually
+    probe: { date: 2026-12-17, result: "200 application/rdf+xml" }
+
+  - name: mitre_attack
+    title: MITRE ATT&CK campaigns and groups (STIX 2.1)
+    tier: 1
+    url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json
+    index_url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/index.json
+    type: git
+    format: stix
+    parser: collectors.mitre_attack
+    role: enrichment          # campaign / group names, aliases, technique IDs
+    criteria: [C6]
+    rate_limit: { requests: 2, per_seconds: 60 }
+    max_response_bytes: 120000000   # the enterprise bundle is large
+    needs_key: false
+    enabled: true
+    terms_url: https://attack.mitre.org/resources/legal-and-branding/terms-of-use/
+    probe: { date: 2026-12-17, result: "200 index.json" }
+
+  # ---------------------------------------------------------------- Tier 2
+  - name: hibp
+    title: Have I Been Pwned breaches list
+    tier: 2
+    url: https://haveibeenpwned.com/api/v3/breaches
+    type: json-api
+    format: json
+    parser: collectors.hibp
+    role: primary             # breaches with PwnCount >= 1,000,000 (C1); IsVerified=false -> alleged
+    criteria: [C1]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://haveibeenpwned.com/API/v3#License
+    attribution: "Breach data from Have I Been Pwned, licensed CC BY 4.0"
+    probe: { date: 2026-12-17, result: "200 application/json, no key needed" }
+
+  - name: sec_edgar
+    title: SEC EDGAR full-text search, Form 8-K Item 1.05
+    tier: 2
+    url: https://efts.sec.gov/LATEST/search-index
+    type: json-api
+    format: json
+    parser: collectors.sec_edgar
+    role: primary
+    criteria: [C7]
+    rate_limit: { requests: 5, per_seconds: 1 }    # SEC fair-access cap is 10/s
+    needs_key: true
+    key_env: SEC_USER_AGENT   # SEC requires "Name contact@email" in the User-Agent
+    enabled: true             # the collector skips itself if SEC_USER_AGENT is unset
+    terms_url: https://www.sec.gov/os/accessing-edgar-data
+    probe: { date: 2026-12-17, result: "403 with the generic User-Agent, as expected; needs a contact address in SEC_USER_AGENT" }
+
+  - name: hhs_ocr
+    title: HHS OCR breach portal (US healthcare, 500+ individuals)
+    tier: 2
+    url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+    type: html
+    format: html
+    parser: collectors.hhs_ocr
+    role: primary             # only rows with >= 1,000,000 individuals (C1)
+    criteria: [C1, C7]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.hhs.gov/web/policies-and-standards/index.html  # 403 to scripts; review manually
+    probe: { date: 2026-12-17, result: "200 text/html (redirects to breach_frontpage.jsf). Export path to be confirmed when the collector is built." }
+
+  - name: maine_ag
+    title: Maine Attorney General data breach notifications
+    tier: 2
+    url: https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/list.html
+    type: html
+    format: html
+    parser: collectors.maine_ag
+    role: primary
+    criteria: [C1, C7]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: false
+    disabled_reason: "403 Forbidden to non-browser clients on 2026-12-17. Not bypassed. Re-enable if the site allows automated access."
+    terms_url: https://www.maine.gov/portal/policies/  # 403 to scripts; review manually
+    probe: { date: 2026-12-17, result: "403 text/html" }
+
+  - name: oaic_ndb
+    title: OAIC Notifiable Data Breaches reports (Australia)
+    tier: 2
+    url: https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications
+    type: html
+    format: html
+    parser: collectors.oaic_ndb
+    role: corroboration
+    criteria: [C7]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: false
+    disabled_reason: "Behind a Cloudflare browser challenge (403) on 2026-12-17, which we do not bypass. The reports are aggregate statistics that do not name entities, so they cannot create entries on their own."
+    terms_url: https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/copyright
+    probe: { date: 2026-12-17, result: "403 Cloudflare challenge" }
+
+  - name: vcdb
+    title: VERIS Community Database (VCDB)
+    tier: 2
+    url: https://github.com/vz-risk/VCDB
+    api_url: https://api.github.com/repos/vz-risk/VCDB
+    type: git
+    format: json
+    parser: collectors.vcdb
+    role: corroboration       # mostly historical; records counts and victim sectors
+    criteria: [C1]
+    rate_limit: { requests: 30, per_seconds: 60 }
+    needs_key: false
+    enabled: true
+    terms_url: https://github.com/vz-risk/VCDB
+    probe: { date: 2026-12-17, result: "200 (repo API)" }
+
+  - name: ransomware_live
+    title: ransomware.live API (leak-site claims)
+    tier: 2
+    kind: leak-site-tracker   # every claim enters as status: alleged
+    url: https://api.ransomware.live/v2/recentvictims
+    type: json-api
+    format: json
+    parser: collectors.ransomware_live
+    role: discovery
+    criteria: [C5]
+    rate_limit: { requests: 1, per_seconds: 60 }
+    needs_key: false
+    enabled: false
+    disabled_reason: "Free API v2 is labelled 'personal use only, not intended for corporate or business use'. The PRO API needs a key and its Terms & Conditions are not yet reviewed, and republishing its data under CC BY 4.0 may conflict with its 'all rights reserved' notice. Off until the terms are confirmed."
+    terms_url: https://www.ransomware.live/  # footer links to Terms & Conditions; page is JS-rendered, review manually
+    probe: { date: 2026-12-17, result: "200 application/json; terms say personal use only" }
+
+  # ---------------------------------------------------------------- Tier 3
+  # News: discovery and corroboration only. Headline + link + our own summary.
+  - name: bleepingcomputer
+    title: BleepingComputer
+    tier: 3
+    url: https://www.bleepingcomputer.com/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.bleepingcomputer.com/terms-of-use/
+    probe: { date: 2026-12-17, result: "200 text/xml" }
+
+  - name: the_record
+    title: The Record (Recorded Future News)
+    tier: 3
+    url: https://therecord.media/feed
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://therecord.media/  # terms page not found by probe (JS-rendered); review manually
+    probe: { date: 2026-12-17, result: "200 text/xml" }
+
+  - name: securityweek
+    title: SecurityWeek
+    tier: 3
+    url: https://www.securityweek.com/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: false
+    disabled_reason: "RSS feed is behind a Cloudflare browser challenge (403) on 2026-12-17, which we do not bypass."
+    terms_url: https://www.securityweek.com/terms-of-use/
+    probe: { date: 2026-12-17, result: "403 Cloudflare challenge" }
+
+  - name: krebsonsecurity
+    title: KrebsOnSecurity
+    tier: 3
+    url: https://krebsonsecurity.com/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://krebsonsecurity.com/about/
+    probe: { date: 2026-12-17, result: "200 (served as text/html but body is RSS 2.0)" }
+
+  - name: the_hacker_news
+    title: The Hacker News
+    tier: 3
+    url: https://feeds.feedburner.com/TheHackersNews
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://thehackernews.com/  # terms page not found by probe (JS-rendered); review manually
+    probe: { date: 2026-12-17, result: "200 text/xml" }
+
+  - name: dark_reading
+    title: Dark Reading
+    tier: 3
+    url: https://www.darkreading.com/rss.xml
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.darkreading.com/  # terms page not found by probe (JS-rendered); review manually
+    probe: { date: 2026-12-17, result: "200 text/xml" }
+
+  - name: databreaches_net
+    title: DataBreaches.net
+    tier: 3
+    url: https://databreaches.net/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://databreaches.net/about/
+    probe: { date: 2026-12-17, result: "200 application/rss+xml" }
+
+  - name: sans_isc
+    title: SANS Internet Storm Center diaries
+    tier: 3
+    url: https://isc.sans.edu/rssfeed_full.xml
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://isc.sans.edu/about.html
+    probe: { date: 2026-12-17, result: "200 text/xml" }

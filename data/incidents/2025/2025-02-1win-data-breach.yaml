@@ -1,0 +1,30 @@
+id: 2025-02-1win-data-breach
+title: 1win data breach
+date_disclosed: '2025-02-03'
+date_occurred: '2024-11-02'
+date_precision: day
+victims:
+- name: 1win
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 96166543
+impact_summary: >-
+  Have I Been Pwned added a breach of 1win covering 96,166,543 accounts on 3 February 2025; exposed data
+  included dates of birth, email addresses and geographic locations. The breach dates from 2 November
+  2024.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: 1win'
+  url: https://haveibeenpwned.com/Breach/1win
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

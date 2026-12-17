@@ -1,0 +1,35 @@
+id: 2011-03-rsa-securid-breach
+title: RSA SecurID breach
+date_disclosed: '2011-03-17'
+date_occurred: null
+date_precision: day
+victims:
+- name: RSA Security (EMC)
+  sector: technology
+  country_iso2: US
+affected_products:
+- vendor: RSA
+  product: SecurID
+incident_types:
+- espionage
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  RSA disclosed an advanced persistent threat intrusion that extracted information related to its SecurID
+  two-factor authentication products, which it said could reduce the effectiveness of customers' two-factor
+  deployments.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: RSA open letter to customers, SEC Form 8-K exhibit 99.1
+  url: https://www.sec.gov/Archives/edgar/data/790070/000119312511070159/dex991.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

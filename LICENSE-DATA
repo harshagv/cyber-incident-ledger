@@ -1,0 +1,33 @@
+Cyber Incident Ledger dataset
+Copyright (c) 2026 harshagv and contributors
+
+The dataset in this repository is licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0).
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+What this licence covers:
+  - data/incidents/**        (one YAML file per incident)
+  - data/seed/**             (hand-curated landmark incidents)
+  - data/incidents.json      (combined export)
+  - INCIDENTS.md, ledger/**  (generated ledger)
+  - feed.xml                 (generated Atom feed)
+
+It covers the structure, selection and arrangement of the data and the
+summaries written for this project. It does NOT cover the content of the
+linked sources. Every linked article, advisory, filing and dataset keeps
+its own copyright and terms; follow the link and check those terms before
+reusing that material.
+
+Suggested attribution:
+  "Cyber Incident Ledger" by harshagv, https://cyber-incident-ledger.harshagv.me,
+  licensed under CC BY 4.0.
+
+Third-party data used to build entries is credited per entry in each
+incident's `sources` list, and per source in sources.yaml. Some of those
+sources ask for their own attribution (for example Have I Been Pwned,
+CC BY 4.0); the per-entry source links satisfy that.
+
+The software in this repository is licensed separately under the MIT
+licence; see LICENSE.

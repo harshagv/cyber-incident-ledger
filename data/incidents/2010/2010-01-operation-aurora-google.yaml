@@ -1,0 +1,35 @@
+id: 2010-01-operation-aurora-google
+title: 'Operation Aurora: attack on Google and other companies'
+date_disclosed: '2010-01-12'
+date_occurred: 2009-12
+date_precision: day
+victims:
+- name: Google
+  sector: technology
+  country_iso2: US
+affected_products: []
+incident_types:
+- espionage
+threat_actors:
+- name: China-based attackers
+  aliases: []
+  attribution_source_url: https://googleblog.blogspot.com/2010/01/new-approach-to-china.html
+  confidence: low
+cves: []
+records_affected: null
+impact_summary: >-
+  Google disclosed a targeted attack originating in China that stole intellectual property and sought
+  access to the Gmail accounts of human rights activists. It said at least twenty other large companies
+  had been targeted too.
+severity: high
+status: confirmed
+criteria_met:
+- C8
+sources:
+- name: 'Google: A new approach to China'
+  url: https://googleblog.blogspot.com/2010/01/new-approach-to-china.html
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

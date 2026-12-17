@@ -1,0 +1,31 @@
+id: 2026-11-premise-health-holding-corp-health-data-breach
+title: Premise Health Holding Corp. health data breach
+date_disclosed: '2026-11-06'
+date_occurred: null
+date_precision: day
+victims:
+- name: Premise Health Holding Corp.
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 2760000
+impact_summary: >-
+  Premise Health Holding Corp., a business associate, reported a breach affecting 2,760,000 people to
+  the US health regulator (HHS OCR) on 6 November 2026. The report lists the breach type as unauthorized
+  access/disclosure.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: Premise Health Holding Corp.'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,35 @@
+id: 2026-04-amtrak-data-breach
+title: Amtrak data breach
+date_disclosed: '2026-04-17'
+date_occurred: '2026-04-03'
+date_precision: day
+victims:
+- name: Amtrak
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 2147679
+impact_summary: >-
+  Have I Been Pwned added a breach of Amtrak covering 2,147,679 accounts on 17 April 2026; exposed data
+  included email addresses, names and physical addresses. The breach dates from 3 April 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Amtrak'
+  url: https://haveibeenpwned.com/Breach/Amtrak
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 7682a9b2: National Railroad Passenger Corporation (Amtrak)'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/7682A9B2-A8E5-4C79-A7D5-09A224DA7F60.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

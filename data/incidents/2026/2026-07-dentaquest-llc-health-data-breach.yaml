@@ -1,0 +1,30 @@
+id: 2026-07-dentaquest-llc-health-data-breach
+title: DentaQuest, LLC health data breach
+date_disclosed: '2026-07-16'
+date_occurred: null
+date_precision: day
+victims:
+- name: DentaQuest, LLC
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 15000000
+impact_summary: >-
+  DentaQuest, LLC, a health plan, reported a breach affecting 15,000,000 people to the US health regulator
+  (HHS OCR) on 16 July 2026. The report lists the breach type as hacking/it incident.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: DentaQuest, LLC'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

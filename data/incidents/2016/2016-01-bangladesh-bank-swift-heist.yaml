@@ -1,0 +1,44 @@
+id: 2016-01-bangladesh-bank-swift-heist
+title: Bangladesh Bank SWIFT heist
+date_disclosed: '2016-01-01'
+date_occurred: '2016'
+date_precision: year
+victims:
+- name: Bangladesh Bank
+  sector: finance
+  country_iso2: BD
+affected_products: []
+incident_types:
+- financial-theft
+threat_actors:
+- name: Lazarus Group
+  aliases: []
+  attribution_source_url: >-
+    https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  Attackers inside Bangladesh's central bank sent fraudulent SWIFT payment messages and stole 81 million
+  US dollars. US prosecutors charged the theft to a North Korean government-backed team, which they also
+  tied to WannaCry and the Sony Pictures attack.
+severity: high
+status: confirmed
+criteria_met:
+- C6
+- C8
+sources:
+- name: 'US DOJ: North Korean regime-backed programmer charged'
+  url: >-
+    https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US DOJ: Three North Korean military hackers indicted'
+  url: >-
+    https://www.justice.gov/archives/opa/pr/three-north-korean-military-hackers-indicted-wide-ranging-scheme-commit-cyberattacks-and
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

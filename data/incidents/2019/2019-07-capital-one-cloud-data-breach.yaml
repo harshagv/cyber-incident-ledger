@@ -1,0 +1,40 @@
+id: 2019-07-capital-one-cloud-data-breach
+title: Capital One cloud data breach
+date_disclosed: '2019-07-29'
+date_occurred: 2019-03
+date_precision: day
+victims:
+- name: Capital One Financial Corporation
+  sector: finance
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+- misconfiguration
+threat_actors: []
+cves: []
+records_affected: 106000000
+impact_summary: >-
+  An outside individual exploited a configuration vulnerability in Capital One's infrastructure and obtained
+  data on about 100 million people in the US and 6 million in Canada, mostly from credit card applications,
+  including about 140,000 Social Security numbers.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+- C8
+sources:
+- name: Capital One press release, SEC Form 8-K exhibit 99.1 (29 July 2019)
+  url: >-
+    https://www.sec.gov/Archives/edgar/data/927628/000092762819000262/exhibit991-pressrelease72919.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Capital One: 2019 cyber incident, what happened'
+  url: https://www.capitalone.com/digital/facts2019/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

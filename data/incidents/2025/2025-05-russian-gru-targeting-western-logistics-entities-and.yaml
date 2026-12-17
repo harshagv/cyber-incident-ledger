@@ -1,0 +1,68 @@
+id: 2025-05-russian-gru-targeting-western-logistics-entities-and
+title: Russian GRU Targeting Western Logistics Entities and Technology Companies
+date_disclosed: '2025-05-21'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: APT28
+  aliases:
+  - IRON TWILIGHT
+  - SNAKEMACKEREL
+  - Swallowtail
+  - Group 74
+  - Sednit
+  - Sofacy
+  - Pawn Storm
+  - Fancy Bear
+  - STRONTIUM
+  - Tsar Team
+  - Threat Group-4127
+  - TG-4127
+  - Forest Blizzard
+  - FROZENLAKE
+  - GruesomeLarch
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-141a
+  confidence: high
+cves:
+- CVE-2023-23397
+- CVE-2020-12641
+- CVE-2020-35730
+- CVE-2021-44026
+- CVE-2023-38831
+cve_metrics:
+- id: CVE-2020-12641
+  epss: 0.99549
+  epss_percentile: 0.99946
+- id: CVE-2020-35730
+  epss: 0.30944
+  epss_percentile: 0.98332
+- id: CVE-2021-44026
+  epss: 0.69882
+  epss_percentile: 0.99396
+- id: CVE-2023-23397
+  epss: 0.97159
+  epss_percentile: 0.99893
+- id: CVE-2023-38831
+  epss: 0.99998
+  epss_percentile: 0.99988
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 21 May 2025 about a state-linked intrusion campaign: “Russian GRU Targeting
+  Western Logistics Entities and Technology Companies”. The advisory attributes the activity to Russia-linked
+  actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C6
+sources:
+- name: Russian GRU Targeting Western Logistics Entities and Technology Companies
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-141a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

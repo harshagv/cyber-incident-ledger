@@ -1,0 +1,38 @@
+id: 2026-04-supply-chain-compromise-axios-npm-supply-chain-incident
+title: 'Supply-chain compromise: Axios npm Supply Chain Incident Impacting @usebruno/cli'
+date_disclosed: '2026-04-02'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: npm
+  product: '@usebruno/cli'
+incident_types:
+- supply-chain
+- malware
+threat_actors: []
+cves:
+- CVE-2026-34841
+cve_metrics:
+- id: CVE-2026-34841
+  cvss: 9.8
+  cvss_version: '3.1'
+  epss: 0.00269
+  epss_percentile: 0.19926
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into @usebruno/cli on npm (CVE-2026-34841),
+  published 2 April 2026. Anyone who installed the affected versions should treat the host and its credentials
+  as compromised.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: 'GHSA-658g-p7jg-wx5g: Axios npm Supply Chain Incident Impacting @usebruno/cli'
+  url: https://github.com/advisories/GHSA-658g-p7jg-wx5g
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

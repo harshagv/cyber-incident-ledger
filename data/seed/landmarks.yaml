@@ -1,0 +1,818 @@
+# Landmark incidents (criterion C8). Hand-curated; see docs/INCLUSION_CRITERIA.md.
+#
+# Rules for this file:
+# - Every source URL was opened and the facts used here were found in its text on
+#   `checked_at`. Facts no reachable source confirmed are left out (null), not guessed.
+# - date_disclosed is the earliest public date a checked source supports. When only the
+#   month or year is supported, it is the first of the month or year and date_precision
+#   says so.
+# - `criteria` lists criteria claimed beyond what the pipeline derives automatically
+#   (C3, C5, C6 need a human judgement that the source describes an active compromise,
+#   an outage, or a nation-state attribution). C8 is added to every entry here.
+# - cve_metrics hold the stable facts (CVSS from NVD, CISA KEV status). EPSS scores are
+#   filled in on each run.
+# - severity, criteria_met, first_seen and last_updated are computed, never written here.
+# - Summaries are written for this project. Never paste text from a source.
+
+checked_at: "2026-12-18T00:00:00Z"
+
+incidents:
+  - id: 1988-11-morris-worm
+    title: "Morris Worm spreads across the early internet"
+    date_disclosed: 1988-11-01
+    date_precision: month
+    date_occurred: "1988-11"
+    victims:
+      - { name: "Internet-connected computers", sector: multiple, country_iso2: null }
+    incident_types: [malware]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      A self-replicating program released in November 1988 slowed or crashed thousands of
+      the roughly 60,000 computers then on the internet. Its author was later convicted
+      under the US Computer Fraud and Abuse Act.
+    sources:
+      - { name: "FBI: The Morris Worm, 30 years since first major attack on the internet", url: "https://www.fbi.gov/news/stories/morris-worm-30-years-since-first-major-attack-on-internet-110218", tier: 1, kind: government-advisory }
+
+  - id: 2000-01-iloveyou-love-letter-worm
+    title: "ILOVEYOU (Love Letter) email worm"
+    date_disclosed: 2000-01-01
+    date_precision: year
+    date_occurred: "2000"
+    victims:
+      - { name: "Windows email users worldwide", sector: multiple, country_iso2: null }
+    incident_types: [malware]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      An email worm disguised as a love letter spread among Windows email users in 2000 and
+      was the subject of a CERT/CC advisory that year.
+    sources:
+      - { name: "CERT/CC: 2000 CERT Advisories (Love Letter worm)", url: "https://www.sei.cmu.edu/library/2000-cert-advisories/", tier: 1, kind: government-advisory }
+
+  - id: 2001-01-code-red-worm-iis
+    title: "Code Red worm exploits Microsoft IIS indexing service"
+    date_disclosed: 2001-01-01
+    date_precision: year
+    date_occurred: "2001"
+    victims:
+      - { name: "Microsoft IIS web servers", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Microsoft, product: "Internet Information Services (Index Server)" }
+    incident_types: [malware, exploited-vulnerability]
+    threat_actors: []
+    cves: [CVE-2001-0500]
+    cve_metrics:
+      - { id: CVE-2001-0500, cvss: 10.0, cvss_version: "2.0", kev: false }
+    records_affected: null
+    impact_summary: >-
+      A worm exploiting a buffer overflow in the IIS indexing service spread among unpatched
+      web servers, although Microsoft had already published bulletin MS01-033 for the flaw.
+      CERT/CC issued advisories CA-2001-19 and CA-2001-20.
+    sources:
+      - { name: "CERT/CC: 2001 CERT Advisories (CA-2001-19/20 Code Red)", url: "https://www.sei.cmu.edu/library/2001-cert-advisories/", tier: 1, kind: government-advisory }
+      - { name: "Microsoft Security Bulletin MS01-033", url: "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2001/ms01-033", tier: 2, kind: vendor-advisory }
+      - { name: "NVD: CVE-2001-0500", url: "https://nvd.nist.gov/vuln/detail/CVE-2001-0500", tier: 1, kind: vulnerability-database }
+
+  - id: 2003-01-sql-slammer-sapphire-worm
+    title: "SQL Slammer (Sapphire) worm"
+    date_disclosed: 2003-01-25
+    date_precision: day
+    date_occurred: "2003-01-25"
+    victims:
+      - { name: "Microsoft SQL Server hosts", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Microsoft, product: "SQL Server 2000" }
+    incident_types: [malware, exploited-vulnerability]
+    threat_actors: []
+    cves: [CVE-2002-0649]
+    cve_metrics:
+      - { id: CVE-2002-0649, cvss: 7.5, cvss_version: "2.0", kev: false }
+    records_affected: null
+    impact_summary: >-
+      A single-packet worm hit SQL Server's resolution service and infected about 75,000
+      hosts, most within ten minutes. The traffic it generated disrupted networks, cash
+      machines and airline flights.
+    sources:
+      - { name: "CAIDA: The Spread of the Sapphire/Slammer Worm", url: "https://www.caida.org/catalog/papers/2003_sapphire/", tier: 2, kind: academic }
+      - { name: "Microsoft Security Bulletin MS02-039", url: "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2002/ms02-039", tier: 2, kind: vendor-advisory }
+      - { name: "NVD: CVE-2002-0649", url: "https://nvd.nist.gov/vuln/detail/CVE-2002-0649", tier: 1, kind: vulnerability-database }
+
+  - id: 2007-01-tjx-payment-card-intrusion
+    title: "TJX Companies payment card systems intrusion"
+    date_disclosed: 2007-01-17
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "The TJX Companies, Inc.", sector: retail, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      The retailer behind T.J. Maxx, Marshalls and HomeGoods announced that intruders had
+      accessed the computer systems that process and store information on customer card
+      transactions.
+    sources:
+      - { name: "TJX press release, SEC Form 8-K exhibit 99.1 (17 January 2007)", url: "https://www.sec.gov/Archives/edgar/data/109198/000095013507000226/b63779txexv99w1.htm", tier: 2, kind: regulatory-filing }
+
+  - id: 2008-01-conficker-worm
+    title: "Conficker (Downadup) worm"
+    date_disclosed: 2008-01-01
+    date_precision: year
+    date_occurred: "2008"
+    victims:
+      - { name: "Unpatched Windows systems worldwide", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Microsoft, product: "Windows Server service" }
+    incident_types: [malware, exploited-vulnerability]
+    threat_actors: []
+    cves: [CVE-2008-4250]
+    cve_metrics:
+      - { id: CVE-2008-4250, cvss: 9.8, cvss_version: "3.1", kev: true, kev_date_added: 2026-05-20, kev_ransomware_use: Unknown }
+    records_affected: null
+    impact_summary: >-
+      A worm exploiting the Windows Server service flaw patched in MS08-067 spread across
+      networks, file shares and USB drives. Microsoft catalogued its variants from December
+      2008, and by March 2009 US-CERT was warning of widespread infections.
+    criteria: [C3]
+    sources:
+      - { name: "Microsoft: Worm:Win32/Conficker.B", url: "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Worm:Win32/Conficker.B", tier: 2, kind: vendor-research }
+      - { name: "Microsoft Security Bulletin MS08-067", url: "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-067", tier: 2, kind: vendor-advisory }
+      - { name: "US-CERT TA09-088A: Conficker worm targets Microsoft Windows systems", url: "https://www.cisa.gov/news-events/alerts/2009/03/29/conficker-worm-targets-microsoft-windows-systems", tier: 1, kind: government-advisory }
+      - { name: "NVD: CVE-2008-4250", url: "https://nvd.nist.gov/vuln/detail/CVE-2008-4250", tier: 1, kind: vulnerability-database }
+
+  - id: 2010-01-operation-aurora-google
+    title: "Operation Aurora: attack on Google and other companies"
+    date_disclosed: 2010-01-12
+    date_precision: day
+    date_occurred: "2009-12"
+    victims:
+      - { name: "Google", sector: technology, country_iso2: US }
+    incident_types: [espionage]
+    threat_actors:
+      - { name: "China-based attackers", aliases: [], attribution_source_url: "https://googleblog.blogspot.com/2010/01/new-approach-to-china.html", confidence: low }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Google disclosed a targeted attack originating in China that stole intellectual
+      property and sought access to the Gmail accounts of human rights activists. It said at
+      least twenty other large companies had been targeted too.
+    sources:
+      - { name: "Google: A new approach to China", url: "https://googleblog.blogspot.com/2010/01/new-approach-to-china.html", tier: 2, kind: victim-statement }
+
+  - id: 2010-07-stuxnet
+    title: "Stuxnet malware targets Siemens industrial control software"
+    date_disclosed: 2010-07-01
+    date_precision: month
+    date_occurred: null
+    victims:
+      - { name: "Siemens WinCC / Step 7 industrial control systems", sector: manufacturing, country_iso2: null }
+    affected_products:
+      - { vendor: Siemens, product: "SIMATIC WinCC" }
+      - { vendor: Microsoft, product: "Windows Shell" }
+    incident_types: [malware, zero-day-exploitation]
+    threat_actors: []
+    cves: [CVE-2010-2568]
+    cve_metrics:
+      - { id: CVE-2010-2568, cvss: 7.8, cvss_version: "3.1", kev: true, kev_date_added: 2022-09-15, kev_ransomware_use: Unknown }
+    records_affected: null
+    impact_summary: >-
+      Malware spreading on USB drives through a Windows shortcut-file zero-day was found to
+      target Siemens WinCC and Step 7 industrial control software. CISA's industrial control
+      systems team issued a series of advisories as it was analysed.
+    criteria: [C3]
+    sources:
+      - { name: "CISA ICS advisory ICSA-10-201-01C: USB malware targeting Siemens control software", url: "https://www.cisa.gov/news-events/ics-advisories/icsa-10-201-01c", tier: 1, kind: government-advisory }
+      - { name: "Symantec: W32.Stuxnet Dossier", url: "https://docs.broadcom.com/doc/security-response-w32-stuxnet-dossier-11-en", tier: 2, kind: vendor-research }
+      - { name: "NVD: CVE-2010-2568", url: "https://nvd.nist.gov/vuln/detail/CVE-2010-2568", tier: 1, kind: vulnerability-database }
+
+  - id: 2011-03-rsa-securid-breach
+    title: "RSA SecurID breach"
+    date_disclosed: 2011-03-17
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "RSA Security (EMC)", sector: technology, country_iso2: US }
+    affected_products:
+      - { vendor: RSA, product: SecurID }
+    incident_types: [espionage, data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      RSA disclosed an advanced persistent threat intrusion that extracted information
+      related to its SecurID two-factor authentication products, which it said could reduce
+      the effectiveness of customers' two-factor deployments.
+    sources:
+      - { name: "RSA open letter to customers, SEC Form 8-K exhibit 99.1", url: "https://www.sec.gov/Archives/edgar/data/790070/000119312511070159/dex991.htm", tier: 2, kind: regulatory-filing }
+
+  - id: 2013-12-target-payment-card-breach
+    title: "Target payment card data breach"
+    date_disclosed: 2013-12-19
+    date_precision: day
+    date_occurred: "2013-11"
+    victims:
+      - { name: "Target Corporation", sector: retail, country_iso2: US }
+    incident_types: [data-breach, malware]
+    threat_actors: []
+    cves: []
+    records_affected: 40000000
+    impact_summary: >-
+      Malware installed on Target's US point-of-sale systems captured data from about 40
+      million credit and debit cards used in its stores between late November and
+      mid-December 2013, along with other guest information. Sales softened markedly after
+      the announcement.
+    sources:
+      - { name: "Target fiscal 2013 Form 10-K", url: "https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/tgt-20140201x10k.htm", tier: 2, kind: regulatory-filing }
+      - { name: "Target fourth-quarter 2013 results, SEC Form 8-K exhibit 99", url: "https://www.sec.gov/Archives/edgar/data/27419/000002741914000006/a2014q4ex-99.htm", tier: 2, kind: regulatory-filing }
+
+  - id: 2014-11-sony-pictures-destructive-attack
+    title: "Destructive attack on Sony Pictures Entertainment"
+    date_disclosed: 2014-11-01
+    date_precision: month
+    date_occurred: "2014-11"
+    victims:
+      - { name: "Sony Pictures Entertainment", sector: media, country_iso2: US }
+    incident_types: [wiper, data-breach]
+    threat_actors:
+      - { name: "Lazarus Group", aliases: [], attribution_source_url: "https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Attackers rendered thousands of Sony Pictures computers inoperable and stole data in
+      retaliation for a film mocking North Korea's leader. The FBI attributed the attack to
+      the North Korean government, and US prosecutors later charged a member of the Lazarus
+      Group.
+    criteria: [C6]
+    sources:
+      - { name: "FBI: Update on Sony investigation", url: "https://www.fbi.gov/news/press-releases/update-on-sony-investigation", tier: 1, kind: government-advisory }
+      - { name: "US DOJ: North Korean regime-backed programmer charged", url: "https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and", tier: 1, kind: government-advisory }
+
+  - id: 2015-06-opm-personnel-and-background-check-breach
+    title: "US Office of Personnel Management data breaches"
+    date_disclosed: 2015-06-04
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "US Office of Personnel Management", sector: government, country_iso2: US }
+    incident_types: [data-breach, espionage]
+    threat_actors: []
+    cves: []
+    records_affected: 20000000
+    impact_summary: >-
+      OPM announced in June 2015 that personnel records of 4.2 million current and former
+      federal employees had been stolen, then in July that background investigation data on
+      more than 20 million people was also taken, exposing details used for security
+      clearances.
+    sources:
+      - { name: "US House Oversight Committee: The OPM Data Breach report", url: "https://oversight.house.gov/report/opm-data-breach-government-jeopardized-national-security-generation/", tier: 1, kind: government-advisory }
+      - { name: "US House Oversight Committee: Timeline of key events (PDF)", url: "https://oversight.house.gov/wp-content/uploads/2016/09/Timeline-of-Key-Events-.pdf", tier: 1, kind: government-advisory }
+
+  - id: 2015-12-ukraine-power-grid-attack
+    title: "Cyberattack cuts power in Ukraine"
+    date_disclosed: 2015-12-23
+    date_precision: day
+    date_occurred: "2015-12-23"
+    victims:
+      - { name: "Ukrainian regional power distribution companies", sector: energy, country_iso2: UA }
+    incident_types: [wiper, malware]
+    threat_actors:
+      - { name: "Sandworm Team", aliases: ["Telebots", "Voodoo Bear", "Iron Viking"], attribution_source_url: "https://www.justice.gov/archives/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Coordinated intrusions at Ukrainian power distributors remotely opened breakers and
+      left about 225,000 customers without electricity. Attackers used BlackEnergy malware
+      and KillDisk to hinder recovery. US prosecutors later charged Russian GRU officers.
+    criteria: [C3, C5, C6]
+    sources:
+      - { name: "CISA ICS alert IR-ALERT-H-16-056-01: Cyber-attack against Ukrainian critical infrastructure", url: "https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01", tier: 1, kind: government-advisory }
+      - { name: "US DOJ: Six Russian GRU officers charged", url: "https://www.justice.gov/archives/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and", tier: 1, kind: government-advisory }
+
+  - id: 2016-01-bangladesh-bank-swift-heist
+    title: "Bangladesh Bank SWIFT heist"
+    date_disclosed: 2016-01-01
+    date_precision: year
+    date_occurred: "2016"
+    victims:
+      - { name: "Bangladesh Bank", sector: finance, country_iso2: BD }
+    incident_types: [financial-theft]
+    threat_actors:
+      - { name: "Lazarus Group", aliases: [], attribution_source_url: "https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Attackers inside Bangladesh's central bank sent fraudulent SWIFT payment messages and
+      stole 81 million US dollars. US prosecutors charged the theft to a North Korean
+      government-backed team, which they also tied to WannaCry and the Sony Pictures attack.
+    criteria: [C6]
+    sources:
+      - { name: "US DOJ: North Korean regime-backed programmer charged", url: "https://www.justice.gov/archives/opa/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyber-attacks-and", tier: 1, kind: government-advisory }
+      - { name: "US DOJ: Three North Korean military hackers indicted", url: "https://www.justice.gov/archives/opa/pr/three-north-korean-military-hackers-indicted-wide-ranging-scheme-commit-cyberattacks-and", tier: 1, kind: government-advisory }
+
+  - id: 2016-09-yahoo-account-data-theft
+    title: "Yahoo discloses theft of at least 500 million user accounts"
+    date_disclosed: 2016-09-22
+    date_precision: day
+    date_occurred: "2014-12"
+    victims:
+      - { name: "Yahoo! Inc.", sector: technology, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors:
+      - { name: "State-sponsored actor (per Yahoo)", aliases: [], attribution_source_url: "https://www.sec.gov/Archives/edgar/data/1011006/000119312516717056/d260014dex991.htm", confidence: low }
+    cves: []
+    records_affected: 500000000
+    impact_summary: >-
+      Yahoo said account data for at least 500 million users, including names, email
+      addresses and hashed passwords, had been stolen in late 2014. The SEC later fined the
+      company, by then Altaba, 35 million dollars for not disclosing the breach for about
+      two years.
+    sources:
+      - { name: "Yahoo press release, SEC Form 8-K exhibit 99.1 (22 September 2016)", url: "https://www.sec.gov/Archives/edgar/data/1011006/000119312516717056/d260014dex991.htm", tier: 2, kind: regulatory-filing }
+      - { name: "SEC: Altaba, formerly Yahoo, charged with failing to disclose breach", url: "https://www.sec.gov/news/press-release/2018-71", tier: 2, kind: regulatory-filing }
+
+  - id: 2016-10-dyn-dns-ddos-mirai
+    title: "Mirai botnet DDoS attack on Dyn DNS"
+    date_disclosed: 2016-10-21
+    date_precision: day
+    date_occurred: "2016-10-21"
+    victims:
+      - { name: "Dyn", sector: technology, country_iso2: US }
+    incident_types: [ddos]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Floods of traffic from Mirai-infected internet-of-things devices overwhelmed the DNS
+      provider Dyn, making many popular websites unreachable for parts of the day. It showed
+      how insecure consumer devices could be turned against core internet services.
+    sources:
+      - { name: "Dyn: analysis summary of the 21 October attack (archived copy)", url: "https://web.archive.org/web/2016/https://dyn.com/blog/dyn-analysis-summary-of-friday-october-21-attack/", tier: 2, kind: archive }
+
+  - id: 2017-04-shadow-brokers-exploit-release
+    title: "Shadow Brokers release Windows exploits including EternalBlue"
+    date_disclosed: 2017-04-01
+    date_precision: month
+    date_occurred: "2017-04"
+    victims:
+      - { name: "Windows users worldwide", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Microsoft, product: "Windows SMBv1" }
+    incident_types: [other, exploited-vulnerability]
+    threat_actors:
+      - { name: "Shadow Brokers", aliases: [], attribution_source_url: "https://www.microsoft.com/en-us/msrc/blog/2017/04/protecting-customers-and-evaluating-risk", confidence: high }
+    cves: [CVE-2017-0144]
+    cve_metrics:
+      - { id: CVE-2017-0144, cvss: 8.8, cvss_version: "3.1", kev: true, kev_date_added: 2022-02-10, kev_ransomware_use: Known }
+    records_affected: null
+    impact_summary: >-
+      A group calling itself the Shadow Brokers published a large set of Windows exploits.
+      Microsoft found most were already patched; EternalBlue, fixed a month earlier by
+      MS17-010, was soon reused by WannaCry and NotPetya.
+    sources:
+      - { name: "Microsoft MSRC: Protecting customers and evaluating risk", url: "https://www.microsoft.com/en-us/msrc/blog/2017/04/protecting-customers-and-evaluating-risk", tier: 2, kind: vendor-advisory }
+      - { name: "CISA: Petya ransomware (EternalBlue, MS17-010)", url: "https://www.cisa.gov/news-events/alerts/2017/07/01/petya-ransomware", tier: 1, kind: government-advisory }
+
+  - id: 2017-05-wannacry-ransomware
+    title: "WannaCry ransomware outbreak"
+    date_disclosed: 2017-05-12
+    date_precision: day
+    date_occurred: "2017-05-12"
+    victims:
+      - { name: "NHS England", sector: healthcare, country_iso2: GB }
+      - { name: "Organisations in more than 150 countries", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Microsoft, product: "Windows SMBv1" }
+    incident_types: [ransomware, exploited-vulnerability]
+    threat_actors:
+      - { name: "Lazarus Group", aliases: [], attribution_source_url: "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks", confidence: high }
+    cves: [CVE-2017-0144]
+    cve_metrics:
+      - { id: CVE-2017-0144, cvss: 8.8, cvss_version: "3.1", kev: true, kev_date_added: 2022-02-10, kev_ransomware_use: Known }
+    records_affected: null
+    impact_summary: >-
+      Self-spreading ransomware using a Windows SMB exploit fixed by MS17-010 encrypted
+      computers in about 150 countries. In England it disrupted at least a third of NHS
+      trusts and led to thousands of cancelled appointments. The UK attributed it to North
+      Korea's Lazarus Group.
+    criteria: [C3, C5, C6]
+    sources:
+      - { name: "CISA: Indicators associated with WannaCry ransomware", url: "https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware", tier: 1, kind: government-advisory }
+      - { name: "UK National Audit Office: Investigation, WannaCry cyber attack and the NHS", url: "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/", tier: 1, kind: government-advisory }
+      - { name: "UK government: Foreign Office Minister condemns North Korean actor for WannaCry attacks", url: "https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks", tier: 1, kind: government-advisory }
+
+  - id: 2017-06-notpetya-destructive-malware
+    title: "NotPetya destructive malware"
+    date_disclosed: 2017-06-01
+    date_precision: month
+    date_occurred: "2017-06"
+    victims:
+      - { name: "Organisations in Ukraine and worldwide", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Microsoft, product: "Windows SMBv1" }
+    incident_types: [wiper, malware]
+    threat_actors:
+      - { name: "Sandworm Team", aliases: ["Telebots", "Voodoo Bear", "Iron Viking"], attribution_source_url: "https://www.justice.gov/archives/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and", confidence: high }
+    cves: [CVE-2017-0144]
+    cve_metrics:
+      - { id: CVE-2017-0144, cvss: 8.8, cvss_version: "3.1", kev: true, kev_date_added: 2022-02-10, kev_ransomware_use: Known }
+    records_affected: null
+    impact_summary: >-
+      Destructive malware posing as ransomware spread from Ukraine through M.E.Doc
+      accounting software and the EternalBlue exploit to companies worldwide. The UK blamed
+      the Russian military, and US prosecutors said three victims alone lost nearly one
+      billion dollars.
+    criteria: [C3, C5, C6]
+    sources:
+      - { name: "CISA: Petya ransomware", url: "https://www.cisa.gov/news-events/alerts/2017/07/01/petya-ransomware", tier: 1, kind: government-advisory }
+      - { name: "UK government: Foreign Office Minister condemns Russia for NotPetya attacks", url: "https://www.gov.uk/government/news/foreign-office-minister-condemns-russia-for-notpetya-attacks", tier: 1, kind: government-advisory }
+      - { name: "US DOJ: Six Russian GRU officers charged", url: "https://www.justice.gov/archives/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and", tier: 1, kind: government-advisory }
+
+  - id: 2017-09-equifax-data-breach
+    title: "Equifax data breach"
+    date_disclosed: 2017-09-07
+    date_precision: day
+    date_occurred: "2017-05"
+    victims:
+      - { name: "Equifax Inc.", sector: finance, country_iso2: US }
+    affected_products:
+      - { vendor: Apache, product: Struts }
+    incident_types: [data-breach, exploited-vulnerability, espionage]
+    threat_actors:
+      - { name: "People's Liberation Army (China)", aliases: [], attribution_source_url: "https://www.justice.gov/archives/opa/pr/chinese-military-personnel-charged-computer-fraud-economic-espionage-and-wire-fraud-hacking", confidence: high }
+    cves: []
+    records_affected: 145000000
+    impact_summary: >-
+      Attackers exploited an unpatched Apache Struts flaw in Equifax's online dispute portal
+      and stole personal data, including Social Security numbers, on about 145 million
+      Americans between May and July 2017. US prosecutors charged four members of China's
+      People's Liberation Army.
+    criteria: [C6]
+    sources:
+      - { name: "Equifax press release, SEC Form 8-K exhibit 99.1 (7 September 2017)", url: "https://www.sec.gov/Archives/edgar/data/33185/000003318517000026/exhibit99120170907.htm", tier: 2, kind: regulatory-filing }
+      - { name: "US DOJ: Chinese military personnel charged with hacking Equifax", url: "https://www.justice.gov/archives/opa/pr/chinese-military-personnel-charged-computer-fraud-economic-espionage-and-wire-fraud-hacking", tier: 1, kind: government-advisory }
+
+  - id: 2018-11-marriott-starwood-reservation-database-breach
+    title: "Marriott Starwood guest reservation database breach"
+    date_disclosed: 2018-11-30
+    date_precision: day
+    date_occurred: "2014"
+    victims:
+      - { name: "Marriott International (Starwood)", sector: hospitality, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Marriott found unauthorised access to the Starwood guest reservation database, which
+      it estimated held information on up to about 500 million guests, including passport
+      and payment card details for some. Access dated back to 2014.
+    sources:
+      - { name: "Marriott press release, SEC Form 8-K exhibit 99 (30 November 2018)", url: "https://www.sec.gov/Archives/edgar/data/1048286/000162828018014745/a2018ex99.htm", tier: 2, kind: regulatory-filing }
+      - { name: "Marriott: update on Starwood database security incident", url: "https://news.marriott.com/news/2019/01/04/marriott-provides-update-on-starwood-database-security-incident", tier: 2, kind: victim-statement }
+
+  - id: 2019-07-capital-one-cloud-data-breach
+    title: "Capital One cloud data breach"
+    date_disclosed: 2019-07-29
+    date_precision: day
+    date_occurred: "2019-03"
+    victims:
+      - { name: "Capital One Financial Corporation", sector: finance, country_iso2: US }
+    incident_types: [data-breach, misconfiguration]
+    threat_actors: []
+    cves: []
+    records_affected: 106000000
+    impact_summary: >-
+      An outside individual exploited a configuration vulnerability in Capital One's
+      infrastructure and obtained data on about 100 million people in the US and 6 million
+      in Canada, mostly from credit card applications, including about 140,000 Social
+      Security numbers.
+    sources:
+      - { name: "Capital One press release, SEC Form 8-K exhibit 99.1 (29 July 2019)", url: "https://www.sec.gov/Archives/edgar/data/927628/000092762819000262/exhibit991-pressrelease72919.htm", tier: 2, kind: regulatory-filing }
+      - { name: "Capital One: 2019 cyber incident, what happened", url: "https://www.capitalone.com/digital/facts2019/", tier: 2, kind: victim-statement }
+
+  - id: 2020-12-solarwinds-orion-supply-chain-compromise
+    title: "SolarWinds Orion supply-chain compromise (SUNBURST)"
+    date_disclosed: 2020-12-13
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "SolarWinds", sector: technology, country_iso2: US }
+      - { name: "US federal agencies and other Orion customers", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: SolarWinds, product: Orion }
+    incident_types: [supply-chain, espionage]
+    threat_actors:
+      - { name: "SVR (Russian Foreign Intelligence Service)", aliases: [], attribution_source_url: "https://www.ncsc.gov.uk/news/uk-and-us-call-out-russia-for-solarwinds-compromise", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Attackers inserted a backdoor into SolarWinds Orion updates; up to 18,000 customers
+      installed affected versions and a smaller set of government and corporate networks
+      were then exploited. CISA issued an emergency directive, and the UK and US attributed
+      the campaign to Russia's SVR.
+    criteria: [C3, C6]
+    sources:
+      - { name: "CISA Emergency Directive 21-01: SolarWinds Orion code compromise", url: "https://www.cisa.gov/news-events/directives/ed-21-01-mitigate-solarwinds-orion-code-compromise", tier: 1, kind: government-advisory }
+      - { name: "NCSC: UK and US call out Russia for SolarWinds compromise", url: "https://www.ncsc.gov.uk/news/uk-and-us-call-out-russia-for-solarwinds-compromise", tier: 1, kind: government-advisory }
+      - { name: "SolarWinds SEC Form 8-K (14 December 2020)", url: "https://www.sec.gov/Archives/edgar/data/1739942/000162828020017451/swi-20201214.htm", tier: 2, kind: regulatory-filing }
+      - { name: "Mandiant: SUNBURST backdoor analysis", url: "https://cloud.google.com/blog/topics/threat-intelligence/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor", tier: 2, kind: vendor-research }
+
+  - id: 2021-03-proxylogon-exchange-hafnium
+    title: "ProxyLogon: mass exploitation of Microsoft Exchange Server"
+    date_disclosed: 2021-03-02
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Organisations running on-premises Exchange Server", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Microsoft, product: "Exchange Server" }
+    incident_types: [zero-day-exploitation, exploited-vulnerability, espionage]
+    threat_actors:
+      - { name: "HAFNIUM", aliases: [], attribution_source_url: "https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/", confidence: high }
+    cves: [CVE-2021-26855, CVE-2021-26857, CVE-2021-26858, CVE-2021-27065]
+    cve_metrics:
+      - { id: CVE-2021-26855, cvss: 9.1, cvss_version: "3.1", kev: true, kev_date_added: 2021-11-03, kev_ransomware_use: Known }
+      - { id: CVE-2021-26857, cvss: 7.8, cvss_version: "3.1", kev: true, kev_date_added: 2021-11-03, kev_ransomware_use: Known }
+      - { id: CVE-2021-26858, cvss: 7.8, cvss_version: "3.1", kev: true, kev_date_added: 2021-11-03, kev_ransomware_use: Known }
+      - { id: CVE-2021-27065, cvss: 7.8, cvss_version: "3.1", kev: true, kev_date_added: 2021-11-03, kev_ransomware_use: Known }
+    records_affected: null
+    impact_summary: >-
+      Microsoft disclosed four Exchange Server zero-days being chained by HAFNIUM, a
+      state-sponsored group operating from China. CISA issued an emergency directive, and
+      the UK and allies later attributed the activity to China's Ministry of State Security.
+    criteria: [C3, C6]
+    sources:
+      - { name: "Microsoft: HAFNIUM targeting Exchange Servers with 0-day exploits", url: "https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/", tier: 2, kind: vendor-research }
+      - { name: "CISA Emergency Directive 21-02: Microsoft Exchange on-premises vulnerabilities", url: "https://www.cisa.gov/news-events/directives/ed-21-02-mitigate-microsoft-exchange-premises-product-vulnerabilities", tier: 1, kind: government-advisory }
+      - { name: "UK government: UK and allies hold Chinese state responsible for pervasive pattern of hacking", url: "https://www.gov.uk/government/news/uk-and-allies-hold-chinese-state-responsible-for-a-pervasive-pattern-of-hacking", tier: 1, kind: government-advisory }
+
+  - id: 2021-05-colonial-pipeline-ransomware
+    title: "Colonial Pipeline ransomware attack"
+    date_disclosed: 2021-05-01
+    date_precision: month
+    date_occurred: "2021-05"
+    victims:
+      - { name: "Colonial Pipeline Company", sector: energy, country_iso2: US }
+    incident_types: [ransomware]
+    threat_actors:
+      - { name: "DarkSide", aliases: [], attribution_source_url: "https://www.fbi.gov/news/press-releases/fbi-statement-on-compromise-of-colonial-pipeline-networks", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      DarkSide ransomware led Colonial Pipeline to take critical fuel pipeline
+      infrastructure out of operation. The company paid a ransom on 8 May 2021, part of
+      which the US Justice Department later seized.
+    criteria: [C5]
+    sources:
+      - { name: "FBI statement on compromise of Colonial Pipeline networks", url: "https://www.fbi.gov/news/press-releases/fbi-statement-on-compromise-of-colonial-pipeline-networks", tier: 1, kind: government-advisory }
+      - { name: "US DOJ: seizure of cryptocurrency paid to DarkSide", url: "https://www.justice.gov/archives/opa/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists-darkside", tier: 1, kind: government-advisory }
+
+  - id: 2021-07-kaseya-vsa-ransomware
+    title: "Kaseya VSA supply-chain ransomware attack"
+    date_disclosed: 2021-07-02
+    date_precision: day
+    date_occurred: "2021-07"
+    victims:
+      - { name: "Kaseya", sector: technology, country_iso2: US }
+      - { name: "Managed service providers and their customers", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Kaseya, product: VSA }
+    incident_types: [ransomware, supply-chain]
+    threat_actors:
+      - { name: "REvil", aliases: ["Sodinokibi"], attribution_source_url: "https://www.justice.gov/archives/opa/pr/ukrainian-arrested-and-charged-ransomware-attack-kaseya", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      REvil affiliates abused Kaseya's VSA remote-management software to push ransomware
+      through managed service providers to their customers. CISA and the FBI issued guidance
+      for affected providers, and the US later charged a suspect and seized funds.
+    criteria: [C3, C5]
+    sources:
+      - { name: "CISA: Kaseya ransomware attack, guidance for affected MSPs and their customers", url: "https://www.cisa.gov/news-events/news/kaseya-ransomware-attack-guidance-affected-msps-and-their-customers", tier: 1, kind: government-advisory }
+      - { name: "US DOJ: Ukrainian arrested and charged with ransomware attack on Kaseya", url: "https://www.justice.gov/archives/opa/pr/ukrainian-arrested-and-charged-ransomware-attack-kaseya", tier: 1, kind: government-advisory }
+
+  - id: 2021-12-log4shell-apache-log4j-rce
+    title: "Log4Shell: remote code execution in Apache Log4j 2"
+    date_disclosed: 2021-12-01
+    date_precision: month
+    date_occurred: "2021-12"
+    victims:
+      - { name: "Multiple organisations worldwide", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Apache, product: Log4j }
+    incident_types: [zero-day-exploitation, exploited-vulnerability]
+    threat_actors: []
+    cves: [CVE-2021-44228]
+    cve_metrics:
+      - { id: CVE-2021-44228, cvss: 10.0, cvss_version: "3.1", kev: true, kev_date_added: 2021-12-10, kev_ransomware_use: Known }
+    records_affected: null
+    impact_summary: >-
+      A flaw in the ubiquitous Log4j Java logging library let attackers run code by getting
+      a crafted string logged. It was actively exploited soon after disclosure, prompting
+      emergency guidance from CISA and other governments.
+    criteria: [C3]
+    sources:
+      - { name: "CISA: Apache Log4j vulnerability guidance", url: "https://www.cisa.gov/news-events/news/apache-log4j-vulnerability-guidance", tier: 1, kind: government-advisory }
+      - { name: "NVD: CVE-2021-44228", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-44228", tier: 1, kind: vulnerability-database }
+
+  - id: 2022-09-optus-customer-data-breach
+    title: "Optus customer data breach"
+    date_disclosed: 2022-09-22
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Optus", sector: telecommunications, country_iso2: AU }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: 9500000
+    impact_summary: >-
+      Australian telecommunications company Optus disclosed unauthorised access to personal
+      information of current, former and prospective customers, some of which was later
+      released. The Information Commissioner took civil penalty action, alleging privacy
+      failures affecting about 9.5 million Australians.
+    sources:
+      - { name: "OAIC: Australian Information Commissioner takes civil penalty action against Optus", url: "https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus", tier: 2, kind: regulatory-filing }
+
+  - id: 2022-10-medibank-customer-data-breach
+    title: "Medibank customer data breach"
+    date_disclosed: 2022-10-01
+    date_precision: month
+    date_occurred: null
+    victims:
+      - { name: "Medibank Private", sector: healthcare, country_iso2: AU }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: 9700000
+    impact_summary: >-
+      Attackers accessed personal information of millions of current and former customers of
+      health insurer Medibank and released it on the dark web. The Information Commissioner
+      took civil penalty action, alleging privacy failures affecting 9.7 million
+      Australians.
+    sources:
+      - { name: "OAIC: takes civil penalty action against Medibank", url: "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank", tier: 2, kind: regulatory-filing }
+
+  - id: 2023-03-3cx-desktopapp-supply-chain-compromise
+    title: "3CX DesktopApp supply-chain compromise"
+    date_disclosed: 2023-03-01
+    date_precision: month
+    date_occurred: null
+    victims:
+      - { name: "3CX", sector: technology, country_iso2: null }
+      - { name: "3CX customers", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: 3CX, product: DesktopApp }
+    incident_types: [supply-chain, malware]
+    threat_actors:
+      - { name: "UNC4736", aliases: [], attribution_source_url: "https://cloud.google.com/blog/topics/threat-intelligence/3cx-software-supply-chain-compromise", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Signed installers of the 3CX desktop phone app were trojanised and pushed malware to
+      customers. Mandiant traced the initial access to an earlier compromised software
+      download, the first known supply-chain attack that led to another, and linked it to a
+      North Korea-nexus group.
+    criteria: [C3, C6]
+    sources:
+      - { name: "CISA: Supply chain attack against 3CXDesktopApp", url: "https://www.cisa.gov/news-events/alerts/2023/03/30/supply-chain-attack-against-3cxdesktopapp", tier: 1, kind: government-advisory }
+      - { name: "Mandiant: 3CX software supply chain compromise", url: "https://cloud.google.com/blog/topics/threat-intelligence/3cx-software-supply-chain-compromise", tier: 2, kind: vendor-research }
+      - { name: "CrowdStrike: intrusion campaign targeting 3CXDesktopApp customers", url: "https://www.crowdstrike.com/en-us/blog/crowdstrike-detects-and-prevents-active-intrusion-campaign-targeting-3cxdesktopapp-customers/", tier: 2, kind: vendor-research }
+
+  - id: 2023-03-latitude-financial-data-breach
+    title: "Latitude Financial data breach"
+    date_disclosed: 2023-03-01
+    date_precision: month
+    date_occurred: null
+    victims:
+      - { name: "Latitude Financial Services", sector: finance, country_iso2: AU }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: 7900000
+    impact_summary: >-
+      The Australian and New Zealand consumer lender reported that attackers stole customer
+      and applicant data, including about 7.9 million driver licence numbers and about
+      103,000 copies of identity documents.
+    sources:
+      - { name: "Latitude Financial: cyber incident information and support", url: "https://www.latitudefinancial.com.au/latitude-cyber-incident/", tier: 2, kind: victim-statement }
+
+  - id: 2023-06-moveit-transfer-cl0p-mass-exploitation
+    title: "MOVEit Transfer mass exploitation by CL0P"
+    date_disclosed: 2023-06-01
+    date_precision: day
+    date_occurred: "2023-05-27"
+    victims:
+      - { name: "Organisations using MOVEit Transfer", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Progress, product: "MOVEit Transfer" }
+    incident_types: [zero-day-exploitation, exploited-vulnerability, data-breach]
+    threat_actors:
+      - { name: "CL0P", aliases: [], attribution_source_url: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a", confidence: high }
+    cves: [CVE-2023-34362]
+    cve_metrics:
+      - { id: CVE-2023-34362, cvss: 9.8, cvss_version: "3.1", kev: true, kev_date_added: 2023-06-02, kev_ransomware_use: Known }
+    records_affected: null
+    impact_summary: >-
+      The CL0P extortion group exploited a SQL injection zero-day in the MOVEit Transfer
+      file-sharing product from late May 2023, installing a web shell and stealing data from
+      organisations that used it.
+    criteria: [C3]
+    sources:
+      - { name: "CISA: Progress Software releases security advisory for MOVEit Transfer", url: "https://www.cisa.gov/news-events/alerts/2023/06/01/progress-software-releases-security-advisory-moveit-transfer", tier: 1, kind: government-advisory }
+      - { name: "CISA and FBI advisory AA23-158A: CL0P exploits CVE-2023-34362", url: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a", tier: 1, kind: government-advisory }
+
+  - id: 2024-02-change-healthcare-cyberattack
+    title: "Change Healthcare cyberattack"
+    date_disclosed: 2024-02-21
+    date_precision: day
+    date_occurred: "2024-02-21"
+    victims:
+      - { name: "Change Healthcare (UnitedHealth Group)", sector: healthcare, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: 192700000
+    impact_summary: >-
+      Change Healthcare, a UnitedHealth Group unit that handles medical claims and
+      payments, detected an intrusion and isolated the affected systems, disrupting US
+      healthcare billing. Notices to the US health regulator put the people affected at
+      about 192.7 million.
+    sources:
+      - { name: "UnitedHealth Group SEC Form 8-K (21 February 2024)", url: "https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm", tier: 2, kind: regulatory-filing }
+      - { name: "HHS OCR: Change Healthcare cybersecurity incident FAQ", url: "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html", tier: 1, kind: government-advisory }
+
+  - id: 2024-03-xz-utils-backdoor
+    title: "xz Utils backdoor (CVE-2024-3094)"
+    date_disclosed: 2024-03-29
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Linux distributions shipping xz Utils 5.6.0 or 5.6.1", sector: technology, country_iso2: null }
+    affected_products:
+      - { vendor: Tukaani, product: "xz Utils" }
+    incident_types: [supply-chain]
+    threat_actors: []
+    cves: [CVE-2024-3094]
+    cve_metrics:
+      - { id: CVE-2024-3094, cvss: 10.0, cvss_version: "3.1", kev: false }
+    records_affected: null
+    impact_summary: >-
+      A backdoor hidden in xz Utils releases 5.6.0 and 5.6.1 targeted SSH servers on some
+      Linux distributions. A developer noticed sshd using unusual CPU time, traced it to
+      liblzma and reported it before the code reached most stable releases.
+    criteria: [C3]
+    sources:
+      - { name: "CISA: Reported supply chain compromise affecting XZ Utils (CVE-2024-3094)", url: "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094", tier: 1, kind: government-advisory }
+      - { name: "oss-security: backdoor in upstream xz/liblzma", url: "https://www.openwall.com/lists/oss-security/2024/03/29/4", tier: 2, kind: vendor-advisory }
+      - { name: "Microsoft: FAQ and guidance for XZ Utils backdoor", url: "https://techcommunity.microsoft.com/t5/microsoft-defender-vulnerability/microsoft-faq-and-guidance-for-xz-utils-backdoor/ba-p/4101961", tier: 2, kind: vendor-research }
+      - { name: "NVD: CVE-2024-3094", url: "https://nvd.nist.gov/vuln/detail/CVE-2024-3094", tier: 1, kind: vulnerability-database }
+
+  - id: 2024-06-snowflake-customer-data-theft-unc5537
+    title: "Data theft from Snowflake customer accounts (UNC5537)"
+    date_disclosed: 2024-06-02
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Snowflake customer organisations", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Snowflake, product: "Snowflake Data Cloud" }
+    incident_types: [data-breach]
+    threat_actors:
+      - { name: "UNC5537", aliases: [], attribution_source_url: "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      A financially motivated group used credentials stolen by infostealer malware to log in
+      to Snowflake customer accounts without multi-factor authentication, then stole and
+      extorted data from about 165 organisations.
+    criteria: [C3]
+    sources:
+      - { name: "CISA: Snowflake recommends customers take steps to prevent unauthorized access", url: "https://www.cisa.gov/news-events/alerts/2024/06/03/snowflake-recommends-customers-take-steps-prevent-unauthorized-access", tier: 1, kind: government-advisory }
+      - { name: "Mandiant: UNC5537 targets Snowflake customer instances", url: "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion", tier: 2, kind: vendor-research }
+
+  - id: 2024-07-crowdstrike-falcon-update-outage
+    title: "CrowdStrike Falcon update causes global Windows outage"
+    date_disclosed: 2024-07-19
+    date_precision: day
+    date_occurred: "2024-07-19"
+    victims:
+      - { name: "CrowdStrike customers running Windows", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: CrowdStrike, product: "Falcon sensor for Windows" }
+    incident_types: [other]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      A faulty content update to CrowdStrike's Falcon sensor crashed about 8.5 million
+      Windows devices worldwide. It was not a cyberattack, but it is included as a landmark
+      for showing how one security vendor's update could halt critical services.
+    sources:
+      - { name: "CISA: Widespread IT outage due to CrowdStrike update", url: "https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update", tier: 1, kind: government-advisory }
+      - { name: "CrowdStrike: Falcon content update remediation and guidance hub", url: "https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/", tier: 2, kind: vendor-advisory }
+      - { name: "Microsoft: Helping our customers through the CrowdStrike outage", url: "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/", tier: 2, kind: vendor-research }

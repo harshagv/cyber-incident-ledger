@@ -1,0 +1,28 @@
+id: 2021-12-log4shell-apache-log4j-rce
+title: "Log4Shell: remote code execution in Apache Log4j 2"
+date_disclosed: 2021-12-09
+date_occurred: 2021-12
+date_precision: day
+victims:
+  - { name: "Multiple organisations worldwide", sector: multiple, country_iso2: null }
+affected_products:
+  - { vendor: Apache, product: Log4j }
+incident_types: [zero-day-exploitation, exploited-vulnerability]
+threat_actors: []
+cves: [CVE-2021-44228]
+cve_metrics:
+  - { id: CVE-2021-44228, cvss: 10.0, cvss_version: "3.1", epss: 0.99999, epss_percentile: 1.0, kev: true, kev_date_added: 2021-12-10, kev_ransomware_use: Known }
+mitre_attack: [T1190]
+records_affected: null
+impact_summary: >-
+  A flaw in the ubiquitous Log4j Java logging library let attackers run code by
+  getting a crafted string logged. Mass exploitation began within hours of
+  disclosure, prompting emergency directives from several governments.
+severity: critical
+status: confirmed
+criteria_met: [C2, C3, C8]
+sources:
+  - { name: "CISA: Apache Log4j vulnerability guidance", url: "https://www.cisa.gov/news-events/news/apache-log4j-vulnerability-guidance", tier: 1, kind: government-advisory, retrieved_at: "2026-12-17T00:00:00Z" }
+  - { name: "NVD: CVE-2021-44228", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-44228", tier: 1, kind: vulnerability-database, retrieved_at: "2026-12-17T00:00:00Z" }
+first_seen: "2026-12-17T00:00:00Z"
+last_updated: "2026-12-17T00:00:00Z"

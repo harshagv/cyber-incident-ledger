@@ -1,0 +1,30 @@
+id: 2000-01-iloveyou-love-letter-worm
+title: ILOVEYOU (Love Letter) email worm
+date_disclosed: '2000-01-01'
+date_occurred: '2000'
+date_precision: year
+victims:
+- name: Windows email users worldwide
+  sector: multiple
+  country_iso2: null
+affected_products: []
+incident_types:
+- malware
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  An email worm disguised as a love letter spread among Windows email users in 2000 and was the subject
+  of a CERT/CC advisory that year.
+severity: high
+status: confirmed
+criteria_met:
+- C8
+sources:
+- name: 'CERT/CC: 2000 CERT Advisories (Love Letter worm)'
+  url: https://www.sei.cmu.edu/library/2000-cert-advisories/
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

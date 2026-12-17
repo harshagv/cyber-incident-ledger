@@ -1,0 +1,36 @@
+id: 2026-08-adapthealth-llc-health-data-breach
+title: AdaptHealth, LLC health data breach
+date_disclosed: '2026-08-14'
+date_occurred: '2026-06-05'
+date_precision: day
+victims:
+- name: AdaptHealth, LLC
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 4115802
+impact_summary: >-
+  AdaptHealth, LLC, a healthcare provider, reported a breach affecting 4,115,802 people to the US health
+  regulator (HHS OCR) on 14 August 2026. The report lists the breach type as hacking/it incident.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: AdaptHealth, LLC'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident d4185d97: AdaptHealth'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D4185D97-1E1B-473F-BC9D-D28C56B63AB4.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

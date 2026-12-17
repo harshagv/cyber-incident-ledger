@@ -1,0 +1,57 @@
+id: 2025-03-multiple-reviewdog-actions-were-compromised-during-a
+title: Multiple Reviewdog actions were compromised during a specific time period
+date_disclosed: '2025-03-19'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: actions
+  product: reviewdog/action-setup
+- vendor: GitHub Actions
+  product: reviewdog/action-setup
+- vendor: reviewdog
+  product: action-setup GitHub Action
+incident_types:
+- supply-chain
+- malware
+- exploited-vulnerability
+threat_actors: []
+cves:
+- CVE-2025-30154
+cve_metrics:
+- id: CVE-2025-30154
+  cvss: 8.6
+  cvss_version: '3.1'
+  epss: 0.02485
+  epss_percentile: 0.85428
+  kev: true
+  kev_date_added: '2025-03-24'
+  kev_ransomware_use: Unknown
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into reviewdog/action-setup on actions (CVE-2025-30154),
+  published 19 March 2025. Anyone who installed the affected versions should treat the host and its credentials
+  as compromised.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: >-
+    GHSA-qmg3-hpqr-gqvc: Multiple Reviewdog actions were compromised during a specific time period
+  url: https://github.com/advisories/GHSA-qmg3-hpqr-gqvc
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'CISA KEV: CVE-2025-30154'
+  url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-30154
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'NVD: CVE-2025-30154'
+  url: https://nvd.nist.gov/vuln/detail/CVE-2025-30154
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

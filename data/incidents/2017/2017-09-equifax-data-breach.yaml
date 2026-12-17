@@ -1,0 +1,49 @@
+id: 2017-09-equifax-data-breach
+title: Equifax data breach
+date_disclosed: '2017-09-07'
+date_occurred: 2017-05
+date_precision: day
+victims:
+- name: Equifax Inc.
+  sector: finance
+  country_iso2: US
+affected_products:
+- vendor: Apache
+  product: Struts
+incident_types:
+- data-breach
+- exploited-vulnerability
+- espionage
+threat_actors:
+- name: People's Liberation Army (China)
+  aliases: []
+  attribution_source_url: >-
+    https://www.justice.gov/archives/opa/pr/chinese-military-personnel-charged-computer-fraud-economic-espionage-and-wire-fraud-hacking
+  confidence: high
+cves: []
+records_affected: 145000000
+impact_summary: >-
+  Attackers exploited an unpatched Apache Struts flaw in Equifax's online dispute portal and stole personal
+  data, including Social Security numbers, on about 145 million Americans between May and July 2017. US
+  prosecutors charged four members of China's People's Liberation Army.
+severity: critical
+status: confirmed
+criteria_met:
+- C1
+- C6
+- C7
+- C8
+sources:
+- name: Equifax press release, SEC Form 8-K exhibit 99.1 (7 September 2017)
+  url: https://www.sec.gov/Archives/edgar/data/33185/000003318517000026/exhibit99120170907.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US DOJ: Chinese military personnel charged with hacking Equifax'
+  url: >-
+    https://www.justice.gov/archives/opa/pr/chinese-military-personnel-charged-computer-fraud-economic-espionage-and-wire-fraud-hacking
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

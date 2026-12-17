@@ -1,0 +1,38 @@
+id: 2018-11-marriott-starwood-reservation-database-breach
+title: Marriott Starwood guest reservation database breach
+date_disclosed: '2018-11-30'
+date_occurred: '2014'
+date_precision: day
+victims:
+- name: Marriott International (Starwood)
+  sector: hospitality
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Marriott found unauthorised access to the Starwood guest reservation database, which it estimated held
+  information on up to about 500 million guests, including passport and payment card details for some.
+  Access dated back to 2014.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: Marriott press release, SEC Form 8-K exhibit 99 (30 November 2018)
+  url: https://www.sec.gov/Archives/edgar/data/1048286/000162828018014745/a2018ex99.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Marriott: update on Starwood database security incident'
+  url: >-
+    https://news.marriott.com/news/2019/01/04/marriott-provides-update-on-starwood-database-security-incident
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

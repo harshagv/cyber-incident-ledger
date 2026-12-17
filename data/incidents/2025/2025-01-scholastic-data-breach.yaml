@@ -1,0 +1,29 @@
+id: 2025-01-scholastic-data-breach
+title: Scholastic data breach
+date_disclosed: '2025-01-13'
+date_occurred: '2025-01-08'
+date_precision: day
+victims:
+- name: Scholastic
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 4247768
+impact_summary: >-
+  Have I Been Pwned added a breach of Scholastic covering 4,247,768 accounts on 13 January 2025; exposed
+  data included email addresses, names and phone numbers. The breach dates from 8 January 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Scholastic'
+  url: https://haveibeenpwned.com/Breach/Scholastic
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

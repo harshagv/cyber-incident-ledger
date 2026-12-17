@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC fixture: cyber.gov.au timed out from the recording machine. Shape follows RSS 2.0 as published by cyber.gov.au; titles and links are made up. -->
+<rss version="2.0">
+  <channel>
+    <title>Alerts | Cyber.gov.au</title>
+    <link>https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories</link>
+    <description>Synthetic test feed</description>
+    <item>
+      <title>PRC state-sponsored actors exploiting edge devices in Australian networks</title>
+      <link>https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/synthetic-prc-edge-devices</link>
+      <pubDate>Tue, 10 Nov 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Synthetic description mentioning CVE-2026-11111 and active exploitation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ACSC releases annual cyber threat report</title>
+      <link>https://www.cyber.gov.au/about-us/view-all-content/reports-and-statistics/synthetic-annual-report</link>
+      <pubDate>Mon, 09 Nov 2026 01:00:00 +0000</pubDate>
+      <description>Synthetic routine item that must be ignored.</description>
+    </item>
+    <item>
+      <title>Critical vulnerability in Example Gateway</title>
+      <link>https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/synthetic-example-gateway</link>
+      <pubDate>Fri, 06 Nov 2026 01:00:00 +0000</pubDate>
+      <description>Synthetic item with CVE-2026-22222 but no exploitation.</description>
+    </item>
+    <item>
+      <title>Old advisory outside the lookback window about ransomware</title>
+      <link>https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories/synthetic-old</link>
+      <pubDate>Mon, 01 Jan 2018 01:00:00 +0000</pubDate>
+      <description>Too old.</description>
+    </item>
+  </channel>
+</rss>

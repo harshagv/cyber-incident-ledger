@@ -1,0 +1,29 @@
+id: 2025-05-onrpg-data-breach
+title: OnRPG data breach
+date_disclosed: '2025-05-08'
+date_occurred: '2016-07-01'
+date_precision: day
+victims:
+- name: OnRPG
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1047640
+impact_summary: >-
+  Have I Been Pwned added a breach of OnRPG covering 1,047,640 accounts on 8 May 2025; exposed data included
+  email addresses, ip addresses and passwords. The breach dates from 1 July 2016.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: OnRPG'
+  url: https://haveibeenpwned.com/Breach/OnRPG
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

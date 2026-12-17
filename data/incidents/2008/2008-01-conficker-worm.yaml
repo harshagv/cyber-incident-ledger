@@ -1,0 +1,63 @@
+id: 2008-01-conficker-worm
+title: Conficker (Downadup) worm
+date_disclosed: '2008-01-01'
+date_occurred: '2008'
+date_precision: year
+victims:
+- name: Unpatched Windows systems worldwide
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: Microsoft
+  product: Windows Server service
+incident_types:
+- malware
+- exploited-vulnerability
+threat_actors: []
+cves:
+- CVE-2008-4250
+cve_metrics:
+- id: CVE-2008-4250
+  cvss: 9.8
+  cvss_version: '3.1'
+  kev: true
+  kev_date_added: '2026-05-20'
+  kev_ransomware_use: Unknown
+  epss: null
+  epss_percentile: null
+records_affected: null
+impact_summary: >-
+  A worm exploiting the Windows Server service flaw patched in MS08-067 spread across networks, file shares
+  and USB drives. Microsoft catalogued its variants from December 2008, and by March 2009 US-CERT was
+  warning of widespread infections.
+severity: high
+status: confirmed
+criteria_met:
+- C2
+- C3
+- C8
+sources:
+- name: 'Microsoft: Worm:Win32/Conficker.B'
+  url: >-
+    https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Worm:Win32/Conficker.B
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: Microsoft Security Bulletin MS08-067
+  url: https://learn.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-067
+  tier: 2
+  kind: vendor-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US-CERT TA09-088A: Conficker worm targets Microsoft Windows systems'
+  url: >-
+    https://www.cisa.gov/news-events/alerts/2009/03/29/conficker-worm-targets-microsoft-windows-systems
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'NVD: CVE-2008-4250'
+  url: https://nvd.nist.gov/vuln/detail/CVE-2008-4250
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T17:49:23Z'
+last_updated: '2026-12-17T17:49:23Z'

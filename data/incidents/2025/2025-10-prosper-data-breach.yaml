@@ -1,0 +1,35 @@
+id: 2025-10-prosper-data-breach
+title: Prosper data breach
+date_disclosed: '2025-10-16'
+date_occurred: '2025-09-01'
+date_precision: day
+victims:
+- name: Prosper
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 17605276
+impact_summary: >-
+  Have I Been Pwned added a breach of Prosper covering 17,605,276 accounts on 16 October 2025; exposed
+  data included browser user agent details, credit status information and dates of birth. The breach dates
+  from 1 September 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Prosper'
+  url: https://haveibeenpwned.com/Breach/Prosper
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: Prosper disclosure
+  url: https://www.prosper.com/legal/incident-response
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

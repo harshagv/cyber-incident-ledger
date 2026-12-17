@@ -1,0 +1,53 @@
+id: 2021-07-kaseya-vsa-ransomware
+title: Kaseya VSA supply-chain ransomware attack
+date_disclosed: '2021-07-02'
+date_occurred: 2021-07
+date_precision: day
+victims:
+- name: Kaseya
+  sector: technology
+  country_iso2: US
+- name: Managed service providers and their customers
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: Kaseya
+  product: VSA
+incident_types:
+- ransomware
+- supply-chain
+threat_actors:
+- name: REvil
+  aliases:
+  - Sodinokibi
+  attribution_source_url: >-
+    https://www.justice.gov/archives/opa/pr/ukrainian-arrested-and-charged-ransomware-attack-kaseya
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  REvil affiliates abused Kaseya's VSA remote-management software to push ransomware through managed service
+  providers to their customers. CISA and the FBI issued guidance for affected providers, and the US later
+  charged a suspect and seized funds.
+severity: critical
+status: confirmed
+criteria_met:
+- C3
+- C4
+- C5
+- C8
+sources:
+- name: 'CISA: Kaseya ransomware attack, guidance for affected MSPs and their customers'
+  url: >-
+    https://www.cisa.gov/news-events/news/kaseya-ransomware-attack-guidance-affected-msps-and-their-customers
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US DOJ: Ukrainian arrested and charged with ransomware attack on Kaseya'
+  url: >-
+    https://www.justice.gov/archives/opa/pr/ukrainian-arrested-and-charged-ransomware-attack-kaseya
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

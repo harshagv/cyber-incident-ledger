@@ -1,0 +1,34 @@
+id: 2026-12-doordash-data-breach
+title: DoorDash data breach
+date_disclosed: '2026-12-07'
+date_occurred: '2026-10-22'
+date_precision: day
+victims:
+- name: DoorDash
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 273905108
+impact_summary: >-
+  Have I Been Pwned added a breach of DoorDash covering 273,905,108 accounts on 7 December 2026; exposed
+  data included email addresses, names and phone numbers. The breach dates from 22 October 2026.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: DoorDash'
+  url: https://haveibeenpwned.com/Breach/DoorDash2026
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: DoorDash disclosure
+  url: https://help.doordash.com/en-us/consumers/article/november-2026-security-incident
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

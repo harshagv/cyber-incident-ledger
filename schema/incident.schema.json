@@ -1,0 +1,322 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyber-incident-ledger.harshagv.me/schema/incident.schema.json",
+  "title": "Cyber Incident Ledger: incident",
+  "description": "One major cybersecurity incident. Rules that JSON Schema cannot express (id prefix matches date_disclosed, severity matches the scoring function, first_seen <= last_updated) are checked in pipeline/validate.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "date_disclosed",
+    "date_occurred",
+    "date_precision",
+    "victims",
+    "incident_types",
+    "threat_actors",
+    "cves",
+    "records_affected",
+    "impact_summary",
+    "severity",
+    "status",
+    "criteria_met",
+    "sources",
+    "first_seen",
+    "last_updated"
+  ],
+  "properties": {
+    "id": {
+      "description": "Slug: YYYY-MM-<kebab-title>. YYYY-MM must equal the year and month of date_disclosed.",
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-[a-z0-9]+(-[a-z0-9]+)*$",
+      "minLength": 10,
+      "maxLength": 96
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 140,
+      "$ref": "#/$defs/plainText"
+    },
+    "date_disclosed": {
+      "description": "Date the incident first became public. Sort key. If only the month or year is known, use the first day and set date_precision.",
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "date_occurred": {
+      "description": "When the intrusion or event began, at whatever precision is known.",
+      "oneOf": [
+        { "type": "null" },
+        { "type": "string", "pattern": "^[0-9]{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?)?$" }
+      ]
+    },
+    "date_precision": {
+      "description": "Precision of date_disclosed.",
+      "enum": ["day", "month", "year"]
+    },
+    "malicious": {
+      "description": "False for non-attack events kept for their impact (for example the 2024 CrowdStrike Falcon outage). Defaults to true when absent.",
+      "type": "boolean",
+      "default": true
+    },
+    "victims": {
+      "description": "Organisations affected. Never private individuals. May be empty for product vulnerabilities with no named victim.",
+      "type": "array",
+      "maxItems": 50,
+      "items": { "$ref": "#/$defs/victim" }
+    },
+    "affected_products": {
+      "description": "Vendor products involved, mainly for C2 and C4 entries.",
+      "type": "array",
+      "maxItems": 50,
+      "items": { "$ref": "#/$defs/product" }
+    },
+    "incident_types": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/incidentType" }
+    },
+    "threat_actors": {
+      "type": "array",
+      "maxItems": 20,
+      "items": { "$ref": "#/$defs/threatActor" }
+    },
+    "cves": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 100,
+      "items": { "$ref": "#/$defs/cveId" }
+    },
+    "cve_metrics": {
+      "description": "Per-CVE enrichment used by the scoring function (NVD, CISA KEV, FIRST EPSS).",
+      "type": "array",
+      "maxItems": 100,
+      "items": { "$ref": "#/$defs/cveMetric" }
+    },
+    "mitre_attack": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 50,
+      "items": { "type": "string", "pattern": "^T[0-9]{4}(\\.[0-9]{3})?$" }
+    },
+    "records_affected": {
+      "oneOf": [{ "type": "null" }, { "type": "integer", "minimum": 0, "maximum": 100000000000 }]
+    },
+    "impact_summary": {
+      "description": "At most 50 words, written for this project. Never copied text.",
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 400,
+      "allOf": [
+        { "$ref": "#/$defs/plainText" },
+        { "pattern": "^\\s*\\S+(\\s+\\S+){0,49}\\s*$" }
+      ]
+    },
+    "severity": { "enum": ["critical", "high", "notable"] },
+    "severity_override_reason": {
+      "description": "Present only when an editor sets a severity that differs from the scoring function. Explains why.",
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300,
+      "$ref": "#/$defs/plainText"
+    },
+    "status": { "enum": ["confirmed", "alleged", "disputed"] },
+    "criteria_met": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "first_seen": { "type": "string", "format": "date-time" },
+    "last_updated": { "type": "string", "format": "date-time" }
+  },
+
+  "allOf": [
+    {
+      "description": "A confirmed entry needs at least one Tier 1 or Tier 2 source that is not a leak-site tracker.",
+      "if": { "properties": { "status": { "const": "confirmed" } }, "required": ["status"] },
+      "then": {
+        "properties": {
+          "sources": {
+            "contains": {
+              "type": "object",
+              "required": ["tier", "kind"],
+              "properties": {
+                "tier": { "enum": [1, 2] },
+                "kind": { "not": { "const": "leak-site-tracker" } }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "C2 entries must list at least one CVE.",
+      "if": { "properties": { "criteria_met": { "contains": { "const": "C2" } } }, "required": ["criteria_met"] },
+      "then": { "properties": { "cves": { "minItems": 1 } } }
+    },
+    {
+      "description": "C1 entries must state a record count of at least one million.",
+      "if": { "properties": { "criteria_met": { "contains": { "const": "C1" } } }, "required": ["criteria_met"] },
+      "then": { "properties": { "records_affected": { "type": "integer", "minimum": 1000000 } } }
+    },
+    {
+      "description": "C6 entries must name a threat actor.",
+      "if": { "properties": { "criteria_met": { "contains": { "const": "C6" } } }, "required": ["criteria_met"] },
+      "then": { "properties": { "threat_actors": { "minItems": 1 } } }
+    },
+    {
+      "description": "C4 entries must be typed supply-chain.",
+      "if": { "properties": { "criteria_met": { "contains": { "const": "C4" } } }, "required": ["criteria_met"] },
+      "then": { "properties": { "incident_types": { "contains": { "const": "supply-chain" } } } }
+    }
+  ],
+
+  "$defs": {
+    "plainText": {
+      "description": "No control characters and no angle brackets. Renderers escape everything anyway; this stops markup at the door.",
+      "type": "string",
+      "pattern": "^[^\\u0000-\\u0008\\u000B\\u000C\\u000E-\\u001F\\u007F<>]*$"
+    },
+    "httpUrl": {
+      "type": "string",
+      "format": "uri",
+      "maxLength": 2048,
+      "pattern": "^https?://[^\\s<>\"']+$"
+    },
+    "cveId": { "type": "string", "pattern": "^CVE-[0-9]{4}-[0-9]{4,7}$" },
+    "incidentType": {
+      "enum": [
+        "ransomware",
+        "data-breach",
+        "supply-chain",
+        "zero-day-exploitation",
+        "exploited-vulnerability",
+        "espionage",
+        "ddos",
+        "wiper",
+        "malware",
+        "bec",
+        "insider",
+        "misconfiguration",
+        "financial-theft",
+        "other"
+      ]
+    },
+    "sector": {
+      "enum": [
+        "government",
+        "defense",
+        "healthcare",
+        "finance",
+        "energy",
+        "water",
+        "telecommunications",
+        "transportation",
+        "technology",
+        "retail",
+        "manufacturing",
+        "education",
+        "media",
+        "hospitality",
+        "legal",
+        "non-profit",
+        "consumer-services",
+        "multiple",
+        "other"
+      ]
+    },
+    "victim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "sector", "country_iso2"],
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 120, "$ref": "#/$defs/plainText" },
+        "sector": { "$ref": "#/$defs/sector" },
+        "country_iso2": {
+          "description": "ISO 3166-1 alpha-2, upper case. null when global or unknown.",
+          "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^[A-Z]{2}$" }]
+        }
+      }
+    },
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vendor", "product"],
+      "properties": {
+        "vendor": { "type": "string", "minLength": 1, "maxLength": 80, "$ref": "#/$defs/plainText" },
+        "product": { "type": "string", "minLength": 1, "maxLength": 120, "$ref": "#/$defs/plainText" }
+      }
+    },
+    "threatActor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "aliases", "attribution_source_url", "confidence"],
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 80, "$ref": "#/$defs/plainText" },
+        "aliases": {
+          "type": "array",
+          "uniqueItems": true,
+          "maxItems": 30,
+          "items": { "type": "string", "minLength": 1, "maxLength": 80, "$ref": "#/$defs/plainText" }
+        },
+        "attribution_source_url": { "$ref": "#/$defs/httpUrl" },
+        "confidence": { "enum": ["high", "medium", "low"] }
+      }
+    },
+    "cveMetric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id"],
+      "properties": {
+        "id": { "$ref": "#/$defs/cveId" },
+        "cvss": { "oneOf": [{ "type": "null" }, { "type": "number", "minimum": 0, "maximum": 10 }] },
+        "cvss_version": { "oneOf": [{ "type": "null" }, { "enum": ["2.0", "3.0", "3.1", "4.0"] }] },
+        "epss": { "oneOf": [{ "type": "null" }, { "type": "number", "minimum": 0, "maximum": 1 }] },
+        "epss_percentile": { "oneOf": [{ "type": "null" }, { "type": "number", "minimum": 0, "maximum": 1 }] },
+        "kev": { "type": "boolean" },
+        "kev_date_added": { "oneOf": [{ "type": "null" }, { "type": "string", "format": "date" }] },
+        "kev_ransomware_use": { "oneOf": [{ "type": "null" }, { "enum": ["Known", "Unknown"] }] }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "url", "tier", "kind", "retrieved_at"],
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 120, "$ref": "#/$defs/plainText" },
+        "url": { "$ref": "#/$defs/httpUrl" },
+        "tier": {
+          "description": "1 = government / CERT / official vulnerability data. 2 = regulator filings, court records, victim or vendor primary statements, major-vendor threat research, breach datasets. 3 = news and commentary.",
+          "enum": [1, 2, 3]
+        },
+        "kind": {
+          "enum": [
+            "government-advisory",
+            "vulnerability-database",
+            "regulatory-filing",
+            "court-record",
+            "victim-statement",
+            "vendor-advisory",
+            "vendor-research",
+            "breach-dataset",
+            "leak-site-tracker",
+            "academic",
+            "news",
+            "archive"
+          ]
+        },
+        "title": { "type": "string", "maxLength": 200, "$ref": "#/$defs/plainText" },
+        "retrieved_at": { "type": "string", "format": "date-time" }
+      }
+    }
+  }
+}

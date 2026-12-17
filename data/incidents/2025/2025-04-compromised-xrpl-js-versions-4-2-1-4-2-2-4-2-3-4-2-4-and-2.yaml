@@ -1,0 +1,36 @@
+id: 2025-04-compromised-xrpl-js-versions-4-2-1-4-2-2-4-2-3-4-2-4-and-2
+title: Compromised xrpl.js versions 4.2.1, 4.2.2, 4.2.3, 4.2.4, and 2.14.2
+date_disclosed: '2025-04-22'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: npm
+  product: xrpl
+incident_types:
+- supply-chain
+- malware
+threat_actors: []
+cves:
+- CVE-2025-32965
+cve_metrics:
+- id: CVE-2025-32965
+  epss: 0.00941
+  epss_percentile: 0.6268
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into xrpl on npm (CVE-2025-32965), published
+  22 April 2025. Anyone who installed the affected versions should treat the host and its credentials
+  as compromised.
+severity: notable
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: 'GHSA-33qr-m49q-rxfx: Compromised xrpl.js versions 4.2.1, 4.2.2, 4.2.3, 4.2.4, and 2.14.2'
+  url: https://github.com/advisories/GHSA-33qr-m49q-rxfx
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,30 @@
+id: 2025-01-speedio-data-breach
+title: Speedio data breach
+date_disclosed: '2025-01-30'
+date_occurred: '2024-12-24'
+date_precision: day
+victims:
+- name: Speedio
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 27501041
+impact_summary: >-
+  Have I Been Pwned added a breach of Speedio covering 27,501,041 accounts on 30 January 2025; exposed
+  data included company names, email addresses and phone numbers. The breach dates from 24 December 2024.
+  HIBP has not verified this breach.
+severity: notable
+status: alleged
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Speedio'
+  url: https://haveibeenpwned.com/Breach/Speedio
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

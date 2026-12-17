@@ -1,0 +1,114 @@
+name: Update incidents
+
+on:
+  schedule:
+    # daily at 19:23 UTC (early morning in Sydney); the gate below lets a run through every ~3 days
+    - cron: "23 19 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if the last run was less than 70 hours ago"
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: update-incidents
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Collect, validate and commit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write # commit the updated dataset; nothing else
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # this job pushes the data commit, so it keeps the token; no other job does
+          persist-credentials: true # zizmor: ignore[artipacked]
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-llm.txt
+
+      - name: Gate (70 hours since the last run)
+        id: gate
+        env:
+          FORCE: ${{ inputs.force }}
+        run: python -m pipeline.gate
+
+      - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
+        env:
+          ENABLE_LLM_SUMMARY: ${{ vars.ENABLE_LLM_SUMMARY || 'false' }}
+        # the Anthropic SDK is installed only when the optional LLM summary is switched on
+        run: |
+          lock=requirements.txt
+          if [ "$ENABLE_LLM_SUMMARY" = "true" ]; then lock=requirements-llm.txt; fi
+          python -m pip install --require-hashes --no-deps -r "$lock"
+
+      - name: Collect and render
+        if: steps.gate.outputs.run == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          ENABLE_LLM_SUMMARY: ${{ vars.ENABLE_LLM_SUMMARY || 'false' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        # exits non-zero, writing nothing, if every Tier 1 source fails or an entry is invalid
+        run: python -m pipeline.run
+
+      - name: Validate the whole dataset
+        if: steps.gate.outputs.run == 'true'
+        run: python -m pipeline.validate
+
+      - name: Commit if anything changed
+        id: commit
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git add -A data INCIDENTS.md feed.xml
+          if [ -d ledger ] || git ls-files --error-unmatch ledger >/dev/null 2>&1; then git add -A ledger; fi
+          if git diff --cached --quiet; then
+            echo "Nothing changed; no commit."
+            exit 0
+          fi
+          # the message comes from our own run report, written to a file: never interpolated into the shell
+          python -c "import json; print(json.load(open('data/run_report.json'))['commit_message'])" > "$RUNNER_TEMP/message"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -F "$RUNNER_TEMP/message"
+          git log -1 --format=%s
+          for _ in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git pull --rebase --quiet origin main
+          done
+          exit 1
+
+  deploy:
+    name: Redeploy the site
+    needs: update
+    if: needs.update.outputs.pushed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-pages.yml # zizmor: ignore[self-repository] -- "./" is the documented form actionlint checks

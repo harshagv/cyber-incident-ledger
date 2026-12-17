@@ -1,0 +1,62 @@
+id: 2026-03-trivy-ecosystem-supply-chain-was-briefly-compromised
+title: Trivy ecosystem supply chain was briefly compromised
+date_disclosed: '2026-03-24'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: go
+  product: github.com/aquasecurity/trivy
+- vendor: actions
+  product: aquasecurity/trivy-action
+- vendor: actions
+  product: aquasecurity/setup-trivy
+- vendor: GitHub Actions
+  product: aquasecurity/trivy-action
+- vendor: GitHub Actions
+  product: aquasecurity/setup-trivy
+- vendor: Aquasecurity
+  product: Trivy
+incident_types:
+- supply-chain
+- malware
+- exploited-vulnerability
+threat_actors: []
+cves:
+- CVE-2026-33634
+cve_metrics:
+- id: CVE-2026-33634
+  cvss: 9.4
+  cvss_version: '4.0'
+  epss: 0.61492
+  epss_percentile: 0.99202
+  kev: true
+  kev_date_added: '2026-03-26'
+  kev_ransomware_use: Unknown
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into github.com/aquasecurity/trivy, aquasecurity/trivy-action,
+  aquasecurity/setup-trivy on go (CVE-2026-33634), published 24 March 2026. Anyone who installed the affected
+  versions should treat the host and its credentials as compromised.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: 'GHSA-69fq-xp46-6x23: Trivy ecosystem supply chain was briefly compromised'
+  url: https://github.com/advisories/GHSA-69fq-xp46-6x23
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'CISA KEV: CVE-2026-33634'
+  url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-33634
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'NVD: CVE-2026-33634'
+  url: https://nvd.nist.gov/vuln/detail/CVE-2026-33634
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

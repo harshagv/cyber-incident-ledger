@@ -1,0 +1,36 @@
+id: 2025-12-coupang-inc-discloses-material-cybersecurity-incident
+title: Coupang, Inc. discloses material cybersecurity incident
+date_disclosed: '2025-12-29'
+date_occurred: '2025-06-24'
+date_precision: day
+victims:
+- name: Coupang, Inc.
+  sector: retail
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: 37550000
+impact_summary: >-
+  Coupang, Inc. told the US Securities and Exchange Commission about a material cybersecurity incident
+  in a Form 8-K/A filed 29 December 2025 under Item 1.05, the rule for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'SEC Form 8-K/A (Item 1.05): Coupang, Inc.'
+  url: https://www.sec.gov/Archives/edgar/data/1834584/000183458425000202/cpng-20251215.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 2b460d2d: Coupang'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/2B460D2D-2964-4A64-82E3-A73681DC9A1B.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

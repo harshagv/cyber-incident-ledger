@@ -1,0 +1,426 @@
+[
+ {
+  "ghsa_id": "GHSA-pvw4-cvr4-97p8",
+  "cve_id": "CVE-2026-46421",
+  "url": "https://api.github.com/advisories/GHSA-pvw4-cvr4-97p8",
+  "html_url": "https://github.com/advisories/GHSA-pvw4-cvr4-97p8",
+  "summary": " Supply chain compromise via malicious package versions (@cap-js/sqlite,  @cap-js/postgres, @cap-js/db-service)",
+  "description": "[text removed from fixture]",
+  "type": "reviewed",
+  "severity": "critical",
+  "repository_advisory_url": "https://api.github.com/repos/cap-js/cds-dbs/security-advisories/GHSA-pvw4-cvr4-97p8",
+  "source_code_location": "https://github.com/cap-js/cds-dbs",
+  "identifiers": [
+   {
+    "value": "GHSA-pvw4-cvr4-97p8",
+    "type": "GHSA"
+   },
+   {
+    "value": "CVE-2026-46421",
+    "type": "CVE"
+   }
+  ],
+  "references": [
+   "https://github.com/cap-js/cds-dbs/security/advisories/GHSA-pvw4-cvr4-97p8",
+   "https://me.sap.com/notes/3747787",
+   "https://www.sap.com/documents/2026/05/8203a8b9-4d7f-0010-bca6-c68f7e60039b.html",
+   "https://www.stepsecurity.io/blog/a-mini-shai-hulud-has-appeared",
+   "https://github.com/advisories/GHSA-pvw4-cvr4-97p8"
+  ],
+  "published_at": "2026-05-20T15:33:04Z",
+  "updated_at": "2026-05-20T15:33:05Z",
+  "github_reviewed_at": "2026-05-20T15:33:04Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+   {
+    "package": {
+     "ecosystem": "npm",
+     "name": "@cap-js/sqlite"
+    },
+    "vulnerable_version_range": "= 2.2.2",
+    "first_patched_version": "2.3.0",
+    "vulnerable_functions": []
+   },
+   {
+    "package": {
+     "ecosystem": "npm",
+     "name": "@cap-js/postgres"
+    },
+    "vulnerable_version_range": "= 2.2.2",
+    "first_patched_version": "2.3.0",
+    "vulnerable_functions": []
+   },
+   {
+    "package": {
+     "ecosystem": "npm",
+     "name": "@cap-js/db-service"
+    },
+    "vulnerable_version_range": "= 2.10.1",
+    "first_patched_version": "2.11.0",
+    "vulnerable_functions": []
+   }
+  ],
+  "cvss_severities": {
+   "cvss_v3": {
+    "vector_string": null,
+    "score": 0.0
+   },
+   "cvss_v4": {
+    "vector_string": null,
+    "score": 0.0
+   }
+  },
+  "cwes": [
+   {
+    "cwe_id": "CWE-506",
+    "name": "Embedded Malicious Code"
+   }
+  ],
+  "credits": [
+   {
+    "user": {
+     "login": "patricebender",
+     "id": 23496018,
+     "node_id": "MDQ6VXNlcjIzNDk2MDE4",
+     "avatar_url": "https://avatars.githubusercontent.com/u/23496018?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/patricebender",
+     "html_url": "https://github.com/patricebender",
+     "followers_url": "https://api.github.com/users/patricebender/followers",
+     "following_url": "https://api.github.com/users/patricebender/following{/other_user}",
+     "gists_url": "https://api.github.com/users/patricebender/gists{/gist_id}",
+     "starred_url": "https://api.github.com/users/patricebender/starred{/owner}{/repo}",
+     "subscriptions_url": "https://api.github.com/users/patricebender/subscriptions",
+     "organizations_url": "https://api.github.com/users/patricebender/orgs",
+     "repos_url": "https://api.github.com/users/patricebender/repos",
+     "events_url": "https://api.github.com/users/patricebender/events{/privacy}",
+     "received_events_url": "https://api.github.com/users/patricebender/received_events",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "type": "remediation_developer"
+   },
+   {
+    "user": {
+     "login": "chgeo",
+     "id": 7470719,
+     "node_id": "MDQ6VXNlcjc0NzA3MTk=",
+     "avatar_url": "https://avatars.githubusercontent.com/u/7470719?v=4",
+     "gravatar_id": "",
+     "url": "https://api.github.com/users/chgeo",
+     "html_url": "https://github.com/chgeo",
+     "followers_url": "https://api.github.com/users/chgeo/followers",
+     "following_url": "https://api.github.com/users/chgeo/following{/other_user}",
+     "gists_url": "https://api.github.com/users/chgeo/gists{/gist_id}",
+     "starred_url": "https://api.github.com/users/chgeo/starred{/owner}{/repo}",
+     "subscriptions_url": "https://api.github.com/users/chgeo/subscriptions",
+     "organizations_url": "https://api.github.com/users/chgeo/orgs",
+     "repos_url": "https://api.github.com/users/chgeo/repos",
+     "events_url": "https://api.github.com/users/chgeo/events{/privacy}",
+     "received_events_url": "https://api.github.com/users/chgeo/received_events",
+     "type": "User",
+     "user_view_type": "public",
+     "site_admin": false
+    },
+    "type": "finder"
+   }
+  ],
+  "comments": 1,
+  "cvss": {
+   "vector_string": null,
+   "score": null
+  },
+  "epss": {
+   "percentage": 0.00384,
+   "percentile": 0.34482
+  }
+ },
+ {
+  "ghsa_id": "GHSA-6xwp-cp5h-q856",
+  "cve_id": "CVE-2026-46412",
+  "url": "https://api.github.com/advisories/GHSA-6xwp-cp5h-q856",
+  "html_url": "https://github.com/advisories/GHSA-6xwp-cp5h-q856",
+  "summary": "Malicious code in @beproduct/nestjs-auth (0.1.2 through 0.1.19) \u2014 Mini Shai-Hulud worm",
+  "description": "[text removed from fixture]",
+  "type": "reviewed",
+  "severity": "critical",
+  "repository_advisory_url": "https://api.github.com/repos/BeProduct/beproduct-org-nestjs-auth/security-advisories/GHSA-6xwp-cp5h-q856",
+  "source_code_location": "https://github.com/BeProduct/beproduct-org-nestjs-auth",
+  "identifiers": [
+   {
+    "value": "GHSA-6xwp-cp5h-q856",
+    "type": "GHSA"
+   },
+   {
+    "value": "CVE-2026-46412",
+    "type": "CVE"
+   }
+  ],
+  "references": [
+   "https://github.com/BeProduct/beproduct-org-nestjs-auth/security/advisories/GHSA-6xwp-cp5h-q856",
+   "https://www.aikido.dev/blog/checklist-github-actions",
+   "https://www.aikido.dev/blog/mini-shai-hulud-is-back-tanstack-compromised",
+   "https://github.com/advisories/GHSA-6xwp-cp5h-q856"
+  ],
+  "published_at": "2026-05-19T20:28:07Z",
+  "updated_at": "2026-05-19T20:28:08Z",
+  "github_reviewed_at": "2026-05-19T20:28:07Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+   {
+    "package": {
+     "ecosystem": "npm",
+     "name": "@beproduct/nestjs-auth"
+    },
+    "vulnerable_version_range": ">= 0.1.2, <= 0.1.19",
+    "first_patched_version": null,
+    "vulnerable_functions": []
+   }
+  ],
+  "cvss_severities": {
+   "cvss_v3": {
+    "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "score": 10.0
+   },
+   "cvss_v4": {
+    "vector_string": null,
+    "score": 0.0
+   }
+  },
+  "cwes": [
+   {
+    "cwe_id": "CWE-506",
+    "name": "Embedded Malicious Code"
+   }
+  ],
+  "credits": [],
+  "comments": 1,
+  "cvss": {
+   "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "score": 10.0
+  },
+  "epss": {
+   "percentage": 0.00424,
+   "percentile": 0.3865
+  }
+ },
+ {
+  "ghsa_id": "GHSA-xmpw-2vmm-p4p6",
+  "cve_id": "CVE-2026-45758",
+  "url": "https://api.github.com/advisories/GHSA-xmpw-2vmm-p4p6",
+  "html_url": "https://github.com/advisories/GHSA-xmpw-2vmm-p4p6",
+  "summary": "Malicious code in guardrails-ai 0.10.1 (supply chain compromise)",
+  "description": "[text removed from fixture]",
+  "type": "reviewed",
+  "severity": "critical",
+  "repository_advisory_url": "https://api.github.com/repos/guardrails-ai/guardrails/security-advisories/GHSA-xmpw-2vmm-p4p6",
+  "source_code_location": "https://github.com/guardrails-ai/guardrails",
+  "identifiers": [
+   {
+    "value": "GHSA-xmpw-2vmm-p4p6",
+    "type": "GHSA"
+   },
+   {
+    "value": "CVE-2026-45758",
+    "type": "CVE"
+   }
+  ],
+  "references": [
+   "https://github.com/guardrails-ai/guardrails/security/advisories/GHSA-xmpw-2vmm-p4p6",
+   "https://github.com/guardrails-ai/guardrails/issues/1473",
+   "https://github.com/guardrails-ai/guardrails/blob/main/SECURITY_ADVISORY.md",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-45758",
+   "https://github.com/pypa/advisory-database/tree/main/vulns/guardrails-ai/PYSEC-2026-206.yaml",
+   "https://github.com/advisories/GHSA-xmpw-2vmm-p4p6"
+  ],
+  "published_at": "2026-05-19T15:40:44Z",
+  "updated_at": "2026-06-09T13:13:19Z",
+  "github_reviewed_at": "2026-05-19T15:40:44Z",
+  "nvd_published_at": "2026-06-05T20:17:32Z",
+  "withdrawn_at": null,
+  "vulnerabilities": [
+   {
+    "package": {
+     "ecosystem": "pip",
+     "name": "guardrails-ai"
+    },
+    "vulnerable_version_range": "= 0.10.1",
+    "first_patched_version": null,
+    "vulnerable_functions": []
+   }
+  ],
+  "cvss_severities": {
+   "cvss_v3": {
+    "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "score": 9.6
+   },
+   "cvss_v4": {
+    "vector_string": null,
+    "score": 0.0
+   }
+  },
+  "cwes": [
+   {
+    "cwe_id": "CWE-506",
+    "name": "Embedded Malicious Code"
+   }
+  ],
+  "credits": [],
+  "comments": 1,
+  "cvss": {
+   "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+   "score": 9.6
+  },
+  "epss": {
+   "percentage": 0.00276,
+   "percentile": 0.21412
+  }
+ },
+ {
+  "ghsa_id": "GHSA-m6xr-c2x3-g93f",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-m6xr-c2x3-g93f",
+  "html_url": "https://github.com/advisories/GHSA-m6xr-c2x3-g93f",
+  "summary": "Malicious code in mrbios (PyPI)",
+  "description": "[text removed from fixture]",
+  "type": "reviewed",
+  "severity": "high",
+  "repository_advisory_url": null,
+  "source_code_location": "https://github.com/Nanguage/mrbios",
+  "identifiers": [
+   {
+    "value": "GHSA-m6xr-c2x3-g93f",
+    "type": "GHSA"
+   }
+  ],
+  "references": [
+   "https://github.com/pypa/advisory-database/tree/main/vulns/mrbios/PYSEC-2026-594.yaml",
+   "https://inspector.pypi.io/project/mrbios/0.1.2/packages/57/fb/c33c8829af52faa727d93f68688a53322e10e5f617c6b26f86f9c9ad35b9/mrbios-0.1.2-py3-none-any.whl//mrbios-setup.pth",
+   "https://www.endorlabs.com/learn/shai-hulud-hades-wave-hits-six-pypi-bioinformatics-packages",
+   "https://www.stepsecurity.io/blog/the-hades-campaign-pypi-packages",
+   "https://github.com/advisories/GHSA-m6xr-c2x3-g93f"
+  ],
+  "published_at": "2026-12-02T21:05:44Z",
+  "updated_at": "2026-12-02T21:05:46Z",
+  "github_reviewed_at": "2026-12-02T21:05:44Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+   {
+    "package": {
+     "ecosystem": "pip",
+     "name": "mrbios"
+    },
+    "vulnerable_version_range": "= 0.1.1",
+    "first_patched_version": null,
+    "vulnerable_functions": []
+   },
+   {
+    "package": {
+     "ecosystem": "pip",
+     "name": "mrbios"
+    },
+    "vulnerable_version_range": "= 0.1.2",
+    "first_patched_version": null,
+    "vulnerable_functions": []
+   }
+  ],
+  "cvss_severities": {
+   "cvss_v3": {
+    "vector_string": null,
+    "score": 0.0
+   },
+   "cvss_v4": {
+    "vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "score": 8.5
+   }
+  },
+  "cwes": [
+   {
+    "cwe_id": "CWE-506",
+    "name": "Embedded Malicious Code"
+   }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+   "vector_string": null,
+   "score": null
+  }
+ },
+ {
+  "ghsa_id": "GHSA-298x-3jqf-3wvc",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-298x-3jqf-3wvc",
+  "html_url": "https://github.com/advisories/GHSA-298x-3jqf-3wvc",
+  "summary": "Malicious code in magique-ai (PyPI)",
+  "description": "[text removed from fixture]",
+  "type": "reviewed",
+  "severity": "high",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+   {
+    "value": "GHSA-298x-3jqf-3wvc",
+    "type": "GHSA"
+   }
+  ],
+  "references": [
+   "https://github.com/pypa/advisory-database/tree/main/vulns/magique-ai/PYSEC-2026-593.yaml",
+   "https://inspector.pypi.io/project/magique-ai/0.4.5/packages/33/51/f36b85977bd09b12a88aff94531b608659312497c8856b73353603f11405/magique_ai-0.4.5-py3-none-any.whl//magique_ai-setup.pth",
+   "https://www.endorlabs.com/learn/shai-hulud-hades-wave-hits-six-pypi-bioinformatics-packages",
+   "https://www.stepsecurity.io/blog/the-hades-campaign-pypi-packages",
+   "https://github.com/advisories/GHSA-298x-3jqf-3wvc"
+  ],
+  "published_at": "2026-12-02T21:04:40Z",
+  "updated_at": "2026-12-02T21:04:44Z",
+  "github_reviewed_at": "2026-12-02T21:04:40Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+   {
+    "package": {
+     "ecosystem": "pip",
+     "name": "magique-ai"
+    },
+    "vulnerable_version_range": "= 0.4.4",
+    "first_patched_version": null,
+    "vulnerable_functions": []
+   },
+   {
+    "package": {
+     "ecosystem": "pip",
+     "name": "magique-ai"
+    },
+    "vulnerable_version_range": "= 0.4.5",
+    "first_patched_version": null,
+    "vulnerable_functions": []
+   }
+  ],
+  "cvss_severities": {
+   "cvss_v3": {
+    "vector_string": null,
+    "score": 0.0
+   },
+   "cvss_v4": {
+    "vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "score": 8.5
+   }
+  },
+  "cwes": [
+   {
+    "cwe_id": "CWE-506",
+    "name": "Embedded Malicious Code"
+   }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+   "vector_string": null,
+   "score": null
+  }
+ }
+]

@@ -1,0 +1,27 @@
+# Weekly link check (.github/workflows/link-check.yml). Be gentle with official sites:
+# one request at a time per host, a pause between requests, and an honest User-Agent.
+user_agent = "cyber-incident-ledger link check (+https://github.com/harshagv/cyber-incident-ledger)"
+no_progress = true
+max_concurrency = 8
+host_concurrency = 1
+host_request_interval = "1s"
+max_retries = 2
+retry_wait_time = 15
+timeout = 30
+max_redirects = 10
+# 429 means "slow down", not "gone"
+accept = ["200..=299", "429"]
+scheme = ["https", "http"]
+extensions = ["md"]
+exclude_path = ["site", "tests", ".venv", "node_modules", "data"]
+exclude_loopback = true
+
+# Hosts that refuse automated requests even at this pace. Checked on 18 Dec 2026 with one
+# request at a time per host: www.cisa.gov answered 403 to 114 of 145 pages, and the two
+# below answered 403. These links were verified by hand when added; every KEV entry also
+# links to NVD, which is checked. Never work around a site's bot protection.
+exclude = [
+  '^https://www\.cisa\.gov/',
+  '^https://www\.hhs\.gov/',
+  '^https://dentaquest\.com/',
+]

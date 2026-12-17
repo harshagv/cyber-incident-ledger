@@ -1,0 +1,30 @@
+id: 2026-10-angel-one-data-breach
+title: Angel One data breach
+date_disclosed: '2026-10-07'
+date_occurred: '2023-04-01'
+date_precision: day
+victims:
+- name: Angel One
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 6765054
+impact_summary: >-
+  Have I Been Pwned added a breach of Angel One covering 6,765,054 accounts on 7 October 2026; exposed
+  data included bank account numbers, dates of birth and email addresses. The breach dates from 1 April
+  2023.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Angel One'
+  url: https://haveibeenpwned.com/Breach/AngelOne
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

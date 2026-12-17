@@ -1,0 +1,31 @@
+id: 2025-07-radiology-associates-of-richmond-inc-health-data-breach
+title: Radiology Associates of Richmond, Inc. health data breach
+date_disclosed: '2025-07-01'
+date_occurred: null
+date_precision: day
+victims:
+- name: Radiology Associates of Richmond, Inc.
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1419091
+impact_summary: >-
+  Radiology Associates of Richmond, Inc., a healthcare provider, reported a breach affecting 1,419,091
+  people to the US health regulator (HHS OCR) on 1 July 2025. The report lists the breach type as hacking/it
+  incident.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: Radiology Associates of Richmond, Inc.'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

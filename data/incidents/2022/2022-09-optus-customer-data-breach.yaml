@@ -1,0 +1,34 @@
+id: 2022-09-optus-customer-data-breach
+title: Optus customer data breach
+date_disclosed: '2022-09-22'
+date_occurred: null
+date_precision: day
+victims:
+- name: Optus
+  sector: telecommunications
+  country_iso2: AU
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 9500000
+impact_summary: >-
+  Australian telecommunications company Optus disclosed unauthorised access to personal information of
+  current, former and prospective customers, some of which was later released. The Information Commissioner
+  took civil penalty action, alleging privacy failures affecting about 9.5 million Australians.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+- C8
+sources:
+- name: 'OAIC: Australian Information Commissioner takes civil penalty action against Optus'
+  url: >-
+    https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

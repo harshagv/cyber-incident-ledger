@@ -1,0 +1,35 @@
+id: 2026-04-adt-data-breach
+title: ADT data breach
+date_disclosed: '2026-04-27'
+date_occurred: '2026-04-20'
+date_precision: day
+victims:
+- name: ADT
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 5488888
+impact_summary: >-
+  Have I Been Pwned added a breach of ADT covering 5,488,888 accounts on 27 April 2026; exposed data included
+  dates of birth, email addresses and names. The breach dates from 20 April 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: ADT'
+  url: https://haveibeenpwned.com/Breach/ADT
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident f761ba01: ADT Inc.'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/F761BA01-1F8B-4E65-BDC0-F4F3B41E9B76.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

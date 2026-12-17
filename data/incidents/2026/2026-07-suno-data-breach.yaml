@@ -1,0 +1,29 @@
+id: 2026-07-suno-data-breach
+title: Suno data breach
+date_disclosed: '2026-07-20'
+date_occurred: '2025-11-25'
+date_precision: day
+victims:
+- name: Suno
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 55282226
+impact_summary: >-
+  Have I Been Pwned added a breach of Suno covering 55,282,226 accounts on 20 July 2026; exposed data
+  included email addresses, names and partial credit card data. The breach dates from 25 November 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Suno'
+  url: https://haveibeenpwned.com/Breach/Suno
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

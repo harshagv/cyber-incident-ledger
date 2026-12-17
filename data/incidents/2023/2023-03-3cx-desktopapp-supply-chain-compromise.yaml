@@ -1,0 +1,58 @@
+id: 2023-03-3cx-desktopapp-supply-chain-compromise
+title: 3CX DesktopApp supply-chain compromise
+date_disclosed: '2023-03-01'
+date_occurred: null
+date_precision: month
+victims:
+- name: 3CX
+  sector: technology
+  country_iso2: null
+- name: 3CX customers
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: 3CX
+  product: DesktopApp
+incident_types:
+- supply-chain
+- malware
+threat_actors:
+- name: UNC4736
+  aliases: []
+  attribution_source_url: >-
+    https://cloud.google.com/blog/topics/threat-intelligence/3cx-software-supply-chain-compromise
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  Signed installers of the 3CX desktop phone app were trojanised and pushed malware to customers. Mandiant
+  traced the initial access to an earlier compromised software download, the first known supply-chain
+  attack that led to another, and linked it to a North Korea-nexus group.
+severity: high
+status: confirmed
+criteria_met:
+- C3
+- C4
+- C6
+- C8
+sources:
+- name: 'CISA: Supply chain attack against 3CXDesktopApp'
+  url: >-
+    https://www.cisa.gov/news-events/alerts/2023/03/30/supply-chain-attack-against-3cxdesktopapp
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Mandiant: 3CX software supply chain compromise'
+  url: >-
+    https://cloud.google.com/blog/topics/threat-intelligence/3cx-software-supply-chain-compromise
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'CrowdStrike: intrusion campaign targeting 3CXDesktopApp customers'
+  url: >-
+    https://www.crowdstrike.com/en-us/blog/crowdstrike-detects-and-prevents-active-intrusion-campaign-targeting-3cxdesktopapp-customers/
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

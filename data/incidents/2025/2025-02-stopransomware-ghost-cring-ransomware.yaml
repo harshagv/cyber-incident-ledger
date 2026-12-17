@@ -1,0 +1,71 @@
+id: 2025-02-stopransomware-ghost-cring-ransomware
+title: '#StopRansomware: Ghost (Cring) Ransomware'
+date_disclosed: '2025-02-19'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- ransomware
+threat_actors: []
+cves:
+- CVE-2018-13379
+- CVE-2010-2861
+- CVE-2009-3960
+- CVE-2021-34473
+- CVE-2021-34523
+- CVE-2021-31207
+- CVE-2019-0604
+- CVE-2020-1472
+- CVE-2014-1812
+- CVE-2017-0143
+- CVE-2017-0144
+cve_metrics:
+- id: CVE-2009-3960
+  epss: 0.90118
+  epss_percentile: 0.99799
+- id: CVE-2010-2861
+  epss: 0.99747
+  epss_percentile: 0.99953
+- id: CVE-2014-1812
+  epss: 0.65117
+  epss_percentile: 0.99282
+- id: CVE-2017-0143
+  epss: 0.93307
+  epss_percentile: 0.99839
+- id: CVE-2017-0144
+  epss: 0.9923
+  epss_percentile: 0.99937
+- id: CVE-2018-13379
+  epss: 0.99999
+  epss_percentile: 0.99994
+- id: CVE-2019-0604
+  epss: 0.99913
+  epss_percentile: 0.99969
+- id: CVE-2020-1472
+  epss: 0.99389
+  epss_percentile: 0.99941
+- id: CVE-2021-31207
+  epss: 0.99895
+  epss_percentile: 0.99965
+- id: CVE-2021-34473
+  epss: 0.99999
+  epss_percentile: 0.99997
+- id: CVE-2021-34523
+  epss: 0.99994
+  epss_percentile: 0.99986
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 19 February 2025 about ransomware activity: “#StopRansomware: Ghost (Cring)
+  Ransomware”.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+sources:
+- name: '#StopRansomware: Ghost (Cring) Ransomware'
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-050a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

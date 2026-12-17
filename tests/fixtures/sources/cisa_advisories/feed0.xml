@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="https://www.cisa.gov/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>CISA Cybersecurity Advisories</title>
+    <link>https://www.cisa.gov/</link>
+    <description></description>
+    <language>en</language>
+    
+    <item>
+  <title>#StopRansomware: SafePay Ransomware</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a</link>
+  <description>&lt;h2&gt;&lt;strong&gt;Advisory at a Glance&lt;/strong&gt;&lt;/h2&gt;
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;th&gt;Title&lt;/th&gt;
+&lt;td&gt;#StopRansomware: SafePay Ransomware&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Original Publication&amp;nbsp;&lt;/th&gt;
+&lt;td&gt;October 20, 2026&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Executive Summary&lt;/th&gt;
+&lt;td&gt;
+&lt;p&gt;This advisory details recent activity by the SafePay ransomware group. SafePay actors have been highly active since August 2024, targeting businesses and critical infrastructure across North America, South America, Europe, and Australia. SafePay actors typically gain access to networks by stealing or guessing passwords, exploiting vulnerabilities in security systems, and using phishing tactics.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;Once inside the network, SafePay actors establish control by creating new accounts or taking over existing ones. They then use legitimate system tools to move through the network, identify valuable files, and disable security protections to avoid detection. Next, they encrypt the victim’s files, making them inaccessible, and leave a ransom note demanding payment in cryptocurrency. This advisory urges organizations to follow recommended security measures to reduce the risk and impact of SafePay ransomware attacks.&lt;/p&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Affected Products&lt;/th&gt;
+&lt;td&gt;
+&lt;ul type=&quot;square&quot;&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2020-3259&quot; target=&quot;_blank&quot;&gt;CVE-2020-3259&lt;/a&gt; [&lt;a href=&quot;https://cwe.mitre.org/data/definitions/200.html&quot; target=&quot;_blank&quot;&gt;Common Weakness Enumeration (CWE)-200: Exposure of Sensitive Information to an Unauthorized Actor&lt;/a&gt;]&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2023-20269&quot; target=&quot;_blank&quot;&gt;CVE-2023-20269&lt;/a&gt; [&lt;a href=&quot;https://cwe.mitre.org/data/definitions/288.html&quot; target=&quot;_blank&quot;&gt;CWE-288: Authentication Bypass Using an Alternate Path or Channel&lt;/a&gt;]&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2023-27532&quot; target=&quot;_blank&quot;&gt;CVE-2023-27532&lt;/a&gt; [&lt;a href=&quot;https://cwe.mitre.org/data/definitions/306.html&quot;&gt;CWE-306: Missing Authentication for Critical Function&lt;/a&gt;]&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2024-40711&quot; target=&quot;_blank&quot;&gt;CVE-2024-40711&lt;/a&gt; [&lt;a href=&quot;https://cwe.mitre.org/data/definitions/502&quot; target=&quot;_blank&quot;&gt;CWE-502: Deserialization of Untrusted Data&lt;/a&gt;]&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2024-40766&quot; target=&quot;_blank&quot;&gt;CVE-2024-40766&lt;/a&gt; [&lt;a href=&quot;https://cwe.mitre.org/data/definitions/284.html&quot; target=&quot;_blank&quot;&gt;CWE-284: Improper Access Control&lt;/a&gt;]&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Key Actions&lt;/th&gt;
+&lt;td&gt;
+&lt;ul type=&quot;square&quot;&gt;
+&lt;li&gt;&lt;strong&gt;Regularly patch and update systems,&lt;/strong&gt; especially firewalls, and other edge devices.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Implement Zero Trust Principle.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Restrict administrative tools and privileges&lt;/strong&gt; to necessary users only.&lt;/li&gt;
+&lt;li&gt;Strengthen account security by &lt;strong&gt;implementing identity, credential, and access management (ICAM) policies and multifactor authentication (MFA).&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Indicators of Compromise&lt;/th&gt;
+&lt;td&gt;
+&lt;p&gt;For a downloadable copy of indicators of compromise, see:&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cisa.gov/sites/default/files/2026-10/AA26-293A-stix.xml&quot;&gt;AA26-293A STIX XML&lt;/a</description>
+  <pubDate>Mon, 19 Oct 2026 15:18:07 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/25648</guid>
+    </item>
+<item>
+  <title>Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data </title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a</link>
+  <description>&lt;div class=&quot;OutlineElement Ltr SCXW40950166 BCX8&quot;&gt;
+&lt;h2&gt;&lt;strong&gt;Advisory at a Glance&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;
+&lt;table dir=&quot;ltr&quot;&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;th&gt;
+&lt;div class=&quot;TableCellContent SCXW40950166 BCX8&quot;&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW40950166 BCX8&quot;&gt;
+&lt;p&gt;&lt;strong&gt;Title&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/th&gt;
+&lt;td&gt;
+&lt;div class=&quot;TableCellContent SCXW40950166 BCX8&quot;&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW40950166 BCX8&quot;&gt;
+&lt;p&gt;Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data&amp;nbsp;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;
+&lt;div class=&quot;TableCellContent SCXW40950166 BCX8&quot;&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW40950166 BCX8&quot;&gt;
+&lt;p&gt;&lt;strong&gt;Original Publication&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/th&gt;
+&lt;td&gt;
+&lt;div class=&quot;TableCellContent SCXW40950166 BCX8&quot;&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW40950166 BCX8&quot;&gt;
+&lt;p&gt;&lt;strong&gt;October 8, 2026&lt;/strong&gt;&amp;nbsp;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;
+&lt;div class=&quot;TableCellContent SCXW40950166 BCX8&quot;&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW40950166 BCX8&quot;&gt;
+&lt;p&gt;&lt;strong&gt;Executive Summary&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/th&gt;
+&lt;td&gt;
+&lt;div class=&quot;TableCellContent SCXW40950166 BCX8&quot;&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW40950166 BCX8&quot;&gt;
+&lt;p&gt;Chinese government-linked cyber threat actors, enabled by the Integrity Technology Group, are combining automated scanning tools, large-scale botnets, and hands-on exploitation techniques to target and steal sensitive data from organizations worldwide, including US critical infrastructure sectors. These actors exploit vulnerabilities by using scanning tools, cross-site scripting attacks, and password spraying on Microsoft Exchange servers, while establishing persistence through VPN software and exfiltrating emails and credentials using scripts. To help mitigate against this activity, organizations should prioritize disabling unused services and ports, sanitizing web application inputs to prevent injection attacks, implementing multifactor authentication for all services, and applying timely patches to reduce risks of compromise.&amp;nbsp;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;
+&lt;div class=&quot;TableCellContent SCXW40950166 BCX8&quot;&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW40950166 BCX8&quot;&gt;
+&lt;p&gt;&lt;strong&gt;Affected Products&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/th&gt;
+&lt;td&gt;
+&lt;div class=&quot;TableCellContent SCXW40950166 BCX8&quot;&gt;
+&lt;div class=&quot;ListContainerWrapper SCXW40950166 BCX8&quot;&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2014-6278&quot; target=&quot;_blank&quot;&gt;&lt;u&gt;CVE-2014-6278&lt;/u&gt;&lt;/a&gt;&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2015-3306&quot; target=&quot;_blank&quot;&gt;&lt;u&gt;CVE-2015-3306&lt;/u&gt;&lt;/a&gt;&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2015-5477&quot; target=&quot;_blank&quot;&gt;&lt;u&gt;CVE-2015-5477&lt;/u&gt;&lt;/a&gt;&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2016-3081&quot; target=&quot;_blank&quot;&gt;&lt;u&gt;CVE-2016-3081&lt;/u&gt;&lt;/a&gt;&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2019-11510&quot; target=&quot;_blank&quot;&gt;&lt;u&gt;CVE-2019-11510&lt;/u&gt;&lt;/a&gt;&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cve.org/CVER</description>
+  <pubDate>Tue, 06 Oct 2026 12:22:53 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/25593</guid>
+    </item>
+<item>
+  <title>China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a</link>
+  <description>&lt;h2&gt;&lt;strong&gt;Executive summary&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;China-based artificial intelligence (AI) companies are conducting systematic extraction of proprietary functionalities and capabilities of U.S. AI companies’ models through industrial-scale knowledge distillation campaigns that form the core—not merely a supplement—of their AI development strategy. While “distillation” is recognized as a legitimate and useful technique in AI research, China-based AI companies are engaging in aggressive, malicious, and targeted distillation activities at an industrial scale that extract restricted proprietary functionalities and capabilities of U.S. frontier AI models. The National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), and Federal Bureau of Investigation (FBI) (hereafter referred to as the authoring agencies) are releasing this joint Cybersecurity Advisory to alert organizations about these malicious activities and techniques and recommend mitigations to reduce their potential impact.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;Likely with Chinese government awareness, DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun, and Z.AI extracted billions of tokens across millions of exchanges/requests from U.S. frontier AI models, including variants of Claude, GPT, Gemini, and Grok, since at least late 2024. DeepSeek has conducted organized campaigns since at least 2024 targeting reasoning capabilities, specialized optimizations, and domain-specific functions to train its R1 and V3 models. Alibaba leveraged industrial-scale distillation to improve the company’s Qwen family of AI models. Moonshot AI, MiniMax, Stepfun, and Z.AI also engaged in malicious knowledge distillation of U.S. AI companies’ models.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;China-based AI companies route distillation requests through multiple pathways to gain unauthorized access, consequently violating U.S. AI companies’ terms of use. These pathways include native application programming interfaces (APIs), remote cloud providers, and third-party aggregators that automatically obfuscate user metadata to avoid detection. Further, China-based AI companies use a gray market of proxies known as “transfer stations” to bypass U.S. AI companies’ geographic restrictions, breach terms of use, evade safeguards, and undermine traceability. China-based AI companies achieve cost savings for their industrial-scale distillation campaigns through bulk procurement of the U.S. AI companies’ premium subscriptions shared across teams of developers. Advanced industrial-scale distillation tactics include chain-of-thought (CoT) reasoning extraction, automated failover between pathways during blocking attempts, and sophisticated quality evaluation frameworks to detect defensive countermeasures. China-based AI companies that conduct industrial-scale distillation against U.S. AI models see significantly shorter AI development timelines and reduced financial expenditures in training a frontier model.&lt;/p&gt;
+&lt;p&gt;China-based AI companies deliberately distribute operations across multiple providers, platforms, and pathways to avoid single-point detection. They also attempt to distill the best capabilities and proprietary features of each U.S. frontier model to train their China-based AI models. This represents systematic extraction of proprietary functionalities and capabilities threatening U.S. technological leadership. Addressing industrial-scale distillation merits a coordinated response across the AI ecosystem, including effective information-sharing, spanning the U.S. Government, private industry, and allied nations.&lt;/p&gt;
+&lt;p&gt;The authoring agencies recommend U.S. AI companies take three immediate actions:&amp;nbsp;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Implement comprehensive detection and mitigation: &lt;/strong&gt;Detect anomalous and malicious prompts, accounts, networks, and behaviors. Additionally, monitor subscription-to-usage ratios, imm</description>
+  <pubDate>Fri, 04 Sep 2026 12:12:28 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/25412</guid>
+    </item>
+<item>
+  <title>A Tale of Two SOCs: Insights From Two Red Team Assessments</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-237a</link>
+  <description>&lt;h2&gt;&lt;strong&gt;Advisory at a Glance&lt;/strong&gt;&lt;/h2&gt;
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;th&gt;Title&lt;/th&gt;
+&lt;td&gt;A Tale of Two SOCs: Insights From Two Red Team Assessments&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Original Publication&amp;nbsp;&lt;/th&gt;
+&lt;td&gt;&lt;strong&gt;August 25, 2026&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Executive Summary&lt;/th&gt;
+&lt;td&gt;
+&lt;p&gt;The Cybersecurity and Infrastructure Security Agency (CISA) conducted simultaneous red team assessments at two organizations and observed different defensive outcomes. In both environments, the red team achieved full domain compromise and accessed sensitive business systems (SBSs) and cloud resources. Organization A failed to detect or contain the activity, but Organization B rapidly identified initial compromise attempts, isolated affected systems, and forced the red team into an assume breach model.&lt;/p&gt;
+&lt;p&gt;This advisory details the red team’s activity and organizations’ defensive actions, offering lessons learned and mitigations to help critical infrastructure organizations strengthen detection, response, and protections in IT, cloud, and operational technology (OT) environments.&lt;/p&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Lessons Learned&lt;/th&gt;
+&lt;td&gt;
+&lt;ul type=&quot;square&quot;&gt;
+&lt;li&gt;&lt;strong&gt;Untuned detection tools lead to missed threats&lt;/strong&gt;. Without well-defined baselines and alert filtering, false positives and routine alerts overwhelm network defenders.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Organizational silos and bureaucratic hurdles prevent effective incident response&lt;/strong&gt;. Detection tools are only as effective as the people, processes, and procedures supporting them; fragmented communication, unclear responsibilities, and limited defender authority hinder effective incident response.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cloud environments are often an underestimated risk&lt;/strong&gt;. Organizations often lack security controls for cloud environments and processes for responding to a cloud compromise.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Key Actions&lt;/th&gt;
+&lt;td&gt;
+&lt;ul type=&quot;square&quot;&gt;
+&lt;li&gt;&lt;strong&gt;Establish and continuously maintain a baseline and reduce alert noise&lt;/strong&gt; by fine tuning.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Break down silos and empower network defenders&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Implement Conditional Access policies for workload identities&lt;/strong&gt; and monitor for excessive or unused permissions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Establish and regularly review comprehensive procedures for detecting, remediating, and revoking access/refresh tokens&lt;/strong&gt; in the event of a cloud compromise.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Intended Audience&lt;/th&gt;
+&lt;td&gt;
+&lt;p&gt;&lt;strong&gt;Organizations:&lt;/strong&gt; Federal Civilian Executive Branch agencies; state, local, tribal, and territorial governments; critical infrastructure.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Roles:&lt;/strong&gt; &lt;a href=&quot;https://niccs.cisa.gov/tools/nice-framework/work-role/systems-administration&quot; target=&quot;_blank&quot; title=&quot;System administrators&quot;&gt;System administrators&lt;/a&gt;, &lt;a href=&quot;https://niccs.cisa.gov/tools/nice-framework/work-role/incident-response&quot; target=&quot;_blank&quot; title=&quot;incident responders&quot;&gt;incident responders&lt;/a&gt;, &lt;a href=&quot;https://niccs.cisa.gov/tools/nice-framework/work-role/defensive-cybersecurity&quot; target=&quot;_blank&quot; title=&quot;defensive cybersecurity analysts&quot;&gt;defensive cybersecurity analysts&lt;/a&gt;, &lt;a href=&quot;https://niccs.cisa.gov/tools/nice-framework/work-role/vulnerability-analysis&quot; target=&quot;_blank&quot; title=&quot;vulnerability analysts&quot;&gt;vul</description>
+  <pubDate>Thu, 20 Aug 2026 12:32:14 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/25334</guid>
+    </item>
+<item>
+  <title>Defending Against an Active Threat to Siemens S7 Series PLCs</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a</link>
+  <description>&lt;h2&gt;&lt;strong&gt;Executive summary&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;Note:&lt;/strong&gt; This advisory relates to an active threat to Siemens S7 Series programmable logic controllers (PLCs). However, ongoing PLC targeting activity is broader than Siemens PLCs. All PLC owners and operators should apply relevant mitigations to reduce the risk to their devices and systems. The Siemens-specific content in this advisory should be understood and applied as one subset of the wider threat landscape.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Top Mitigations&lt;/strong&gt;&lt;/p&gt;
+&lt;ul type=&quot;disc&quot;&gt;
+&lt;li&gt;&lt;strong&gt;Inventory&amp;nbsp;&lt;/strong&gt;all Siemens S7 Series programmable logic controllers (PLCs)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Apply&amp;nbsp;&lt;/strong&gt;critical security patches&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ensure&amp;nbsp;&lt;/strong&gt;PLCs are &lt;strong&gt;not&amp;nbsp;&lt;/strong&gt;accessible&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;from the Internet&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Strengthen&amp;nbsp;&lt;/strong&gt;access controls&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Monitor&amp;nbsp;&lt;/strong&gt;for unauthorized activity&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Harden&amp;nbsp;&lt;/strong&gt;PLC services, protocols, and ladder logic integrity&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hunt&amp;nbsp;&lt;/strong&gt;for anomalies that may indicate a compromise&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), Federal Bureau of Investigation (FBI), Department of Energy (DOE), and Environmental Protection Agency (EPA)—hereafter referred to as the authoring agencies—are releasing this Cybersecurity Advisory to warn owners and operators of industrial control systems (ICSs) of an active cyber threat to Siemens S7 Series PLCs and provide relevant mitigations to protect and defend them.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;The threat actors are conducting reconnaissance and capability development against U.S.-based Siemens PLC installations using AI-generated exploitation scripts disguised as legitimate monitoring tools. The actors leverage Internet scanning services to find Internet-exposed PLCs running outdated software or that are otherwise poorly protected. The U.S. critical infrastructure sectors most targeted by this threat activity include &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/critical-manufacturing-sector&quot;&gt;Critical Manufacturing&lt;/a&gt;, &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/energy-sector&quot;&gt;Energy&lt;/a&gt;, &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/water-and-wastewater-sector&quot;&gt;Water and Wastewater&lt;/a&gt;, &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/chemical-sector&quot;&gt;Chemical&lt;/a&gt;, &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/food-and-agriculture-sector&quot;&gt;Food and Agriculture&lt;/a&gt;, and &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/commercial-facilities-sector&quot;&gt;Commercial Facilities&lt;/a&gt;. This is not a theoretical risk—it is an active threat. Depending on the specific circumstances, exploitation of poorly protected PLCs&amp;nbsp;could lead to disruption of critical industrial processes, safety incidents, downtime or equipment damage, compromise of sensitive data, compliance violations, and cascading impacts across interconnected systems.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;The </description>
+  <pubDate>Fri, 14 Aug 2026 16:06:03 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/25313</guid>
+    </item>
+<item>
+  <title>#StopRansomware: Gunra Ransomware</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-222a</link>
+  <description>&lt;h2&gt;&lt;strong&gt;Advisory at a Glance&lt;/strong&gt;&lt;/h2&gt;
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;th&gt;Title&lt;/th&gt;
+&lt;td&gt;#StopRansomware: Gunra Ransomware&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Original Publication&lt;/th&gt;
+&lt;td&gt;August 10, 2026&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Executive Summary&lt;/th&gt;
+&lt;td&gt;Gunra is a ransomware-as-a-service (RaaS) used by affiliates to target government, critical infrastructure, and other organizations. The Gunra ransomware variant first appeared in 2025 and expanded to RaaS operations in 2026. The actors leverage a double-extortion model, both encrypting data and threatening to publish exfiltrated data to a dedicated leak site (DLS) if the ransom is not paid. This advisory provides technical details of the activity, as well as tailored detection and mitigation guidance to protect at-risk organizations from Gunra.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Key Actions&lt;/th&gt;
+&lt;td&gt;
+&lt;ul type=&quot;square&quot;&gt;
+&lt;li&gt;&lt;strong&gt;Prioritize patching known exploited vulnerabilities in internet-facing systems&lt;/strong&gt;, including virtual private network (VPN) gateways and remote desktop protocol (RDP)-exposed infrastructure.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Implement and test offline, immutable backups&lt;/strong&gt; stored in a physically separate, segmented location to ensure recoverability without ransom payment.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Segment networks&lt;/strong&gt; to restrict lateral movement from an initially compromised device to other systems in the organization.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Indicators of Compromise&lt;/th&gt;
+&lt;td&gt;
+&lt;p&gt;For a downloadable copy of indicators of compromise, see:&lt;/p&gt;
+&lt;ul type=&quot;square&quot;&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cisa.gov/sites/default/files/2026-08/AA26-222A-stix.xml&quot;&gt;AA26-222A STIX XML&lt;/a&gt; (54 KB)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cisa.gov/sites/default/files/2026-08/AA26-222A-stix.json&quot;&gt;AA26-222A STIX JSON&lt;/a&gt; (61 KB)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Intended Audience&lt;/th&gt;
+&lt;td&gt;
+&lt;p&gt;&lt;strong&gt;Organizations:&lt;/strong&gt; Government, Critical Infrastructure&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sectors: &lt;/strong&gt;&lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/healthcare-and-public-health-sector&quot; title=&quot;Healthcare and Public Health&quot;&gt;Healthcare and public health&lt;/a&gt;, &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/financial-services-sector&quot; title=&quot;financial services&quot;&gt;financial services&lt;/a&gt; and insurance, &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/critical-manufacturing-sector&quot; title=&quot;critical manufacturing&quot;&gt;critical manufacturing&lt;/a&gt; and construction, &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/transportation-systems-sector&quot; title=&quot;transportation systems&quot;&gt;transportation systems&lt;/a&gt; and logistics, &lt;a href=&quot;https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/government-services-facilities-sector&quot; title=&quot;government services and facilities&quot;&gt;government services and facilities&lt;/a&gt;, utilities, academia, media and communications, retail, and professional and nonprofit services.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Roles:&lt;/strong&gt; &lt;a href=&quot;https://niccs.cisa.gov/tools/nice-framework/work-role/cybersecurity-architecture&quot; target=&quot;_blank&quot; title=&quot;Cybersecurity architects</description>
+  <pubDate>Wed, 05 Aug 2026 08:27:56 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/25261</guid>
+    </item>
+<item>
+  <title>Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a</link>
+  <description>&lt;div class=&quot;c-page-title__buttons&quot;&gt;&lt;a class=&quot;c-button&quot; href=&quot;https://media.defense.gov/2026/Jul/22/2003965244/-1/-1/1/CSA_RUSSIA_PHISHING_TARGET_ZIMBRA.PDF&quot;&gt;Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite&lt;/a&gt;&lt;/div&gt;
+&lt;h2&gt;&lt;strong&gt;Executive summary&lt;/strong&gt;&amp;nbsp;&lt;/h2&gt;
+&lt;p&gt;A group of Russian state-supported cyber actors has been targeting and compromising various Western government and commercial organizations using the Zimbra Collaboration Suite (ZCS) software since at least July 2025. The Russian state-supported advanced persistent threat (APT) group’s activity is tracked in the cybersecurity community under several names (see &lt;a href=&quot;#cyber1&quot;&gt;Cybersecurity industry tracking&lt;/a&gt;), primarily as “LAUNDRY BEAR,” a name initially coined by the Netherlands General Intelligence and Security Service (AIVD) and Defence Intelligence and Security Service (MIVD) [&lt;a href=&quot;#wc1&quot;&gt;1&lt;/a&gt;].&lt;/p&gt;
+&lt;p&gt;LAUNDRY BEAR’s targeting is almost certainly to gather sensitive information for the Russian Federation, with these actors primarily focusing on the covert acquisition of email data. Previous campaigns indicated LAUNDRY BEAR relied on unsophisticated initial access techniques—including password spraying, phishing, and pass-the-cookie—allowing the group to successfully run high-volume operations. The latest campaign targeting ZCS uses a novel exploit that was a zero-day vulnerability when first exploited and continues to be successfully exploited. The vulnerability, Common Vulnerabilities and Exposures (CVE) &lt;a href=&quot;https://www.cve.org/CVERecord?id=CVE-2025-66376&quot; target=&quot;_blank&quot;&gt;CVE-2025-66376&lt;/a&gt;, was patched in November 2025. This demonstrates LAUNDRY BEAR’s intent and ability to deploy increasingly sophisticated technical capabilities.&lt;/p&gt;
+&lt;p&gt;Unlike traditional phishing campaigns that persuade a user into taking an action, such as clicking a link or opening a file, LAUNDRY BEAR’s latest campaign leverages a view-based exploit that only requires a user to view a malicious email within a vulnerable version of the webmail service. Once viewed, the exploit attempts to exfiltrate the victim’s last 90 days of email communications, the organization email directory (i.e., Global Address List [GAL]), and other sensitive information to servers controlled by LAUNDRY BEAR. The exploit also attempts to establish persistent access to victim accounts through a variety of means as detailed in the &lt;a href=&quot;#persistence1&quot;&gt;Persistence and credential access&lt;/a&gt; section.&lt;/p&gt;
+&lt;p&gt;This Cybersecurity Advisory (CSA) warns of this ongoing malicious threat activity and urges organizations to update their vulnerable software and implement additional mitigations to thwart these Russian state-supported actors’ continued success. The CSA is being released by the following authoring and co-sealing agencies:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;United States National Security Agency (NSA)&lt;/li&gt;
+&lt;li&gt;United States Federal Bureau of Investigation (FBI)&lt;/li&gt;
+&lt;li&gt;Netherlands Defence Intelligence and Security Service (MIVD)&lt;/li&gt;
+&lt;li&gt;Netherlands General Intelligence and Security Service (AIVD)&lt;/li&gt;
+&lt;li&gt;United States Cybersecurity and Infrastructure Security Agency (CISA)&lt;/li&gt;
+&lt;li&gt;United States Defense Counterintelligence and Security Agency (DCSA)&lt;/li&gt;
+&lt;li&gt;United States Department of Defense Cyber Crime Center (DC3)&lt;/li&gt;
+&lt;li&gt;United States Department of the Treasury&lt;/li&gt;
+&lt;li&gt;United States Naval Criminal Investigative Service (NCIS)&lt;/li&gt;
+&lt;li&gt;Australian Signals Directorate’s Australian Cyber Security Centre (ASD’s ACSC)&lt;/li&gt;
+&lt;li&gt;Communications Security Establishment Canada’s (CSE’s) Canadian Centre for </description>
+  <pubDate>Tue, 21 Jul 2026 15:08:02 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/25205</guid>
+    </item>
+<item>
+  <title>Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a</link>
+  <description>&lt;p&gt;Russian Government-Sponsored Activity Targets Poorly Configured and Vulnerable Devices Across Critical Sectors&lt;/p&gt;
+&lt;h2&gt;&lt;strong&gt;Executive summary&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Russian Federal Security Service (FSB) Center 16 cyber actors continue to exploit poorly configured and vulnerable networking devices worldwide, opportunistically compromising multiple critical infrastructure sector networks. This joint Cybersecurity Advisory (CSA) builds on FBI’s &lt;a href=&quot;https://www.ic3.gov/PSA/2025/PSA250820&quot; target=&quot;_blank&quot;&gt;Russian Government Cyber Actors Targeting Networking Devices, Critical Infrastructure&lt;/a&gt; Public Service Announcement of the decade-plus FSB Center 16 cyber activity by providing additional tactics, techniques, and procedures (TTPs) to enable defenders to more fully understand and counter the threat. [&lt;a href=&quot;#Work1&quot;&gt;1&lt;/a&gt;]&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;This CSA is being released by the following authoring and co-sealing agencies:&amp;nbsp;&lt;/p&gt;
+&lt;ul type=&quot;square&quot;&gt;
+&lt;li&gt;United States National Security Agency (NSA)&lt;/li&gt;
+&lt;li&gt;United States Cybersecurity and Infrastructure Security Agency (CISA)&lt;/li&gt;
+&lt;li&gt;United States Federal Bureau of Investigation (FBI)&lt;/li&gt;
+&lt;li&gt;United States Department of Defense Cyber Crime Center (DC3)&lt;/li&gt;
+&lt;li&gt;Australian Signals Directorate’s Australian Cyber Security Centre (ASD’s ACSC)&lt;/li&gt;
+&lt;li&gt;Communications Security Establishment Canada’s (CSE’s) Canadian Centre for Cyber Security (Cyber Centre)&lt;/li&gt;
+&lt;li&gt;New Zealand National Cyber Security Centre (NCSC-NZ)&lt;/li&gt;
+&lt;li&gt;United Kingdom National Cyber Security Centre (NCSC-UK)&lt;/li&gt;
+&lt;li&gt;Czech Republic National Cyber and Information Security Agency (NÚKIB)&lt;a href=&quot;#Foot1&quot;&gt;&lt;sup&gt;1&lt;/sup&gt;&lt;/a&gt;&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;Danish Defence Intelligence Service (DDIS)&lt;a href=&quot;#Foot2&quot;&gt;&lt;sup&gt;2&amp;nbsp;&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Estonian Foreign Intelligence Service (EFIS)&lt;a href=&quot;#Foot3&quot;&gt;&lt;sup&gt;3&lt;/sup&gt;&lt;/a&gt;&amp;nbsp;&lt;/li&gt;
+&lt;li&gt;Estonian Information System Authority (RIA)&lt;a href=&quot;#Foot4&quot;&gt;&lt;sup&gt;4&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Finnish Defence Intelligence (FDI)&lt;a href=&quot;#Foot5&quot;&gt;&lt;sup&gt;5&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Finnish Security and Intelligence Service (SUPO)&lt;a href=&quot;#Foot6&quot;&gt;&lt;sup&gt;6&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;French National Cybersecurity Agency (ANSSI)&lt;a href=&quot;#Foot7&quot;&gt;&lt;sup&gt;7&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Italian External Intelligence and Security Agency (AISE)&lt;a href=&quot;#Foot8&quot;&gt;&lt;sup&gt;8&amp;nbsp;&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Italian Internal Intelligence and Security Agency (AISI)&lt;a href=&quot;#Foot9&quot;&gt;&lt;sup&gt;9&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The Military Counterintelligence Service of Poland (SKW)&lt;a href=&quot;#Foot10&quot;&gt;&lt;sup&gt;10&amp;nbsp;&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Sweden National Cyber Security Centre (NCSC-SE)&lt;a href=&quot;#Foot11&quot;&gt;&lt;sup&gt;11&amp;nbsp;&lt;/sup&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The authoring and co-sealing agencies strongly urge device owners and network defenders to take mitigation and remediation actions against Russian government-sponsored exploitation of vulnerable routers.&lt;/p&gt;
+
+
+
+&lt;figure class=&quot;c-figure c-figure--image&quot; role=&quot;group&quot;&gt;
+  
+  &lt;div class=&quot;c-figure__media&quot;&gt;    &lt;img loading=&quot;lazy&quot; src=&quot;/sites/default/files/styles/large/public/2026-07/Figure%201%20FSB%20Center%2016%20activity%20and%20recommended%20mitigation%20actions.png?itok=oYxdyna4&quot; width=&quot;1024&quot; height=&quot;576&quot; alt=&quot;A</description>
+  <pubDate>Wed, 08 Jul 2026 14:43:49 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/25135</guid>
+    </item>
+<item>
+  <title>Defending Against China-Nexus Covert Networks of Compromised Devices</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a</link>
+  <description>&lt;div class=&quot;SCXW131754345 BCX8&quot;&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW131754345 BCX8&quot;&gt;
+&lt;h2&gt;&lt;a class=&quot;c-button c-button--on-dark&quot; href=&quot;https://urldefense.us/v3/__https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices__;!!BClRuOV5cvtbuNI!Cvg8stIR3jHWVZgHhCVvEwbwDXxXIRSprOQ9JtY2YKwxUIGVovuDAu7QrFsfw3sfAVd8-gxEMIpgldwlY-jTD7G0%24&quot;&gt;Defending against china-nexus covert networks of compromised devices&lt;/a&gt;&lt;/h2&gt;
+&lt;h2&gt;&lt;a class=&quot;c-button c-button--on-dark&quot; href=&quot;https://urldefense.us/v3/__https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices__;!!BClRuOV5cvtbuNI!Cvg8stIR3jHWVZgHhCVvEwbwDXxXIRSprOQ9JtY2YKwxUIGVovuDAu7QrFsfw3sfAVd8-gxEMIpgldwlYzP90Ign%24&quot;&gt;executive summary&lt;/a&gt;&lt;/h2&gt;
+&lt;h2&gt;&lt;strong&gt;Defending against China-nexus covert networks of compromised devices&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Explaining the widespread shift in tactics, techniques and procedures (TTPs) towards networks of compromised infrastructure, and how to defend against it&amp;nbsp;&lt;/p&gt;
+&lt;h3&gt;&lt;strong&gt;Summary&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;With support from the UK &lt;a href=&quot;https://www.ncsc.gov.uk/information/cyber-league&quot; target=&quot;_blank&quot;&gt;&lt;u&gt;Cyber League&lt;/u&gt;&lt;/a&gt;, this advisory has been jointly released by the National Cyber Security Centre (NCSC-UK) and international partners:&amp;nbsp;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Australian Signals Directorate’s (ASD’s) Australian Cyber Security Centre (ACSC)&lt;/li&gt;
+&lt;li&gt;Communications Security Establishment Canada’s (CSE’s) Canadian Centre for Cyber Security (Cyber Centre)&lt;/li&gt;
+&lt;li&gt;Germany Federal Office for the Protection of the Constitution -&amp;nbsp;&amp;nbsp; Bundesamt für Verfassungsschutz (BfV)&lt;/li&gt;
+&lt;li&gt;Germany Federal Intelligence Service – Bundesnachrichtendienst (BND)&lt;/li&gt;
+&lt;li&gt;Germany Federal Office for Information Security - Bundesamt für Sicherheit in der Informationstechnik (BSI)&lt;/li&gt;
+&lt;li&gt;Japan National Cybersecurity Office (NCO) - 国家サイバー統括室&lt;/li&gt;
+&lt;li&gt;Netherlands General Intelligence and Security Service - Algemene Inlichtingen- en Veiligheidsdienst (AIVD)&lt;/li&gt;
+&lt;li&gt;Netherlands Defence Intelligence and Security Service - Militaire Inlichtingen- en Veiligheidsdienst (MIVD)&lt;/li&gt;
+&lt;li&gt;New Zealand National Cyber Security Centre (NCSC-NZ)&lt;/li&gt;
+&lt;li&gt;Spain National Cryptologic Centre – Centro Criptológico Nacional (CCN)&lt;/li&gt;
+&lt;li&gt;Sweden National Cyber Security Centre - Nationellt cybersäkerhetscenter (NCSC-SE)&lt;/li&gt;
+&lt;li&gt;United States Cybersecurity and Infrastructure Security Agency (CISA)&lt;/li&gt;
+&lt;li&gt;United States Department of Defense Cyber Crime Center (DC3)&lt;/li&gt;
+&lt;li&gt;United States Federal Bureau of Investigation (FBI)&lt;/li&gt;
+&lt;li&gt;United States National Security Agency (NSA)&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Its purpose is to provide network defenders with the tools needed to defend against China-nexus cyber actors and their tactic of using large scale networks of compromised devices (covert networks) to route their cyber activity.&amp;nbsp;&lt;/p&gt;
+&lt;h3&gt;&lt;strong&gt;Introduction&amp;nbsp;&amp;nbsp;&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Over the past few years there has been a major shift in the tactics, techniques and procedures (TTPs) used by China-nexus cyber actors, moving away from the use of individually procured infrastructure, and towards the use of externally provisioned, large-scale networks of compromised devices.&amp;nbsp;&lt;/p&gt;
+&lt;div class=&quot;OutlineElement Ltr SCXW149482171 BCX8&quot;&gt;
+&lt;p&gt;The NCSC believes that the majority of China-nexus threat actors are using these networks (hereafter “covert networks”), that multiple cover</description>
+  <pubDate>Tue, 21 Apr 2026 11:12:37 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/24773</guid>
+    </item>
+<item>
+  <title>Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure</title>
+  <link>https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a</link>
+  <description>&lt;h2&gt;&lt;strong&gt;Advisory at a Glance&lt;/strong&gt;&lt;/h2&gt;
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;th&gt;Title&lt;/th&gt;
+&lt;td&gt;Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Original Publication&lt;/th&gt;
+&lt;td&gt;&lt;strong&gt;April 7, 2026&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Last Update&amp;nbsp;&lt;/th&gt;
+&lt;td&gt;&lt;strong&gt;July 22, 2026&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Executive Summary&lt;/th&gt;
+&lt;td&gt;The authoring agencies urgently warn U.S. organizations of ongoing Iranian-affiliated cyber targeting of internet-connected operational technology (OT) devices, including programmable logic controllers (PLCs). These actions disrupted PLCs across several U.S. critical infrastructure sectors through malicious project file interactions and manipulation of data on human machine interface (HMI) and supervisory control and data acquisition (SCADA) displays, resulting in operational disruption and financial loss.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Last Update Description&lt;/th&gt;
+&lt;td&gt;This update adds new guidance on detecting malicious changes in reusable code modules exploited within Rockwell Automation PLC programs. It also expands scope to include observed targeting of Schneider Electric, Siemens, and potentially other branded/manufactured PLCs, emphasizing the importance of restricting direct internet access and providing best practices for secure deployment.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Affected Products&lt;/th&gt;
+&lt;td&gt;Potentially all internet exposed PLCs, including Rockwell Automation/Allen-Bradley, Schneider Electric, Siemens, and other branded/manufactured PLCs.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Key Actions&lt;/th&gt;
+&lt;td&gt;
+&lt;ul type=&quot;square&quot;&gt;
+&lt;li&gt;Install PLCs consistent with manufacturers&#039; guidelines and security best practices.&lt;/li&gt;
+&lt;li&gt;Remove PLCs from direct internet exposure via secure gateway and firewall; work with IT/OT team members and/or integrators to perform this action.&lt;/li&gt;
+&lt;li&gt;Query available logs for the provided indicators of compromise (IOCs) and check available logs for suspicious traffic on the ports associated with OT devices, including &lt;code&gt;44818&lt;/code&gt;, &lt;code&gt;2222&lt;/code&gt;, &lt;code&gt;102&lt;/code&gt;, and &lt;code&gt;502&lt;/code&gt;, especially traffic originating from foreign hosting providers.&lt;/li&gt;
+&lt;li&gt;For Rockwell Automation devices, place the physical mode switch on the controller into run position. If you suspect your organization was targeted, including against other branded PLC devices, contact the authoring agencies and PLC manufacturer for guidance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Indicators of Compromise&lt;/th&gt;
+&lt;td&gt;
+&lt;p&gt;For a downloadable copy of July 22, 2026&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;IOCs, see:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cisa.gov/sites/default/files/2026-07/AA26-097A.stix_.xml&quot;&gt;AA26-097A STIX XML&lt;/a&gt; (July 2026) (29 KB)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cisa.gov/sites/default/files/2026-07/AA26-097A.stix_.json&quot;&gt;AA26-097A STIX JSON&lt;/a&gt; (July 2026) (30 KB)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;For a downloadable copy of historical April 7, 2026 IOCs, see:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cisa.gov/sites/default/files/2026-04/AA26-097A.stix_.xml&quot; title=&quot;AA26-097A STIX XML&quot;&gt;AA26-097A STIX XML&lt;/a&gt; (36 KB)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.cisa.gov/sites/default/files/2026-04/AA26-097A.stix_.json&quot; title=&quot;AA26-097A STIX JSON&quot;&gt;AA26-097A STIX JSON&lt;/a&gt; (12 KB)&lt;br&gt;&amp;nbsp;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;th&gt;Intended Audi</description>
+  <pubDate>Mon, 06 Apr 2026 07:03:58 EDT</pubDate>
+    <dc:creator>CISA</dc:creator>
+    <guid isPermaLink="false">/node/24709</guid>
+    </item>
+
+  </channel>
+</rss>

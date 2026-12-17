@@ -1,0 +1,67 @@
+id: 2017-05-wannacry-ransomware
+title: WannaCry ransomware outbreak
+date_disclosed: '2017-05-12'
+date_occurred: '2017-05-12'
+date_precision: day
+victims:
+- name: NHS England
+  sector: healthcare
+  country_iso2: GB
+- name: Organisations in more than 150 countries
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: Microsoft
+  product: Windows SMBv1
+incident_types:
+- ransomware
+- exploited-vulnerability
+threat_actors:
+- name: Lazarus Group
+  aliases: []
+  attribution_source_url: >-
+    https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks
+  confidence: high
+cves:
+- CVE-2017-0144
+cve_metrics:
+- id: CVE-2017-0144
+  cvss: 8.8
+  cvss_version: '3.1'
+  kev: true
+  kev_date_added: '2022-02-10'
+  kev_ransomware_use: Known
+  epss: 0.9923
+  epss_percentile: 0.99937
+records_affected: null
+impact_summary: >-
+  Self-spreading ransomware using a Windows SMB exploit fixed by MS17-010 encrypted computers in about
+  150 countries. In England it disrupted at least a third of NHS trusts and led to thousands of cancelled
+  appointments. The UK attributed it to North Korea's Lazarus Group.
+severity: critical
+status: confirmed
+criteria_met:
+- C3
+- C5
+- C6
+- C8
+sources:
+- name: 'CISA: Indicators associated with WannaCry ransomware'
+  url: >-
+    https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'UK National Audit Office: Investigation, WannaCry cyber attack and the NHS'
+  url: https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'UK government: Foreign Office Minister condemns North Korean actor for WannaCry attacks'
+  url: >-
+    https://www.gov.uk/government/news/foreign-office-minister-condemns-north-korean-actor-for-wannacry-attacks
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

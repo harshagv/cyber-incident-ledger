@@ -1,0 +1,35 @@
+id: 2026-01-pass-sport-data-breach
+title: Pass'Sport data breach
+date_disclosed: '2026-01-18'
+date_occurred: '2025-12-17'
+date_precision: day
+victims:
+- name: Pass'Sport
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 6366133
+impact_summary: >-
+  Have I Been Pwned added a breach of Pass'Sport covering 6,366,133 accounts on 18 January 2026; exposed
+  data included email addresses, genders and names. The breach dates from 17 December 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Pass''Sport'
+  url: https://haveibeenpwned.com/Breach/PassSport
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'Disclosure report: Pass''Sport'
+  url: >-
+    https://www.sports.gouv.fr/exfiltration-de-donnees-provenant-d-un-des-systemes-d-information-du-ministere-10048
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,29 @@
+id: 2025-05-free-data-breach
+title: Free data breach
+date_disclosed: '2025-05-27'
+date_occurred: '2024-10-17'
+date_precision: day
+victims:
+- name: Free
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 13926173
+impact_summary: >-
+  Have I Been Pwned added a breach of Free covering 13,926,173 accounts on 27 May 2025; exposed data included
+  bank account numbers, dates of birth and genders. The breach dates from 17 October 2024.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Free'
+  url: https://haveibeenpwned.com/Breach/FreeMobile
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

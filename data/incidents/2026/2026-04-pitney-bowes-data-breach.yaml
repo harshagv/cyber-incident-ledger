@@ -1,0 +1,29 @@
+id: 2026-04-pitney-bowes-data-breach
+title: Pitney Bowes data breach
+date_disclosed: '2026-04-27'
+date_occurred: '2026-04-20'
+date_precision: day
+victims:
+- name: Pitney Bowes
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 8243989
+impact_summary: >-
+  Have I Been Pwned added a breach of Pitney Bowes covering 8,243,989 accounts on 27 April 2026; exposed
+  data included email addresses, job titles and names. The breach dates from 20 April 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Pitney Bowes'
+  url: https://haveibeenpwned.com/Breach/PitneyBowes
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

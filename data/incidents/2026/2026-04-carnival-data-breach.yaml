@@ -1,0 +1,35 @@
+id: 2026-04-carnival-data-breach
+title: Carnival data breach
+date_disclosed: '2026-04-24'
+date_occurred: '2026-04-18'
+date_precision: day
+victims:
+- name: Carnival
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 7531359
+impact_summary: >-
+  Have I Been Pwned added a breach of Carnival covering 7,531,359 accounts on 24 April 2026; exposed data
+  included dates of birth, email addresses and genders. The breach dates from 18 April 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Carnival'
+  url: https://haveibeenpwned.com/Breach/Carnival
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'Disclosure report: Carnival'
+  url: >-
+    https://api.kscope.io/ks-doc-view?key=fde6d8e0-6260-46ee-9286-9578b2baf99c&content=benznews&docid=146ca2a0b6b2c9132af22b2efdfcee546d60ba59&allow_back=true
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

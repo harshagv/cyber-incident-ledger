@@ -1,0 +1,39 @@
+id: 2013-12-target-payment-card-breach
+title: Target payment card data breach
+date_disclosed: '2013-12-19'
+date_occurred: 2013-11
+date_precision: day
+victims:
+- name: Target Corporation
+  sector: retail
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+- malware
+threat_actors: []
+cves: []
+records_affected: 40000000
+impact_summary: >-
+  Malware installed on Target's US point-of-sale systems captured data from about 40 million credit and
+  debit cards used in its stores between late November and mid-December 2013, along with other guest information.
+  Sales softened markedly after the announcement.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+- C8
+sources:
+- name: Target fiscal 2013 Form 10-K
+  url: https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/tgt-20140201x10k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: Target fourth-quarter 2013 results, SEC Form 8-K exhibit 99
+  url: https://www.sec.gov/Archives/edgar/data/27419/000002741914000006/a2014q4ex-99.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

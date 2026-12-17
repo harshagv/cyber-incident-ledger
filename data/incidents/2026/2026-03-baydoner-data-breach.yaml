@@ -1,0 +1,34 @@
+id: 2026-03-baydoner-data-breach
+title: Baydöner data breach
+date_disclosed: '2026-03-15'
+date_occurred: '2026-03-08'
+date_precision: day
+victims:
+- name: Baydöner
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1266822
+impact_summary: >-
+  Have I Been Pwned added a breach of Baydöner covering 1,266,822 accounts on 15 March 2026; exposed data
+  included dates of birth, email addresses and genders. The breach dates from 8 March 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Baydöner'
+  url: https://haveibeenpwned.com/Breach/Baydoner
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: Baydöner disclosure
+  url: https://www.baydoner.com/duyurular
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

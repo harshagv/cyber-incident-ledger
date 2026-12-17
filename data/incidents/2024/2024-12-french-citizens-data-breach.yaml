@@ -1,0 +1,30 @@
+id: 2024-12-french-citizens-data-breach
+title: French Citizens data breach
+date_disclosed: '2024-12-20'
+date_occurred: '2024-09-25'
+date_precision: day
+victims:
+- name: French Citizens
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 28445106
+impact_summary: >-
+  Have I Been Pwned added a breach of French Citizens covering 28,445,106 accounts on 20 December 2024;
+  exposed data included device information, email addresses and ip addresses. The breach dates from 25
+  September 2024.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: French Citizens'
+  url: https://haveibeenpwned.com/Breach/FrenchCitizens
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

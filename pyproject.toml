@@ -1,0 +1,61 @@
+[project]
+name = "cyber-incident-ledger"
+version = "0.1.0"
+description = "A curated, sourced ledger of major cybersecurity incidents, with collectors, validation and renderers."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+authors = [{ name = "harshagv" }]
+dependencies = [
+  "httpx>=0.28,<1",
+  "feedparser>=6.0.11,<7",
+  "defusedxml>=0.7.1,<1",
+  "pyyaml>=6.0.2,<7",
+  "jsonschema[format-nongpl]>=4.23,<5",
+  "rapidfuzz>=3.10,<4",
+  "python-dateutil>=2.9,<3",
+  "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "pytest-cov>=6,<7",
+  "respx>=0.22,<1",
+  "ruff>=0.8,<1",
+]
+# optional: only for ENABLE_LLM_SUMMARY=true (see pipeline/llm_summary.py)
+llm = [
+  "anthropic>=2.22,<3",
+]
+
+[project.urls]
+Homepage = "https://cyber-incident-ledger.harshagv.me"
+Repository = "https://github.com/harshagv/cyber-incident-ledger"
+
+[tool.setuptools]
+packages = ["collectors", "pipeline"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 110
+extend-exclude = ["site"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF"]
+ignore = ["S101"]  # assert is fine in tests
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["tests", "."]
+
+[tool.ruff.lint.isort]
+known-first-party = ["collectors", "pipeline", "tools"]

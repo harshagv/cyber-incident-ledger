@@ -1,0 +1,33 @@
+id: 2022-10-medibank-customer-data-breach
+title: Medibank customer data breach
+date_disclosed: '2022-10-01'
+date_occurred: null
+date_precision: month
+victims:
+- name: Medibank Private
+  sector: healthcare
+  country_iso2: AU
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 9700000
+impact_summary: >-
+  Attackers accessed personal information of millions of current and former customers of health insurer
+  Medibank and released it on the dark web. The Information Commissioner took civil penalty action, alleging
+  privacy failures affecting 9.7 million Australians.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+- C8
+sources:
+- name: 'OAIC: takes civil penalty action against Medibank'
+  url: https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

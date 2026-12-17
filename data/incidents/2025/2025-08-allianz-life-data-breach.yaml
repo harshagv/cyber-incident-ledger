@@ -1,0 +1,29 @@
+id: 2025-08-allianz-life-data-breach
+title: Allianz Life data breach
+date_disclosed: '2025-08-18'
+date_occurred: '2025-07-16'
+date_precision: day
+victims:
+- name: Allianz Life
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1115061
+impact_summary: >-
+  Have I Been Pwned added a breach of Allianz Life covering 1,115,061 accounts on 18 August 2025; exposed
+  data included dates of birth, email addresses and genders. The breach dates from 16 July 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Allianz Life'
+  url: https://haveibeenpwned.com/Breach/AllianzLife
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

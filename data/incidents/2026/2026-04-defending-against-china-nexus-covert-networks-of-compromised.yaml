@@ -1,0 +1,56 @@
+id: 2026-04-defending-against-china-nexus-covert-networks-of-compromised
+title: Defending Against China-Nexus Covert Networks of Compromised Devices
+date_disclosed: '2026-04-21'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: Volt Typhoon
+  aliases:
+  - BRONZE SILHOUETTE
+  - Vanguard Panda
+  - DEV-0391
+  - UNC3236
+  - Voltzite
+  - Insidious Taurus
+  - DazedToad
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a
+  confidence: high
+- name: China state-sponsored actors
+  aliases: []
+  attribution_source_url: >-
+    https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 21 April 2026 about a state-linked intrusion campaign: “Defending Against
+  China-Nexus Covert Networks of Compromised Devices”. The advisory attributes the activity to China-linked
+  actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C6
+sources:
+- name: Defending Against China-Nexus Covert Networks of Compromised Devices
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'Executive Summary: Defending against China-nexus covert networks of compromised devices'
+  url: >-
+    https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: Defending against China-nexus covert networks of compromised devices
+  url: >-
+    https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

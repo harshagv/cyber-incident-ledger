@@ -1,0 +1,34 @@
+id: 2026-09-iranian-cyber-targeting-of-dissidents-activists-and
+title: Iranian cyber targeting of dissidents, activists and journalists
+date_disclosed: '2026-09-15'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: Iran state-sponsored actors
+  aliases: []
+  attribution_source_url: >-
+    https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  NCSC-UK published an advisory on 15 September 2026 about a state-linked intrusion campaign: “Iranian
+  cyber targeting of dissidents, activists and journalists”. The advisory attributes the activity to Iran-linked
+  actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C6
+sources:
+- name: Iranian cyber targeting of dissidents, activists and journalists
+  url: >-
+    https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

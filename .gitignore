@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Node / Astro
+node_modules/
+site/dist/
+site/.astro/
+
+# Local caches and scratch
+.cache/
+*.log
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Local reference material, not part of the published project
+*.docx
+
+# Local Claude Code tooling
+.claude/

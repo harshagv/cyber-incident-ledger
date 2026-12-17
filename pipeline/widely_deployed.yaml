@@ -1,0 +1,129 @@
+# Products treated as "widely deployed" for criterion C2 and the severity
+# factor of the same name (docs/INCLUSION_CRITERIA.md).
+#
+# Matching: `vendor` is compared case-insensitively against the KEV
+# `vendorProject` field. `products` are case-insensitive regular expressions
+# matched (re.search) against the KEV `product` field; "*" means every
+# product from that vendor.
+#
+# Change this list only by pull request, with a one-line reason.
+
+version: 1
+entries:
+  - vendor: Microsoft
+    products: ["*"]
+    reason: Windows, Office, Exchange, SharePoint, Edge and Azure run most enterprise estates.
+  - vendor: Apple
+    products: ["*"]
+    reason: iOS, iPadOS, macOS and Safari/WebKit have very large install bases.
+  - vendor: Google
+    products: ["Chrom", "Android", "Pixel"]
+    reason: Chrome/Chromium and Android are the most used browser and mobile OS.
+  - vendor: Android
+    products: ["*"]
+    reason: KEV sometimes lists Android as the vendor.
+  - vendor: Linux
+    products: ["Kernel"]
+    reason: Runs most servers, containers and embedded devices.
+  - vendor: Mozilla
+    products: ["Firefox", "Thunderbird"]
+    reason: Major browser and mail client.
+  - vendor: Apache
+    products: ["Log4j", "Struts", "HTTP Server", "Tomcat", "ActiveMQ", "OFBiz", "Commons"]
+    reason: Common server and library components.
+  - vendor: Cisco
+    products: ["*"]
+    reason: Dominant enterprise network equipment and VPN.
+  - vendor: Fortinet
+    products: ["*"]
+    reason: Widely used firewalls and VPN gateways.
+  - vendor: Palo Alto Networks
+    products: ["PAN-OS", "GlobalProtect", "Expedition"]
+    reason: Widely used firewalls and VPN gateways.
+  - vendor: Ivanti
+    products: ["*"]
+    reason: Connect Secure / Pulse Secure VPN and endpoint management, heavily used by government.
+  - vendor: Pulse Secure
+    products: ["*"]
+    reason: Former name of Ivanti Connect Secure.
+  - vendor: Citrix
+    products: ["*"]
+    reason: NetScaler ADC/Gateway and virtual apps are common remote-access infrastructure.
+  - vendor: VMware
+    products: ["*"]
+    reason: vCenter, ESXi and Workspace ONE underpin most virtualised data centres.
+  - vendor: Broadcom
+    products: ["VMware"]
+    reason: Current owner of VMware products.
+  - vendor: Juniper
+    products: ["*"]
+    reason: Enterprise and carrier routers and firewalls.
+  - vendor: F5
+    products: ["BIG-IP"]
+    reason: Common load balancer and access gateway.
+  - vendor: SonicWall
+    products: ["*"]
+    reason: Common SMB firewalls and VPN.
+  - vendor: Atlassian
+    products: ["Confluence", "Jira", "Bitbucket"]
+    reason: Ubiquitous collaboration tooling.
+  - vendor: Oracle
+    products: ["WebLogic", "E-Business Suite", "Java", "Database"]
+    reason: Common enterprise middleware and business systems.
+  - vendor: SAP
+    products: ["*"]
+    reason: Runs core business processes at most large enterprises.
+  - vendor: Adobe
+    products: ["Acrobat", "Reader", "ColdFusion", "Commerce", "Magento"]
+    reason: Common desktop and web-commerce software.
+  - vendor: Progress
+    products: ["MOVEit", "WS_FTP", "Telerik"]
+    reason: Widely used file-transfer and UI components.
+  - vendor: Fortra
+    products: ["GoAnywhere"]
+    reason: Widely used managed file transfer.
+  - vendor: Zimbra
+    products: ["*"]
+    reason: Common self-hosted mail server, including government.
+  - vendor: Samsung
+    products: ["Mobile"]
+    reason: Largest Android device maker.
+  - vendor: Qualcomm
+    products: ["*"]
+    reason: Chipsets in most Android phones.
+  - vendor: Arm
+    products: ["Mali"]
+    reason: GPU drivers on most Android devices.
+  - vendor: OpenSSL
+    products: ["*"]
+    reason: Underpins TLS on most servers.
+  - vendor: Check Point
+    products: ["*"]
+    reason: Common enterprise firewalls and VPN.
+  - vendor: Zyxel
+    products: ["*"]
+    reason: Very large install base of SMB and consumer network devices.
+  - vendor: ConnectWise
+    products: ["ScreenConnect"]
+    reason: Common remote-management tool, reaches many downstream customers.
+  - vendor: Kaseya
+    products: ["*"]
+    reason: Common MSP remote-management tool.
+  - vendor: SolarWinds
+    products: ["*"]
+    reason: Common network and IT management tooling.
+  - vendor: Veeam
+    products: ["*"]
+    reason: Common backup software, frequently targeted by ransomware.
+  - vendor: Jenkins
+    products: ["*"]
+    reason: Widely used build server.
+  - vendor: GitLab
+    products: ["*"]
+    reason: Widely used source and CI platform.
+  - vendor: Docker
+    products: ["*"]
+    reason: Container runtime on most cloud hosts.
+  - vendor: Kubernetes
+    products: ["*"]
+    reason: Dominant container orchestrator.

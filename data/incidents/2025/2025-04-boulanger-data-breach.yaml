@@ -1,0 +1,30 @@
+id: 2025-04-boulanger-data-breach
+title: Boulanger data breach
+date_disclosed: '2025-04-08'
+date_occurred: '2024-09-06'
+date_precision: day
+victims:
+- name: Boulanger
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 2077078
+impact_summary: >-
+  Have I Been Pwned added a breach of Boulanger covering 2,077,078 accounts on 8 April 2025; exposed data
+  included email addresses, geographic locations and latitude and longitude pairs. The breach dates from
+  6 September 2024.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Boulanger'
+  url: https://haveibeenpwned.com/Breach/Boulanger
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

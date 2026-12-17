@@ -1,0 +1,32 @@
+id: 1988-11-morris-worm
+title: Morris Worm spreads across the early internet
+date_disclosed: '1988-11-01'
+date_occurred: 1988-11
+date_precision: month
+victims:
+- name: Internet-connected computers
+  sector: multiple
+  country_iso2: null
+affected_products: []
+incident_types:
+- malware
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  A self-replicating program released in November 1988 slowed or crashed thousands of the roughly 60,000
+  computers then on the internet. Its author was later convicted under the US Computer Fraud and Abuse
+  Act.
+severity: high
+status: confirmed
+criteria_met:
+- C8
+sources:
+- name: 'FBI: The Morris Worm, 30 years since first major attack on the internet'
+  url: >-
+    https://www.fbi.gov/news/stories/morris-worm-30-years-since-first-major-attack-on-internet-110218
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

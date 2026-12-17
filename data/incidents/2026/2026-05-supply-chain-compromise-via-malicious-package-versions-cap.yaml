@@ -1,0 +1,42 @@
+id: 2026-05-supply-chain-compromise-via-malicious-package-versions-cap
+title: >-
+  Supply chain compromise via malicious package versions (@cap-js/sqlite, @cap-js/postgres, @cap-js/db-service)
+date_disclosed: '2026-05-20'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: npm
+  product: '@cap-js/sqlite'
+- vendor: npm
+  product: '@cap-js/postgres'
+- vendor: npm
+  product: '@cap-js/db-service'
+incident_types:
+- supply-chain
+- malware
+threat_actors: []
+cves:
+- CVE-2026-46421
+cve_metrics:
+- id: CVE-2026-46421
+  epss: 0.00384
+  epss_percentile: 0.34398
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into @cap-js/sqlite, @cap-js/postgres, @cap-js/db-service
+  on npm (CVE-2026-46421), published 20 May 2026. Anyone who installed the affected versions should treat
+  the host and its credentials as compromised.
+severity: notable
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: >-
+    GHSA-pvw4-cvr4-97p8: Supply chain compromise via malicious package versions (@cap-js/sqlite, @cap-js/postgres…
+  url: https://github.com/advisories/GHSA-pvw4-cvr4-97p8
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,35 @@
+id: 2026-01-raaga-data-breach
+title: Raaga data breach
+date_disclosed: '2026-01-19'
+date_occurred: '2025-12-15'
+date_precision: day
+victims:
+- name: Raaga
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 10225145
+impact_summary: >-
+  Have I Been Pwned added a breach of Raaga covering 10,225,145 accounts on 19 January 2026; exposed data
+  included ages, dates of birth and email addresses. The breach dates from 15 December 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Raaga'
+  url: https://haveibeenpwned.com/Breach/Raaga
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 7b3f0d74: Raaga'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/7B3F0D74-EBA2-436A-8372-75142C1E76DB.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

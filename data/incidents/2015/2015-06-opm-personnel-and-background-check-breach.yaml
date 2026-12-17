@@ -1,0 +1,39 @@
+id: 2015-06-opm-personnel-and-background-check-breach
+title: US Office of Personnel Management data breaches
+date_disclosed: '2015-06-04'
+date_occurred: null
+date_precision: day
+victims:
+- name: US Office of Personnel Management
+  sector: government
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+- espionage
+threat_actors: []
+cves: []
+records_affected: 20000000
+impact_summary: >-
+  OPM announced in June 2015 that personnel records of 4.2 million current and former federal employees
+  had been stolen, then in July that background investigation data on more than 20 million people was
+  also taken, exposing details used for security clearances.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C8
+sources:
+- name: 'US House Oversight Committee: The OPM Data Breach report'
+  url: >-
+    https://oversight.house.gov/report/opm-data-breach-government-jeopardized-national-security-generation/
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US House Oversight Committee: Timeline of key events (PDF)'
+  url: https://oversight.house.gov/wp-content/uploads/2016/09/Timeline-of-Key-Events-.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

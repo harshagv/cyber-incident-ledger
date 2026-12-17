@@ -1,0 +1,94 @@
+id: 2021-03-proxylogon-exchange-hafnium
+title: 'ProxyLogon: mass exploitation of Microsoft Exchange Server'
+date_disclosed: '2021-03-02'
+date_occurred: null
+date_precision: day
+victims:
+- name: Organisations running on-premises Exchange Server
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: Microsoft
+  product: Exchange Server
+incident_types:
+- zero-day-exploitation
+- exploited-vulnerability
+- espionage
+threat_actors:
+- name: HAFNIUM
+  aliases: []
+  attribution_source_url: >-
+    https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/
+  confidence: high
+cves:
+- CVE-2021-26855
+- CVE-2021-26857
+- CVE-2021-26858
+- CVE-2021-27065
+cve_metrics:
+- id: CVE-2021-26855
+  cvss: 9.1
+  cvss_version: '3.1'
+  kev: true
+  kev_date_added: '2021-11-03'
+  kev_ransomware_use: Known
+  epss: 0.99998
+  epss_percentile: 0.9999
+- id: CVE-2021-26857
+  cvss: 7.8
+  cvss_version: '3.1'
+  kev: true
+  kev_date_added: '2021-11-03'
+  kev_ransomware_use: Known
+  epss: 0.95576
+  epss_percentile: 0.99869
+- id: CVE-2021-26858
+  cvss: 7.8
+  cvss_version: '3.1'
+  kev: true
+  kev_date_added: '2021-11-03'
+  kev_ransomware_use: Known
+  epss: 0.9342
+  epss_percentile: 0.9984
+- id: CVE-2021-27065
+  cvss: 7.8
+  cvss_version: '3.1'
+  kev: true
+  kev_date_added: '2021-11-03'
+  kev_ransomware_use: Known
+  epss: 0.99912
+  epss_percentile: 0.99968
+records_affected: null
+impact_summary: >-
+  Microsoft disclosed four Exchange Server zero-days being chained by HAFNIUM, a state-sponsored group
+  operating from China. CISA issued an emergency directive, and the UK and allies later attributed the
+  activity to China's Ministry of State Security.
+severity: critical
+status: confirmed
+criteria_met:
+- C2
+- C3
+- C6
+- C8
+sources:
+- name: 'Microsoft: HAFNIUM targeting Exchange Servers with 0-day exploits'
+  url: >-
+    https://www.microsoft.com/en-us/security/blog/2021/03/02/hafnium-targeting-exchange-servers/
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'CISA Emergency Directive 21-02: Microsoft Exchange on-premises vulnerabilities'
+  url: >-
+    https://www.cisa.gov/news-events/directives/ed-21-02-mitigate-microsoft-exchange-premises-product-vulnerabilities
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: >-
+    UK government: UK and allies hold Chinese state responsible for pervasive pattern of hacking
+  url: >-
+    https://www.gov.uk/government/news/uk-and-allies-hold-chinese-state-responsible-for-a-pervasive-pattern-of-hacking
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

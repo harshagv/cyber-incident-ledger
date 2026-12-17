@@ -1,0 +1,57 @@
+id: 2010-07-stuxnet
+title: Stuxnet malware targets Siemens industrial control software
+date_disclosed: '2010-07-01'
+date_occurred: null
+date_precision: month
+victims:
+- name: Siemens WinCC / Step 7 industrial control systems
+  sector: manufacturing
+  country_iso2: null
+affected_products:
+- vendor: Siemens
+  product: SIMATIC WinCC
+- vendor: Microsoft
+  product: Windows Shell
+incident_types:
+- malware
+- zero-day-exploitation
+threat_actors: []
+cves:
+- CVE-2010-2568
+cve_metrics:
+- id: CVE-2010-2568
+  cvss: 7.8
+  cvss_version: '3.1'
+  kev: true
+  kev_date_added: '2022-09-15'
+  kev_ransomware_use: Unknown
+  epss: 0.89623
+  epss_percentile: 0.99792
+records_affected: null
+impact_summary: >-
+  Malware spreading on USB drives through a Windows shortcut-file zero-day was found to target Siemens
+  WinCC and Step 7 industrial control software. CISA's industrial control systems team issued a series
+  of advisories as it was analysed.
+severity: high
+status: confirmed
+criteria_met:
+- C3
+- C8
+sources:
+- name: 'CISA ICS advisory ICSA-10-201-01C: USB malware targeting Siemens control software'
+  url: https://www.cisa.gov/news-events/ics-advisories/icsa-10-201-01c
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Symantec: W32.Stuxnet Dossier'
+  url: https://docs.broadcom.com/doc/security-response-w32-stuxnet-dossier-11-en
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'NVD: CVE-2010-2568'
+  url: https://nvd.nist.gov/vuln/detail/CVE-2010-2568
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

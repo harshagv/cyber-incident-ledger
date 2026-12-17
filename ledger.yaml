@@ -1,0 +1,11 @@
+# Output settings for the renderers (python -m pipeline.render).
+site_url: "https://cyber-incident-ledger.harshagv.me"
+repo_url: "https://github.com/harshagv/cyber-incident-ledger"
+
+incidents_md:
+  sort: asc               # asc = oldest first, desc = newest first
+  split_bytes: 1000000    # past this size, the ledger moves to ledger/YYYY.md
+  latest_limit: 50        # entries listed under "Latest additions"
+
+feed:
+  limit: 50               # newest additions in feed.xml

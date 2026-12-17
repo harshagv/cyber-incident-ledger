@@ -1,0 +1,30 @@
+id: 2025-07-stopransomware-interlock
+title: '#StopRansomware: Interlock'
+date_disclosed: '2025-07-22'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- ransomware
+threat_actors:
+- name: Interlock
+  aliases: []
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-203a
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 22 July 2025 about ransomware activity: “#StopRansomware: Interlock”.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C5
+sources:
+- name: '#StopRansomware: Interlock'
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-203a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

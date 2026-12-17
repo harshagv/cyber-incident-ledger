@@ -1,0 +1,52 @@
+id: 2001-01-code-red-worm-iis
+title: Code Red worm exploits Microsoft IIS indexing service
+date_disclosed: '2001-01-01'
+date_occurred: '2001'
+date_precision: year
+victims:
+- name: Microsoft IIS web servers
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: Microsoft
+  product: Internet Information Services (Index Server)
+incident_types:
+- malware
+- exploited-vulnerability
+threat_actors: []
+cves:
+- CVE-2001-0500
+cve_metrics:
+- id: CVE-2001-0500
+  cvss: 10.0
+  cvss_version: '2.0'
+  kev: false
+  epss: 0.96731
+  epss_percentile: 0.99885
+records_affected: null
+impact_summary: >-
+  A worm exploiting a buffer overflow in the IIS indexing service spread among unpatched web servers,
+  although Microsoft had already published bulletin MS01-033 for the flaw. CERT/CC issued advisories CA-2001-19
+  and CA-2001-20.
+severity: high
+status: confirmed
+criteria_met:
+- C8
+sources:
+- name: 'CERT/CC: 2001 CERT Advisories (CA-2001-19/20 Code Red)'
+  url: https://www.sei.cmu.edu/library/2001-cert-advisories/
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: Microsoft Security Bulletin MS01-033
+  url: https://learn.microsoft.com/en-us/security-updates/securitybulletins/2001/ms01-033
+  tier: 2
+  kind: vendor-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'NVD: CVE-2001-0500'
+  url: https://nvd.nist.gov/vuln/detail/CVE-2001-0500
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

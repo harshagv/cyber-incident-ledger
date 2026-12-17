@@ -1,0 +1,40 @@
+id: 2026-08-ringcentral-data-breach
+title: RingCentral data breach
+date_disclosed: '2026-08-13'
+date_occurred: '2026-07-27'
+date_precision: day
+victims:
+- name: RingCentral
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1596490
+impact_summary: >-
+  Have I Been Pwned added a breach of RingCentral covering 1,596,490 accounts on 13 August 2026; exposed
+  data included email addresses, names and phone numbers. The breach dates from 27 July 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: RingCentral'
+  url: https://haveibeenpwned.com/Breach/RingCentral
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: RingCentral disclosure
+  url: https://www.ringcentral.com/trust-center/security-bulletin.html
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 32588938: RingCentral, Inc.'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/32588938-F26F-4CCE-85A8-6B986FFA6517.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

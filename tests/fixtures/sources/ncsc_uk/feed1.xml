@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://www.ncsc.gov.uk/">
+  <channel>
+    <title>Report Feed</title>
+    <link>https://www.ncsc.gov.uk/</link>
+    <description>This includes feeds from report</description>
+    <language>en</language>
+    
+    <item>
+  <title>Artificial intelligence and cyber intrusion</title>
+  <link>https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion</link>
+  <description>An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.</description>
+  <pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion</guid>
+    </item>
+<item>
+  <title>Impact of AI on cyber threat from now to 2027</title>
+  <link>https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027</link>
+  <description>An NCSC assessment highlighting the impacts on cyber threat from AI developments between now and 2027.</description>
+  <pubDate>Wed, 07 May 2025 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027</guid>
+    </item>
+<item>
+  <title>A method to assess 'forgivable' vs 'unforgivable' vulnerabilities</title>
+  <link>https://www.ncsc.gov.uk/report/a-method-to-assess-forgivable-vs-unforgivable-vulnerabilities</link>
+  <description>Research from the NCSC designed to eradicate vulnerability classes and make the top-level mitigations easier to implement.</description>
+  <pubDate>Tue, 28 Jan 2025 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/a-method-to-assess-forgivable-vs-unforgivable-vulnerabilities</guid>
+    </item>
+<item>
+  <title>The near-term impact of AI on the cyber threat</title>
+  <link>https://www.ncsc.gov.uk/report/impact-of-ai-on-cyber-threat</link>
+  <description>An NCSC assessment focusing on how AI will impact the efficacy of cyber operations and the implications for the cyber threat over the next two years.</description>
+  <pubDate>Wed, 24 Jan 2024 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/impact-of-ai-on-cyber-threat</guid>
+    </item>
+<item>
+  <title>ACD - The Sixth Year</title>
+  <link>https://www.ncsc.gov.uk/report/acd-the-sixth-year</link>
+  <description>Key findings and full report from the 6th year of the Active Cyber Defence (ACD) programme.</description>
+  <pubDate>Thu, 06 Jul 2023 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/acd-the-sixth-year</guid>
+    </item>
+<item>
+  <title>Cyber Threat Report: UK Legal Sector</title>
+  <link>https://www.ncsc.gov.uk/report/cyber-threat-report-uk-legal-sector</link>
+  <description>An updated report from the NCSC explaining how UK law firms - of all sizes - can protect themselves from common cyber threats.</description>
+  <pubDate>Thu, 22 Jun 2023 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/cyber-threat-report-uk-legal-sector</guid>
+    </item>
+<item>
+  <title>The threat from commercial cyber proliferation</title>
+  <link>https://www.ncsc.gov.uk/report/commercial-cyber-proliferation-assessment</link>
+  <description>Report informing readers about the threat to UK industry and society from commercial cyber tools and services.</description>
+  <pubDate>Wed, 19 Apr 2023 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/commercial-cyber-proliferation-assessment</guid>
+    </item>
+<item>
+  <title>ACD - The Fifth Year</title>
+  <link>https://www.ncsc.gov.uk/report/acd-the-fifth-year</link>
+  <description>Key findings from the 5th year of the Active Cyber Defence (ACD) programme.</description>
+  <pubDate>Tue, 10 May 2022 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/acd-the-fifth-year</guid>
+    </item>
+<item>
+  <title>Organisational use of Enterprise Connected Devices</title>
+  <link>https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices</link>
+  <description>Assessing the cyber security threat to UK organisations using Enterprise Connected Devices.</description>
+  <pubDate>Tue, 10 May 2022 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices</guid>
+    </item>
+<item>
+  <title>Threat report on application stores</title>
+  <link>https://www.ncsc.gov.uk/report/threat-report-on-application-stores</link>
+  <description>This report outlines the risks associated with the use of official and third party app stores.</description>
+  <pubDate>Wed, 04 May 2022 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/threat-report-on-application-stores</guid>
+    </item>
+<item>
+  <title>Malware analysis report on SparrowDoor malware</title>
+  <link>https://www.ncsc.gov.uk/report/mar-sparrowdoor</link>
+  <description>A technical analysis of a new variant of the SparrowDoor malware.</description>
+  <pubDate>Mon, 25 Apr 2022 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/mar-sparrowdoor</guid>
+    </item>
+<item>
+  <title>Vendor Security Assessment</title>
+  <link>https://www.ncsc.gov.uk/report/vendor-security-assessment</link>
+  <description>Assessing the security of network equipment.</description>
+  <pubDate>Tue, 22 Mar 2022 12:00:00 +0000</pubDate>
+    <dc:creator/>
+    <guid isPermaLink="true">https://www.ncsc.gov.uk/report/vendor-security-assessment</guid>
+    </item>
+
+
+
+
+
+
+
+
+
+  </channel>
+</rss>

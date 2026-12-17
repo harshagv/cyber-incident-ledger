@@ -1,0 +1,29 @@
+id: 2025-09-giglio-data-breach
+title: Giglio data breach
+date_disclosed: '2025-09-01'
+date_occurred: '2025-08-09'
+date_precision: day
+victims:
+- name: Giglio
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1026468
+impact_summary: >-
+  Have I Been Pwned added a breach of Giglio covering 1,026,468 accounts on 1 September 2025; exposed
+  data included email addresses, names and phone numbers. The breach dates from 9 August 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Giglio'
+  url: https://haveibeenpwned.com/Breach/Giglio
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

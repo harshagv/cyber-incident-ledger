@@ -1,0 +1,50 @@
+id: 2015-12-ukraine-power-grid-attack
+title: Cyberattack cuts power in Ukraine
+date_disclosed: '2015-12-23'
+date_occurred: '2015-12-23'
+date_precision: day
+victims:
+- name: Ukrainian regional power distribution companies
+  sector: energy
+  country_iso2: UA
+affected_products: []
+incident_types:
+- wiper
+- malware
+threat_actors:
+- name: Sandworm Team
+  aliases:
+  - Telebots
+  - Voodoo Bear
+  - Iron Viking
+  attribution_source_url: >-
+    https://www.justice.gov/archives/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  Coordinated intrusions at Ukrainian power distributors remotely opened breakers and left about 225,000
+  customers without electricity. Attackers used BlackEnergy malware and KillDisk to hinder recovery. US
+  prosecutors later charged Russian GRU officers.
+severity: critical
+status: confirmed
+criteria_met:
+- C3
+- C5
+- C6
+- C8
+sources:
+- name: >-
+    CISA ICS alert IR-ALERT-H-16-056-01: Cyber-attack against Ukrainian critical infrastructure
+  url: https://www.cisa.gov/news-events/ics-alerts/ir-alert-h-16-056-01
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US DOJ: Six Russian GRU officers charged'
+  url: >-
+    https://www.justice.gov/archives/opa/pr/six-russian-gru-officers-charged-connection-worldwide-deployment-destructive-malware-and
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,30 @@
+id: 2025-11-beckett-collectibles-data-breach
+title: Beckett Collectibles data breach
+date_disclosed: '2025-11-20'
+date_occurred: '2025-11-09'
+date_precision: day
+victims:
+- name: Beckett Collectibles
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1041238
+impact_summary: >-
+  Have I Been Pwned added a breach of Beckett Collectibles covering 1,041,238 accounts on 20 November
+  2025; exposed data included email addresses, names and phone numbers. The breach dates from 9 November
+  2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Beckett Collectibles'
+  url: https://haveibeenpwned.com/Breach/Beckett
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,36 @@
+id: 2026-06-mcbs-llc-health-data-breach
+title: MCBS, LLC health data breach
+date_disclosed: '2026-06-26'
+date_occurred: '2025-09-22'
+date_precision: day
+victims:
+- name: MCBS, LLC
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1261464
+impact_summary: >-
+  MCBS, LLC, a business associate, reported a breach affecting 1,261,464 people to the US health regulator
+  (HHS OCR) on 26 June 2026. The report lists the breach type as hacking/it incident.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: MCBS, LLC'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 0621f58c: MCBS, LLC'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/0621F58C-F018-4D9E-AC97-BCBE8C5C462C.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

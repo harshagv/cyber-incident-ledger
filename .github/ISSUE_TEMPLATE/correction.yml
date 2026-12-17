@@ -1,0 +1,31 @@
+name: Correct an entry
+description: Something in an entry is wrong, missing, or its link is dead.
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every correction needs a public source. Please do not link to leaked data,
+        leak sites, paste sites or dumps, and do not name private individuals.
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The entry's id or its page on the website.
+      placeholder: https://cyber-incident-ledger.harshagv.me/incidents/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Which field, what it says now, and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A public URL that supports the correction (not paywalled).
+    validations:
+      required: true

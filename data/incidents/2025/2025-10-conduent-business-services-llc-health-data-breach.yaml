@@ -1,0 +1,37 @@
+id: 2025-10-conduent-business-services-llc-health-data-breach
+title: Conduent Business Services LLC health data breach
+date_disclosed: '2025-10-08'
+date_occurred: 2024-10
+date_precision: day
+victims:
+- name: Conduent Business Services LLC
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 62224658
+impact_summary: >-
+  Conduent Business Services LLC, a business associate, reported a breach affecting 62,224,658 people
+  to the US health regulator (HHS OCR) on 8 October 2025. The report lists the breach type as hacking/it
+  incident.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: Conduent Business Services LLC'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident d8979bb8: Conduent Business Services'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D8979BB8-55A3-4C00-9514-38CA4F9CC389.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T18:51:39Z'

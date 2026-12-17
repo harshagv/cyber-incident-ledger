@@ -1,0 +1,39 @@
+id: 2024-02-change-healthcare-cyberattack
+title: Change Healthcare cyberattack
+date_disclosed: '2024-02-21'
+date_occurred: '2024-02-21'
+date_precision: day
+victims:
+- name: Change Healthcare (UnitedHealth Group)
+  sector: healthcare
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 192700000
+impact_summary: >-
+  Change Healthcare, a UnitedHealth Group unit that handles medical claims and payments, detected an intrusion
+  and isolated the affected systems, disrupting US healthcare billing. Notices to the US health regulator
+  put the people affected at about 192.7 million.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+- C8
+sources:
+- name: UnitedHealth Group SEC Form 8-K (21 February 2024)
+  url: https://www.sec.gov/Archives/edgar/data/731766/000073176624000045/unh-20240221.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'HHS OCR: Change Healthcare cybersecurity incident FAQ'
+  url: >-
+    https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

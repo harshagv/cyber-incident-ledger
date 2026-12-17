@@ -1,0 +1,34 @@
+id: 2026-02-canadian-tire-data-breach
+title: Canadian Tire data breach
+date_disclosed: '2026-02-25'
+date_occurred: '2025-10-02'
+date_precision: day
+victims:
+- name: Canadian Tire
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 38306562
+impact_summary: >-
+  Have I Been Pwned added a breach of Canadian Tire covering 38,306,562 accounts on 25 February 2026;
+  exposed data included dates of birth, email addresses and genders. The breach dates from 2 October 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Canadian Tire'
+  url: https://haveibeenpwned.com/Breach/CanadianTire
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+- name: Canadian Tire disclosure
+  url: https://corp.canadiantire.ca/English/Cyber-Incident/default.aspx
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

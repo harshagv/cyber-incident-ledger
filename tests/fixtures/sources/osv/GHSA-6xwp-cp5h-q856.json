@@ -1,0 +1,69 @@
+{
+ "id": "GHSA-6xwp-cp5h-q856",
+ "summary": "Malicious code in @beproduct/nestjs-auth (0.1.2 through 0.1.19) \u2014 Mini Shai-Hulud worm",
+ "details": "[text removed from fixture]",
+ "aliases": [
+  "CVE-2026-46412"
+ ],
+ "modified": "2026-09-10T03:50:45.795205720Z",
+ "published": "2026-05-19T20:28:07Z",
+ "database_specific": {
+  "cwe_ids": [
+   "CWE-506"
+  ],
+  "severity": "CRITICAL",
+  "github_reviewed": true,
+  "github_reviewed_at": "2026-05-19T20:28:07Z",
+  "nvd_published_at": null
+ },
+ "references": [
+  {
+   "type": "WEB",
+   "url": "https://github.com/BeProduct/beproduct-org-nestjs-auth/security/advisories/GHSA-6xwp-cp5h-q856"
+  },
+  {
+   "type": "PACKAGE",
+   "url": "https://github.com/BeProduct/beproduct-org-nestjs-auth"
+  },
+  {
+   "type": "WEB",
+   "url": "https://www.aikido.dev/blog/checklist-github-actions"
+  },
+  {
+   "type": "WEB",
+   "url": "https://www.aikido.dev/blog/mini-shai-hulud-is-back-tanstack-compromised"
+  }
+ ],
+ "affected": [
+  {
+   "package": {
+    "name": "@beproduct/nestjs-auth",
+    "ecosystem": "npm",
+    "purl": "pkg:npm/%40beproduct/nestjs-auth"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "0.1.2"
+      },
+      {
+       "last_affected": "0.1.19"
+      }
+     ]
+    }
+   ],
+   "database_specific": {
+    "source": "https://github.com/github/advisory-database/blob/main/advisories/github-reviewed/2026/05/GHSA-6xwp-cp5h-q856/GHSA-6xwp-cp5h-q856.json"
+   }
+  }
+ ],
+ "schema_version": "1.9.0",
+ "severity": [
+  {
+   "type": "CVSS_V3",
+   "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+---
+import "@fontsource-variable/inter";
+import "../styles/global.css";
+import "../styles/sizes.css";
+import Icon from "../components/Icon.astro";
+import { meta } from "../lib/data";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = "A curated, sourced ledger of major cybersecurity incidents, from the Morris Worm to today." } = Astro.props;
+const fullTitle = title === "Cyber Incident Ledger" ? title : `${title} · Cyber Incident Ledger`;
+const repo = "https://github.com/harshagv/cyber-incident-ledger";
+
+// Everything is served from this origin. 'wasm-unsafe-eval' lets Pagefind run its
+// WebAssembly search index; it does not allow eval() of JavaScript.
+const csp = [
+  "default-src 'none'",
+  "script-src 'self' 'wasm-unsafe-eval'",
+  "style-src 'self'",
+  "img-src 'self'",
+  "font-src 'self'",
+  "connect-src 'self'",
+  "manifest-src 'self'",
+  "base-uri 'none'",
+  "form-action 'self'",
+  "upgrade-insecure-requests",
+].join("; ");
+
+const nav = [
+  { href: "/", label: "Timeline" },
+  { href: "/explore/", label: "Explore" },
+  { href: "/stats/", label: "Stats" },
+  { href: "/about/", label: "About" },
+];
+const path = Astro.url.pathname;
+const current = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+const canonical = new URL(path, Astro.site);
+const updated = new Date(meta.generatedAt);
+const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: "UTC" }) + " UTC";
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content={csp} />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/atom+xml" title="Cyber Incident Ledger: new additions" href="/feed.xml" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <script is:inline src="/theme.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="Cyber Incident Ledger, home"><img src="/favicon.svg" alt="" width="24" height="24" /><span aria-hidden="true">Cyber Incident Ledger</span></a>
+        <nav class="nav" aria-label="Main">
+          {nav.map((n) => <a href={n.href} class:list={{ "nav-home": n.href === "/" }} aria-current={current(n.href) ? "page" : undefined}>{n.label}</a>)}
+        </nav>
+        <a class="icon-btn" href="/search/" aria-label="Search"><Icon name="search" /></a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme" hidden>
+          <Icon name="sun" /><Icon name="moon" />
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <section>
+            <h2>Download the data</h2>
+            <ul>
+              <li><a href="/incidents.json" download>incidents.json <span class="visually-hidden">(all incidents, JSON)</span></a></li>
+              <li><a href="/INCIDENTS.md" download>INCIDENTS.md <span class="visually-hidden">(the ledger, Markdown)</span></a></li>
+              <li><a href="/feed.xml">feed.xml <span class="visually-hidden">(Atom feed of new additions)</span></a></li>
+            </ul>
+          </section>
+          <section>
+            <h2>Project</h2>
+            <ul>
+              <li><a href="/about/">Methodology and criteria</a></li>
+              <li><a href={repo}>Source on GitHub</a></li>
+              <li><a href={`${repo}/blob/main/README.md#correcting-an-entry`}>Correct an entry</a></li>
+            </ul>
+          </section>
+          <section>
+            <h2>Licences</h2>
+            <ul>
+              <li><a href={`${repo}/blob/main/LICENSE`}>Code: MIT</a></li>
+              <li><a href="https://creativecommons.org/licenses/by/4.0/">Data: CC BY 4.0</a></li>
+            </ul>
+          </section>
+        </div>
+        <p class="footer-note">
+          Linked sources keep their own rights; this site stores only headlines, short summaries in its own
+          words and links. No trackers, no analytics, no cookies. Data updated {updatedText}.
+        </p>
+      </div>
+    </footer>
+    <script>
+      import "../scripts/theme-toggle.js";
+    </script>
+  </body>
+</html>

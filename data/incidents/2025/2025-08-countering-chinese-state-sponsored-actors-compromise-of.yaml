@@ -1,0 +1,61 @@
+id: 2025-08-countering-chinese-state-sponsored-actors-compromise-of
+title: >-
+  Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage
+  System
+date_disclosed: '2025-08-27'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: Salt Typhoon
+  aliases: []
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a
+  confidence: high
+cves:
+- CVE-2024-21887
+- CVE-2023-46805
+- CVE-2024-3400
+- CVE-2023-20273
+- CVE-2023-20198
+- CVE-2018-0171
+cve_metrics:
+- id: CVE-2018-0171
+  epss: 0.99479
+  epss_percentile: 0.99943
+- id: CVE-2023-20198
+  epss: 0.99781
+  epss_percentile: 0.99955
+- id: CVE-2023-20273
+  epss: 0.92938
+  epss_percentile: 0.99834
+- id: CVE-2023-46805
+  epss: 0.99984
+  epss_percentile: 0.99982
+- id: CVE-2024-21887
+  epss: 0.99999
+  epss_percentile: 1.0
+- id: CVE-2024-3400
+  epss: 0.99999
+  epss_percentile: 1.0
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 27 August 2025 about a state-linked intrusion campaign: “Countering Chinese
+  State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage System”. The advisory
+  attributes the activity to China-linked actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C6
+sources:
+- name: >-
+    Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage
+    System
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

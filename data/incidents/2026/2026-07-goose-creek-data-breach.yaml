@@ -1,0 +1,29 @@
+id: 2026-07-goose-creek-data-breach
+title: Goose Creek data breach
+date_disclosed: '2026-07-15'
+date_occurred: '2026-06-09'
+date_precision: day
+victims:
+- name: Goose Creek
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 6574121
+impact_summary: >-
+  Have I Been Pwned added a breach of Goose Creek covering 6,574,121 accounts on 15 July 2026; exposed
+  data included email addresses, names and phone numbers. The breach dates from 9 June 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Goose Creek'
+  url: https://haveibeenpwned.com/Breach/GooseCreek
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

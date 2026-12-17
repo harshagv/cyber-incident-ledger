@@ -1,0 +1,29 @@
+id: 2025-10-myvidster-data-breach
+title: MyVidster data breach
+date_disclosed: '2025-10-27'
+date_occurred: '2025-10-24'
+date_precision: day
+victims:
+- name: MyVidster
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 3864364
+impact_summary: >-
+  Have I Been Pwned added a breach of MyVidster covering 3,864,364 accounts on 27 October 2025; exposed
+  data included email addresses, profile photos and usernames. The breach dates from 24 October 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: MyVidster'
+  url: https://haveibeenpwned.com/Breach/MyVidster2025
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

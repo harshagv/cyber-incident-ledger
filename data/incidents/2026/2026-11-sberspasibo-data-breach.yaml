@@ -1,0 +1,30 @@
+id: 2026-11-sberspasibo-data-breach
+title: СберСпасибо (SberSpasibo) data breach
+date_disclosed: '2026-11-11'
+date_occurred: '2023-03-09'
+date_precision: day
+victims:
+- name: СберСпасибо (SberSpasibo)
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 3288711
+impact_summary: >-
+  Have I Been Pwned added a breach of СберСпасибо (SberSpasibo) covering 3,288,711 accounts on 11 November
+  2026; exposed data included bank card numbers, dates of birth and email addresses. The breach dates
+  from 9 March 2023.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: СберСпасибо (SberSpasibo)'
+  url: https://haveibeenpwned.com/Breach/SberSpasibo
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

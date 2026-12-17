@@ -1,0 +1,75 @@
+---
+import Base from "../layouts/Base.astro";
+import IncidentRow from "../components/IncidentRow.astro";
+import Icon from "../components/Icon.astro";
+import { incidents, type Incident } from "../lib/data";
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const byYear = new Map<string, Map<string, Incident[]>>();
+for (const inc of incidents) {
+  const year = inc.date_disclosed.slice(0, 4);
+  const month = inc.date_precision === "year" ? "Month not known" : MONTHS[Number(inc.date_disclosed.slice(5, 7)) - 1];
+  if (!byYear.has(year)) byYear.set(year, new Map());
+  const months = byYear.get(year)!;
+  if (!months.has(month)) months.set(month, []);
+  months.get(month)!.push(inc);
+}
+const years = [...byYear.keys()];
+const first = years[0];
+const last = years[years.length - 1];
+const sources = new Set(incidents.flatMap((i) => i.sources.map((s) => s.url))).size;
+const critical = incidents.filter((i) => i.severity === "critical").length;
+const landmarks = incidents.filter((i) => i.criteria_met.includes("C8")).length;
+const yearTotal = (m: Map<string, Incident[]>) => [...m.values()].reduce((n, l) => n + l.length, 0);
+---
+<Base title="Cyber Incident Ledger">
+  <section class="hero wrap">
+    <p class="eyebrow">{first}–{last}</p>
+    <h1>Every major cyber incident.<br />Sourced.</h1>
+    <p class="lede">
+      A curated ledger of {incidents.length} incidents, from the Morris Worm to this week's government advisories.
+      Each entry links to the agency, regulator or vendor that confirmed it.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/explore/">Explore incidents <Icon name="arrow" /></a>
+      <a class="btn btn-secondary" href="/about/">How entries are chosen</a>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="figures">
+      <p class="figure"><span class="figure-num">{incidents.length}</span><span class="figure-label">incidents</span></p>
+      <p class="figure"><span class="figure-num">{landmarks}</span><span class="figure-label">landmark incidents</span></p>
+      <p class="figure"><span class="figure-num">{critical}</span><span class="figure-label">rated critical</span></p>
+      <p class="figure"><span class="figure-num">{sources}</span><span class="figure-label">source links</span></p>
+    </div>
+  </div>
+
+  <nav class="year-jump" aria-label="Jump to year">
+    <ol class="wrap">
+      {years.map((y) => <li><a href={`#y${y}`}>{y}</a></li>)}
+    </ol>
+  </nav>
+
+  <div class="wrap">
+    <div class="timeline">
+      {[...byYear.entries()].map(([year, months]) => (
+        <section class="year" id={`y${year}`} aria-labelledby={`h${year}`}>
+          <h2 class="year-marker" id={`h${year}`}>
+            {year}<span class="year-count">{yearTotal(months)} {yearTotal(months) === 1 ? "incident" : "incidents"}</span>
+          </h2>
+          <div class="year-body">
+            {[...months.entries()].map(([month, items]) => (
+              <>
+                {(months.size > 1 || items.length > 3) && <h3 class="month">{month} {year}</h3>}
+                <ol class="rows">
+                  {items.map((inc) => <IncidentRow inc={inc} mode="timeline" />)}
+                </ol>
+              </>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

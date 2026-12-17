@@ -1,0 +1,43 @@
+id: 2026-08-stopransomware-gunra-ransomware
+title: '#StopRansomware: Gunra Ransomware'
+date_disclosed: '2026-08-05'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- ransomware
+threat_actors:
+- name: Gunra
+  aliases: []
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-222a
+  confidence: high
+cves:
+- CVE-2024-55591
+- CVE-2025-24472
+cve_metrics:
+- id: CVE-2024-55591
+  cvss: 9.8
+  cvss_version: '3.1'
+  epss: 0.95938
+  epss_percentile: 0.99874
+- id: CVE-2025-24472
+  cvss: 8.1
+  cvss_version: '3.1'
+  epss: 0.07188
+  epss_percentile: 0.9457
+records_affected: null
+impact_summary: >-
+  CISA published an advisory on 5 August 2026 about ransomware activity: “#StopRansomware: Gunra Ransomware”.
+severity: high
+status: confirmed
+criteria_met:
+- C3
+- C5
+sources:
+- name: '#StopRansomware: Gunra Ransomware'
+  url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-222a
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

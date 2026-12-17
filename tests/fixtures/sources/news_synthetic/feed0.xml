@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC fixture for signal detection. Organisations, people and URLs are made up. -->
+<rss version="2.0"><channel><title>Synthetic News</title><link>https://news.example.org/</link><description>test</description>
+<item><title>Example Health Systems confirms ransomware attack disrupted hospital services</title>
+<link>https://news.example.org/2026/12/example-health-ransomware</link><pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+<description>Ambulances were diverted after systems went offline.</description></item>
+<item><title>Sample Telecom says 12.5 million customers affected by data breach</title>
+<link>https://news.example.org/2026/12/sample-telecom-breach?utm_source=rss</link><pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
+<description>The company notified regulators.</description></item>
+<item><title>Popular npm package compromised in supply chain attack</title>
+<link>https://news.example.org/2026/12/npm-supply-chain</link><pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+<description>Attackers published malicious versions. Tracked as CVE-2026-33333.</description></item>
+<item><title>Jane Smith says hackers stole her data</title>
+<link>https://news.example.org/2026/12/person</link><pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+<description>A private individual; must never become a victim name.</description></item>
+<item><title>How to choose a password manager</title>
+<link>https://news.example.org/2026/12/howto</link><pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+<description>Evergreen advice.</description></item>
+<item><title>Leak site posts Example Corp data</title>
+<link>http://leaksiteexample.onion/post</link><pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+<description>Onion link must be dropped.</description></item>
+</channel></rss>

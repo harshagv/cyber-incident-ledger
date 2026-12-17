@@ -1,0 +1,31 @@
+id: 2007-01-tjx-payment-card-intrusion
+title: TJX Companies payment card systems intrusion
+date_disclosed: '2007-01-17'
+date_occurred: null
+date_precision: day
+victims:
+- name: The TJX Companies, Inc.
+  sector: retail
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  The retailer behind T.J. Maxx, Marshalls and HomeGoods announced that intruders had accessed the computer
+  systems that process and store information on customer card transactions.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: TJX press release, SEC Form 8-K exhibit 99.1 (17 January 2007)
+  url: https://www.sec.gov/Archives/edgar/data/109198/000095013507000226/b63779txexv99w1.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

@@ -1,0 +1,29 @@
+id: 2025-12-wired-data-breach
+title: WIRED data breach
+date_disclosed: '2025-12-27'
+date_occurred: '2025-09-08'
+date_precision: day
+victims:
+- name: WIRED
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 2364431
+impact_summary: >-
+  Have I Been Pwned added a breach of WIRED covering 2,364,431 accounts on 27 December 2025; exposed data
+  included dates of birth, display names and email addresses. The breach dates from 8 September 2025.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: WIRED'
+  url: https://haveibeenpwned.com/Breach/WIRED
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'

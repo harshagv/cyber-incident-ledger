@@ -1,0 +1,30 @@
+id: 2025-11-china-software-developer-network-data-breach
+title: China Software Developer Network data breach
+date_disclosed: '2025-11-27'
+date_occurred: '2011-12-21'
+date_precision: day
+victims:
+- name: China Software Developer Network
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 6414990
+impact_summary: >-
+  Have I Been Pwned added a breach of China Software Developer Network covering 6,414,990 accounts on
+  27 November 2025; exposed data included email addresses, passwords and usernames. The breach dates from
+  21 December 2011.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: China Software Developer Network'
+  url: https://haveibeenpwned.com/Breach/CSDN
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-17T16:55:09Z'
+first_seen: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-17T16:55:09Z'
