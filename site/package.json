@@ -18,10 +18,16 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
+    "@types/d3-geo": "^3.1.1",
     "@types/node": "^24.19.5",
+    "@types/topojson-client": "^3.1.5",
+    "d3-geo": "^3.1.2",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
+    "i18n-iso-countries": "^7.14.0",
     "pagefind": "1.6.0",
-    "typescript": "^6.0.3"
+    "topojson-client": "^3.1.0",
+    "typescript": "^6.0.3",
+    "world-atlas": "^2.0.2"
   }
 }

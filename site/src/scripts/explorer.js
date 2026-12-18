@@ -25,6 +25,30 @@ function settle(rows) {
   });
 }
 
+// Rows already on screen glide to their new places when a filter or the sort order changes.
+// Only on-screen rows get a view-transition name, so the cost stays small with hundreds of rows.
+const inView = (el) => {
+  const r = el.getBoundingClientRect();
+  return r.bottom > 0 && r.top < window.innerHeight;
+};
+function glide(update) {
+  if (!motion || !document.startViewTransition) return update();
+  const moving = items.filter((li) => !li.hidden && inView(li)).slice(0, 40);
+  for (const li of moving) {
+    li.style.viewTransitionName = `r-${li.dataset.id}`; // ids are slugs; the prefix makes them valid names
+    li.classList.add("vt-row");
+  }
+  document.documentElement.classList.add("vt-list");
+  const done = () => {
+    for (const li of moving) {
+      li.style.viewTransitionName = "";
+      li.classList.remove("vt-row");
+    }
+    document.documentElement.classList.remove("vt-list");
+  };
+  document.startViewTransition(update).finished.then(done, done);
+}
+
 const field = (name) => form.elements.namedItem(name);
 const has = (value, sep, wanted) => (value ? value.split(sep).includes(wanted) : false);
 
@@ -96,16 +120,20 @@ function apply() {
 }
 
 let timer;
-form.addEventListener("input", () => {
+form.addEventListener("input", (event) => {
+  if (event.target instanceof HTMLSelectElement) return; // selects are handled on change
   clearTimeout(timer);
   timer = setTimeout(apply, 120);
 });
-form.addEventListener("change", apply);
+form.addEventListener("change", () => {
+  clearTimeout(timer);
+  glide(apply);
+});
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   apply();
 });
-form.addEventListener("reset", () => setTimeout(apply));
+form.addEventListener("reset", () => setTimeout(() => glide(apply)));
 
 readUrl();
 apply();

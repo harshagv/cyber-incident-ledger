@@ -21,6 +21,7 @@ export type GuideDoc = {
   group: GuideGroup;
   source: string; // path in the repository
   Content: MarkdownInstance<Record<string, never>>["Content"];
+  headings: { depth: number; slug: string; text: string }[];
 };
 
 // reading order; anything not listed sorts after, alphabetically
@@ -69,6 +70,7 @@ export const guide: GuideDoc[] = Object.entries(modules)
       group,
       source: `docs/incident-response/${key}.md`,
       Content: mod.Content,
+      headings: mod.getHeadings?.() ?? [],
       ...describe(raw[path] ?? ""),
     };
   })

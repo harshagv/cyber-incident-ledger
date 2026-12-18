@@ -122,3 +122,15 @@ export const isWebUrl = (u: string) => {
     return false;
   }
 };
+
+// Days from first activity to public disclosure, only where both dates are known to the day.
+export function disclosureGap(inc: Pick<Incident, "date_occurred" | "date_disclosed" | "date_precision">): number | null {
+  if (inc.date_precision !== "day" || inc.date_occurred?.length !== 10) return null;
+  const days = Math.round((Date.parse(inc.date_disclosed) - Date.parse(inc.date_occurred)) / 86_400_000);
+  return days >= 0 ? days : null;
+}
+const gaps = incidents.map(disclosureGap).filter((g): g is number => g !== null).sort((a, b) => a - b);
+export const gapStats = {
+  count: gaps.length,
+  median: gaps.length ? Math.round(gaps.length % 2 ? gaps[(gaps.length - 1) / 2] : (gaps[gaps.length / 2 - 1] + gaps[gaps.length / 2]) / 2) : 0,
+};

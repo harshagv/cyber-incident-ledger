@@ -1,0 +1,59 @@
+---
+// Six landmark incidents told one at a time: a sticky stage (year, scale, a dot on a 1988-to-now
+// axis) changes as each step reaches the middle of the screen. Every word comes from the entries
+// themselves; the stage repeats what the steps say, so it is hidden from screen readers.
+import { displayDate, formatNumber, incidents, typeLabel, type Incident } from "../lib/data";
+
+const IDS = [
+  "1988-11-morris-worm",
+  "2010-07-stuxnet",
+  "2016-09-yahoo-account-data-theft",
+  "2017-05-wannacry-ransomware",
+  "2024-02-change-healthcare-cyberattack",
+  "2025-02-bybit-exchange-theft-tradertraitor",
+];
+const steps = IDS.map((id) => incidents.find((i) => i.id === id)).filter((i): i is Incident => !!i);
+const startYear = Number(incidents[0].date_disclosed.slice(0, 4));
+const endYear = Number(incidents[incidents.length - 1].date_disclosed.slice(0, 4)) + 1;
+const at = (iso: string) => {
+  const y = Number(iso.slice(0, 4)) + (Number(iso.slice(5, 7) || 6) - 1) / 12;
+  return Math.round(((y - startYear) / (endYear - startYear)) * 100);
+};
+const scale = (i: Incident) =>
+  i.funds_stolen_usd != null
+    ? `US$${(i.funds_stolen_usd / 1e9).toLocaleString("en-GB", { maximumFractionDigits: 2 })} billion stolen`
+    : i.records_affected != null
+      ? `${formatNumber(i.records_affected)} records`
+      : i.incident_types.map(typeLabel).join(" · ");
+const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+const howMany = WORDS[steps.length] ?? String(steps.length);
+const decades = [1990, 2000, 2010, 2020].filter((d) => d > startYear && d < endYear);
+---
+{steps.length > 1 && (
+  <section class="story wrap" aria-labelledby="story-title">
+    <header class="story-head">
+      <h2 id="story-title">Four decades in {howMany} incidents</h2>
+      <p class="lede">Landmark entries from the ledger, in order. Each one links to its full, sourced record.</p>
+    </header>
+    <div class="story-body">
+      <div class="story-stage" aria-hidden="true">
+        <p class="story-year">{steps[0].date_disclosed.slice(0, 4)}</p>
+        <p class="story-scale">{scale(steps[0])}</p>
+        <div class="story-axis">
+          {decades.map((d) => <span class={`story-decade lx-${at(`${d}-01-01`)}`}>{d}</span>)}
+          {steps.map((s, k) => <span class:list={["story-mark", `lx-${at(s.date_disclosed)}`, { "is-active": k === 0 }]}></span>)}
+          <span class={`story-dot lx-${at(steps[0].date_disclosed)}`}></span>
+        </div>
+      </div>
+      <ol class="story-steps">
+        {steps.map((s, k) => (
+          <li class="story-step" data-step={k} data-at={at(s.date_disclosed)} data-year={s.date_disclosed.slice(0, 4)} data-scale={scale(s)}>
+            <p class="story-date"><time datetime={s.date_disclosed}>{displayDate(s)}</time></p>
+            <h3><a href={`/incidents/${s.id}/`}>{s.title}</a></h3>
+            <p>{s.impact_summary}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+)}

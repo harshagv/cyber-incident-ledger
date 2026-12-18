@@ -1,0 +1,55 @@
+---
+// Every incident as one tick on a 1988-to-now line: landmarks above, automatically collected entries below.
+// Tick height carries severity, so the strip never relies on colour alone.
+import { incidents } from "../lib/data";
+
+const W = 1000;
+const first = Date.UTC(Number(incidents[0].date_disclosed.slice(0, 4)), 0, 1);
+const lastDate = incidents[incidents.length - 1].date_disclosed;
+const last = Date.UTC(Number(lastDate.slice(0, 4)) + 1, 0, 1);
+const pos = (iso: string) => {
+  const [y, m = "06", d = "15"] = iso.split("-");
+  return ((Date.UTC(Number(y), Number(m) - 1, Number(d)) - first) / (last - first)) * W;
+};
+const HEIGHT = { critical: 40, high: 27, notable: 15 } as const;
+const ticks = incidents.map((i) => ({
+  x: Math.round(pos(i.date_disclosed) * 10) / 10,
+  h: HEIGHT[i.severity as keyof typeof HEIGHT] ?? 15,
+  sev: i.severity,
+  landmark: i.criteria_met.includes("C8"),
+}));
+const landmarks = ticks.filter((t) => t.landmark).length;
+const collected = ticks.length - landmarks;
+const firstCollected = incidents.filter((i) => !i.criteria_met.includes("C8")).map((i) => i.date_disclosed)[0]?.slice(0, 4);
+const startYear = new Date(first).getUTCFullYear();
+const endYear = new Date(last).getUTCFullYear();
+const decades = [];
+for (let y = Math.ceil(startYear / 10) * 10; y < endYear; y += 10) decades.push(y);
+const labels = [startYear, ...decades.filter((d) => d - startYear > 3), endYear - 1].map((y) => ({
+  y,
+  at: Math.round((pos(`${y}-01-01`) / W) * 100),
+}));
+---
+<figure class="strip wrap" aria-labelledby="strip-caption">
+  <svg class="strip-svg" viewBox={`0 0 ${W} 100`} preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <line class="strip-axis" x1="0" x2={W} y1="50" y2="50" vector-effect="non-scaling-stroke" />
+    {ticks.map((t) => (
+      <line
+        class={`strip-tick t-${t.sev}`}
+        x1={t.x}
+        x2={t.x}
+        y1={t.landmark ? 47 : 53}
+        y2={t.landmark ? 47 - t.h : 53 + t.h}
+        vector-effect="non-scaling-stroke"
+      />
+    ))}
+  </svg>
+  <div class="strip-years" aria-hidden="true">
+    {labels.map((l) => <span class={`lx-${l.at}`}>{l.y}</span>)}
+  </div>
+  <figcaption id="strip-caption" class="strip-caption">
+    <span><span class="strip-key" aria-hidden="true">↑</span>Above the line: {landmarks} landmark incidents since {startYear}</span>
+    <span><span class="strip-key" aria-hidden="true">↓</span>Below: {collected} collected automatically since {firstCollected}</span>
+    <span class="muted">Taller ticks are more severe.</span>
+  </figcaption>
+</figure>

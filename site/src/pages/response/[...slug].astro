@@ -19,6 +19,10 @@ const groups: { name: string; items: GuideDoc[] }[] = [
 ];
 const isIndex = doc.key === "README";
 const download = doc.group === "templates" ? `/response/${doc.key}.md` : null;
+// "On this page": the page's top-level sections (its first heading is the page title)
+const body = doc.headings.slice(1);
+const top = Math.min(...body.map((h) => h.depth));
+const sections = body.filter((h) => h.depth === top && h.slug);
 const navLabel = (d: GuideDoc) => (d.key === "README" ? "Overview" : d.title.replace(/^Worked example: /, ""));
 ---
 <Base title={isIndex ? "Incident response guide" : `${doc.title} · Incident response guide`} description={doc.description}>
@@ -46,6 +50,12 @@ const navLabel = (d: GuideDoc) => (d.key === "README" ? "Overview" : d.title.rep
         </p>
       </article>
       <nav class="guide-nav" aria-label="Incident response guide">
+        {sections.length >= 3 && (
+          <section class="guide-toc">
+            <h2>On this page</h2>
+            <ul>{sections.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+          </section>
+        )}
         {groups.filter((g) => g.items.length).map((g) => (
           <section>
             <h2>{g.name}</h2>

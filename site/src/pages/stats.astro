@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import ColumnChart from "../components/ColumnChart.astro";
 import BarChart from "../components/BarChart.astro";
+import WorldMap from "../components/WorldMap.astro";
 import Icon from "../components/Icon.astro";
 import { incidents, label, sectorLabel, SEVERITIES, typeLabel } from "../lib/data";
 
@@ -73,6 +74,7 @@ const firstCollected = incidents.filter((i) => !i.criteria_met.includes("C8")).m
       data={sectorData}
       column="Sector"
     />
+    <WorldMap />
   </div>
   <script>
     import "../scripts/charts.js";

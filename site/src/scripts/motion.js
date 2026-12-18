@@ -71,14 +71,76 @@ if (motion) {
 
 // ---------- Charts: draw in when first seen ----------
 
-for (const chart of document.querySelectorAll(".chart")) {
+for (const chart of document.querySelectorAll(".chart, .dwell")) {
   // stagger index; a CSSOM write, which the CSP allows (style attributes in markup it does not)
-  chart.querySelectorAll(".col-bar, .hbar").forEach((bar, i) => bar.style.setProperty("--i", String(i)));
+  chart.querySelectorAll(".col-bar, .hbar, .map-dot").forEach((bar, i) => bar.style.setProperty("--i", String(i)));
 }
 if (motion) {
-  onFirstSight([...document.querySelectorAll(".chart")], (c) => c.classList.add("is-drawn"), 0.3);
+  onFirstSight([...document.querySelectorAll(".chart, .dwell")], (c) => c.classList.add("is-drawn"), 0.3);
 } else {
-  document.querySelectorAll(".chart").forEach((c) => c.classList.add("is-drawn"));
+  document.querySelectorAll(".chart, .dwell").forEach((c) => c.classList.add("is-drawn"));
+}
+
+// ---------- Home: the story's stage follows the step being read ----------
+
+const story = document.querySelector(".story");
+if (story && io) {
+  const yearEl = story.querySelector(".story-year");
+  const scaleEl = story.querySelector(".story-scale");
+  const dot = story.querySelector(".story-dot");
+  const marks = [...story.querySelectorAll(".story-mark")];
+  const steps = [...story.querySelectorAll(".story-step")];
+  const easing = "cubic-bezier(0.16, 1, 0.3, 1)";
+  let shownYear = Number(yearEl.textContent);
+  let active = null;
+  root.classList.add("story-live");
+
+  const rollYear = (to) => {
+    const from = shownYear;
+    shownYear = to;
+    if (!motion || from === to) {
+      yearEl.textContent = String(to);
+      return;
+    }
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / 900);
+      yearEl.textContent = String(Math.round(from + (to - from) * easeOutExpo(t)));
+      if (t < 1 && shownYear === to) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+
+  const show = (step) => {
+    if (step === active) return;
+    active?.classList.remove("is-active");
+    step.classList.add("is-active");
+    active = step;
+    const k = Number(step.dataset.step);
+    marks.forEach((m, i) => m.classList.toggle("is-active", i <= k));
+    rollYear(Number(step.dataset.year));
+    scaleEl.textContent = step.dataset.scale;
+    // the dot glides along the axis (Web Animations write no style attribute, so the CSP allows them)
+    dot.animate([{ left: `${step.dataset.at}%` }], { duration: motion ? 900 : 0, easing, fill: "forwards" });
+    if (motion) {
+      scaleEl.animate(
+        [
+          { opacity: 0, transform: "translateY(8px)" },
+          { opacity: 1, transform: "none" },
+        ],
+        { duration: 500, easing },
+      );
+    }
+  };
+
+  show(steps[0]);
+  const spy = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) if (e.isIntersecting) show(e.target);
+    },
+    { rootMargin: "-45% 0px -45% 0px" },
+  );
+  steps.forEach((s) => spy.observe(s));
 }
 
 // ---------- Timeline: which year is being read ----------
@@ -131,6 +193,32 @@ if (jump && years.length && io) {
   );
   years.forEach((y) => spy.observe(y));
   window.addEventListener("resize", () => current && place(links.get(current.id)), { passive: true });
+}
+
+// ---------- Response guide: "On this page" follows the section being read ----------
+
+const toc = document.querySelector(".guide-toc");
+if (toc) {
+  const links = new Map([...toc.querySelectorAll("a")].map((a) => [decodeURIComponent(a.hash.slice(1)), a]));
+  const heads = [...links.keys()].map((id) => document.getElementById(id)).filter(Boolean);
+  // the current section is the last heading that has passed a line a third of the way down
+  const mark = () => {
+    const line = window.innerHeight / 3;
+    const current = heads.filter((h) => h.getBoundingClientRect().top <= line).pop() ?? heads[0];
+    for (const [id, a] of links) {
+      if (id === current?.id) a.setAttribute("aria-current", "location");
+      else a.removeAttribute("aria-current");
+    }
+  };
+  let pending = 0;
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!pending) pending = requestAnimationFrame(() => ((pending = 0), mark()));
+    },
+    { passive: true },
+  );
+  mark();
 }
 
 // ---------- Cards: a soft spotlight that follows the pointer ----------

@@ -2,7 +2,8 @@
 import Base from "../../layouts/Base.astro";
 import Badges from "../../components/Badges.astro";
 import {
-  countryName, CRITERIA, displayDate, sectorLabel, typeLabel, formatNumber, incidents, isWebUrl, label, TIER_LABEL, type Incident,
+  countryName, CRITERIA, disclosureGap, displayDate, gapStats, sectorLabel, typeLabel, formatNumber, incidents, isWebUrl, label, TIER_LABEL,
+  type Incident,
 } from "../../lib/data";
 import { PLAYBOOK } from "../../lib/guide";
 
@@ -26,6 +27,12 @@ const pct = (n: number | null | undefined) => (n == null ? "–" : `${(n * 100).
 const attack = (t: string) => `https://attack.mitre.org/techniques/${t.replace(".", "/")}/`;
 // one link per playbook section, in the order the entry lists its types
 const playbooks = [...new Map(inc.incident_types.filter((t) => PLAYBOOK[t]).map((t) => [PLAYBOOK[t].anchor, PLAYBOOK[t]])).values()];
+// time to disclosure: this incident against the ledger's median, on one scale
+const gap = disclosureGap(inc);
+const gapMax = Math.max(gap ?? 0, gapStats.median, 1);
+// the longer bar takes 55% of the track, leaving room for its label on narrow screens
+const gapW = (v: number) => (v === 0 ? 0 : Math.max(1, Math.round((v / gapMax) * 55)));
+const daysText = (n: number) => (n >= 730 ? `about ${Math.round(n / 365.25)} years` : `${formatNumber(n)} ${n === 1 ? "day" : "days"}`);
 const confidence: Record<string, string> = { high: "high confidence", medium: "medium confidence", low: "low confidence" };
 ---
 <Base title={inc.title} description={inc.impact_summary}>
@@ -97,6 +104,32 @@ const confidence: Record<string, string> = { high: "high confidence", medium: "m
         )}
       </dl>
     </section>
+
+    {gap !== null && (
+      <section class="panel dwell" aria-labelledby="dwell" data-pagefind-ignore>
+        <h2 id="dwell">Time to disclosure</h2>
+        <p class="chart-note">
+          From the first known activity ({occurredText}) to public disclosure ({displayDate(inc)}), set against the
+          median for the {gapStats.count} incidents in the ledger where both dates are known to the day.
+        </p>
+        <ul class="hbars" aria-label="Time to disclosure, bar chart">
+          <li class="hbar-row">
+            <span class="hbar-label">This incident</span>
+            <span class="hbar-track">
+              <span class={`hbar bw-${gapW(gap)}`} aria-hidden="true"></span>
+              <span class="hbar-value">{daysText(gap)}</span>
+            </span>
+          </li>
+          <li class="hbar-row">
+            <span class="hbar-label">Ledger median</span>
+            <span class="hbar-track">
+              <span class={`hbar hbar-muted bw-${gapW(gapStats.median)}`} aria-hidden="true"></span>
+              <span class="hbar-value">{daysText(gapStats.median)}</span>
+            </span>
+          </li>
+        </ul>
+      </section>
+    )}
 
     {inc.cves.length > 0 && (
       <section class="panel" aria-labelledby="cves">

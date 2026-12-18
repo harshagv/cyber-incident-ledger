@@ -9,7 +9,15 @@
   /* a long, soft landing: fast start, gentle settle */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  /* a real spring (overshoot, settle) as a linear() curve; browsers without linear() keep --ease-spring */
+  --spring: var(--ease-spring);
   --glow: light-dark(rgb(0 113 227 / 0.07), rgb(41 151 255 / 0.12));
+}
+
+@supports (transition-timing-function: linear(0, 1)) {
+  :root {
+    --spring: linear(0, 0.25 6%, 0.78 16%, 1.04 26%, 1.08 32%, 1.02 44%, 0.99 56%, 1);
+  }
 }
 
 /* Headline accent: the same orange-to-blue as the timeline's progress line. */
@@ -41,6 +49,11 @@
   transform: scaleX(0);
   display: none;
   pointer-events: none;
+}
+
+/* Time to disclosure: the median is the reference, so it is drawn in the secondary ink */
+.hbar-muted {
+  background: var(--text-2);
 }
 
 /* Cursor spotlight on cards: a faint glow that follows the pointer (set by motion.js). */
@@ -154,6 +167,19 @@
     animation-duration: 0.35s;
   }
 
+  /* Explore: on-screen rows glide to their new places; the rest of the page swaps without a fade */
+  .vt-row {
+    view-transition-class: row;
+  }
+  html.vt-list::view-transition-old(root),
+  html.vt-list::view-transition-new(root) {
+    animation: none;
+  }
+  html.vt-list::view-transition-group(*.row) {
+    animation-duration: 0.5s;
+    animation-timing-function: var(--ease-out);
+  }
+
   /* theme switch: the new theme spreads out in a circle from the button (theme-toggle.js) */
   html.theme-vt::view-transition-group(*) {
     animation: none;
@@ -191,12 +217,20 @@
   .incident-head > .arrived {
     animation: none;
   }
+  /* the ledger strip sweeps in from the first incident to the latest */
+  .strip-svg {
+    animation: sweep 1.8s 0.35s var(--ease-out) both;
+  }
+  .strip-years,
+  .strip-caption {
+    animation: rise 0.9s 0.9s var(--ease-out) both;
+  }
   .hero-accent {
     animation: sheen 2.4s 0.5s var(--ease-out) both;
   }
   .btn-primary {
     transition:
-      transform 0.35s var(--ease-spring),
+      transform 0.45s var(--spring),
       background-color 0.2s var(--ease),
       box-shadow 0.35s var(--ease);
   }
@@ -231,6 +265,16 @@
       display: block;
       animation: progress-x linear both;
       animation-timeline: scroll(root);
+    }
+    /* landmark and critical cards light up as they pass the middle of the screen */
+    .row-feature.reveal {
+      animation:
+        reveal linear both,
+        focus linear both;
+      animation-timeline: view(), view();
+      animation-range:
+        entry 0% entry 45%,
+        cover 30% cover 70%;
     }
     .panel,
     .sources {
@@ -274,26 +318,34 @@
   }
 
   /* charts draw in: columns rise and bars extend, staggered by --i */
-  html.motion-live .chart .col-bar {
+  html.motion-live :is(.chart, .dwell) .col-bar {
     transform-origin: bottom;
     transition: transform 0.9s var(--ease-out) calc(var(--i, 0) * 16ms);
   }
-  html.motion-live .chart .hbar {
+  html.motion-live :is(.chart, .dwell) .hbar {
     transform-origin: left;
     transition: transform 0.9s var(--ease-out) calc(var(--i, 0) * 60ms);
   }
-  html.motion-live .chart .col-value,
-  html.motion-live .chart .hbar-value {
+  html.motion-live :is(.chart, .dwell) .col-value,
+  html.motion-live :is(.chart, .dwell) .hbar-value {
     transition: opacity 0.5s var(--ease) 0.55s;
   }
-  html.motion-live .chart:not(.is-drawn) .col-bar {
+  html.motion-live .chart .map-dot {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform 0.8s var(--spring) calc(var(--i, 0) * 90ms);
+  }
+  html.motion-live .chart:not(.is-drawn) .map-dot {
+    transform: scale(0);
+  }
+  html.motion-live :is(.chart, .dwell):not(.is-drawn) .col-bar {
     transform: scaleY(0);
   }
-  html.motion-live .chart:not(.is-drawn) .hbar {
+  html.motion-live :is(.chart, .dwell):not(.is-drawn) .hbar {
     transform: scaleX(0);
   }
-  html.motion-live .chart:not(.is-drawn) .col-value,
-  html.motion-live .chart:not(.is-drawn) .hbar-value {
+  html.motion-live :is(.chart, .dwell):not(.is-drawn) .col-value,
+  html.motion-live :is(.chart, .dwell):not(.is-drawn) .hbar-value {
     opacity: 0;
   }
   .chart .col-bar:hover,
@@ -303,8 +355,23 @@
 
   .jump-pill.is-placed {
     transition:
-      transform 0.5s var(--ease-out),
-      width 0.5s var(--ease-out);
+      transform 0.6s var(--spring),
+      width 0.6s var(--spring);
+  }
+
+  /* "Show as a table" and other disclosures open and close smoothly (where supported) */
+  :root {
+    interpolate-size: allow-keywords;
+  }
+  details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size 0.45s var(--ease-out),
+      content-visibility 0.45s allow-discrete;
+  }
+  details[open]::details-content {
+    block-size: auto;
   }
 
   .tooltip {
@@ -316,6 +383,20 @@
       opacity: 0;
       transform: translateY(18px);
       filter: blur(6px);
+    }
+  }
+  @keyframes focus {
+    50% {
+      border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+      box-shadow: 0 14px 44px var(--shadow-color);
+    }
+  }
+  @keyframes sweep {
+    from {
+      clip-path: inset(0 100% 0 0);
+    }
+    to {
+      clip-path: inset(0 0 0 0);
     }
   }
   @keyframes sheen {
