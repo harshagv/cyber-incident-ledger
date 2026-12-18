@@ -146,6 +146,19 @@ if (story && io) {
 // ---------- Timeline: which year is being read ----------
 
 const jump = document.querySelector(".year-jump ol");
+
+// fade whichever edge of the year bar has more years beyond it
+if (jump) {
+  const edges = () => {
+    const max = jump.scrollWidth - jump.clientWidth;
+    jump.classList.toggle("more-left", jump.scrollLeft > 2);
+    jump.classList.toggle("more-right", jump.scrollLeft < max - 2);
+  };
+  jump.addEventListener("scroll", edges, { passive: true });
+  window.addEventListener("resize", edges, { passive: true });
+  edges();
+}
+
 const years = [...document.querySelectorAll(".timeline .year")];
 if (jump && years.length && io) {
   const links = new Map([...jump.querySelectorAll("a")].map((a) => [a.hash.slice(1), a]));

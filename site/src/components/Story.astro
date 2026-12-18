@@ -27,7 +27,8 @@ const scale = (i: Incident) =>
       : i.incident_types.map(typeLabel).join(" · ");
 const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
 const howMany = WORDS[steps.length] ?? String(steps.length);
-const decades = [1990, 2000, 2010, 2020].filter((d) => d > startYear && d < endYear);
+// decade labels, leaving room for the end label (the latest year) at the right
+const decades = [1990, 2000, 2010, 2020, 2030].filter((d) => d > startYear && d < endYear - 3);
 ---
 {steps.length > 1 && (
   <section class="story wrap" aria-labelledby="story-title">
@@ -41,6 +42,7 @@ const decades = [1990, 2000, 2010, 2020].filter((d) => d > startYear && d < endY
         <p class="story-scale">{scale(steps[0])}</p>
         <div class="story-axis">
           {decades.map((d) => <span class={`story-decade lx-${at(`${d}-01-01`)}`}>{d}</span>)}
+          <span class="story-decade story-end lx-100">{endYear - 1}</span>
           {steps.map((s, k) => <span class:list={["story-mark", `lx-${at(s.date_disclosed)}`, { "is-active": k === 0 }]}></span>)}
           <span class={`story-dot lx-${at(steps[0].date_disclosed)}`}></span>
         </div>

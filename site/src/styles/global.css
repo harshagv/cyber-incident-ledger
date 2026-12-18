@@ -658,6 +658,11 @@ code,
   color: var(--text-2);
   font-variant-numeric: tabular-nums;
 }
+.story-end {
+  transform: translateX(-100%);
+  font-weight: 600;
+  color: var(--text);
+}
 .story-mark,
 .story-dot {
   position: absolute;
@@ -753,7 +758,8 @@ html.story-live .story-step.is-active {
 }
 .year-jump ol {
   display: flex;
-  gap: 0.25rem;
+  justify-content: space-between; /* spreads the years out while they fit; starts from the left once they scroll */
+  gap: 0;
   list-style: none;
   margin: 0 auto;
   padding: 0.4rem 0;
@@ -765,11 +771,21 @@ html.story-live .story-step.is-active {
   display: inline-flex;
   align-items: center;
   min-height: 36px;
-  padding: 0 0.7rem;
+  padding: 0 0.4rem;
   border-radius: 999px;
   font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
   color: var(--text);
+}
+/* when the years scroll, the edge with more beyond it fades out (classes set by motion.js) */
+.year-jump ol.more-right {
+  mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+}
+.year-jump ol.more-left {
+  mask-image: linear-gradient(to left, #000 calc(100% - 3rem), transparent);
+}
+.year-jump ol.more-left.more-right {
+  mask-image: linear-gradient(to right, transparent, #000 3rem, #000 calc(100% - 3rem), transparent);
 }
 .year-jump a:hover {
   background: var(--line-soft);
