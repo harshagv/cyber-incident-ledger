@@ -33,6 +33,12 @@ def score(inc: dict) -> tuple[int, list[tuple[str, int]]]:
     elif records >= 1_000_000:
         add(("records >= 1M", 2))
 
+    stolen = inc.get("funds_stolen_usd") or 0
+    if stolen >= 1_000_000_000:
+        add(("funds stolen >= US$1B", 3))
+    elif stolen >= 100_000_000:
+        add(("funds stolen >= US$100M", 2))
+
     cvss = max((m.get("cvss") or 0 for m in metrics), default=0)
     if cvss >= 9.0:
         add(("CVSS >= 9.0", 2))

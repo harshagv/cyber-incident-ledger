@@ -1,0 +1,35 @@
+id: 2026-11-fincen-systems-unauthorized-access
+title: FinCEN systems accessed in cybersecurity incident
+date_disclosed: '2026-11-24'
+date_occurred: null
+date_precision: day
+victims:
+- name: Financial Crimes Enforcement Network (FinCEN)
+  sector: government
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  FinCEN, the US Treasury's financial intelligence unit, said intruders gained access to a limited subset
+  of its systems and it took some systems offline. It extended deadlines for Bank Secrecy Act and beneficial
+  ownership filings due from 18 November to 30 December 2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C10
+sources:
+- name: 'FinCEN BSA E-Filing newsroom: service disruption alert'
+  url: https://bsaefiling.fincen.gov/newsroom
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T12:00:00Z'
+- name: FinCEN Order FIN-2026-R002 (24 November 2026)
+  url: https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

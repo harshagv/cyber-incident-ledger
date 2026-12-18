@@ -8,6 +8,22 @@ const items = Array.from(list.children);
 const FIELDS = ["q", "year", "type", "sector", "country", "severity", "status", "actor", "cve", "sort"];
 const MAX_PARAM = 200;
 let lastSort = "newest";
+let firstRun = true;
+const motion = window.matchMedia("(prefers-reduced-motion: no-preference)").matches;
+
+// Rows that a filter change brings into view settle in, a few at a time (Web Animations: CSP-safe).
+function settle(rows) {
+  if (!motion || firstRun || !Element.prototype.animate) return;
+  rows.slice(0, 16).forEach((li, i) => {
+    li.animate(
+      [
+        { opacity: 0, transform: "translateY(10px) scale(0.99)" },
+        { opacity: 1, transform: "none" },
+      ],
+      { duration: 420, delay: i * 25, easing: "cubic-bezier(0.16, 1, 0.3, 1)", fill: "backwards" },
+    );
+  });
+}
 
 const field = (name) => form.elements.namedItem(name);
 const has = (value, sep, wanted) => (value ? value.split(sep).includes(wanted) : false);
@@ -46,7 +62,8 @@ function matches(li, v) {
 
 function apply() {
   const v = values();
-  if (v.sort !== lastSort) {
+  const resorted = v.sort !== lastSort;
+  if (resorted) {
     const ordered = [...items].sort((a, b) => {
       const k = a.dataset.date.localeCompare(b.dataset.date) || a.dataset.id.localeCompare(b.dataset.id);
       return v.sort === "oldest" ? k : -k;
@@ -55,11 +72,17 @@ function apply() {
     lastSort = v.sort;
   }
   let shown = 0;
+  const arriving = [];
   for (const li of items) {
     const ok = matches(li, v);
+    if (ok && li.hidden) arriving.push(li);
     li.hidden = !ok;
     if (ok) shown += 1;
   }
+  // in list order, so the stagger runs top to bottom; a new sort order replays the top of the list
+  const inOrder = [...list.children].filter((li) => !li.hidden);
+  settle(resorted ? inOrder : inOrder.filter((li) => arriving.includes(li)));
+  firstRun = false;
   count.textContent =
     shown === items.length ? `Showing all ${items.length} incidents` : `Showing ${shown} of ${items.length} incidents`;
   empty.hidden = shown !== 0;

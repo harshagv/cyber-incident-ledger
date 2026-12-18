@@ -124,10 +124,14 @@ def test_repository_generated_files_are_current(capsys):
 
 def test_repository_ledger_is_chronological():
     text = (ROOT / "INCIDENTS.md").read_text()
+    # "Latest additions" repeats new entries in the same format; the ledger proper follows the contents
+    text = text.split("\n## Contents", 1)[1]
     dates = re.findall(r"^- \*\*(\d{4}(?:-\d{2}){0,2})\*\*", text, flags=re.M)
     data = json.loads((ROOT / "data" / "incidents.json").read_text())
     assert len(dates) == data["count"] == len(data["incidents"])
-    assert dates == sorted(dates)
+    # month or year precision is shown as 2025-08 or 2025; compare as the first day of the period
+    full = [d + "-01" * (2 - d.count("-")) for d in dates]
+    assert full == sorted(full)
 
 
 # --------------------------------------------------------------------------- documentation links

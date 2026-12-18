@@ -1,0 +1,46 @@
+id: 2022-03-ronin-network-bridge-theft
+title: Ronin network bridge theft (Lazarus Group)
+date_disclosed: '2022-03-29'
+date_occurred: null
+date_precision: day
+victims:
+- name: Ronin network bridge (Axie Infinity)
+  sector: finance
+  country_iso2: null
+affected_products: []
+incident_types:
+- financial-theft
+threat_actors:
+- name: Lazarus Group
+  aliases:
+  - APT38
+  attribution_source_url: >-
+    https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea
+  confidence: high
+cves: []
+records_affected: null
+funds_stolen_usd: 620000000
+impact_summary: >-
+  Attackers drained about US$620 million in cryptocurrency from the Ronin network bridge behind the Axie
+  Infinity game, a theft reported on 29 March 2022. The FBI attributed it to North Korea's Lazarus Group;
+  the US Treasury later traced part of the proceeds through the Tornado Cash mixer.
+severity: high
+status: confirmed
+criteria_met:
+- C6
+- C8
+- C9
+sources:
+- name: FBI statement on attribution of malicious cyber activity posed by the DPRK (14 April 2022)
+  url: >-
+    https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'US Treasury: designation of a Tornado Cash co-founder (Ronin bridge proceeds)'
+  url: https://home.treasury.gov/news/press-releases/jy1702
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

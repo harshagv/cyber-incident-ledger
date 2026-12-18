@@ -2,12 +2,12 @@ name: Update incidents
 
 on:
   schedule:
-    # daily at 19:23 UTC (early morning in Sydney); the gate below lets a run through every ~3 days
+    # daily at 19:23 UTC (early morning in Sydney); the gate below lets a run through every ~2 days
     - cron: "23 19 * * *"
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even if the last run was less than 70 hours ago"
+        description: "Run even if the last run was less than 46 hours ago"
         type: boolean
         default: false
 
@@ -47,7 +47,7 @@ jobs:
             requirements.txt
             requirements-llm.txt
 
-      - name: Gate (70 hours since the last run)
+      - name: Gate (46 hours since the last run)
         id: gate
         env:
           FORCE: ${{ inputs.force }}

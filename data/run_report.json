@@ -1,19 +1,24 @@
 {
-  "generated_at": "2026-12-17T21:33:51Z",
-  "lookback_since": "2024-12-17",
-  "commit_message": "data: +0 new, 3 updated (sources ok 20/22)",
-  "created": [],
-  "updated": [
-    "2008-01-conficker-worm",
-    "2017-04-shadow-brokers-exploit-release",
-    "2025-08-allianz-life-data-breach"
+  "generated_at": "2026-12-18T07:14:34Z",
+  "lookback_since": "2024-12-18",
+  "commit_message": "data: +12 new, 0 updated (sources ok 21/22)",
+  "created": [
+    "2022-03-ronin-network-bridge-theft",
+    "2022-09-uber-internal-systems-breach",
+    "2023-09-caesars-entertainment-loyalty-database-theft",
+    "2024-05-ticketmaster-customer-data-theft",
+    "2024-07-att-call-and-text-records-theft",
+    "2024-08-national-public-data-breach",
+    "2025-02-bybit-exchange-theft-tradertraitor",
+    "2025-04-marks-and-spencer-cyberattack",
+    "2025-05-co-op-group-cyberattack",
+    "2025-07-qantas-customer-data-breach",
+    "2025-08-salesloft-drift-oauth-token-theft",
+    "2025-09-jaguar-land-rover-cyberattack"
   ],
+  "updated": [],
   "renamed": {},
-  "updated_fields": {
-    "2025-08-allianz-life-data-breach": [
-      "sources"
-    ]
-  },
+  "updated_fields": {},
   "per_source": {
     "bleepingcomputer": {
       "candidates": 5,
@@ -24,10 +29,15 @@
       "merged": 5,
       "excluded": 3
     },
+    "cisa_advisories": {
+      "candidates": 8,
+      "merged": 7,
+      "excluded": 1
+    },
     "cisa_kev": {
-      "candidates": 532,
-      "merged": 114,
-      "excluded": 418
+      "candidates": 531,
+      "merged": 155,
+      "excluded": 376
     },
     "dark_reading": {
       "candidates": 5,
@@ -66,18 +76,17 @@
     },
     "ncsc_uk": {
       "candidates": 10,
-      "merged": 9,
-      "excluded": 1
+      "merged": 10
     },
     "seed": {
-      "created": 0,
-      "updated": 2
+      "created": 12,
+      "updated": 0
     },
     "the_hacker_news": {
-      "candidates": 15,
-      "excluded": 3,
+      "candidates": 17,
+      "excluded": 2,
       "merged": 6,
-      "unmatched": 6
+      "unmatched": 9
     },
     "vcdb": {
       "candidates": 95,
@@ -86,18 +95,11 @@
     }
   },
   "excluded_reasons": {
-    "meets no inclusion criterion": 418,
-    "corroborating item with no matching entry": 84
+    "meets no inclusion criterion": 376,
+    "corroborating item with no matching entry": 83
   },
   "excluded_examples_capped_at": 300,
   "excluded": [
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Cleo Multiple Products Unauthenticated File Upload Vulnerability (CVE-2024-55956)",
-      "date": "2024-12-17",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-55956"
-    },
     {
       "source": "cisa_kev",
       "title": "Exploited NUUO NVRmini Devices OS Command Injection Vulnerability (CVE-2018-14933)",
@@ -125,13 +127,6 @@
       "date": "2024-12-18",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2021-40407"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) Command Injection Vulnerability (CVE-2024-12356)",
-      "date": "2024-12-19",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-12356"
     },
     {
       "source": "cisa_kev",
@@ -233,20 +228,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited CyberoamOS (CROS) SQL Injection Vulnerability (CVE-2020-29574)",
-      "date": "2025-02-06",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-29574"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Sophos XG Firewall Buffer Overflow Vulnerability (CVE-2020-15069)",
-      "date": "2025-02-06",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-15069"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Trimble Cityworks Deserialization Vulnerability (CVE-2025-0994)",
       "date": "2025-02-07",
       "reason": "meets no inclusion criterion",
@@ -314,13 +295,6 @@
       "date": "2025-02-24",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-20953"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability (CVE-2023-34192)",
-      "date": "2025-02-25",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2023-34192"
     },
     {
       "source": "cisa_kev",
@@ -450,13 +424,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited CrushFTP Authentication Bypass Vulnerability (CVE-2025-31161)",
-      "date": "2025-04-07",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-31161"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Gladinet CentreStack and Triofox Use of Hard-coded Cryptographic Key Vulnerability (CVE-2025-30406)",
       "date": "2025-04-08",
       "reason": "meets no inclusion criterion",
@@ -517,13 +484,6 @@
       "date": "2025-05-01",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2023-44221"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Commvault Command Center Path Traversal Vulnerability (CVE-2025-34028)",
-      "date": "2025-05-02",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-34028"
     },
     {
       "source": "cisa_kev",
@@ -667,13 +627,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited RoundCube Webmail Cross-Site Scripting Vulnerability (CVE-2024-42009)",
-      "date": "2025-06-09",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-42009"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Microsoft Windows External Control of File Name or Path Vulnerability (CVE-2025-33053)",
       "date": "2025-06-10",
       "reason": "meets no inclusion criterion",
@@ -779,13 +732,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited CrushFTP Unprotected Alternate Channel Vulnerability (CVE-2025-54309)",
-      "date": "2025-07-22",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54309"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Google Chromium ANGLE and GPU Improper Input Validation Vulnerability (CVE-2025-6558)",
       "date": "2025-07-22",
       "reason": "meets no inclusion criterion",
@@ -846,20 +792,6 @@
       "date": "2025-08-12",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-8088"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited N-able N-Central vulnerabilities (CVE-2025-8875, CVE-2025-8876)",
-      "date": "2025-08-13",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-8875"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Trend Micro Apex One OS Command Injection Vulnerability (CVE-2025-54948)",
-      "date": "2025-08-18",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54948"
     },
     {
       "source": "cisa_kev",
@@ -1003,13 +935,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited Mozilla Multiple Products Remote Code Execution Vulnerability (CVE-2010-3765)",
-      "date": "2025-10-06",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2010-3765"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Synacor Zimbra Collaboration Suite (ZCS) Cross-site Scripting Vulnerability (CVE-2025-27915)",
       "date": "2025-10-07",
       "reason": "meets no inclusion criterion",
@@ -1042,13 +967,6 @@
       "date": "2025-10-14",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2016-7836"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Adobe Experience Manager Forms Code Execution Vulnerability (CVE-2025-54253)",
-      "date": "2025-10-15",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54253"
     },
     {
       "source": "cisa_kev",
@@ -1136,13 +1054,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited WatchGuard Firebox Out-of-Bounds Write Vulnerability (CVE-2025-9242)",
-      "date": "2025-11-12",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-9242"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Fortinet FortiWeb OS Command Injection Vulnerability (CVE-2025-58034)",
       "date": "2025-11-18",
       "reason": "meets no inclusion criterion",
@@ -1154,13 +1065,6 @@
       "date": "2025-11-19",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-13223"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability (CVE-2025-61757)",
-      "date": "2025-11-21",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-61757"
     },
     {
       "source": "cisa_kev",
@@ -1182,13 +1086,6 @@
       "date": "2025-12-03",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2021-26828"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Meta React Server Components Remote Code Execution Vulnerability (CVE-2025-55182)",
-      "date": "2025-12-05",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-55182"
     },
     {
       "source": "cisa_kev",
@@ -1266,13 +1163,6 @@
       "date": "2025-12-17",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-40602"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited WatchGuard Firebox Out of Bounds Write Vulnerability (CVE-2025-14733)",
-      "date": "2025-12-19",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-14733"
     },
     {
       "source": "cisa_kev",
@@ -1430,13 +1320,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability (CVE-2026-1731)",
-      "date": "2026-02-13",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-1731"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Google Chromium CSS Use-After-Free Vulnerability (CVE-2026-2441)",
       "date": "2026-02-17",
       "reason": "meets no inclusion criterion",
@@ -1448,13 +1331,6 @@
       "date": "2026-02-17",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2008-0015"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability (CVE-2020-7796)",
-      "date": "2026-02-17",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-7796"
     },
     {
       "source": "cisa_kev",
@@ -1780,13 +1656,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability (CVE-2026-41940)",
-      "date": "2026-04-30",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-41940"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Linux Kernel Incorrect Resource Transfer Between Spheres Vulnerability (CVE-2026-31431)",
       "date": "2026-05-01",
       "reason": "meets no inclusion criterion",
@@ -1854,13 +1723,6 @@
       "date": "2026-05-21",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-34926"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Drupal Core SQL Injection Vulnerability (CVE-2026-9082)",
-      "date": "2026-05-22",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-9082"
     },
     {
       "source": "cisa_kev",
@@ -1955,13 +1817,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability (CVE-2026-35273)",
-      "date": "2026-06-12",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-35273"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Cisco Catalyst SD-WAN Manager Directory or Path Traversal Vulnerability (CVE-2026-20262)",
       "date": "2026-06-15",
       "reason": "meets no inclusion criterion",
@@ -1983,24 +1838,10 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited Splunk Enterprise Missing Authentication for Critical Function Vulnerability (CVE-2026-20253)",
-      "date": "2026-06-18",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20253"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Lantronix EDS5000 Code Injection Vulnerability (CVE-2025-67038)",
       "date": "2026-06-23",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-67038"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Ubiquiti UniFi OS vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910)",
-      "date": "2026-06-23",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-34908"
     },
     {
       "source": "cisa_kev",
@@ -2095,13 +1936,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited WordPress Core vulnerabilities (CVE-2026-60137, CVE-2026-63030)",
-      "date": "2026-07-21",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-60137"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Arista VeloCloud Orchestrator On-Prem OS Command Injection Vulnerability (CVE-2026-16812)",
       "date": "2026-07-27",
       "reason": "meets no inclusion criterion",
@@ -2151,13 +1985,6 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited JetBrains TeamCity Deserialization of Untrusted Data Vulnerability (CVE-2026-63077)",
-      "date": "2026-08-05",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-63077"
-    },
-    {
-      "source": "cisa_kev",
       "title": "Exploited Progress LoadMaster Command Injection Vulnerability (CVE-2026-8037)",
       "date": "2026-08-07",
       "reason": "meets no inclusion criterion",
@@ -2190,6 +2017,188 @@
       "date": "2026-08-17",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-62593"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited MLflow Server-Side Request Forgery Vulnerability (CVE-2026-64849)",
+      "date": "2026-08-19",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-64849"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited TrueConf Server vulnerabilities (CVE-2026-72529, CVE-2026-72530)",
+      "date": "2026-08-20",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-72529"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Zimbra Collaboration Suite (ZCS) OS Command Injection Vulnerability (CVE-2026-73570)",
+      "date": "2026-08-21",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-73570"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Gitea Code Injection Vulnerability (CVE-2026-60004)",
+      "date": "2026-08-25",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-60004"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Ajax.NET Professional Deserialization of Untrusted Data Vulnerability (CVE-2021-23758)",
+      "date": "2026-08-26",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2021-23758"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Citrix NetScaler ADC and NetScaler Gateway Improper Restriction of Operations within the Bounds of a Memory... (CVE-2026-8452)",
+      "date": "2026-08-26",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-8452"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Linux Kernel Out-of-Bounds Write Vulnerability (CVE-2022-0995)",
+      "date": "2026-08-26",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-0995"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Microsoft SQL Server Remote Code Execution Vulnerability (CVE-2019-1068)",
+      "date": "2026-08-26",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2019-1068"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Red Hat Automatic Bug Reporting Tool Privilege Escalation Vulnerability (CVE-2015-5287)",
+      "date": "2026-08-26",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2015-5287"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Red Hat Libuser Race Condition Vulnerability (CVE-2015-3246)",
+      "date": "2026-08-26",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2015-3246"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited JFrog Artifactory Improper Limitation of a Pathname to a Restricted Directory Vulnerability (CVE-2026-66384)",
+      "date": "2026-08-27",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-66384"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Linux Kernel Unspecified Vulnerability (CVE-2026-53362)",
+      "date": "2026-08-27",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-53362"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited ownCloud Improper Authentication Vulnerability (CVE-2023-49105)",
+      "date": "2026-08-27",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2023-49105"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited BerriAI LiteLLM Improper Authentication Vulnerability (CVE-2026-59822)",
+      "date": "2026-09-02",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-59822"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Kestra OSS OS Command Injection Vulnerability (CVE-2026-49869)",
+      "date": "2026-09-02",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-49869"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Kludex Starlette HTTP Request/Response Smuggling Vulnerability (CVE-2026-48710)",
+      "date": "2026-09-02",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-48710"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Sangoma Switchvox SQL Injection Vulnerability (CVE-2026-9586)",
+      "date": "2026-09-02",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-9586"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Google Chromium V8 Type Confusion Vulnerability (CVE-2026-85046)",
+      "date": "2026-09-04",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-85046"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Microsoft Windows vulnerabilities (CVE-2026-81963, CVE-2026-85880)",
+      "date": "2026-09-08",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-81963"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Google Chromium V8 Out of Bounds Write Vulnerability (CVE-2026-87491)",
+      "date": "2026-09-09",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-87491"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited JFrog Artifactory vulnerabilities (CVE-2026-42016, CVE-2026-42018)",
+      "date": "2026-09-11",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-42016"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Acronis Backup Incorrect Default Permissions Vulnerability (CVE-2026-87886)",
+      "date": "2026-09-16",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-87886"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Google Pixel Improper Authorization Vulnerability (CVE-2026-58704)",
+      "date": "2026-09-16",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-58704"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability (CVE-2026-7273)",
+      "date": "2026-09-21",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-7273"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Arista VeloCloud Orchestrator Improper Input Validation Vulnerability (CVE-2026-93952)",
+      "date": "2026-09-22",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-93952"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited WSO2 Multiple Products Path Traversal Vulnerability (CVE-2026-5430)",
+      "date": "2026-09-24",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-5430"
     }
   ],
   "review_queue": [
@@ -2271,6 +2280,72 @@
       ]
     },
     {
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "date": "2026-12-15",
+      "outlets": [
+        "Dark Reading"
+      ],
+      "reason": "single outlet",
+      "urls": [
+        "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+      ]
+    },
+    {
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "date": "2026-12-14",
+      "outlets": [
+        "Dark Reading"
+      ],
+      "reason": "single outlet",
+      "urls": [
+        "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+      ]
+    },
+    {
+      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+      "date": "2026-12-10",
+      "outlets": [
+        "Dark Reading"
+      ],
+      "reason": "single outlet",
+      "urls": [
+        "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk"
+      ]
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "date": "2026-12-18",
+      "outlets": [
+        "The Hacker News"
+      ],
+      "reason": "single outlet",
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+      ]
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "date": "2026-12-18",
+      "outlets": [
+        "The Hacker News"
+      ],
+      "reason": "single outlet",
+      "urls": [
+        "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+      ]
+    },
+    {
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "date": "2026-12-18",
+      "outlets": [
+        "The Hacker News"
+      ],
+      "reason": "single outlet",
+      "urls": [
+        "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+      ]
+    },
+    {
       "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
       "date": "2026-12-17",
       "outlets": [
@@ -2335,40 +2410,11 @@
       "urls": [
         "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
       ]
-    },
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "date": "2026-12-15",
-      "outlets": [
-        "Dark Reading"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-      ]
-    },
-    {
-      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-      "date": "2026-12-14",
-      "outlets": [
-        "Dark Reading"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
-      ]
-    },
-    {
-      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-      "date": "2026-12-10",
-      "outlets": [
-        "Dark Reading"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk"
-      ]
     }
   ],
-  "validation_errors": {}
+  "validation_errors": {},
+  "news_pending": {
+    "carried_in": 0,
+    "kept": 18
+  }
 }

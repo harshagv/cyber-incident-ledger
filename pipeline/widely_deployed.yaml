@@ -26,7 +26,7 @@ entries:
     products: ["Kernel"]
     reason: Runs most servers, containers and embedded devices.
   - vendor: Mozilla
-    products: ["Firefox", "Thunderbird"]
+    products: ["Firefox", "Thunderbird", "Multiple Products"]
     reason: Major browser and mail client.
   - vendor: Apache
     products: ["Log4j", "Struts", "HTTP Server", "Tomcat", "ActiveMQ", "OFBiz", "Commons"]
@@ -58,6 +58,9 @@ entries:
   - vendor: Juniper
     products: ["*"]
     reason: Enterprise and carrier routers and firewalls.
+  - vendor: Hewlett Packard Enterprise (HPE)
+    products: ["Juniper"]
+    reason: KEV lists Juniper products under HPE since the 2025 acquisition.
   - vendor: F5
     products: ["BIG-IP"]
     reason: Common load balancer and access gateway.
@@ -65,16 +68,16 @@ entries:
     products: ["*"]
     reason: Common SMB firewalls and VPN.
   - vendor: Atlassian
-    products: ["Confluence", "Jira", "Bitbucket"]
+    products: ["Confluence", "Jira", "Bitbucket", "Multiple Products"]
     reason: Ubiquitous collaboration tooling.
   - vendor: Oracle
-    products: ["WebLogic", "E-Business Suite", "Java", "Database"]
+    products: ["WebLogic", "E-Business Suite", "Java", "Database", "Fusion Middleware", "PeopleSoft"]
     reason: Common enterprise middleware and business systems.
   - vendor: SAP
     products: ["*"]
     reason: Runs core business processes at most large enterprises.
   - vendor: Adobe
-    products: ["Acrobat", "Reader", "ColdFusion", "Commerce", "Magento"]
+    products: ["Acrobat", "Reader", "ColdFusion", "Commerce", "Magento", "Experience Manager"]
     reason: Common desktop and web-commerce software.
   - vendor: Progress
     products: ["MOVEit", "WS_FTP", "Telerik"]
@@ -85,6 +88,9 @@ entries:
   - vendor: Zimbra
     products: ["*"]
     reason: Common self-hosted mail server, including government.
+  - vendor: Synacor
+    products: ["Zimbra"]
+    reason: KEV lists Zimbra under its owner, Synacor.
   - vendor: Samsung
     products: ["Mobile"]
     reason: Largest Android device maker.
@@ -127,3 +133,74 @@ entries:
   - vendor: Kubernetes
     products: ["*"]
     reason: Dominant container orchestrator.
+  # Added December 2026 after a coverage review found critical, actively exploited flaws in
+  # these products excluded from C2 (PHP2Shell among them).
+  - vendor: PHP Group
+    products: ["PHP"]
+    reason: The PHP runtime serves most websites whose server-side language is known.
+  - vendor: WordPress
+    products: ["Core"]
+    reason: WordPress core runs a large share of all websites.
+  - vendor: Drupal
+    products: ["Core"]
+    reason: Common CMS for government and enterprise sites.
+  - vendor: Meta
+    products: ["React"]
+    reason: React Server Components underpin a large share of modern web applications.
+  - vendor: Vercel
+    products: ["Next.js"]
+    reason: The most used React framework for server-rendered sites.
+  - vendor: WebPros
+    products: ["cPanel"]
+    reason: cPanel and WHM run a large share of shared web hosting.
+  - vendor: Splunk
+    products: ["Enterprise"]
+    reason: Common security and log platform in large organisations.
+  - vendor: BeyondTrust
+    products: ["Remote Support", "Privileged Remote Access"]
+    reason: Common privileged remote-access tooling; used to reach the US Treasury in 2024.
+  - vendor: Cleo
+    products: ["*"]
+    reason: Managed file transfer, mass-exploited by Cl0p like MOVEit and GoAnywhere.
+  - vendor: CrushFTP
+    products: ["*"]
+    reason: Widely used managed file transfer server.
+  - vendor: Commvault
+    products: ["*"]
+    reason: Common enterprise backup software, a ransomware target like Veeam.
+  - vendor: Barracuda Networks
+    products: ["Email Security Gateway"]
+    reason: Common email gateway appliance, mass-exploited in 2023.
+  - vendor: Sophos
+    products: ["*"]
+    reason: Common firewalls and endpoint protection.
+  - vendor: WatchGuard
+    products: ["Firebox"]
+    reason: Common SMB firewalls and VPN.
+  - vendor: Ubiquiti
+    products: ["UniFi"]
+    reason: Very large install base of SMB and home network equipment.
+  - vendor: Synology
+    products: ["DiskStation"]
+    reason: Very large install base of network storage devices.
+  - vendor: MikroTik
+    products: ["RouterOS"]
+    reason: Very large install base of routers, often recruited into botnets.
+  - vendor: Trend Micro
+    products: ["Apex One"]
+    reason: Common enterprise endpoint security.
+  - vendor: JetBrains
+    products: ["TeamCity"]
+    reason: Widely used build server; exploited by state actors for supply-chain access.
+  - vendor: N-able
+    products: ["N-central"]
+    reason: Common MSP remote-management tool, reaches many downstream customers.
+  - vendor: Roundcube
+    products: ["Webmail"]
+    reason: Common webmail client, including at government bodies.
+  - vendor: PaperCut
+    products: ["NG/MF"]
+    reason: Common print management in schools and enterprises, exploited by ransomware groups.
+  - vendor: JFrog
+    products: ["Artifactory"]
+    reason: Common artifact repository in software build pipelines.

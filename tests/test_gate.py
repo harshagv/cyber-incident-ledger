@@ -9,9 +9,16 @@ NOW = datetime(2026, 12, 18, 19, 23, tzinfo=UTC)
 
 @pytest.mark.parametrize(
     "hours_ago,force,expected",
-    [(69.9, False, False), (70, False, True), (100, False, True), (1, True, True), (0, False, False)],
+    [
+        (45.9, False, False),
+        (46, False, True),
+        (47.5, False, True),
+        (100, False, True),
+        (1, True, True),
+        (0, False, False),
+    ],
 )
-def test_seventy_hour_gate(hours_ago, force, expected):
+def test_two_day_gate(hours_ago, force, expected):
     assert gate.decide(NOW - timedelta(hours=hours_ago), NOW, force)[0] is expected
 
 

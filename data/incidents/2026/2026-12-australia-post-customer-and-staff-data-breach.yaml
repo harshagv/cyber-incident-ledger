@@ -1,0 +1,37 @@
+id: 2026-12-australia-post-customer-and-staff-data-breach
+title: Australia Post customer and staff data breach
+date_disclosed: '2026-12-08'
+date_occurred: null
+date_precision: day
+victims:
+- name: Australia Post
+  sector: transportation
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 5335000
+impact_summary: >-
+  Australia Post found unauthorised access to customer and staff data on 4 December 2026 and began notifying
+  people on 8 December. It says about five million customers and 335,000 current and former staff are
+  affected, notified the OAIC, and later won court injunctions against use of the data.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'Australia Post: Cyber security incident'
+  url: >-
+    https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T12:00:00Z'
+- name: 'Australia Post help centre: Australia Post account'
+  url: https://auspost.com.au/help/products-services/accounts-and-settings/australia-post-account
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

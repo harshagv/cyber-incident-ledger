@@ -21,6 +21,7 @@ sources that support it. The data is open (CC BY 4.0) and updates itself from of
 | `data/seed/landmarks.yaml` | Hand-curated landmark incidents (criterion C8). |
 | `data/merge_log.jsonl` | Every create, merge, upgrade and correction the pipeline made, and why. |
 | `data/run_report.json`, `data/source_health.json` | What the last run found, and the state of each source. |
+| `data/news_pending.json` | Single-outlet news reports held for up to 14 days until a second outlet reports the same incident (headline, link and derived facts only, never article text). |
 | `sources.yaml` | Every source: tier, terms of use, rate limit, and whether it is enabled. Described in [docs/SOURCES.md](docs/SOURCES.md). |
 | `collectors/`, `pipeline/` | The Python pipeline that collects, deduplicates, scores, validates and renders. |
 | `data/distinct_incidents.yaml` | Pairs of entries a maintainer has checked and confirmed are separate incidents, so the duplicate check stops flagging them. |
@@ -68,15 +69,15 @@ sites or dumps; paywalled content; vulnerabilities with no evidence of exploitat
 ### How it updates
 
 1. A scheduled workflow ([`update-incidents.yml`](.github/workflows/update-incidents.yml)) wakes
-   daily, but runs only if at least 70 hours have passed since the last run (`data/.last_run`), so
-   in practice every three days. A manual run with `force: true` skips the wait.
+   daily, but runs only if at least 46 hours have passed since the last run (`data/.last_run`), so
+   in practice every two days. A manual run with `force: true` skips the wait.
 2. Collectors fetch each enabled source politely: a descriptive User-Agent, published rate limits,
    timeouts and response-size caps. Fetched content is untrusted, parsed strictly and validated.
 3. Candidates are enriched (CVSS, EPSS, OSV aliases, ATT&CK groups), deduplicated against existing
    entries, checked against the criteria, scored and validated against the schema. If every Tier 1
    source fails or any entry is invalid, nothing is written.
 4. The bot commits the changes as `data: +N new, M updated (sources ok X/Y)`. Every run commits,
-   because the run marker changes, which is what keeps the 70-hour gate honest.
+   because the run marker changes, which is what keeps the 46-hour gate honest.
 5. When it pushed a commit, the same workflow calls
    [`deploy-pages.yml`](.github/workflows/deploy-pages.yml), which rebuilds the site. (Pushes made
    by the workflow's own token do not trigger other workflows, so the call is explicit.)

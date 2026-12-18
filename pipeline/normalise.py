@@ -28,6 +28,7 @@ KEY_ORDER = [
     "cve_metrics",
     "mitre_attack",
     "records_affected",
+    "funds_stolen_usd",
     "impact_summary",
     "severity",
     "severity_override_reason",
@@ -81,6 +82,7 @@ class Record:
     candidate_status: str = "confirmed"
     tier: int = 3
     outlets: set = field(default_factory=set)
+    held: bool = False  # a news report kept for later runs because no second outlet has it yet
     article: str = ""  # untrusted source text for the optional LLM summary; never stored
 
     @property

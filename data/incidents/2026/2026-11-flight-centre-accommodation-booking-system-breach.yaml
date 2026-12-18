@@ -1,0 +1,30 @@
+id: 2026-11-flight-centre-accommodation-booking-system-breach
+title: Flight Centre third-party accommodation booking system breach
+date_disclosed: '2026-11-26'
+date_occurred: null
+date_precision: day
+victims:
+- name: Flight Centre Travel Group
+  sector: consumer-services
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Flight Centre Travel Group told the ASX on 26 November 2026 that it was investigating unusual activity
+  in a third-party accommodation booking system used by several leisure brands. Many customer records
+  may have been accessed, mostly names, with a small share including limited passport details.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: Flight Centre Travel Group ASX statement (26 November 2026)
+  url: https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

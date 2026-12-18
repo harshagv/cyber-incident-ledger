@@ -1,0 +1,33 @@
+id: 2024-05-ticketmaster-customer-data-theft
+title: Ticketmaster customer data theft
+date_disclosed: '2024-05-31'
+date_occurred: null
+date_precision: day
+victims:
+- name: Ticketmaster (Live Nation Entertainment)
+  sector: consumer-services
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Live Nation said on 31 May 2024 that on 20 May it had found unauthorised activity in a third-party cloud
+  database holding mostly Ticketmaster data, after a criminal offered alleged user data for sale. It notified
+  law enforcement and began notifying regulators and affected users.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: Live Nation Entertainment SEC Form 8-K (31 May 2024)
+  url: >-
+    https://investors.livenationentertainment.com/sec-filings/all-sec-filings/content/0001335258-24-000081/0001335258-24-000081.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

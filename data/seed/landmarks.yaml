@@ -619,6 +619,50 @@ incidents:
       - { name: "CISA: Apache Log4j vulnerability guidance", url: "https://www.cisa.gov/news-events/news/apache-log4j-vulnerability-guidance", tier: 1, kind: government-advisory }
       - { name: "NVD: CVE-2021-44228", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-44228", tier: 1, kind: vulnerability-database }
 
+  - id: 2022-03-ronin-network-bridge-theft
+    title: "Ronin network bridge theft (Lazarus Group)"
+    date_disclosed: 2022-03-29
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Ronin network bridge (Axie Infinity)", sector: finance, country_iso2: null }
+    incident_types: [financial-theft]
+    threat_actors:
+      - { name: "Lazarus Group", aliases: [APT38], attribution_source_url: "https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea", confidence: high }
+    cves: []
+    records_affected: null
+    funds_stolen_usd: 620000000
+    impact_summary: >-
+      Attackers drained about US$620 million in cryptocurrency from the Ronin network bridge
+      behind the Axie Infinity game, a theft reported on 29 March 2022. The FBI attributed it
+      to North Korea's Lazarus Group; the US Treasury later traced part of the proceeds
+      through the Tornado Cash mixer.
+    criteria: [C6]
+    sources:
+      - { name: "FBI statement on attribution of malicious cyber activity posed by the DPRK (14 April 2022)", url: "https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea", tier: 1, kind: government-advisory }
+      - { name: "US Treasury: designation of a Tornado Cash co-founder (Ronin bridge proceeds)", url: "https://home.treasury.gov/news/press-releases/jy1702", tier: 1, kind: government-advisory }
+
+  - id: 2022-09-uber-internal-systems-breach
+    title: "Uber internal systems breach (Lapsus$)"
+    date_disclosed: 2022-09-15
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Uber Technologies", sector: technology, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors:
+      - { name: "Lapsus$", aliases: [], attribution_source_url: "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm", confidence: medium }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      In September 2022 an attacker using a contractor's stolen password, after the contractor
+      accepted a repeated two-factor prompt, reached Uber's internal tools, posted in company
+      Slack and downloaded some internal messages. Uber linked the attacker to the Lapsus$
+      group and found no access to its public-facing production systems.
+    sources:
+      - { name: "Uber newsroom: Security update (from 15 September 2022)", url: "https://www.uber.com/newsroom/security-update/", tier: 2, kind: victim-statement }
+      - { name: "Uber SEC Form 8-K, exhibit 99.1 (19 September 2022)", url: "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm", tier: 2, kind: regulatory-filing }
+
   - id: 2022-09-optus-customer-data-breach
     title: "Optus customer data breach"
     date_disclosed: 2022-09-22
@@ -726,6 +770,44 @@ incidents:
       - { name: "CISA: Progress Software releases security advisory for MOVEit Transfer", url: "https://www.cisa.gov/news-events/alerts/2023/06/01/progress-software-releases-security-advisory-moveit-transfer", tier: 1, kind: government-advisory }
       - { name: "CISA and FBI advisory AA23-158A: CL0P exploits CVE-2023-34362", url: "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a", tier: 1, kind: government-advisory }
 
+  - id: 2023-09-mgm-resorts-cyberattack
+    title: "MGM Resorts cyberattack"
+    date_disclosed: 2023-09-12
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "MGM Resorts International", sector: hospitality, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      MGM Resorts shut down systems after an intrusion in September 2023, disrupting its US
+      casino resorts. Its SEC filing estimated about US$100 million of lost earnings and said
+      attackers took personal details of some earlier customers.
+    sources:
+      - { name: "MGM Resorts SEC Form 8-K, exhibit 99.1 (12 September 2023)", url: "https://www.sec.gov/Archives/edgar/data/789570/000119312523233855/d502352dex991.htm", tier: 2, kind: regulatory-filing }
+      - { name: "MGM Resorts SEC Form 8-K (5 October 2023)", url: "https://www.sec.gov/Archives/edgar/data/789570/000119312523251667/d461062d8k.htm", tier: 2, kind: regulatory-filing }
+
+  - id: 2023-09-caesars-entertainment-loyalty-database-theft
+    title: "Caesars Entertainment loyalty program database theft"
+    date_disclosed: 2023-09-14
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Caesars Entertainment", sector: hospitality, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Caesars Entertainment told the SEC in September 2023 that a social-engineering attack on
+      an outsourced IT support vendor let an intruder copy its loyalty program database,
+      including driver's licence or Social Security numbers for many members. Its casinos and
+      online gaming were not disrupted.
+    sources:
+      - { name: "Caesars Entertainment SEC Form 8-K (14 September 2023)", url: "https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm", tier: 2, kind: regulatory-filing }
+
   - id: 2024-02-change-healthcare-cyberattack
     title: "Change Healthcare cyberattack"
     date_disclosed: 2024-02-21
@@ -772,6 +854,25 @@ incidents:
       - { name: "Microsoft: FAQ and guidance for XZ Utils backdoor", url: "https://techcommunity.microsoft.com/t5/microsoft-defender-vulnerability/microsoft-faq-and-guidance-for-xz-utils-backdoor/ba-p/4101961", tier: 2, kind: vendor-research }
       - { name: "NVD: CVE-2024-3094", url: "https://nvd.nist.gov/vuln/detail/CVE-2024-3094", tier: 1, kind: vulnerability-database }
 
+  - id: 2024-05-ticketmaster-customer-data-theft
+    title: "Ticketmaster customer data theft"
+    date_disclosed: 2024-05-31
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Ticketmaster (Live Nation Entertainment)", sector: consumer-services, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Live Nation said on 31 May 2024 that on 20 May it had found unauthorised activity in a
+      third-party cloud database holding mostly Ticketmaster data, after a criminal offered
+      alleged user data for sale. It notified law enforcement and began notifying regulators
+      and affected users.
+    sources:
+      - { name: "Live Nation Entertainment SEC Form 8-K (31 May 2024)", url: "https://investors.livenationentertainment.com/sec-filings/all-sec-filings/content/0001335258-24-000081/0001335258-24-000081.pdf", tier: 2, kind: regulatory-filing }
+
   - id: 2024-06-snowflake-customer-data-theft-unc5537
     title: "Data theft from Snowflake customer accounts (UNC5537)"
     date_disclosed: 2024-06-02
@@ -795,6 +896,25 @@ incidents:
       - { name: "CISA: Snowflake recommends customers take steps to prevent unauthorized access", url: "https://www.cisa.gov/news-events/alerts/2024/06/03/snowflake-recommends-customers-take-steps-prevent-unauthorized-access", tier: 1, kind: government-advisory }
       - { name: "Mandiant: UNC5537 targets Snowflake customer instances", url: "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion", tier: 2, kind: vendor-research }
 
+  - id: 2024-07-att-call-and-text-records-theft
+    title: "AT&T call and text records theft"
+    date_disclosed: 2024-07-12
+    date_precision: day
+    date_occurred: "2024-04-14"
+    victims:
+      - { name: "AT&T", sector: telecommunications, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      AT&T disclosed on 12 July 2024 that attackers had copied, from its workspace on a
+      third-party cloud platform, records of calls and texts made by nearly all its wireless
+      customers in mid-2022. The records held phone numbers and call counts, not call content
+      or names.
+    sources:
+      - { name: "AT&T SEC Form 8-K, Item 1.05 (12 July 2024)", url: "https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm", tier: 2, kind: regulatory-filing }
+
   - id: 2024-07-crowdstrike-falcon-update-outage
     title: "CrowdStrike Falcon update causes global Windows outage"
     date_disclosed: 2024-07-19
@@ -816,3 +936,155 @@ incidents:
       - { name: "CISA: Widespread IT outage due to CrowdStrike update", url: "https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update", tier: 1, kind: government-advisory }
       - { name: "CrowdStrike: Falcon content update remediation and guidance hub", url: "https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/", tier: 2, kind: vendor-advisory }
       - { name: "Microsoft: Helping our customers through the CrowdStrike outage", url: "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/", tier: 2, kind: vendor-research }
+
+  - id: 2024-08-national-public-data-breach
+    title: "National Public Data breach"
+    date_disclosed: 2024-08-01
+    date_precision: month
+    date_occurred: "2023-12"
+    victims:
+      - { name: "National Public Data", sector: other, country_iso2: US }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      National Public Data, a US background-check data broker, told affected people in 2024
+      that an attacker had tried to reach its data in late December 2023, with leaks following
+      during 2024. The exposed records held names, email and postal addresses, phone numbers
+      and Social Security numbers.
+    sources:
+      - { name: "National Public Data breach notice (copy filed with the California Attorney General)", url: "https://oag.ca.gov/system/files/NPD%20Breach%20Notification%20Letter%208_10.pdf", tier: 2, kind: regulatory-filing }
+
+  - id: 2025-02-bybit-exchange-theft-tradertraitor
+    title: "Bybit exchange theft of about US$1.5 billion (TraderTraitor)"
+    date_disclosed: 2025-02-01
+    date_precision: month
+    date_occurred: "2025-02"
+    victims:
+      - { name: "Bybit", sector: finance, country_iso2: null }
+    incident_types: [financial-theft]
+    threat_actors:
+      - { name: "TraderTraitor", aliases: [], attribution_source_url: "https://www.ic3.gov/PSA/2025/PSA250226", confidence: high }
+    cves: []
+    records_affected: null
+    funds_stolen_usd: 1500000000
+    impact_summary: >-
+      About US$1.5 billion in virtual assets was stolen from the Bybit cryptocurrency exchange
+      on or about 21 February 2025. The FBI attributed the theft to North Korea's TraderTraitor
+      activity and asked exchanges and other services to block addresses used to launder it.
+    criteria: [C6]
+    sources:
+      - { name: "FBI PSA I-022625-PSA: North Korea responsible for $1.5 billion Bybit hack", url: "https://www.ic3.gov/PSA/2025/PSA250226", tier: 1, kind: government-advisory }
+
+  - id: 2025-04-marks-and-spencer-cyberattack
+    title: "Marks & Spencer cyberattack"
+    date_disclosed: 2025-04-22
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Marks and Spencer Group", sector: retail, country_iso2: GB }
+    incident_types: [ransomware, data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Marks & Spencer disclosed a cyber incident on 22 April 2025 and suspended contactless
+      payments and click-and-collect while moving some processes offline. Customer contact
+      details, birth dates and order history were taken. The NCSC called it a ransomware
+      attack; M&S booked £101.6 million of direct costs.
+    criteria: [C5]
+    sources:
+      - { name: "Marks and Spencer Group RNS: Cyber incident update (22 April 2025)", url: "https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905", tier: 2, kind: regulatory-filing }
+      - { name: "Marks and Spencer: Cyber incident further update", url: "https://corporate.marksandspencer.com/newsroom/press-releases/cyber-incident-further-update", tier: 2, kind: victim-statement }
+      - { name: "Marks and Spencer: Cyber update for customers", url: "https://corporate.marksandspencer.com/cyber-update", tier: 2, kind: victim-statement }
+      - { name: "Marks and Spencer Group half-year results 2025/26", url: "https://corporate.marksandspencer.com/sites/marksandspencer/files/2025-11/marks-and-spencer-hy-2526-rns.pdf", tier: 2, kind: regulatory-filing }
+      - { name: "NCSC Annual Review 2025: the cyber threat to the UK", url: "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk", tier: 1, kind: government-advisory }
+
+  - id: 2025-05-co-op-group-cyberattack
+    title: "Co-op Group cyberattack (DragonForce)"
+    date_disclosed: 2025-05-02
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Co-operative Group (Co-op)", sector: retail, country_iso2: GB }
+    incident_types: [ransomware, data-breach]
+    threat_actors:
+      - { name: "DragonForce", aliases: [], attribution_source_url: "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk", confidence: high }
+    cves: []
+    records_affected: 6500000
+    impact_summary: >-
+      The Co-op said on 2 May 2025 that hackers had extracted names and contact details of
+      current and past members; restricting its systems hit store stock and payments. The
+      NCSC attributed the attack to the DragonForce ransomware group and said data on all 6.5
+      million members was stolen.
+    criteria: [C5]
+    sources:
+      - { name: "Co-op: Cyber incident update (2 May 2025)", url: "https://www.co-operative.coop/media/news-releases/cyber-incident-update", tier: 2, kind: victim-statement }
+      - { name: "Co-op: Cyber incident further update (14 May 2025)", url: "https://www.co-operative.coop/media/news-releases/cyber-incident-further-update", tier: 2, kind: victim-statement }
+      - { name: "NCSC Annual Review 2025: the cyber threat to the UK", url: "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk", tier: 1, kind: government-advisory }
+
+  - id: 2025-07-qantas-customer-data-breach
+    title: "Qantas customer data breach"
+    date_disclosed: 2025-07-02
+    date_precision: day
+    date_occurred: "2025-06"
+    victims:
+      - { name: "Qantas Airways", sector: transportation, country_iso2: AU }
+    incident_types: [data-breach]
+    threat_actors: []
+    cves: []
+    records_affected: 5700000
+    impact_summary: >-
+      Qantas told the ASX on 2 July 2025 that a criminal targeting an airline contact centre
+      had reached a third-party customer servicing platform. It later said 5.7 million
+      customers were affected, with data such as names, email addresses, phone numbers, birth
+      dates and frequent flyer numbers; flights were unaffected.
+    sources:
+      - { name: "Qantas ASX announcement: Qantas cyber incident (2 July 2025)", url: "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf", tier: 2, kind: regulatory-filing }
+      - { name: "Qantas FY25 results ASX media release", url: "https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/2025FY/QAN_FY25_ASX_Media_Release.pdf", tier: 2, kind: regulatory-filing }
+
+  - id: 2025-08-salesloft-drift-oauth-token-theft
+    title: "Salesloft Drift OAuth token theft and Salesforce data exports (UNC6395)"
+    date_disclosed: 2025-08-01
+    date_precision: month
+    date_occurred: "2025-08"
+    victims:
+      - { name: "Organisations using the Salesloft Drift integration with Salesforce", sector: multiple, country_iso2: null }
+    affected_products:
+      - { vendor: Salesloft, product: "Drift" }
+    incident_types: [supply-chain, data-breach]
+    threat_actors:
+      - { name: "UNC6395", aliases: [], attribution_source_url: "https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf", confidence: high }
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      In August 2025 a criminal group tracked as UNC6395 used stolen OAuth tokens for the
+      Salesloft Drift chatbot integration to break into many organisations' Salesforce
+      instances and export their data. Salesloft and Salesforce revoked every Drift token on 20
+      August.
+    sources:
+      - { name: "FBI FLASH-20250912-001: UNC6040 and UNC6395 compromising Salesforce instances", url: "https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf", tier: 1, kind: government-advisory }
+      - { name: "Google Threat Intelligence: Widespread data theft targets Salesforce instances via Salesloft Drift", url: "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift", tier: 2, kind: vendor-research }
+
+  - id: 2025-09-jaguar-land-rover-cyberattack
+    title: "Jaguar Land Rover cyberattack and production shutdown"
+    date_disclosed: 2025-09-02
+    date_precision: day
+    date_occurred: null
+    victims:
+      - { name: "Jaguar Land Rover", sector: manufacturing, country_iso2: GB }
+    incident_types: [other]
+    threat_actors: []
+    cves: []
+    records_affected: null
+    impact_summary: >-
+      Jaguar Land Rover shut down its systems after a cyber incident in early September 2025,
+      halting vehicle production for several weeks. The UK government backed a loan guarantee
+      of up to £1.5 billion to support its supply chain, and JLR booked £196 million of
+      cyber-related costs in the quarter.
+    sources:
+      - { name: "JLR: Statement on cyber incident (2 September 2025)", url: "https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident", tier: 2, kind: victim-statement }
+      - { name: "Tata Motors stock exchange filing: update on JLR cyber incident (29 September 2025)", url: "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/NSEBSEJLRUPDATE-290925.pdf", tier: 2, kind: regulatory-filing }
+      - { name: "GOV.UK: Government backs Jaguar Land Rover with £1.5 billion loan guarantee", url: "https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee", tier: 1, kind: government-advisory }
+      - { name: "JLR Q2 FY26 results: performance impacted in challenging quarter", url: "https://media.jaguarlandrover.com/news/2025/11/jlr-performance-impacted-challenging-quarter", tier: 2, kind: victim-statement }

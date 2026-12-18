@@ -2,6 +2,7 @@
 import "@fontsource-variable/inter";
 import "../styles/global.css";
 import "../styles/sizes.css";
+import "../styles/motion.css";
 import Icon from "../components/Icon.astro";
 import { meta } from "../lib/data";
 
@@ -59,6 +60,9 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <script is:inline src="/theme.js"></script>
+    <script is:inline src="/page-transitions.js"></script>
+    <!-- hold the first paint until <main> is fully parsed, so a page transition can find its heading -->
+    <link rel="expect" href="#main-end" blocking="render" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -76,6 +80,7 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
     </header>
     <main id="main" tabindex="-1">
       <slot />
+      <span id="main-end" hidden></span>
     </main>
     <footer class="site-footer">
       <div class="wrap">
@@ -112,6 +117,7 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
     </footer>
     <script>
       import "../scripts/theme-toggle.js";
+      import "../scripts/motion.js";
     </script>
   </body>
 </html>

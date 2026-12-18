@@ -11,7 +11,7 @@ flowchart LR
   C --> E[pipeline/enrich.py<br/>CVSS · EPSS · OSV aliases · ATT&CK actors]
   E --> N[pipeline/normalise.py<br/>schema-shaped records]
   N --> D[pipeline/dedupe.py<br/>match · merge · merge_log.jsonl]
-  D --> K[pipeline/criteria.py + scoring.py<br/>C1–C8 · severity]
+  D --> K[pipeline/criteria.py + scoring.py<br/>C1–C10 · severity]
   K --> V[pipeline/validate.py<br/>JSON Schema + cross-field rules]
   V -->|ok| W[data/incidents/YYYY/*.yaml<br/>source_health.json · run_report.json]
   V -->|errors| X[abort: nothing written]
@@ -38,7 +38,7 @@ Candidates carry a **role**:
 |------|----------------------|---------|
 | `primary` | yes, if it meets a criterion | KEV, GitHub Advisories, government feeds (active campaigns), HIBP, SEC, HHS |
 | `corroboration` | no; adds a source to a matching entry | VCDB, ENISA, government items that only mention CVEs, ransomware.live |
-| `discovery` | only as an `alleged` entry reported by two or more outlets | news RSS |
+| `discovery` | only as an `alleged` entry reported by two or more outlets (a lone report waits up to 14 days in `data/news_pending.json` for a second one) | news RSS |
 
 Article text and feed descriptions are read in memory for signals (CVE ids, record counts, outage words, nation-state wording) and then discarded. Summaries are generated from templates.
 
@@ -92,7 +92,8 @@ Primary records are processed by tier, then oldest first. A primary record that 
 | `data/merge_log.jsonl` | append-only log of creates, merges, upgrades, renames |
 | `data/source_health.json` | per-source status, error, item counts, bytes and timing |
 | `data/run_report.json` | created and updated ids, per-source counts, exclusions with reasons, the news review queue, and the commit message |
-| `data/.last_run` | UTC timestamp of the last successful run (read by the 3-day gate) |
+| `data/news_pending.json` | news reports from a single outlet, kept for 14 days and offered to later runs so a second outlet can confirm them; headline, link and derived facts only |
+| `data/.last_run` | UTC timestamp of the last successful run (read by the 2-day gate) |
 
 After a successful run, `pipeline/render.py` regenerates the published files from the dataset. It runs automatically at the end of `python -m pipeline.run` (skip it with `--no-render`) and can be run alone with `python -m pipeline.render`. Settings live in `ledger.yaml`.
 

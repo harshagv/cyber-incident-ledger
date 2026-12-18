@@ -1,0 +1,32 @@
+id: 2023-09-caesars-entertainment-loyalty-database-theft
+title: Caesars Entertainment loyalty program database theft
+date_disclosed: '2023-09-14'
+date_occurred: null
+date_precision: day
+victims:
+- name: Caesars Entertainment
+  sector: hospitality
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Caesars Entertainment told the SEC in September 2023 that a social-engineering attack on an outsourced
+  IT support vendor let an intruder copy its loyalty program database, including driver's licence or Social
+  Security numbers for many members. Its casinos and online gaming were not disrupted.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: Caesars Entertainment SEC Form 8-K (14 September 2023)
+  url: https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

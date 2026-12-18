@@ -18,7 +18,8 @@ from pathlib import Path
 # standard library only: the workflow runs this before installing dependencies
 DATA = Path(__file__).resolve().parents[1] / "data"
 
-MIN_HOURS = 70
+# every second daily trigger (48 h), with 2 h of slack for a scheduled start that runs late
+MIN_HOURS = 46
 _STAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 
 

@@ -58,6 +58,7 @@ const confidence: Record<string, string> = { high: "high confidence", medium: "m
           </span>
         </dd>
         {inc.records_affected != null && (<><dt>Records affected</dt><dd>{formatNumber(inc.records_affected)}</dd></>)}
+        {inc.funds_stolen_usd != null && (<><dt>Funds stolen</dt><dd>US${formatNumber(inc.funds_stolen_usd)}</dd></>)}
         {inc.victims.length > 0 && (
           <>
             <dt>{inc.victims.length === 1 ? "Victim" : "Victims"}</dt>

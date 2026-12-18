@@ -1,0 +1,30 @@
+id: 2026-12-us-state-unemployment-insurance-systems-attacks
+title: Cyberattacks on US state unemployment insurance systems
+date_disclosed: '2026-12-11'
+date_occurred: null
+date_precision: day
+victims:
+- name: US state unemployment insurance agencies
+  sector: government
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  The US Department of Labor said on 11 December 2026 that cyberattacks had targeted unemployment insurance
+  systems run by several states, some of which went offline. Its Office of Inspector General opened a
+  criminal investigation; no federal systems were compromised.
+severity: notable
+status: confirmed
+criteria_met:
+- C10
+sources:
+- name: US Department of Labor statement on cyber incident targeting state UI systems
+  url: https://www.dol.gov/newsroom/releases/osec/osec20261211-0
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

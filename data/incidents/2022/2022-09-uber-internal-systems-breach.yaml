@@ -1,0 +1,42 @@
+id: 2022-09-uber-internal-systems-breach
+title: Uber internal systems breach (Lapsus$)
+date_disclosed: '2022-09-15'
+date_occurred: null
+date_precision: day
+victims:
+- name: Uber Technologies
+  sector: technology
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors:
+- name: Lapsus$
+  aliases: []
+  attribution_source_url: https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm
+  confidence: medium
+cves: []
+records_affected: null
+impact_summary: >-
+  In September 2022 an attacker using a contractor's stolen password, after the contractor accepted a
+  repeated two-factor prompt, reached Uber's internal tools, posted in company Slack and downloaded some
+  internal messages. Uber linked the attacker to the Lapsus$ group and found no access to its public-facing
+  production systems.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: 'Uber newsroom: Security update (from 15 September 2022)'
+  url: https://www.uber.com/newsroom/security-update/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: Uber SEC Form 8-K, exhibit 99.1 (19 September 2022)
+  url: https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

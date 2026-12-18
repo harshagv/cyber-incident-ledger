@@ -28,6 +28,7 @@ export type Incident = {
   cve_metrics?: CveMetric[];
   mitre_attack?: string[];
   records_affected: number | null;
+  funds_stolen_usd?: number | null;
   impact_summary: string;
   severity: "critical" | "high" | "notable";
   severity_override_reason?: string | null;
@@ -94,6 +95,8 @@ export const CRITERIA: Record<string, string> = {
   C6: "Nation-state activity attributed by a government or major vendor",
   C7: "Material incident disclosed to a regulator",
   C8: "Landmark historical incident",
+  C9: "Theft of US$100 million or more, confirmed by an official source",
+  C10: "Confirmed compromise of a national government body or a multi-government public service",
 };
 
 export const TIER_LABEL: Record<number, string> = {

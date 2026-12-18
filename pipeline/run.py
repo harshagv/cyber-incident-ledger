@@ -4,6 +4,10 @@
     python -m pipeline.run --backfill           # also walk CISA's sitemap for older advisories
     python -m pipeline.run --lookback-months 6 --only cisa_kev,nvd,epss --dry-run
 
+A news report needs a second outlet before it can create an entry. Feeds hold only their
+newest items, so a report that is still alone is kept in data/news_pending.json (headline,
+link and derived facts, never article text) and offered again for NEWS_MEMORY_DAYS.
+
 Exit status:
     0  success (data written unless --dry-run)
     2  every Tier 1 source failed: nothing written
@@ -17,9 +21,10 @@ import logging
 import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
-from datetime import UTC, date, datetime
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
+from collectors.base import Candidate
 from collectors.runner import RunOutput, load_registry, run_collectors
 
 from . import criteria, enrich, llm_summary, scoring, seed, store, validate
@@ -31,6 +36,10 @@ log = logging.getLogger("pipeline")
 DEFAULT_LOOKBACK_MONTHS = 24
 NEWS_MIN_OUTLETS = 2
 MAX_EXCLUDED_EXAMPLES = 300
+NEWS_MEMORY_DAYS = 14
+NEWS_PENDING = "news_pending.json"
+MAX_NEWS_PENDING = 500
+PENDING_SIGNALS = ("outlet", "records_claimed", "outage", "sectors", "nation_state", "headline")
 
 
 def months_before(now: datetime, months: int) -> date:
@@ -200,6 +209,7 @@ def process(
             )
             for r in cluster:
                 taken.discard(r.id)
+                r.held = True
             if met or lead.incident["victims"] or lead.incident["cves"]:
                 out.review_queue.append(
                     {
@@ -273,10 +283,85 @@ def rewrite_summaries(
     return dict(summariser.outcomes)
 
 
-def build_records(run: RunOutput, now: datetime, taken: set[str]) -> list[Record]:
+def pending_snapshot(c: Candidate) -> dict:
+    """What a held news report keeps between runs: no article text, no summary of it."""
+    return {
+        "source": c.source,
+        "tier": c.tier,
+        "kind": c.kind,
+        "url": c.url,
+        "source_title": c.source_title,
+        "title": c.title,
+        "date_disclosed": c.date_disclosed.isoformat(),
+        "summary": c.summary,
+        "victims": c.victims,
+        "incident_types": c.incident_types,
+        "cves": c.cves,
+        "records_affected": c.records_affected,
+        "status": c.status,
+        "role": c.role,
+        "key": c.key,
+        "signals": {k: c.signals[k] for k in PENDING_SIGNALS if k in c.signals},
+    }
+
+
+def load_pending(path: Path, now: datetime, skip_urls: set[str]) -> list[Candidate]:
+    """Held news reports from earlier runs that are recent enough and not already used."""
+    if not path.exists():
+        return []
+    oldest = (now - timedelta(days=NEWS_MEMORY_DAYS)).date()
+    out = []
+    for row in store.read_json(path).get("items", [])[:MAX_NEWS_PENDING]:
+        try:
+            when = date.fromisoformat(row["date_disclosed"])
+            if when < oldest or row["url"] in skip_urls or row.get("kind") != "news":
+                continue
+            signals = dict(row.get("signals") or {})
+            signals["match_text"] = signals.get("headline") or row["title"]
+            out.append(
+                Candidate(
+                    source=row["source"],
+                    tier=3,
+                    kind="news",
+                    url=row["url"],
+                    source_title=row.get("source_title"),
+                    title=row["title"],
+                    date_disclosed=when,
+                    summary=row["summary"],
+                    victims=list(row.get("victims") or []),
+                    incident_types=list(row.get("incident_types") or []),
+                    cves=list(row.get("cves") or []),
+                    records_affected=row.get("records_affected"),
+                    status="alleged",
+                    role=row.get("role") or "discovery",
+                    signals=signals,
+                    key=row.get("key"),
+                )
+            )
+        except (KeyError, TypeError, ValueError):
+            log.warning("skipping a malformed entry in %s", path.name)
+    return out
+
+
+def held_news(cands: list[Candidate], records: list[Record], now: datetime) -> dict:
+    oldest = (now - timedelta(days=NEWS_MEMORY_DAYS)).date()
+    keep = [
+        pending_snapshot(c)
+        for c, r in zip(cands, records, strict=True)
+        if r.held and c.kind == "news" and c.date_disclosed >= oldest
+    ]
+    keep = list({row["url"]: row for row in keep}.values())
+    keep.sort(key=lambda row: (row["date_disclosed"], row["url"]), reverse=True)
+    return {"kept_days": NEWS_MEMORY_DAYS, "items": keep[:MAX_NEWS_PENDING]}
+
+
+def build_records(
+    run: RunOutput, now: datetime, taken: set[str], cands: list[Candidate] | None = None
+) -> list[Record]:
     _, configs = load_registry()
     titles = {c.name: c.title for c in configs}
-    records = [to_record(c, now, taken, titles) for c in run.candidates]
+    cands = run.candidates if cands is None else cands
+    records = [to_record(c, now, taken, titles) for c in cands]
     enrich.apply_cve_metrics(records, run.enrichment("nvd"), run.enrichment("epss"))
     enrich.apply_osv(records, run.enrichment("osv"))
     enrich.match_actors(records, run.enrichment("mitre_attack"))
@@ -347,13 +432,18 @@ def main(argv: list[str] | None = None) -> int:
 
     merge_log = MergeLog(args.data / "merge_log.jsonl", now)
     seed_created, seed_updated = seed.apply(existing, now, run.enrichment("epss"), merge_log=merge_log)
-    records = build_records(run, now, set(existing))
+    fresh = run.candidates
+    carried = load_pending(args.data / NEWS_PENDING, now, known_urls | {c.url for c in fresh})
+    cands = fresh + carried
+    records = build_records(run, now, set(existing), cands)
     entries, out = process(existing, records, now, merge_log)
+    pending = held_news(cands, records, now)
     fold_seed(out, entries, seed_created, seed_updated, now)
     llm = {}
     if llm_summary.enabled() and not args.dry_run:
         llm = rewrite_summaries(records, entries, out, now, llm_summary.Summariser())
     rep = report(out, run, now, since)
+    rep["news_pending"] = {"carried_in": len(carried), "kept": len(pending["items"])}
     if llm:
         rep["llm_summary"] = llm
 
@@ -382,6 +472,7 @@ def main(argv: list[str] | None = None) -> int:
     merge_log.flush()
     store.write_json(args.data / "source_health.json", health(run, now))
     store.write_json(args.data / "run_report.json", rep)
+    store.write_json(args.data / NEWS_PENDING, pending)
     (args.data / ".last_run").write_text(iso(now) + "\n")
     print(rep["commit_message"])
     root = args.data.parent

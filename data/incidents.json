@@ -1,7 +1,7 @@
 {
  "title": "Cyber Incident Ledger",
- "generated_at": "2026-12-17T21:33:51Z",
- "count": 295,
+ "generated_at": "2026-12-18T07:14:34Z",
+ "count": 359,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
  "schema": "https://github.com/harshagv/cyber-incident-ledger/blob/main/schema/incident.schema.json",
@@ -1650,6 +1650,116 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2022-03-ronin-network-bridge-theft",
+   "title": "Ronin network bridge theft (Lazarus Group)",
+   "date_disclosed": "2022-03-29",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Ronin network bridge (Axie Infinity)",
+     "sector": "finance",
+     "country_iso2": null
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "financial-theft"
+   ],
+   "threat_actors": [
+    {
+     "name": "Lazarus Group",
+     "aliases": [
+      "APT38"
+     ],
+     "attribution_source_url": "https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "funds_stolen_usd": 620000000,
+   "impact_summary": "Attackers drained about US$620 million in cryptocurrency from the Ronin network bridge behind the Axie Infinity game, a theft reported on 29 March 2022. The FBI attributed it to North Korea's Lazarus Group; the US Treasury later traced part of the proceeds through the Tornado Cash mixer.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "sources": [
+    {
+     "name": "FBI statement on attribution of malicious cyber activity posed by the DPRK (14 April 2022)",
+     "url": "https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "US Treasury: designation of a Tornado Cash co-founder (Ronin bridge proceeds)",
+     "url": "https://home.treasury.gov/news/press-releases/jy1702",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
+   "id": "2022-09-uber-internal-systems-breach",
+   "title": "Uber internal systems breach (Lapsus$)",
+   "date_disclosed": "2022-09-15",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Uber Technologies",
+     "sector": "technology",
+     "country_iso2": "US"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [
+    {
+     "name": "Lapsus$",
+     "aliases": [],
+     "attribution_source_url": "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm",
+     "confidence": "medium"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "In September 2022 an attacker using a contractor's stolen password, after the contractor accepted a repeated two-factor prompt, reached Uber's internal tools, posted in company Slack and downloaded some internal messages. Uber linked the attacker to the Lapsus$ group and found no access to its public-facing production systems.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "Uber newsroom: Security update (from 15 September 2022)",
+     "url": "https://www.uber.com/newsroom/security-update/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Uber SEC Form 8-K, exhibit 99.1 (19 September 2022)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
    "id": "2022-09-optus-customer-data-breach",
    "title": "Optus customer data breach",
    "date_disclosed": "2022-09-22",
@@ -1917,6 +2027,91 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2023-09-mgm-resorts-cyberattack",
+   "title": "MGM Resorts cyberattack",
+   "date_disclosed": "2023-09-12",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "MGM Resorts International",
+     "sector": "hospitality",
+     "country_iso2": "US"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "MGM Resorts shut down systems after an intrusion in September 2023, disrupting its US casino resorts. Its SEC filing estimated about US$100 million of lost earnings and said attackers took personal details of some earlier customers.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "MGM Resorts SEC Form 8-K, exhibit 99.1 (12 September 2023)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789570/000119312523233855/d502352dex991.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "MGM Resorts SEC Form 8-K (5 October 2023)",
+     "url": "https://www.sec.gov/Archives/edgar/data/789570/000119312523251667/d461062d8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2023-09-caesars-entertainment-loyalty-database-theft",
+   "title": "Caesars Entertainment loyalty program database theft",
+   "date_disclosed": "2023-09-14",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Caesars Entertainment",
+     "sector": "hospitality",
+     "country_iso2": "US"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Caesars Entertainment told the SEC in September 2023 that a social-engineering attack on an outsourced IT support vendor let an intruder copy its loyalty program database, including driver's licence or Social Security numbers for many members. Its casinos and online gaming were not disrupted.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "Caesars Entertainment SEC Form 8-K (14 September 2023)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
    "id": "2024-02-change-healthcare-cyberattack",
    "title": "Change Healthcare cyberattack",
    "date_disclosed": "2024-02-21",
@@ -2042,6 +2237,45 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2024-05-ticketmaster-customer-data-theft",
+   "title": "Ticketmaster customer data theft",
+   "date_disclosed": "2024-05-31",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Ticketmaster (Live Nation Entertainment)",
+     "sector": "consumer-services",
+     "country_iso2": "US"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Live Nation said on 31 May 2024 that on 20 May it had found unauthorised activity in a third-party cloud database holding mostly Ticketmaster data, after a criminal offered alleged user data for sale. It notified law enforcement and began notifying regulators and affected users.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "Live Nation Entertainment SEC Form 8-K (31 May 2024)",
+     "url": "https://investors.livenationentertainment.com/sec-filings/all-sec-filings/content/0001335258-24-000081/0001335258-24-000081.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
    "id": "2024-06-snowflake-customer-data-theft-unc5537",
    "title": "Data theft from Snowflake customer accounts (UNC5537)",
    "date_disclosed": "2024-06-02",
@@ -2100,6 +2334,45 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2024-07-att-call-and-text-records-theft",
+   "title": "AT&T call and text records theft",
+   "date_disclosed": "2024-07-12",
+   "date_occurred": "2024-04-14",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "AT&T",
+     "sector": "telecommunications",
+     "country_iso2": "US"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "AT&T disclosed on 12 July 2024 that attackers had copied, from its workspace on a third-party cloud platform, records of calls and texts made by nearly all its wireless customers in mid-2022. The records held phone numbers and call counts, not call content or names.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "AT&T SEC Form 8-K, Item 1.05 (12 July 2024)",
+     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
    "id": "2024-07-crowdstrike-falcon-update-outage",
    "title": "CrowdStrike Falcon update causes global Windows outage",
    "date_disclosed": "2024-07-19",
@@ -2155,6 +2428,103 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2024-08-national-public-data-breach",
+   "title": "National Public Data breach",
+   "date_disclosed": "2024-08-01",
+   "date_occurred": "2023-12",
+   "date_precision": "month",
+   "victims": [
+    {
+     "name": "National Public Data",
+     "sector": "other",
+     "country_iso2": "US"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "National Public Data, a US background-check data broker, told affected people in 2024 that an attacker had tried to reach its data in late December 2023, with leaks following during 2024. The exposed records held names, email and postal addresses, phone numbers and Social Security numbers.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "National Public Data breach notice (copy filed with the California Attorney General)",
+     "url": "https://oag.ca.gov/system/files/NPD%20Breach%20Notification%20Letter%208_10.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
+   "id": "2024-12-exploited-beyondtrust-privileged-remote-access-pra-and",
+   "title": "Exploited BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) Command Injection Vulnerability (CVE-2024-12356)",
+   "date_disclosed": "2024-12-19",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "BeyondTrust",
+     "product": "Privileged Remote Access (PRA) and Remote Support (RS)"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2024-12356"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2024-12356",
+     "kev": true,
+     "kev_date_added": "2024-12-19",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.87432,
+     "epss_percentile": 0.99759
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2024-12356 in BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) to its Known Exploited Vulnerabilities catalog on 19 December 2024, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2024-12356",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-12356",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2024-12356",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-12356",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2024-12-young-living-essential-oils-data-breach",
@@ -2711,6 +3081,54 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-02-bybit-exchange-theft-tradertraitor",
+   "title": "Bybit exchange theft of about US$1.5 billion (TraderTraitor)",
+   "date_disclosed": "2025-02-01",
+   "date_occurred": "2025-02",
+   "date_precision": "month",
+   "victims": [
+    {
+     "name": "Bybit",
+     "sector": "finance",
+     "country_iso2": null
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "financial-theft"
+   ],
+   "threat_actors": [
+    {
+     "name": "TraderTraitor",
+     "aliases": [],
+     "attribution_source_url": "https://www.ic3.gov/PSA/2025/PSA250226",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "funds_stolen_usd": 1500000000,
+   "impact_summary": "About US$1.5 billion in virtual assets was stolen from the Bybit cryptocurrency exchange on or about 21 February 2025. The FBI attributed the theft to North Korea's TraderTraitor activity and asked exchanges and other services to block addresses used to launder it.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C6",
+    "C8",
+    "C9"
+   ],
+   "sources": [
+    {
+     "name": "FBI PSA I-022625-PSA: North Korea responsible for $1.5 billion Bybit hack",
+     "url": "https://www.ic3.gov/PSA/2025/PSA250226",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
    "id": "2025-02-1win-data-breach",
    "title": "1win data breach",
    "date_disclosed": "2025-02-03",
@@ -2746,6 +3164,65 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-02-exploited-cyberoamos-cros-sql-injection-vulnerability-cve",
+   "title": "Exploited CyberoamOS (CROS) SQL Injection Vulnerability (CVE-2020-29574)",
+   "date_disclosed": "2025-02-06",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Sophos",
+     "product": "CyberoamOS"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2020-29574"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2020-29574",
+     "kev": true,
+     "kev_date_added": "2025-02-06",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.04696,
+     "epss_percentile": 0.92213
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2020-29574 in Sophos CyberoamOS to its Known Exploited Vulnerabilities catalog on 6 February 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2020-29574",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-29574",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2020-29574",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-29574",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-02-exploited-microsoft-outlook-improper-input-validation",
@@ -2804,6 +3281,64 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-02-exploited-sophos-xg-firewall-buffer-overflow-vulnerability",
+   "title": "Exploited Sophos XG Firewall Buffer Overflow Vulnerability (CVE-2020-15069)",
+   "date_disclosed": "2025-02-06",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Sophos",
+     "product": "XG Firewall"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2020-15069"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2020-15069",
+     "kev": true,
+     "kev_date_added": "2025-02-06",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.10392,
+     "epss_percentile": 0.95938
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2020-15069 in Sophos XG Firewall to its Known Exploited Vulnerabilities catalog on 6 February 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2020-15069",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-15069",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2020-15069",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15069",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-02-thermomix-recipe-world-forum-data-breach",
@@ -3248,6 +3783,64 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-02-exploited-synacor-zimbra-collaboration-suite-zcs-cross-site",
+   "title": "Exploited Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability (CVE-2023-34192)",
+   "date_disclosed": "2025-02-25",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Synacor",
+     "product": "Zimbra Collaboration Suite (ZCS)"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2023-34192"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2023-34192",
+     "kev": true,
+     "kev_date_added": "2025-02-25",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.0,
+     "cvss_version": "3.1",
+     "epss": 0.77266,
+     "epss_percentile": 0.99569
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2023-34192 in Synacor Zimbra Collaboration Suite (ZCS) to its Known Exploited Vulnerabilities catalog on 25 February 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2023-34192",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2023-34192",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2023-34192",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-34192",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-03-lee-enterprises-inc-discloses-material-cybersecurity",
@@ -3739,6 +4332,65 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-04-exploited-crushftp-authentication-bypass-vulnerability-cve",
+   "title": "Exploited CrushFTP Authentication Bypass Vulnerability (CVE-2025-31161)",
+   "date_disclosed": "2025-04-07",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "CrushFTP",
+     "product": "CrushFTP"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-31161"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-31161",
+     "kev": true,
+     "kev_date_added": "2025-04-07",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.99975,
+     "epss_percentile": 0.99978
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-31161 in CrushFTP CrushFTP to its Known Exploited Vulnerabilities catalog on 7 April 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-31161",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-31161",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-31161",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-31161",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2025-04-boulanger-data-breach",
    "title": "Boulanger data breach",
    "date_disclosed": "2025-04-08",
@@ -3899,6 +4551,75 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-04-marks-and-spencer-cyberattack",
+   "title": "Marks & Spencer cyberattack",
+   "date_disclosed": "2025-04-22",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Marks and Spencer Group",
+     "sector": "retail",
+     "country_iso2": "GB"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "ransomware",
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Marks & Spencer disclosed a cyber incident on 22 April 2025 and suspended contactless payments and click-and-collect while moving some processes offline. Customer contact details, birth dates and order history were taken. The NCSC called it a ransomware attack; M&S booked £101.6 million of direct costs.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C5",
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "Marks and Spencer Group RNS: Cyber incident update (22 April 2025)",
+     "url": "https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Marks and Spencer: Cyber incident further update",
+     "url": "https://corporate.marksandspencer.com/newsroom/press-releases/cyber-incident-further-update",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Marks and Spencer: Cyber update for customers",
+     "url": "https://corporate.marksandspencer.com/cyber-update",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Marks and Spencer Group half-year results 2025/26",
+     "url": "https://corporate.marksandspencer.com/sites/marksandspencer/files/2025-11/marks-and-spencer-hy-2526-rns.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "NCSC Annual Review 2025: the cyber threat to the UK",
+     "url": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
    "id": "2025-04-exploited-sap-netweaver-unrestricted-file-upload",
    "title": "Exploited SAP NetWeaver Unrestricted File Upload Vulnerability (CVE-2025-31324)",
    "date_disclosed": "2025-04-29",
@@ -4014,6 +4735,126 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-05-co-op-group-cyberattack",
+   "title": "Co-op Group cyberattack (DragonForce)",
+   "date_disclosed": "2025-05-02",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Co-operative Group (Co-op)",
+     "sector": "retail",
+     "country_iso2": "GB"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "ransomware",
+    "data-breach"
+   ],
+   "threat_actors": [
+    {
+     "name": "DragonForce",
+     "aliases": [],
+     "attribution_source_url": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": 6500000,
+   "impact_summary": "The Co-op said on 2 May 2025 that hackers had extracted names and contact details of current and past members; restricting its systems hit store stock and payments. The NCSC attributed the attack to the DragonForce ransomware group and said data on all 6.5 million members was stolen.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C5",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "Co-op: Cyber incident update (2 May 2025)",
+     "url": "https://www.co-operative.coop/media/news-releases/cyber-incident-update",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Co-op: Cyber incident further update (14 May 2025)",
+     "url": "https://www.co-operative.coop/media/news-releases/cyber-incident-further-update",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "NCSC Annual Review 2025: the cyber threat to the UK",
+     "url": "https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
+   "id": "2025-05-exploited-commvault-command-center-path-traversal",
+   "title": "Exploited Commvault Command Center Path Traversal Vulnerability (CVE-2025-34028)",
+   "date_disclosed": "2025-05-02",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Commvault",
+     "product": "Command Center"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-34028"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-34028",
+     "kev": true,
+     "kev_date_added": "2025-05-02",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.3,
+     "cvss_version": "4.0",
+     "epss": 0.97604,
+     "epss_percentile": 0.99902
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-34028 in Commvault Command Center to its Known Exploited Vulnerabilities catalog on 2 May 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-34028",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-34028",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-34028",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-34028",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-05-onrpg-data-breach",
@@ -4364,6 +5205,64 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-06-exploited-roundcube-webmail-cross-site-scripting",
+   "title": "Exploited RoundCube Webmail Cross-Site Scripting Vulnerability (CVE-2024-42009)",
+   "date_disclosed": "2025-06-09",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Roundcube",
+     "product": "Webmail"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2024-42009"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2024-42009",
+     "kev": true,
+     "kev_date_added": "2025-06-09",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.3,
+     "cvss_version": "3.1",
+     "epss": 0.81537,
+     "epss_percentile": 0.99653
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2024-42009 in Roundcube Webmail to its Known Exploited Vulnerabilities catalog on 9 June 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2024-42009",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-42009",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2024-42009",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-42009",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2025-06-ransomware-actors-exploit-unpatched-simplehelp-remote",
    "title": "Ransomware Actors Exploit Unpatched SimpleHelp Remote Monitoring and Management to Compromise Utility Billing Software Provider",
    "date_disclosed": "2025-06-12",
@@ -4539,6 +5438,53 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-07-qantas-customer-data-breach",
+   "title": "Qantas customer data breach",
+   "date_disclosed": "2025-07-02",
+   "date_occurred": "2025-06",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Qantas Airways",
+     "sector": "transportation",
+     "country_iso2": "AU"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 5700000,
+   "impact_summary": "Qantas told the ASX on 2 July 2025 that a criminal targeting an airline contact centre had reached a third-party customer servicing platform. It later said 5.7 million customers were affected, with data such as names, email addresses, phone numbers, birth dates and frequent flyer numbers; flights were unaffected.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "Qantas ASX announcement: Qantas cyber incident (2 July 2025)",
+     "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Qantas FY25 results ASX media release",
+     "url": "https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/2025FY/QAN_FY25_ASX_Media_Release.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
   },
   {
    "id": "2025-07-exploited-citrix-netscaler-adc-and-gateway-out-of-bounds",
@@ -4862,6 +5808,65 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-07-exploited-crushftp-unprotected-alternate-channel",
+   "title": "Exploited CrushFTP Unprotected Alternate Channel Vulnerability (CVE-2025-54309)",
+   "date_disclosed": "2025-07-22",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "CrushFTP",
+     "product": "CrushFTP"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-54309"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-54309",
+     "kev": true,
+     "kev_date_added": "2025-07-22",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.92306,
+     "epss_percentile": 0.99825
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-54309 in CrushFTP CrushFTP to its Known Exploited Vulnerabilities catalog on 22 July 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-54309",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54309",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-54309",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54309",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2025-07-stopransomware-interlock",
    "title": "#StopRansomware: Interlock",
    "date_disclosed": "2025-07-22",
@@ -5015,6 +6020,65 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-08-salesloft-drift-oauth-token-theft",
+   "title": "Salesloft Drift OAuth token theft and Salesforce data exports (UNC6395)",
+   "date_disclosed": "2025-08-01",
+   "date_occurred": "2025-08",
+   "date_precision": "month",
+   "victims": [
+    {
+     "name": "Organisations using the Salesloft Drift integration with Salesforce",
+     "sector": "multiple",
+     "country_iso2": null
+    }
+   ],
+   "affected_products": [
+    {
+     "vendor": "Salesloft",
+     "product": "Drift"
+    }
+   ],
+   "incident_types": [
+    "supply-chain",
+    "data-breach"
+   ],
+   "threat_actors": [
+    {
+     "name": "UNC6395",
+     "aliases": [],
+     "attribution_source_url": "https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "In August 2025 a criminal group tracked as UNC6395 used stolen OAuth tokens for the Salesloft Drift chatbot integration to break into many organisations' Salesforce instances and export their data. Salesloft and Salesforce revoked every Drift token on 20 August.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C4",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "FBI FLASH-20250912-001: UNC6040 and UNC6395 compromising Salesforce instances",
+     "url": "https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Google Threat Intelligence: Widespread data theft targets Salesforce instances via Salesloft Drift",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift",
+     "tier": 2,
+     "kind": "vendor-research",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
+  },
+  {
    "id": "2025-08-aflac-incorporated-aflac-health-data-breach",
    "title": "Aflac Incorporated (“Aflac”) health data breach",
    "date_disclosed": "2025-08-08",
@@ -5051,6 +6115,82 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-08-exploited-n-able-n-central-vulnerabilities-cve-2025-8875-cve",
+   "title": "Exploited N-able N-Central vulnerabilities (CVE-2025-8875, CVE-2025-8876)",
+   "date_disclosed": "2025-08-13",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "N-able",
+     "product": "N-Central"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-8875",
+    "CVE-2025-8876"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-8875",
+     "kev": true,
+     "kev_date_added": "2025-08-13",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.4,
+     "cvss_version": "4.0",
+     "epss": 0.0235,
+     "epss_percentile": 0.84541
+    },
+    {
+     "id": "CVE-2025-8876",
+     "kev": true,
+     "kev_date_added": "2025-08-13",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.4,
+     "cvss_version": "4.0",
+     "epss": 0.04006,
+     "epss_percentile": 0.91041
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added 2 vulnerabilities (CVE-2025-8875, CVE-2025-8876) in N-able N-Central to its Known Exploited Vulnerabilities catalog on 13 August 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-8875, CVE-2025-8876",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-8875",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-8875",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8875",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-8876",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8876",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-08-allianz-life-data-breach",
@@ -5095,6 +6235,64 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T21:33:51Z"
+  },
+  {
+   "id": "2025-08-exploited-trend-micro-apex-one-os-command-injection",
+   "title": "Exploited Trend Micro Apex One OS Command Injection Vulnerability (CVE-2025-54948)",
+   "date_disclosed": "2025-08-18",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Trend Micro",
+     "product": "Apex One"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-54948"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-54948",
+     "kev": true,
+     "kev_date_added": "2025-08-18",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.32872,
+     "epss_percentile": 0.98424
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-54948 in Trend Micro Apex One to its Known Exploited Vulnerabilities catalog on 18 August 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-54948",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54948",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-54948",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54948",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-08-exploited-apple-ios-ipados-and-macos-out-of-bounds-write",
@@ -5326,6 +6524,66 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-09-jaguar-land-rover-cyberattack",
+   "title": "Jaguar Land Rover cyberattack and production shutdown",
+   "date_disclosed": "2025-09-02",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Jaguar Land Rover",
+     "sector": "manufacturing",
+     "country_iso2": "GB"
+    }
+   ],
+   "affected_products": [],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Jaguar Land Rover shut down its systems after a cyber incident in early September 2025, halting vehicle production for several weeks. The UK government backed a loan guarantee of up to £1.5 billion to support its supply chain, and JLR booked £196 million of cyber-related costs in the quarter.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7",
+    "C8"
+   ],
+   "sources": [
+    {
+     "name": "JLR: Statement on cyber incident (2 September 2025)",
+     "url": "https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "Tata Motors stock exchange filing: update on JLR cyber incident (29 September 2025)",
+     "url": "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/NSEBSEJLRUPDATE-290925.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "GOV.UK: Government backs Jaguar Land Rover with £1.5 billion loan guarantee",
+     "url": "https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    },
+    {
+     "name": "JLR Q2 FY26 results: performance impacted in challenging quarter",
+     "url": "https://media.jaguarlandrover.com/news/2025/11/jlr-performance-impacted-challenging-quarter",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T00:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:14:34Z",
+   "last_updated": "2026-12-18T07:14:34Z"
   },
   {
    "id": "2025-09-duckdb-npm-packages-1-3-3-and-1-29-2-briefly-compromised",
@@ -6376,6 +7634,64 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-10-exploited-mozilla-multiple-products-remote-code-execution",
+   "title": "Exploited Mozilla Multiple Products Remote Code Execution Vulnerability (CVE-2010-3765)",
+   "date_disclosed": "2025-10-06",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Mozilla",
+     "product": "Multiple Products"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2010-3765"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2010-3765",
+     "kev": true,
+     "kev_date_added": "2025-10-06",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.83156,
+     "epss_percentile": 0.99684
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2010-3765 in Mozilla Multiple Products to its Known Exploited Vulnerabilities catalog on 6 October 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2010-3765",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2010-3765",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2010-3765",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2010-3765",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2025-10-exploited-oracle-e-business-suite-unspecified-vulnerability",
    "title": "Exploited Oracle E-Business Suite Unspecified Vulnerability (CVE-2025-61882)",
    "date_disclosed": "2025-10-06",
@@ -6566,6 +7882,64 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T18:51:39Z"
+  },
+  {
+   "id": "2025-10-exploited-adobe-experience-manager-forms-code-execution",
+   "title": "Exploited Adobe Experience Manager Forms Code Execution Vulnerability (CVE-2025-54253)",
+   "date_disclosed": "2025-10-15",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Adobe",
+     "product": "Experience Manager (AEM) Forms"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-54253"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-54253",
+     "kev": true,
+     "kev_date_added": "2025-10-15",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 10.0,
+     "cvss_version": "3.1",
+     "epss": 0.84461,
+     "epss_percentile": 0.99706
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-54253 in Adobe Experience Manager (AEM) Forms to its Known Exploited Vulnerabilities catalog on 15 October 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-54253",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54253",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-54253",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54253",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-10-prosper-data-breach",
@@ -6860,6 +8234,64 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-11-exploited-watchguard-firebox-out-of-bounds-write",
+   "title": "Exploited WatchGuard Firebox Out-of-Bounds Write Vulnerability (CVE-2025-9242)",
+   "date_disclosed": "2025-11-12",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "WatchGuard",
+     "product": "Firebox"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-9242"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-9242",
+     "kev": true,
+     "kev_date_added": "2025-11-12",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.3,
+     "cvss_version": "4.0",
+     "epss": 0.91724,
+     "epss_percentile": 0.99818
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-9242 in WatchGuard Firebox to its Known Exploited Vulnerabilities catalog on 12 November 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-9242",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-9242",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-9242",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-9242",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2025-11-exploited-fortinet-fortiweb-path-traversal-vulnerability-cve",
    "title": "Exploited Fortinet FortiWeb Path Traversal Vulnerability (CVE-2025-64446)",
    "date_disclosed": "2025-11-14",
@@ -6955,6 +8387,64 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-11-exploited-oracle-fusion-middleware-missing-authentication",
+   "title": "Exploited Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability (CVE-2025-61757)",
+   "date_disclosed": "2025-11-21",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Oracle",
+     "product": "Fusion Middleware"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-61757"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-61757",
+     "kev": true,
+     "kev_date_added": "2025-11-21",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.89758,
+     "epss_percentile": 0.99793
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-61757 in Oracle Fusion Middleware to its Known Exploited Vulnerabilities catalog on 21 November 2025, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-61757",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-61757",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-61757",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61757",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2025-11-adda-data-breach",
    "title": "ADDA data breach",
    "date_disclosed": "2025-11-23",
@@ -7027,6 +8517,65 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-12-exploited-meta-react-server-components-remote-code-execution",
+   "title": "Exploited Meta React Server Components Remote Code Execution Vulnerability (CVE-2025-55182)",
+   "date_disclosed": "2025-12-05",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Meta",
+     "product": "React Server Components"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-55182"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-55182",
+     "kev": true,
+     "kev_date_added": "2025-12-05",
+     "kev_ransomware_use": "Known",
+     "cvss": 10.0,
+     "cvss_version": "3.1",
+     "epss": 0.99731,
+     "epss_percentile": 0.99952
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-55182 in Meta React Server Components to its Known Exploited Vulnerabilities catalog on 5 December 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-55182",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-55182",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-55182",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-55182",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-12-exploited-fortinet-multiple-products-improper-verification",
@@ -7143,6 +8692,65 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-12-exploited-watchguard-firebox-out-of-bounds-write",
+   "title": "Exploited WatchGuard Firebox Out of Bounds Write Vulnerability (CVE-2025-14733)",
+   "date_disclosed": "2025-12-19",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "WatchGuard",
+     "product": "Firebox"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-14733"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-14733",
+     "kev": true,
+     "kev_date_added": "2025-12-19",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.3,
+     "cvss_version": "4.0",
+     "epss": 0.29517,
+     "epss_percentile": 0.98264
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-14733 in WatchGuard Firebox to its Known Exploited Vulnerabilities catalog on 19 December 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-14733",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-14733",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-14733",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14733",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2025-12-wired-data-breach",
@@ -8052,6 +9660,123 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-02-exploited-beyondtrust-remote-support-rs-and-privileged",
+   "title": "Exploited BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability (CVE-2026-1731)",
+   "date_disclosed": "2026-02-13",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "BeyondTrust",
+     "product": "Remote Support (RS) and Privileged Remote Access (PRA)"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-1731"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-1731",
+     "kev": true,
+     "kev_date_added": "2026-02-13",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.9,
+     "cvss_version": "4.0",
+     "epss": 0.94482,
+     "epss_percentile": 0.99855
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-1731 in BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) to its Known Exploited Vulnerabilities catalog on 13 February 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-1731",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-1731",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-1731",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-1731",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-02-exploited-synacor-zimbra-collaboration-suite-zcs-server-side",
+   "title": "Exploited Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability (CVE-2020-7796)",
+   "date_disclosed": "2026-02-17",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Synacor",
+     "product": "Zimbra Collaboration Suite"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2020-7796"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2020-7796",
+     "kev": true,
+     "kev_date_added": "2026-02-17",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.93592,
+     "epss_percentile": 0.99843
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2020-7796 in Synacor Zimbra Collaboration Suite to its Known Exploited Vulnerabilities catalog on 17 February 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2020-7796",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-7796",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2020-7796",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-7796",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2026-02-exploited-gitlab-server-side-request-forgery-ssrf",
@@ -9670,6 +11395,65 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-04-exploited-webpros-cpanel-whm-and-wp2-wordpress-squared",
+   "title": "Exploited WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability (CVE-2026-41940)",
+   "date_disclosed": "2026-04-30",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "WebPros",
+     "product": "cPanel & WHM and WP2 (WordPress Squared)"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-41940"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-41940",
+     "kev": true,
+     "kev_date_added": "2026-04-30",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.3,
+     "cvss_version": "4.0",
+     "epss": 0.98728,
+     "epss_percentile": 0.99925
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-41940 in WebPros cPanel & WHM and WP2 (WordPress Squared) to its Known Exploited Vulnerabilities catalog on 30 April 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-41940",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-41940",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-41940",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41940",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-05-zenbusiness-data-breach",
    "title": "ZenBusiness data breach",
    "date_disclosed": "2026-05-02",
@@ -10477,6 +12261,64 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-05-exploited-drupal-core-sql-injection-vulnerability-cve-2026",
+   "title": "Exploited Drupal Core SQL Injection Vulnerability (CVE-2026-9082)",
+   "date_disclosed": "2026-05-22",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Drupal",
+     "product": "Core"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-9082"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-9082",
+     "kev": true,
+     "kev_date_added": "2026-05-22",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.90766,
+     "epss_percentile": 0.99808
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-9082 in Drupal Core to its Known Exploited Vulnerabilities catalog on 22 May 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-9082",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-9082",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-9082",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9082",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-05-charter-data-breach",
    "title": "Charter data breach",
    "date_disclosed": "2026-05-28",
@@ -10720,6 +12562,65 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-06-exploited-oracle-peoplesoft-enterprise-peopletools-missing",
+   "title": "Exploited Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability (CVE-2026-35273)",
+   "date_disclosed": "2026-06-12",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Oracle",
+     "product": "PeopleSoft Enterprise PeopleTools"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-35273"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-35273",
+     "kev": true,
+     "kev_date_added": "2026-06-12",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.98441,
+     "epss_percentile": 0.99918
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-35273 in Oracle PeopleSoft Enterprise PeopleTools to its Known Exploited Vulnerabilities catalog on 12 June 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-35273",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-35273",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-35273",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-35273",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-06-alert-ncsc-issues-advice-following-global-targeting-of",
    "title": "Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways",
    "date_disclosed": "2026-06-18",
@@ -10749,6 +12650,158 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-06-exploited-splunk-enterprise-missing-authentication-for",
+   "title": "Exploited Splunk Enterprise Missing Authentication for Critical Function Vulnerability (CVE-2026-20253)",
+   "date_disclosed": "2026-06-18",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Splunk",
+     "product": "Enterprise"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-20253"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-20253",
+     "kev": true,
+     "kev_date_added": "2026-06-18",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.96939,
+     "epss_percentile": 0.99889
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-20253 in Splunk Enterprise to its Known Exploited Vulnerabilities catalog on 18 June 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-20253",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20253",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-20253",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20253",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-06-exploited-ubiquiti-unifi-os-vulnerabilities-cve-2026-34908",
+   "title": "Exploited Ubiquiti UniFi OS vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910)",
+   "date_disclosed": "2026-06-23",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Ubiquiti",
+     "product": "UniFi OS"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-34908",
+    "CVE-2026-34909",
+    "CVE-2026-34910"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-34908",
+     "kev": true,
+     "kev_date_added": "2026-06-23",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 10.0,
+     "cvss_version": "3.1",
+     "epss": 0.88899,
+     "epss_percentile": 0.99783
+    },
+    {
+     "id": "CVE-2026-34909",
+     "kev": true,
+     "kev_date_added": "2026-06-23",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 10.0,
+     "cvss_version": "3.1",
+     "epss": 0.88319,
+     "epss_percentile": 0.99774
+    },
+    {
+     "id": "CVE-2026-34910",
+     "kev": true,
+     "kev_date_added": "2026-06-23",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 10.0,
+     "cvss_version": "3.1",
+     "epss": 0.90032,
+     "epss_percentile": 0.99798
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added 3 vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910) in Ubiquiti UniFi OS to its Known Exploited Vulnerabilities catalog on 23 June 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-34908, CVE-2026-34909, CVE-2026-34910",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-34908",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-34908",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34908",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-34909",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34909",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-34910",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34910",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2026-06-madison-square-garden-sports-data-breach",
@@ -11667,6 +13720,82 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-07-exploited-wordpress-core-vulnerabilities-cve-2026-60137-cve",
+   "title": "Exploited WordPress Core vulnerabilities (CVE-2026-60137, CVE-2026-63030)",
+   "date_disclosed": "2026-07-21",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "WordPress",
+     "product": "Core"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-60137",
+    "CVE-2026-63030"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-60137",
+     "kev": true,
+     "kev_date_added": "2026-07-21",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 5.9,
+     "cvss_version": "3.1",
+     "epss": 0.89128,
+     "epss_percentile": 0.99786
+    },
+    {
+     "id": "CVE-2026-63030",
+     "kev": true,
+     "kev_date_added": "2026-07-21",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.96261,
+     "epss_percentile": 0.99877
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added 2 vulnerabilities (CVE-2026-60137, CVE-2026-63030) in WordPress Core to its Known Exploited Vulnerabilities catalog on 21 July 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-60137, CVE-2026-63030",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-60137",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-60137",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60137",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-63030",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63030",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-07-russian-state-supported-cyber-actors-conduct-phishing",
    "title": "Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite",
    "date_disclosed": "2026-07-21",
@@ -11933,6 +14062,65 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-08-exploited-jetbrains-teamcity-deserialization-of-untrusted",
+   "title": "Exploited JetBrains TeamCity Deserialization of Untrusted Data Vulnerability (CVE-2026-63077)",
+   "date_disclosed": "2026-08-05",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "JetBrains",
+     "product": "TeamCity"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-63077"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-63077",
+     "kev": true,
+     "kev_date_added": "2026-08-05",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.93936,
+     "epss_percentile": 0.99846
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-63077 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 5 August 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-63077",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-63077",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-63077",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63077",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2026-08-stopransomware-gunra-ransomware",
@@ -12499,6 +14687,82 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-08-exploited-papercut-ng-mf-vulnerabilities-cve-2026-81578-cve",
+   "title": "Exploited PaperCut NG/MF vulnerabilities (CVE-2026-81578, CVE-2026-82078)",
+   "date_disclosed": "2026-08-31",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "PaperCut",
+     "product": "NG/MF"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-81578",
+    "CVE-2026-82078"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-81578",
+     "kev": true,
+     "kev_date_added": "2026-08-31",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 8.8,
+     "cvss_version": "4.0",
+     "epss": 0.85283,
+     "epss_percentile": 0.99721
+    },
+    {
+     "id": "CVE-2026-82078",
+     "kev": true,
+     "kev_date_added": "2026-08-31",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.4,
+     "cvss_version": "4.0",
+     "epss": 0.63047,
+     "epss_percentile": 0.99234
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added 2 vulnerabilities (CVE-2026-81578, CVE-2026-82078) in PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 31 August 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-81578, CVE-2026-82078",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-81578",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-81578",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81578",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-82078",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82078",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-09-questel-data-breach",
    "title": "Questel data breach",
    "date_disclosed": "2026-09-01",
@@ -12534,6 +14798,64 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-09-exploited-jfrog-artifactory-improper-authentication",
+   "title": "Exploited JFrog Artifactory Improper Authentication Vulnerability (CVE-2026-82329)",
+   "date_disclosed": "2026-09-02",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "JFrog",
+     "product": "Artifactory"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-82329"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-82329",
+     "kev": true,
+     "kev_date_added": "2026-09-02",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.89947,
+     "epss_percentile": 0.99797
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-82329 in JFrog Artifactory to its Known Exploited Vulnerabilities catalog on 2 September 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-82329",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-82329",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-82329",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82329",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2026-09-exploited-sonicwall-sma1000-appliances-vulnerabilities-cve",
@@ -12752,6 +15074,64 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-09-exploited-n-able-n-central-static-code-injection",
+   "title": "Exploited N-able N-central Static Code Injection Vulnerability (CVE-2026-86218)",
+   "date_disclosed": "2026-09-08",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "N-able",
+     "product": "N-central"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-86218"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-86218",
+     "kev": true,
+     "kev_date_added": "2026-09-08",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 10.0,
+     "cvss_version": "4.0",
+     "epss": 0.15385,
+     "epss_percentile": 0.96942
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-86218 in N-able N-central to its Known Exploited Vulnerabilities catalog on 8 September 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-86218",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-86218",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-86218",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86218",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-09-exploited-cisco-firewall-management-center-authentication",
    "title": "Exploited Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-20079)",
    "date_disclosed": "2026-09-09",
@@ -12926,6 +15306,82 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-09-exploited-mikrotik-routeros-vulnerabilities-cve-2026-67277",
+   "title": "Exploited MikroTik RouterOS vulnerabilities (CVE-2026-67277, CVE-2026-86060)",
+   "date_disclosed": "2026-09-10",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "MikroTik",
+     "product": "RouterOS"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-67277",
+    "CVE-2026-86060"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-67277",
+     "kev": true,
+     "kev_date_added": "2026-09-10",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 8.8,
+     "cvss_version": "4.0",
+     "epss": 0.02455,
+     "epss_percentile": 0.85236
+    },
+    {
+     "id": "CVE-2026-86060",
+     "kev": true,
+     "kev_date_added": "2026-09-10",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.2,
+     "cvss_version": "4.0",
+     "epss": 0.88696,
+     "epss_percentile": 0.99779
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added 2 vulnerabilities (CVE-2026-67277, CVE-2026-86060) in MikroTik RouterOS to its Known Exploited Vulnerabilities catalog on 10 September 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-67277, CVE-2026-86060",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-67277",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-67277",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67277",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-86060",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86060",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-09-exploited-connectwise-screenconnect-improper-privilege",
    "title": "Exploited ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability (CVE-2026-84869)",
    "date_disclosed": "2026-09-11",
@@ -13077,6 +15533,64 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-09-exploited-cisco-secure-email-gateway-sql-injection",
+   "title": "Exploited Cisco Secure Email Gateway SQL Injection Vulnerability (CVE-2026-76461)",
+   "date_disclosed": "2026-09-14",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Cisco",
+     "product": "Secure Email Gateway"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-76461"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-76461",
+     "kev": true,
+     "kev_date_added": "2026-09-14",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.4016,
+     "epss_percentile": 0.98699
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-76461 in Cisco Secure Email Gateway to its Known Exploited Vulnerabilities catalog on 14 September 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-76461",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76461",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-76461",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76461",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2026-09-iranian-cyber-targeting-of-dissidents-activists-and",
@@ -13938,6 +16452,64 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-10-exploited-atlassian-multiple-products-files-or-directories",
+   "title": "Exploited Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability (CVE-2026-21589)",
+   "date_disclosed": "2026-10-15",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Atlassian",
+     "product": "Multiple Products"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-21589"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-21589",
+     "kev": true,
+     "kev_date_added": "2026-10-15",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.3,
+     "cvss_version": "4.0",
+     "epss": 0.90952,
+     "epss_percentile": 0.9981
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-21589 in Atlassian Multiple Products to its Known Exploited Vulnerabilities catalog on 15 October 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-21589",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-21589",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-21589",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21589",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-10-central-ohio-primary-care-physicians-inc-copc-health-data",
    "title": "Central Ohio Primary Care Physicians, Inc. (COPC) health data breach",
    "date_disclosed": "2026-10-16",
@@ -13981,6 +16553,64 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-10-exploited-beyondtrust-remote-support-authentication-bypass",
+   "title": "Exploited BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability (CVE-2026-102764)",
+   "date_disclosed": "2026-10-16",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "BeyondTrust",
+     "product": "Remote Support"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-102764"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-102764",
+     "kev": true,
+     "kev_date_added": "2026-10-16",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.3,
+     "cvss_version": "4.0",
+     "epss": 0.60662,
+     "epss_percentile": 0.99184
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-102764 in BeyondTrust Remote Support to its Known Exploited Vulnerabilities catalog on 16 October 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-102764",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-102764",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-102764",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102764",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2026-10-stopransomware-safepay-ransomware",
@@ -14052,6 +16682,89 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-10-exploited-php-group-php-vulnerabilities-cve-2026-109618-cve",
+   "title": "Exploited PHP Group PHP vulnerabilities (CVE-2026-109618, CVE-2026-109619)",
+   "date_disclosed": "2026-10-26",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "PHP Group",
+     "product": "PHP"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-109618",
+     "kev": true,
+     "kev_date_added": "2026-10-26",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.2,
+     "cvss_version": "4.0",
+     "epss": 0.99999,
+     "epss_percentile": 0.99999
+    },
+    {
+     "id": "CVE-2026-109619",
+     "kev": true,
+     "kev_date_added": "2026-10-26",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.2,
+     "cvss_version": "4.0",
+     "epss": 0.99999,
+     "epss_percentile": 0.99999
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added 2 vulnerabilities (CVE-2026-109618, CVE-2026-109619) in PHP Group PHP to its Known Exploited Vulnerabilities catalog on 26 October 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-109618, CVE-2026-109619",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-109618",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-109618",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109618",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-109619",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109619",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "Critical security issue affecting PHP",
+     "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2026-10-exploited-adobe-commerce-and-magento-unrestricted-upload-of",
@@ -14215,6 +16928,106 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-10-binance-exchange-theft-tradertraitor",
+   "title": "Binance theft of about US$6.3 billion (TraderTraitor)",
+   "date_disclosed": "2026-10-30",
+   "date_occurred": "2026-10-29",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Binance",
+     "sector": "finance",
+     "country_iso2": null
+    }
+   ],
+   "incident_types": [
+    "financial-theft"
+   ],
+   "threat_actors": [
+    {
+     "name": "TraderTraitor",
+     "aliases": [],
+     "attribution_source_url": "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "funds_stolen_usd": 6300000000,
+   "impact_summary": "Binance said on 30 October 2026 that an attacker used a compromised engineer's laptop to submit unauthorised withdrawals, putting losses at about US$6.3 billion with roughly US$3 billion frozen. The FBI attributed the theft to North Korea's TraderTraitor activity.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C6",
+    "C7",
+    "C9"
+   ],
+   "sources": [
+    {
+     "name": "Binance: Security incident update (30 October 2026)",
+     "url": "https://www.binance.com/en/support/announcement/detail/c5a8729a97ac486d963784d96c5642d7",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "FBI: North Korea responsible for $6 billion+ Binance attack",
+     "url": "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "2026-11-credit-mutuel-arkea-fraudulent-transfers",
+   "title": "Crédit Mutuel Arkéa cyberattack and fraudulent transfers",
+   "date_disclosed": "2026-11-04",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Crédit Mutuel Arkéa",
+     "sector": "finance",
+     "country_iso2": "FR"
+    }
+   ],
+   "incident_types": [
+    "financial-theft"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "funds_stolen_usd": 133000000,
+   "impact_summary": "Attackers reached Crédit Mutuel Arkéa through a service provider's platform on 4 November 2026 and sent money from the bank's own account to other banks. The bank would not confirm a reported €118 million (about US$133 million) but accepted that order of magnitude.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7",
+    "C9"
+   ],
+   "sources": [
+    {
+     "name": "Crédit Mutuel Arkéa press release: additional information (4 November 2026)",
+     "url": "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/press_release_-_additional_information_following_the_cyberattack_on_credit_mutuel_arkea.docx.pdf",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "Crédit Mutuel Arkéa communiqué (4 November 2026, French)",
+     "url": "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/04112026_-_communique_-_le_credit_mutuel_arkea_annonce_avoir_ete_victime_dune_cyberattaque_.pdf",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
+  },
+  {
    "id": "2026-11-revspring-inc-health-data-breach",
    "title": "RevSpring, Inc. health data breach",
    "date_disclosed": "2026-11-04",
@@ -14367,6 +17180,115 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-11-exploited-barracuda-networks-email-security-gateway-esg",
+   "title": "Exploited Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel... (CVE-2026-116606)",
+   "date_disclosed": "2026-11-10",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Barracuda Networks",
+     "product": "Barracuda Email Security Gateway (ESG)"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-116606"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-116606",
+     "kev": true,
+     "kev_date_added": "2026-11-10",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.3,
+     "cvss_version": "4.0",
+     "epss": 0.77091,
+     "epss_percentile": 0.99565
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-116606 in Barracuda Networks Barracuda Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 10 November 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-116606",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-116606",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-116606",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-11-french-supermarket-refrigeration-sabotage",
+   "title": "Sabotage of refrigeration controls at about 700 French retail sites",
+   "date_disclosed": "2026-11-10",
+   "date_occurred": "2026-10-11",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "French supermarkets and food retailers",
+     "sector": "retail",
+     "country_iso2": "FR"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [
+    {
+     "name": "Shahid Kaveh",
+     "aliases": [],
+     "attribution_source_url": "https://us.diplomatie.gouv.fr/en/declaration-attribution-iran-cyber-attacks-against-france",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "On the night of 11 to 12 October 2026, attackers changed settings on refrigeration controllers at about 700 French retail sites, spoiling stock and causing at least 15 fires. France attributed the attack to Shahid Kaveh, an offensive cyber unit of Iran's Revolutionary Guard Corps.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C6"
+   ],
+   "sources": [
+    {
+     "name": "France: Declaration on the attribution of cyber attacks against France to Iran",
+     "url": "https://us.diplomatie.gouv.fr/en/declaration-attribution-iran-cyber-attacks-against-france",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "CERT-FR: CERTFR-2026-CTI-009 report on Iranian offensive cyber activity",
+     "url": "https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
+  },
+  {
    "id": "2026-11-sberspasibo-data-breach",
    "title": "СберСпасибо (SberSpasibo) data breach",
    "date_disclosed": "2026-11-11",
@@ -14477,6 +17399,65 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-11-exploited-synology-diskstation-manager-dsm-improper-encoding",
+   "title": "Exploited Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)",
+   "date_disclosed": "2026-11-18",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Synology",
+     "product": "DiskStation Manager (DSM)"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability",
+    "ransomware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2024-10441"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2024-10441",
+     "kev": true,
+     "kev_date_added": "2026-11-18",
+     "kev_ransomware_use": "Known",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.0309,
+     "epss_percentile": 0.88373
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2024-10441 in Synology DiskStation Manager (DSM) to its Known Exploited Vulnerabilities catalog on 18 November 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2024-10441",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-10441",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2024-10441",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   },
   {
    "id": "2026-11-careers360-data-breach",
@@ -14632,6 +17613,261 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-11-exploited-drupal-core-remote-code-execution-vulnerability",
+   "title": "Exploited Drupal Core Remote Code Execution Vulnerability (CVE-2026-132165)",
+   "date_disclosed": "2026-11-24",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Drupal",
+     "product": "Core"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-132165"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-132165",
+     "kev": true,
+     "kev_date_added": "2026-11-24",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.77298,
+     "epss_percentile": 0.9957
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-132165 in Drupal Core to its Known Exploited Vulnerabilities catalog on 24 November 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-132165",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-132165",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-132165",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-11-fincen-systems-unauthorized-access",
+   "title": "FinCEN systems accessed in cybersecurity incident",
+   "date_disclosed": "2026-11-24",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Financial Crimes Enforcement Network (FinCEN)",
+     "sector": "government",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "FinCEN, the US Treasury's financial intelligence unit, said intruders gained access to a limited subset of its systems and it took some systems offline. It extended deadlines for Bank Secrecy Act and beneficial ownership filings due from 18 November to 30 December 2026.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C10"
+   ],
+   "sources": [
+    {
+     "name": "FinCEN BSA E-Filing newsroom: service disruption alert",
+     "url": "https://bsaefiling.fincen.gov/newsroom",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "FinCEN Order FIN-2026-R002 (24 November 2026)",
+     "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "2026-11-exploited-hewlett-packard-enterprise-hpe-juniper-session",
+   "title": "Exploited Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command... (CVE-2026-103406)",
+   "date_disclosed": "2026-11-25",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Hewlett Packard Enterprise (HPE)",
+     "product": "Juniper Session Smart Conductor and Session Smart Router"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-103406"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-103406",
+     "kev": true,
+     "kev_date_added": "2026-11-25",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.01822,
+     "epss_percentile": 0.79899
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-103406 in Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router to its Known Exploited Vulnerabilities catalog on 25 November 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-103406",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-103406",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-103406",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-11-flight-centre-accommodation-booking-system-breach",
+   "title": "Flight Centre third-party accommodation booking system breach",
+   "date_disclosed": "2026-11-26",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Flight Centre Travel Group",
+     "sector": "consumer-services",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Flight Centre Travel Group told the ASX on 26 November 2026 that it was investigating unusual activity in a third-party accommodation booking system used by several leisure brands. Many customer records may have been accessed, mostly names, with a small share including limited passport details.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Flight Centre Travel Group ASX statement (26 November 2026)",
+     "url": "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "2026-11-exploited-drupal-core-improper-check-for-unusual-or",
+   "title": "Exploited Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)",
+   "date_disclosed": "2026-11-27",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Drupal",
+     "product": "Core"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-136716"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-136716",
+     "kev": true,
+     "kev_date_added": "2026-11-27",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.55343,
+     "epss_percentile": 0.99073
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-136716 in Drupal Core to its Known Exploited Vulnerabilities catalog on 27 November 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-136716",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136716",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-136716",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-12-exploited-microsoft-azure-api-management-incorrect",
    "title": "Exploited Microsoft Azure API Management Incorrect Authorization Vulnerability (CVE-2026-139934)",
    "date_disclosed": "2026-12-04",
@@ -14688,6 +17924,57 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-12-woolworths-group-cyber-incidents",
+   "title": "Woolworths Group customer database breach and systems shutdown",
+   "date_disclosed": "2026-12-04",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Woolworths Group",
+     "sector": "retail",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Woolworths Group said on 4 December 2026 that criminals had reached a customer database holding about 14 million Australian rewards records. A second intrusion on 8 December forced it to shut online shopping in Australia and New Zealand, costing about A$180 million in sales by 13 December.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Woolworths Group ASX announcement (4 December 2026)",
+     "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "Woolworths Group ASX announcement (8 December 2026)",
+     "url": "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "Woolworths Group ASX announcement (14 December 2026)",
+     "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
   },
   {
    "id": "2026-12-doordash-data-breach",
@@ -14797,6 +18084,51 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-12-australia-post-customer-and-staff-data-breach",
+   "title": "Australia Post customer and staff data breach",
+   "date_disclosed": "2026-12-08",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Australia Post",
+     "sector": "transportation",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 5335000,
+   "impact_summary": "Australia Post found unauthorised access to customer and staff data on 4 December 2026 and began notifying people on 8 December. It says about five million customers and 335,000 current and former staff are affected, notified the OAIC, and later won court injunctions against use of the data.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Australia Post: Cyber security incident",
+     "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "Australia Post help centre: Australia Post account",
+     "url": "https://auspost.com.au/help/products-services/accounts-and-settings/australia-post-account",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
   },
   {
    "id": "2026-12-exploited-f5-big-ip-apm-improper-neutralization-of",
@@ -15007,6 +18339,88 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-12-bunnings-customer-and-supplier-data-breach",
+   "title": "Bunnings customer and supplier data breach",
+   "date_disclosed": "2026-12-10",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Bunnings",
+     "sector": "retail",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 70000,
+   "impact_summary": "Bunnings found on 9 December 2026 that attackers had used a system vulnerability to reach records of about 70,000 customers and suppliers through its Australian and New Zealand websites and apps. It later found a second breach and reported both to regulators in each country.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Bunnings: Cyber security incident",
+     "url": "https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "2026-12-changi-airport-passenger-data-breach",
+   "title": "Changi Airport passenger data breach",
+   "date_disclosed": "2026-12-10",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Changi Airport Group",
+     "sector": "transportation",
+     "country_iso2": "SG"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 1700000,
+   "impact_summary": "Changi Airport Group detected unauthorised access to a cloud environment hosting support systems on 6 December 2026. Booking and passport details of about 1.7 million passengers on flights before 1 August 2026 were taken; airport and flight operations were not affected.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Changi Airport Group: Cybersecurity incident at Changi Airport",
+     "url": "https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "CAAS: Statement on recent cybersecurity incident in aviation sector",
+     "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/statement-on-recent-cybersecurity-incident-in-aviation-sector/",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
+  },
+  {
    "id": "2026-12-critical-code-injection-vulnerability-in-cisco-secure-email",
    "title": "Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
    "date_disclosed": "2026-12-10",
@@ -15125,6 +18539,101 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-12-exploited-jetbrains-teamcity-authorization-bypass-through",
+   "title": "Exploited JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)",
+   "date_disclosed": "2026-12-10",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "JetBrains",
+     "product": "TeamCity"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-136858",
+     "kev": true,
+     "kev_date_added": "2026-12-10",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.1,
+     "cvss_version": "3.1",
+     "epss": 0.685,
+     "epss_percentile": 0.99359
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-136858 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 10 December 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-136858",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136858",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-136858",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-12-us-state-unemployment-insurance-systems-attacks",
+   "title": "Cyberattacks on US state unemployment insurance systems",
+   "date_disclosed": "2026-12-11",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "US state unemployment insurance agencies",
+     "sector": "government",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "The US Department of Labor said on 11 December 2026 that cyberattacks had targeted unemployment insurance systems run by several states, some of which went offline. Its Office of Inspector General opened a criminal investigation; no federal systems were compromised.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C10"
+   ],
+   "sources": [
+    {
+     "name": "US Department of Labor statement on cyber incident targeting state UI systems",
+     "url": "https://www.dol.gov/newsroom/releases/osec/osec20261211-0",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-18T12:00:00Z"
+    }
+   ],
+   "first_seen": "2026-12-18T12:00:00Z",
+   "last_updated": "2026-12-18T12:00:00Z"
   },
   {
    "id": "2026-12-exploited-broadcom-vmware-vcenter-server-improper",
@@ -15579,6 +19088,64 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-12-exploited-vercel-next-js-improper-authorization",
+   "title": "Exploited Vercel Next.js Improper Authorization Vulnerability (CVE-2025-29927)",
+   "date_disclosed": "2026-12-16",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Vercel",
+     "product": "Next.js"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2025-29927"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2025-29927",
+     "kev": true,
+     "kev_date_added": "2026-12-16",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.1,
+     "cvss_version": "3.1",
+     "epss": 0.99208,
+     "epss_percentile": 0.99936
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2025-29927 in Vercel Next.js to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2025-29927",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-29927",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2025-29927",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
    "id": "2026-12-exploited-zyxel-multiple-firewalls-improper-authentication",
    "title": "Exploited Zyxel Multiple Firewalls Improper Authentication Vulnerability (CVE-2022-0342)",
    "date_disclosed": "2026-12-16",
@@ -15666,6 +19233,64 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-12-exploited-barracuda-email-security-gateway-os-command",
+   "title": "Exploited Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)",
+   "date_disclosed": "2026-12-17",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "Barracuda Networks",
+     "product": "Email Security Gateway (ESG)"
+    }
+   ],
+   "incident_types": [
+    "exploited-vulnerability"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-151754",
+     "kev": true,
+     "kev_date_added": "2026-12-17",
+     "kev_ransomware_use": "Unknown",
+     "cvss": 9.2,
+     "cvss_version": "4.0",
+     "epss": 0.01145,
+     "epss_percentile": 0.68357
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "CISA added CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 17 December 2026, citing evidence of active exploitation.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C2"
+   ],
+   "sources": [
+    {
+     "name": "CISA KEV: CVE-2026-151754",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    },
+    {
+     "name": "NVD: CVE-2026-151754",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-18T07:02:09Z"
+    }
+   ],
+   "first_seen": "2026-12-18T07:02:09Z",
+   "last_updated": "2026-12-18T07:02:09Z"
   }
  ]
 }
