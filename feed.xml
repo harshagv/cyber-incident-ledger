@@ -3,13 +3,36 @@
   <id>https://cyber-incident-ledger.harshagv.me/feed.xml</id>
   <title>Cyber Incident Ledger: new additions</title>
   <subtitle>Major cybersecurity incidents, each with sources. Data licensed CC BY 4.0.</subtitle>
-  <updated>2026-12-18T07:14:34Z</updated>
+  <updated>2026-12-20T22:36:25Z</updated>
   <link rel="self" href="https://cyber-incident-ledger.harshagv.me/feed.xml" type="application/atom+xml" />
   <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/" type="text/html" />
   <rights>Dataset CC BY 4.0. Linked sources keep their own rights.</rights>
   <author>
     <name>Cyber Incident Ledger</name>
   </author>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-nestle-data-breach</id>
+    <title type="text">Nestlé data breach</title>
+    <published>2026-12-20T22:36:25Z</published>
+    <updated>2026-12-20T22:36:25Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-nestle-data-breach/" type="text/html" />
+    <link rel="related" href="https://haveibeenpwned.com/Breach/Nestle" title="Have I Been Pwned: Nestlé" />
+    <link rel="related" href="https://www.nestle.com/media/news/cyber-security-incident-december-2026" title="Nestlé disclosure" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-20 · notable · confirmed. Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-prism-medical-products-llc-health-data-breach</id>
+    <title type="text">Prism Medical Products, LLC health data breach</title>
+    <published>2026-12-20T22:36:25Z</published>
+    <updated>2026-12-20T22:36:25Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-prism-medical-products-llc-health-data-breach/" type="text/html" />
+    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: Prism Medical Products, LLC" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-11-14 · notable · confirmed. Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.</summary>
+  </entry>
   <entry>
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-us-state-unemployment-insurance-systems-attacks</id>
     <title type="text">Cyberattacks on US state unemployment insurance systems</title>
@@ -600,30 +623,5 @@
     <category term="ransomware" />
     <category term="severity:high" />
     <summary type="text">2025-12-19 · high · confirmed. CISA added CVE-2025-14733 in WatchGuard Firebox to its Known Exploited Vulnerabilities catalog on 19 December 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-12-exploited-meta-react-server-components-remote-code-execution</id>
-    <title type="text">Exploited Meta React Server Components Remote Code Execution Vulnerability (CVE-2025-55182)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-12-exploited-meta-react-server-components-remote-code-execution/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-55182" title="CISA KEV: CVE-2025-55182" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2025-55182" title="NVD: CVE-2025-55182" />
-    <category term="exploited-vulnerability" />
-    <category term="ransomware" />
-    <category term="severity:high" />
-    <summary type="text">2025-12-05 · high · confirmed. CISA added CVE-2025-55182 in Meta React Server Components to its Known Exploited Vulnerabilities catalog on 5 December 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-11-exploited-oracle-fusion-middleware-missing-authentication</id>
-    <title type="text">Exploited Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability (CVE-2025-61757)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-11-exploited-oracle-fusion-middleware-missing-authentication/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-61757" title="CISA KEV: CVE-2025-61757" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2025-61757" title="NVD: CVE-2025-61757" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2025-11-21 · high · confirmed. CISA added CVE-2025-61757 in Oracle Fusion Middleware to its Known Exploited Vulnerabilities catalog on 21 November 2025, citing evidence of active exploitation.</summary>
   </entry>
 </feed>

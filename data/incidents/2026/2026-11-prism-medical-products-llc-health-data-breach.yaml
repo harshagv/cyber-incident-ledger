@@ -1,0 +1,31 @@
+id: 2026-11-prism-medical-products-llc-health-data-breach
+title: Prism Medical Products, LLC health data breach
+date_disclosed: '2026-11-14'
+date_occurred: null
+date_precision: day
+victims:
+- name: Prism Medical Products, LLC
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1326066
+impact_summary: >-
+  Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to
+  the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it
+  incident.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'HHS OCR breach report: Prism Medical Products, LLC'
+  url: https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-20T22:36:25Z'
+first_seen: '2026-12-20T22:36:25Z'
+last_updated: '2026-12-20T22:36:25Z'

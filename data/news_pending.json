@@ -2,6 +2,261 @@
   "kept_days": 14,
   "items": [
     {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source_title": "BleepingComputer: Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "title": "Konami data breach",
+      "date_disclosed": "2026-12-19",
+      "summary": "BleepingComputer reported on 19 December 2026 a data breach at Konami said to affect about 2,240,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Konami",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 2240000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": 2240000,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+      "source_title": "DataBreaches.net: Deloitte data breach exposed info of nearly 390,000 employees",
+      "title": "Deloitte data breach",
+      "date_disclosed": "2026-12-19",
+      "summary": "DataBreaches.net reported on 19 December 2026 a data breach at Deloitte. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Deloitte",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Deloitte data breach exposed info of nearly 390,000 employees"
+      }
+    },
+    {
+      "source": "dark_reading",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "source_title": "Dark Reading: Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "date_disclosed": "2026-12-18",
+      "summary": "Dark Reading reported on 18 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "supply-chain"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "signals": {
+        "outlet": "Dark Reading",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "Amid Increasing Attacks, Small Businesses Need More Government Support"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "source_title": "BleepingComputer: SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "title": "SonicWall cyberattack",
+      "date_disclosed": "2026-12-18",
+      "summary": "BleepingComputer reported on 18 December 2026 a security incident involving SonicWall. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "SonicWall",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source_title": "BleepingComputer: Side-channel attack could leak 1Password vault data to any site",
+      "title": "Side-channel data breach",
+      "date_disclosed": "2026-12-18",
+      "summary": "BleepingComputer reported on 18 December 2026 a data breach at Side-channel. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Side-channel",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Side-channel attack could leak 1Password vault data to any site"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source_title": "BleepingComputer: Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "date_disclosed": "2026-12-18",
+      "summary": "BleepingComputer reported on 18 December 2026 a data breach at an unnamed organisation said to affect about 2,450,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 2450000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": 2450000,
+        "outage": false,
+        "sectors": [
+          "healthcare"
+        ],
+        "nation_state": null,
+        "headline": "Quest Diagnostics breach exposes health data of 2.45 million patients"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source_title": "BleepingComputer: Deloitte data breach exposed info of nearly 390,000 employees",
+      "title": "Deloitte data breach",
+      "date_disclosed": "2026-12-18",
+      "summary": "BleepingComputer reported on 18 December 2026 a data breach at Deloitte. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Deloitte",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Deloitte data breach exposed info of nearly 390,000 employees"
+      }
+    },
+    {
+      "source": "the_record",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "source_title": "The Record (Recorded Future News): British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "date_disclosed": "2026-12-18",
+      "summary": "The Record (Recorded Future News) reported on 18 December 2026 a data breach at an unnamed organisation said to affect about 8,500,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability",
+        "data-breach"
+      ],
+      "cves": [
+        "CVE-2017-10271"
+      ],
+      "records_affected": 8500000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "signals": {
+        "outlet": "The Record (Recorded Future News)",
+        "records_claimed": 8500000,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "British tax agency was hacked and never told 8.5 million people their data was stolen"
+      }
+    },
+    {
       "source": "the_hacker_news",
       "tier": 3,
       "kind": "news",
@@ -34,9 +289,38 @@
       "source": "the_hacker_news",
       "tier": 3,
       "kind": "news",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source_title": "The Hacker News: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "date_disclosed": "2026-12-18",
+      "summary": "The Hacker News reported on 18 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-146888"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "source_title": "The Hacker News: Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "source_title": "The Hacker News: Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "date_disclosed": "2026-12-18",
       "summary": "The Hacker News reported on 18 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
       "victims": [],
@@ -56,7 +340,7 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+        "headline": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
       }
     },
     {
@@ -86,6 +370,70 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source_title": "The Hacker News: CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "date_disclosed": "2026-12-18",
+      "summary": "The Hacker News reported on 18 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-133146"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
+      "source_title": "DataBreaches.net: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
+      "title": "Woolworths cyberattack",
+      "date_disclosed": "2026-12-18",
+      "summary": "DataBreaches.net reported on 18 December 2026 a cyberattack that disrupted services at Woolworths. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Woolworths",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit"
       }
     },
     {

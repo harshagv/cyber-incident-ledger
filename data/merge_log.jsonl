@@ -403,3 +403,10 @@
 {"action": "create", "criteria": ["C1", "C7", "C8"], "id": "2025-07-qantas-customer-data-breach", "origin": "seed", "ts": "2026-12-18T07:14:34Z"}
 {"action": "create", "criteria": ["C4", "C8"], "id": "2025-08-salesloft-drift-oauth-token-theft", "origin": "seed", "ts": "2026-12-18T07:14:34Z"}
 {"action": "create", "criteria": ["C7", "C8"], "id": "2025-09-jaguar-land-rover-cyberattack", "origin": "seed", "ts": "2026-12-18T07:14:34Z"}
+{"action": "seed-refresh", "id": "2008-01-conficker-worm", "origin": "seed", "ts": "2026-12-20T22:36:25Z"}
+{"action": "seed-refresh", "id": "2010-07-stuxnet", "origin": "seed", "ts": "2026-12-20T22:36:25Z"}
+{"action": "seed-refresh", "id": "2021-03-proxylogon-exchange-hafnium", "origin": "seed", "ts": "2026-12-20T22:36:25Z"}
+{"action": "seed-refresh", "id": "2023-06-moveit-transfer-cl0p-mass-exploitation", "origin": "seed", "ts": "2026-12-20T22:36:25Z"}
+{"action": "seed-refresh", "id": "2024-03-xz-utils-backdoor", "origin": "seed", "ts": "2026-12-20T22:36:25Z"}
+{"action": "create", "criteria": ["C1", "C7"], "id": "2026-11-prism-medical-products-llc-health-data-breach", "source": "hhs_ocr", "source_url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf", "ts": "2026-12-20T22:36:25Z"}
+{"action": "create", "criteria": ["C1"], "id": "2026-12-nestle-data-breach", "source": "hibp", "source_url": "https://haveibeenpwned.com/Breach/Nestle", "ts": "2026-12-20T22:36:25Z"}

@@ -4,7 +4,7 @@ A curated, sourced list of major cybersecurity incidents, from the Morris Worm t
 present. This file is generated from `data/incidents/` and is never edited by hand.
 Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md).
 
-**359 incidents** · last updated 2026-12-18 07:14 UTC (2026-12-18 18:14 AEDT)
+**361 incidents** · last updated 2026-12-20 22:36 UTC (2026-12-21 09:36 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
@@ -12,12 +12,12 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 |---|---:|
 | critical | 7 |
 | high | 207 |
-| notable | 145 |
+| notable | 147 |
 
 | Type | Entries |
 |---|---:|
 | exploited-vulnerability | 168 |
-| data-breach | 131 |
+| data-breach | 133 |
 | ransomware | 39 |
 | malware | 33 |
 | supply-chain | 27 |
@@ -52,50 +52,20 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 | 2023 | 5 |
 | 2024 | 10 |
 | 2025 | 117 |
-| 2026 | 196 |
+| 2026 | 198 |
 
 </details>
 
 ## Latest additions
 
-12 incident(s) added in the most recent run, newest first.
+2 incident(s) added in the most recent run, newest first.
 
-- **2025-09-02** · **Jaguar Land Rover cyberattack and production shutdown** · `other` · severity: **high** · confirmed\
-  Jaguar Land Rover shut down its systems after a cyber incident in early September 2025, halting vehicle production for several weeks. The UK government backed a loan guarantee of up to £1.5 billion to support its supply chain, and JLR booked £196 million of cyber-related costs in the quarter.\
-  Sources: [1](https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident "JLR: Statement on cyber incident 2 September 2025") [2](https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/NSEBSEJLRUPDATE-290925.pdf "Tata Motors stock exchange filing: update on JLR cyber incident 29 September 2025") [3](https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee "GOV.UK: Government backs Jaguar Land Rover with £1.5 billion loan guarantee") [4](https://media.jaguarlandrover.com/news/2025/11/jlr-performance-impacted-challenging-quarter "JLR Q2 FY26 results: performance impacted in challenging quarter")
-- **2025-08** · **Salesloft Drift OAuth token theft and Salesforce data exports (UNC6395)** · `supply-chain` `data-breach` · severity: **high** · confirmed\
-  In August 2025 a criminal group tracked as UNC6395 used stolen OAuth tokens for the Salesloft Drift chatbot integration to break into many organisations' Salesforce instances and export their data. Salesloft and Salesforce revoked every Drift token on 20 August.\
-  Sources: [1](https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf "FBI FLASH-20250912-001: UNC6040 and UNC6395 compromising Salesforce instances") [2](https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift "Google Threat Intelligence: Widespread data theft targets Salesforce instances via Salesloft Drift")
-- **2025-07-02** · **Qantas customer data breach** · `data-breach` · severity: **high** · confirmed · 5,700,000 records\
-  Qantas told the ASX on 2 July 2025 that a criminal targeting an airline contact centre had reached a third-party customer servicing platform. It later said 5.7 million customers were affected, with data such as names, email addresses, phone numbers, birth dates and frequent flyer numbers; flights were unaffected.\
-  Sources: [1](https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf "Qantas ASX announcement: Qantas cyber incident 2 July 2025") [2](https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/2025FY/QAN_FY25_ASX_Media_Release.pdf "Qantas FY25 results ASX media release")
-- **2025-05-02** · **Co-op Group cyberattack (DragonForce)** · `ransomware` `data-breach` · severity: **high** · confirmed · 6,500,000 records\
-  The Co-op said on 2 May 2025 that hackers had extracted names and contact details of current and past members; restricting its systems hit store stock and payments. The NCSC attributed the attack to the DragonForce ransomware group and said data on all 6.5 million members was stolen.\
-  Sources: [1](https://www.co-operative.coop/media/news-releases/cyber-incident-update "Co-op: Cyber incident update 2 May 2025") [2](https://www.co-operative.coop/media/news-releases/cyber-incident-further-update "Co-op: Cyber incident further update 14 May 2025") [3](https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk "NCSC Annual Review 2025: the cyber threat to the UK")
-- **2025-04-22** · **Marks &amp; Spencer cyberattack** · `ransomware` `data-breach` · severity: **high** · confirmed\
-  Marks &amp; Spencer disclosed a cyber incident on 22 April 2025 and suspended contactless payments and click-and-collect while moving some processes offline. Customer contact details, birth dates and order history were taken. The NCSC called it a ransomware attack; M&amp;S booked £101.6 million of direct costs.\
-  Sources: [1](https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905 "Marks and Spencer Group RNS: Cyber incident update 22 April 2025") [2](https://corporate.marksandspencer.com/newsroom/press-releases/cyber-incident-further-update "Marks and Spencer: Cyber incident further update") [3](https://corporate.marksandspencer.com/cyber-update "Marks and Spencer: Cyber update for customers") [4](https://corporate.marksandspencer.com/sites/marksandspencer/files/2025-11/marks-and-spencer-hy-2526-rns.pdf "Marks and Spencer Group half-year results 2025/26") [5](https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk "NCSC Annual Review 2025: the cyber threat to the UK")
-- **2025-02** · **Bybit exchange theft of about US$1.5 billion (TraderTraitor)** · `financial-theft` · severity: **high** · confirmed\
-  About US$1.5 billion in virtual assets was stolen from the Bybit cryptocurrency exchange on or about 21 February 2025. The FBI attributed the theft to North Korea's TraderTraitor activity and asked exchanges and other services to block addresses used to launder it.\
-  Sources: [1](https://www.ic3.gov/PSA/2025/PSA250226 "FBI PSA I-022625-PSA: North Korea responsible for $1.5 billion Bybit hack")
-- **2024-08** · **National Public Data breach** · `data-breach` · severity: **high** · confirmed\
-  National Public Data, a US background-check data broker, told affected people in 2024 that an attacker had tried to reach its data in late December 2023, with leaks following during 2024. The exposed records held names, email and postal addresses, phone numbers and Social Security numbers.\
-  Sources: [1](https://oag.ca.gov/system/files/NPD%20Breach%20Notification%20Letter%208_10.pdf "National Public Data breach notice copy filed with the California Attorney General")
-- **2024-07-12** · **AT&amp;T call and text records theft** · `data-breach` · severity: **high** · confirmed\
-  AT&amp;T disclosed on 12 July 2024 that attackers had copied, from its workspace on a third-party cloud platform, records of calls and texts made by nearly all its wireless customers in mid-2022. The records held phone numbers and call counts, not call content or names.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm "AT&T SEC Form 8-K, Item 1.05 12 July 2024")
-- **2024-05-31** · **Ticketmaster customer data theft** · `data-breach` · severity: **high** · confirmed\
-  Live Nation said on 31 May 2024 that on 20 May it had found unauthorised activity in a third-party cloud database holding mostly Ticketmaster data, after a criminal offered alleged user data for sale. It notified law enforcement and began notifying regulators and affected users.\
-  Sources: [1](https://investors.livenationentertainment.com/sec-filings/all-sec-filings/content/0001335258-24-000081/0001335258-24-000081.pdf "Live Nation Entertainment SEC Form 8-K 31 May 2024")
-- **2023-09-14** · **Caesars Entertainment loyalty program database theft** · `data-breach` · severity: **high** · confirmed\
-  Caesars Entertainment told the SEC in September 2023 that a social-engineering attack on an outsourced IT support vendor let an intruder copy its loyalty program database, including driver's licence or Social Security numbers for many members. Its casinos and online gaming were not disrupted.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm "Caesars Entertainment SEC Form 8-K 14 September 2023")
-- **2022-09-15** · **Uber internal systems breach (Lapsus$)** · `data-breach` · severity: **high** · confirmed\
-  In September 2022 an attacker using a contractor's stolen password, after the contractor accepted a repeated two-factor prompt, reached Uber's internal tools, posted in company Slack and downloaded some internal messages. Uber linked the attacker to the Lapsus$ group and found no access to its public-facing production systems.\
-  Sources: [1](https://www.uber.com/newsroom/security-update/ "Uber newsroom: Security update from 15 September 2022") [2](https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm "Uber SEC Form 8-K, exhibit 99.1 19 September 2022")
-- **2022-03-29** · **Ronin network bridge theft (Lazarus Group)** · `financial-theft` · severity: **high** · confirmed\
-  Attackers drained about US$620 million in cryptocurrency from the Ronin network bridge behind the Axie Infinity game, a theft reported on 29 March 2022. The FBI attributed it to North Korea's Lazarus Group; the US Treasury later traced part of the proceeds through the Tornado Cash mixer.\
-  Sources: [1](https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea "FBI statement on attribution of malicious cyber activity posed by the DPRK 14 April 2022") [2](https://home.treasury.gov/news/press-releases/jy1702 "US Treasury: designation of a Tornado Cash co-founder Ronin bridge proceeds")
+- **2026-12-20** · **Nestlé data breach** · `data-breach` · severity: **notable** · confirmed · 1,048,287 records\
+  Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.\
+  Sources: [1](https://haveibeenpwned.com/Breach/Nestle "Have I Been Pwned: Nestlé") [2](https://www.nestle.com/media/news/cyber-security-incident-december-2026 "Nestlé disclosure")
+- **2026-11-14** · **Prism Medical Products, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,326,066 records\
+  Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Prism Medical Products, LLC")
 
 ## Contents (oldest first)
 
@@ -120,7 +90,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - [2023](#2023) (5): [March](#march-2023), [June](#june-2023), [September](#september-2023)
 - [2024](#2024) (10): [February](#february-2024), [March](#march-2024), [May](#may-2024), [June](#june-2024), [July](#july-2024), [August](#august-2024), [December](#december-2024)
 - [2025](#2025) (117): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
-- [2026](#2026) (196): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
+- [2026](#2026) (198): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
 
 ## 1988
 
@@ -1329,6 +1299,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-11-13** · **MPOWERHealth Holdings LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,831,295 records\
   MPOWERHealth Holdings LLC, a business associate, reported a breach affecting 1,831,295 people to the US health regulator (HHS OCR) on 13 November 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: MPOWERHealth Holdings LLC")
+- **2026-11-14** · **Prism Medical Products, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,326,066 records\
+  Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Prism Medical Products, LLC")
 - **2026-11-18** · **Exploited Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2024-10441\
   CISA added CVE-2024-10441 in Synology DiskStation Manager (DSM) to its Known Exploited Vulnerabilities catalog on 18 November 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-10441 "CISA KEV: CVE-2024-10441") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-10441 "NVD: CVE-2024-10441")
@@ -1434,3 +1407,6 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-12-17** · **Exploited Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-151754\
   CISA added CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 17 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754 "CISA KEV: CVE-2026-151754") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-151754 "NVD: CVE-2026-151754")
+- **2026-12-20** · **Nestlé data breach** · `data-breach` · severity: **notable** · confirmed · 1,048,287 records\
+  Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.\
+  Sources: [1](https://haveibeenpwned.com/Breach/Nestle "Have I Been Pwned: Nestlé") [2](https://www.nestle.com/media/news/cyber-security-incident-december-2026 "Nestlé disclosure")

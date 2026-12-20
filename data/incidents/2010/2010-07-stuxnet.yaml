@@ -26,7 +26,7 @@ cve_metrics:
   kev_date_added: '2022-09-15'
   kev_ransomware_use: Unknown
   epss: 0.89623
-  epss_percentile: 0.99792
+  epss_percentile: 0.99793
 records_affected: null
 impact_summary: >-
   Malware spreading on USB drives through a Windows shortcut-file zero-day was found to target Siemens
@@ -54,4 +54,4 @@ sources:
   kind: vulnerability-database
   retrieved_at: '2026-12-18T00:00:00Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-20T22:36:25Z'

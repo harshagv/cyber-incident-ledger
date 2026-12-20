@@ -1,7 +1,7 @@
 {
  "title": "Cyber Incident Ledger",
- "generated_at": "2026-12-18T07:14:34Z",
- "count": 359,
+ "generated_at": "2026-12-20T22:36:25Z",
+ "count": 361,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
  "schema": "https://github.com/harshagv/cyber-incident-ledger/blob/main/schema/incident.schema.json",
@@ -297,7 +297,7 @@
      "kev_date_added": "2026-05-20",
      "kev_ransomware_use": "Unknown",
      "epss": 0.98751,
-     "epss_percentile": 0.99926
+     "epss_percentile": 0.99925
     }
    ],
    "records_affected": null,
@@ -340,7 +340,7 @@
     }
    ],
    "first_seen": "2026-12-17T17:49:23Z",
-   "last_updated": "2026-12-17T21:33:51Z"
+   "last_updated": "2026-12-20T22:36:25Z"
   },
   {
    "id": "2010-01-operation-aurora-google",
@@ -427,7 +427,7 @@
      "kev_date_added": "2022-09-15",
      "kev_ransomware_use": "Unknown",
      "epss": 0.89623,
-     "epss_percentile": 0.99792
+     "epss_percentile": 0.99793
     }
    ],
    "records_affected": null,
@@ -462,7 +462,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-20T22:36:25Z"
   },
   {
    "id": "2011-03-rsa-securid-breach",
@@ -1402,7 +1402,7 @@
      "kev_date_added": "2021-11-03",
      "kev_ransomware_use": "Known",
      "epss": 0.95576,
-     "epss_percentile": 0.99869
+     "epss_percentile": 0.9987
     },
     {
      "id": "CVE-2021-26858",
@@ -1459,7 +1459,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-20T22:36:25Z"
   },
   {
    "id": "2021-05-colonial-pipeline-ransomware",
@@ -1995,7 +1995,7 @@
      "kev_date_added": "2023-06-02",
      "kev_ransomware_use": "Known",
      "epss": 0.99934,
-     "epss_percentile": 0.99971
+     "epss_percentile": 0.99972
     }
    ],
    "records_affected": null,
@@ -2024,7 +2024,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-20T22:36:25Z"
   },
   {
    "id": "2023-09-mgm-resorts-cyberattack",
@@ -2191,7 +2191,7 @@
      "cvss_version": "3.1",
      "kev": false,
      "epss": 0.909,
-     "epss_percentile": 0.99809
+     "epss_percentile": 0.9981
     }
    ],
    "records_affected": null,
@@ -2234,7 +2234,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-20T22:36:25Z"
   },
   {
    "id": "2024-05-ticketmaster-customer-data-theft",
@@ -17401,6 +17401,44 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-11-prism-medical-products-llc-health-data-breach",
+   "title": "Prism Medical Products, LLC health data breach",
+   "date_disclosed": "2026-11-14",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Prism Medical Products, LLC",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 1326066,
+   "impact_summary": "Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "HHS OCR breach report: Prism Medical Products, LLC",
+     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-20T22:36:25Z"
+    }
+   ],
+   "first_seen": "2026-12-20T22:36:25Z",
+   "last_updated": "2026-12-20T22:36:25Z"
+  },
+  {
    "id": "2026-11-exploited-synology-diskstation-manager-dsm-improper-encoding",
    "title": "Exploited Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)",
    "date_disclosed": "2026-11-18",
@@ -19291,6 +19329,50 @@
    ],
    "first_seen": "2026-12-18T07:02:09Z",
    "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-12-nestle-data-breach",
+   "title": "Nestlé data breach",
+   "date_disclosed": "2026-12-20",
+   "date_occurred": "2026-12-07",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Nestlé",
+     "sector": "other",
+     "country_iso2": null
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 1048287,
+   "impact_summary": "Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1"
+   ],
+   "sources": [
+    {
+     "name": "Have I Been Pwned: Nestlé",
+     "url": "https://haveibeenpwned.com/Breach/Nestle",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-20T22:36:25Z"
+    },
+    {
+     "name": "Nestlé disclosure",
+     "url": "https://www.nestle.com/media/news/cyber-security-incident-december-2026",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-20T22:36:25Z"
+    }
+   ],
+   "first_seen": "2026-12-20T22:36:25Z",
+   "last_updated": "2026-12-20T22:36:25Z"
   }
  ]
 }

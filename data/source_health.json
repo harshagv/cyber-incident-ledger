@@ -1,10 +1,9 @@
 {
-  "generated_at": "2026-12-18T07:14:34Z",
+  "generated_at": "2026-12-20T22:36:25Z",
   "summary": {
-    "failed": 1,
-    "ok": 21,
-    "disabled": 4,
-    "skipped": 1
+    "failed": 3,
+    "ok": 20,
+    "disabled": 4
   },
   "sources": [
     {
@@ -15,37 +14,37 @@
       "candidates": 0,
       "items_seen": 0,
       "bytes_fetched": 0,
-      "duration_seconds": 134.15
+      "duration_seconds": 134.33
     },
     {
       "source": "cert_eu",
       "tier": 1,
-      "status": "ok",
-      "error": null,
-      "candidates": 8,
-      "items_seen": 20,
-      "bytes_fetched": 17792,
-      "duration_seconds": 11.28
+      "status": "failed",
+      "error": "SourceError: HTTP 502 from cert.europa.eu",
+      "candidates": 0,
+      "items_seen": 0,
+      "bytes_fetched": 0,
+      "duration_seconds": 30.65
     },
     {
       "source": "cisa_advisories",
       "tier": 1,
-      "status": "ok",
-      "error": null,
-      "candidates": 8,
-      "items_seen": 10,
-      "bytes_fetched": 1370400,
-      "duration_seconds": 0.32
+      "status": "failed",
+      "error": "SourceError: HTTP 403 from www.cisa.gov",
+      "candidates": 0,
+      "items_seen": 0,
+      "bytes_fetched": 0,
+      "duration_seconds": 0.19
     },
     {
       "source": "cisa_kev",
       "tier": 1,
       "status": "ok",
       "error": null,
-      "candidates": 531,
-      "items_seen": 1853,
-      "bytes_fetched": 1986309,
-      "duration_seconds": 0.35
+      "candidates": 528,
+      "items_seen": 1861,
+      "bytes_fetched": 2001245,
+      "duration_seconds": 0.25
     },
     {
       "source": "enisa",
@@ -53,9 +52,9 @@
       "status": "ok",
       "error": null,
       "candidates": 4,
-      "items_seen": 2958,
-      "bytes_fetched": 549926,
-      "duration_seconds": 1.44
+      "items_seen": 2734,
+      "bytes_fetched": 504322,
+      "duration_seconds": 1.02
     },
     {
       "source": "epss",
@@ -63,9 +62,9 @@
       "status": "ok",
       "error": null,
       "candidates": 0,
-      "items_seen": 664,
-      "bytes_fetched": 62480,
-      "duration_seconds": 6.09
+      "items_seen": 662,
+      "bytes_fetched": 62309,
+      "duration_seconds": 6.2
     },
     {
       "source": "github_advisories",
@@ -75,7 +74,7 @@
       "candidates": 24,
       "items_seen": 49,
       "bytes_fetched": 214263,
-      "duration_seconds": 1.31
+      "duration_seconds": 1.27
     },
     {
       "source": "jpcert",
@@ -85,7 +84,7 @@
       "candidates": 1,
       "items_seen": 6,
       "bytes_fetched": 3246,
-      "duration_seconds": 0.35
+      "duration_seconds": 0.07
     },
     {
       "source": "mitre_attack",
@@ -95,7 +94,7 @@
       "candidates": 0,
       "items_seen": 2,
       "bytes_fetched": 55277605,
-      "duration_seconds": 1.34
+      "duration_seconds": 2.18
     },
     {
       "source": "ncsc_uk",
@@ -105,7 +104,7 @@
       "candidates": 10,
       "items_seen": 40,
       "bytes_fetched": 22798,
-      "duration_seconds": 10.07
+      "duration_seconds": 10.16
     },
     {
       "source": "nvd",
@@ -113,9 +112,9 @@
       "status": "ok",
       "error": null,
       "candidates": 0,
-      "items_seen": 614,
-      "bytes_fetched": 5956700,
-      "duration_seconds": 33.34
+      "items_seen": 621,
+      "bytes_fetched": 5975131,
+      "duration_seconds": 32.84
     },
     {
       "source": "osv",
@@ -125,17 +124,17 @@
       "candidates": 0,
       "items_seen": 24,
       "bytes_fetched": 148179,
-      "duration_seconds": 12.74
+      "duration_seconds": 4.71
     },
     {
       "source": "hhs_ocr",
       "tier": 2,
       "status": "ok",
       "error": null,
-      "candidates": 31,
-      "items_seen": 694,
-      "bytes_fetched": 223126,
-      "duration_seconds": 22.62
+      "candidates": 32,
+      "items_seen": 690,
+      "bytes_fetched": 222179,
+      "duration_seconds": 21.44
     },
     {
       "source": "hibp",
@@ -143,9 +142,9 @@
       "status": "ok",
       "error": null,
       "candidates": 68,
-      "items_seen": 1062,
-      "bytes_fetched": 1146449,
-      "duration_seconds": 1.02
+      "items_seen": 1063,
+      "bytes_fetched": 1147892,
+      "duration_seconds": 0.36
     },
     {
       "source": "maine_ag",
@@ -180,12 +179,12 @@
     {
       "source": "sec_edgar",
       "tier": 2,
-      "status": "skipped",
-      "error": "SEC_USER_AGENT is not set (needs 'name contact@address')",
-      "candidates": 0,
-      "items_seen": 0,
-      "bytes_fetched": 0,
-      "duration_seconds": 0.0
+      "status": "ok",
+      "error": null,
+      "candidates": 11,
+      "items_seen": 11,
+      "bytes_fetched": 8037,
+      "duration_seconds": 0.26
     },
     {
       "source": "vcdb",
@@ -195,37 +194,37 @@
       "candidates": 95,
       "items_seen": 11158,
       "bytes_fetched": 5625721,
-      "duration_seconds": 0.5
+      "duration_seconds": 0.63
     },
     {
       "source": "bleepingcomputer",
       "tier": 3,
       "status": "ok",
       "error": null,
-      "candidates": 5,
+      "candidates": 8,
       "items_seen": 15,
-      "bytes_fetched": 12767,
-      "duration_seconds": 0.06
+      "bytes_fetched": 12788,
+      "duration_seconds": 0.17
     },
     {
       "source": "dark_reading",
       "tier": 3,
       "status": "ok",
       "error": null,
-      "candidates": 5,
+      "candidates": 6,
       "items_seen": 50,
-      "bytes_fetched": 78499,
-      "duration_seconds": 0.5
+      "bytes_fetched": 78727,
+      "duration_seconds": 0.69
     },
     {
       "source": "databreaches_net",
       "tier": 3,
       "status": "ok",
       "error": null,
-      "candidates": 1,
+      "candidates": 2,
       "items_seen": 10,
-      "bytes_fetched": 14391,
-      "duration_seconds": 0.11
+      "bytes_fetched": 14471,
+      "duration_seconds": 0.4
     },
     {
       "source": "krebsonsecurity",
@@ -234,8 +233,8 @@
       "error": null,
       "candidates": 2,
       "items_seen": 10,
-      "bytes_fetched": 131693,
-      "duration_seconds": 0.08
+      "bytes_fetched": 131668,
+      "duration_seconds": 0.09
     },
     {
       "source": "sans_isc",
@@ -245,7 +244,7 @@
       "candidates": 0,
       "items_seen": 10,
       "bytes_fetched": 192738,
-      "duration_seconds": 1.31
+      "duration_seconds": 0.43
     },
     {
       "source": "securityweek",
@@ -262,20 +261,20 @@
       "tier": 3,
       "status": "ok",
       "error": null,
-      "candidates": 17,
+      "candidates": 16,
       "items_seen": 50,
-      "bytes_fetched": 59724,
-      "duration_seconds": 1.48
+      "bytes_fetched": 59700,
+      "duration_seconds": 0.24
     },
     {
       "source": "the_record",
       "tier": 3,
       "status": "ok",
       "error": null,
-      "candidates": 0,
+      "candidates": 1,
       "items_seen": 5,
-      "bytes_fetched": 5313,
-      "duration_seconds": 0.26
+      "bytes_fetched": 5384,
+      "duration_seconds": 0.43
     }
   ]
 }

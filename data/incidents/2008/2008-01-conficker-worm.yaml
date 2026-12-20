@@ -24,7 +24,7 @@ cve_metrics:
   kev_date_added: '2026-05-20'
   kev_ransomware_use: Unknown
   epss: 0.98751
-  epss_percentile: 0.99926
+  epss_percentile: 0.99925
 records_affected: null
 impact_summary: >-
   A worm exploiting the Windows Server service flaw patched in MS08-067 spread across networks, file shares
@@ -60,4 +60,4 @@ sources:
   kind: vulnerability-database
   retrieved_at: '2026-12-18T00:00:00Z'
 first_seen: '2026-12-17T17:49:23Z'
-last_updated: '2026-12-17T21:33:51Z'
+last_updated: '2026-12-20T22:36:25Z'
