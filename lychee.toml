@@ -33,4 +33,15 @@ exclude = [
   '^https://www\.originenergy\.com\.au/',
   # answers 406 to automated clients
   '^https://www\.uber\.com/',
+  # Refused the first weekly run and a repeat check on 23 Dec 2026. These opened in a browser that
+  # day. A refusal can hide a dead page (three were found this way), so reopen them now and then.
+  '^https://www\.cyber\.gov\.au/',
+  '^https://www\.maine\.gov/',
+  '^https://www\.oaic\.gov\.au/',
+  '^https://www\.securityweek\.com/',
+  # Same, but these also challenged or refused the browser, so an editor has to open them.
+  '^https://databreaches\.net/',
+  '^https://www\.adpost\.com/',
+  '^https://www\.bunnings\.com\.au/',
+  '^https://www\.nestle\.com/',
 ]

@@ -141,7 +141,7 @@ sources:
     rate_limit: { requests: 1, per_seconds: 10 }
     needs_key: false
     enabled: true
-    terms_url: https://www.cyber.gov.au/about-us/about-this-website/copyright
+    terms_url: https://www.cyber.gov.au/copyright
     probe: { date: 2026-12-17, result: "TIMEOUT from the build machine (HTTP/2 stream reset, homepage too). Kept enabled; the runtime health check decides." }
 
   - name: ncsc_uk
@@ -302,7 +302,7 @@ sources:
     needs_key: false
     enabled: false
     disabled_reason: "Behind a Cloudflare browser challenge (403) on 2026-12-17, which we do not bypass. The reports are aggregate statistics that do not name entities, so they cannot create entries on their own."
-    terms_url: https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/copyright
+    terms_url: https://www.oaic.gov.au/about-the-OAIC/copyright
     probe: { date: 2026-12-17, result: "403 Cloudflare challenge" }
 
   - name: vcdb
@@ -383,7 +383,7 @@ sources:
     needs_key: false
     enabled: false
     disabled_reason: "RSS feed is behind a Cloudflare browser challenge (403) on 2026-12-17, which we do not bypass."
-    terms_url: https://www.securityweek.com/terms-of-use/
+    terms_url: https://www.securityweek.com/  # its terms page is gone (404 on 2026-12-23); find and read the current terms before enabling
     probe: { date: 2026-12-17, result: "403 Cloudflare challenge" }
 
   - name: krebsonsecurity
