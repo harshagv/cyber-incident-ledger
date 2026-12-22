@@ -44,4 +44,9 @@ exclude = [
   '^https://www\.adpost\.com/',
   '^https://www\.bunnings\.com\.au/',
   '^https://www\.nestle\.com/',
+  # Refused or timed out from GitHub's servers in both runs (21 and 22 Dec 2026), but answered 200
+  # to the same User-Agent from another network on 23 Dec 2026.
+  '^https://www\.cm-arkea\.com/',
+  '^https://www\.prosper\.com/',
+  '^https://www\.sports\.gouv\.fr/',
 ]
