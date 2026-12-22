@@ -27,5 +27,14 @@ updates:
     groups:
       site:
         patterns: ["*"]
+    # These hold back new major versions only; minor, patch and security updates still come.
+    ignore:
+      # @astrojs/check supports TypeScript 5 and 6 (checked December 2026). Remove this once it
+      # accepts 7: npm view @astrojs/check peerDependencies
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
+      # the types follow the Node version in site/.nvmrc; raise both together
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     commit-message:
       prefix: deps
