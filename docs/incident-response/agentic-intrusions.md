@@ -5,8 +5,8 @@ cloud and other platforms. The tools are called **agentic offensive frameworks**
 run ordinary hacking tools, read the results and choose the next step with little human help. ARTEX,
 AntiFox, HexStrike AI and CAIRN are the examples covered here.
 
-The attacks themselves are not new. These frameworks use known vulnerabilities, leaked secrets and
-excess permissions, as people do. What changes is the tempo: many paths tried at once, around the
+The attacks themselves are not new. These frameworks use leaked secrets, weak or default passwords,
+missing authentication, known vulnerabilities and excess permissions, as people do. What changes is the tempo: many paths tried at once, around the
 clock, with a failed attempt corrected in seconds. Microsoft's incident responders have seen
 several cases that went from first targeting to privileged access in under three hours. A response
 that waits for a meeting will lose that race.
@@ -121,14 +121,17 @@ have reached.
 
 ### Web applications and APIs
 
-The most common way in: known flaws, injection, file uploads, missing authorisation checks, and API
-documentation that maps the target.
+Agents try every page, parameter and endpoint they can find. They look for missing authentication or
+authorisation, default passwords, injection and file-upload flaws, known vulnerabilities, and
+secrets or API routes left in JavaScript. Forgotten sites and partner portals are frequent targets.
 
 **Contain**
 
 - Take the application offline or behind authenticated access. If it must stay up, put the web
   application firewall in blocking mode, and limit requests by account, token and behaviour as well
-  as by address.
+  as by address, because agents rotate through proxies.
+- Slow down account creation, or agents will sign up faster than you can block them. Enforce any bot
+  challenge in the API as well as the browser, since agents call the API directly.
 - Isolate the server without shutting it down. Restrict its outbound traffic to known destinations.
 - Disable the vulnerable feature: uploads, an admin panel, an old API version, a debug endpoint.
 - End all user and administrator sessions, and revoke API keys and refresh tokens.
@@ -169,6 +172,8 @@ Anything shipped inside an app can be extracted: treat embedded keys and hidden 
   calls to endpoints that no current version uses.
 - Check the release chain: app store accounts, signing keys, build servers and push credentials. If a
   signing key may be stolen, contact the store at once and follow its key-replacement process.
+- Check the storage and servers that distribute builds or downloads. The FBI reports attackers changing
+  an iOS app's distribution infrastructure with exposed cloud credentials.
 - Check **mobile device management**. An attacker who controls it can push software to, or wipe, every
   managed device. Review its administrators, recent policies, scripts and newly enrolled devices.
 
@@ -222,6 +227,19 @@ Agents search public code for secrets and use them within minutes.
   [supply-chain playbook](playbooks.md#supply-chain-compromise) and warn your customers.
 - Rebuild runners from clean images. Turn on secret scanning that blocks a push.
 
+### Suppliers and partners
+
+Attackers also arrive through access you gave someone else: a supplier's application, a federated
+partner tenant, or a role that another cloud account can assume.
+
+- Suspend the affected supplier's access. Search every tenant and account where its application is **or
+  ever was** installed, by application ID, because display names can be changed.
+- Keep it disconnected until the supplier formally confirms that it is safe to restore.
+- Review its sign-ins, failed ones included, from before the supplier's disclosure. Do not limit the
+  search to the addresses it published.
+- Follow the [supply-chain playbook](playbooks.md#supply-chain-compromise), and tell partners who could
+  be reached through you.
+
 ### SaaS, email and collaboration
 
 - Disconnect suspicious third-party applications, but record their permissions and settings first.
@@ -237,6 +255,11 @@ Agents search public code for secrets and use them within minutes.
   and federation, and use cloud-only administrator accounts until both are clean.
 - Hunt for service-ticket harvesting (Kerberoasting), directory replication from a machine that is not
   a domain controller, and unusual certificate enrolment.
+- Look for forged or unsigned SAML sign-ins, and replace any VPN configuration or shared VPN secret
+  that may have been stolen.
+- Hunt for remote-access tools and tunnels. The FBI names WISP, vshell, AdaptixC2, Chisel and SoftEther.
+- Find machines without endpoint protection: attackers look for them. Rotate local administrator
+  passwords too, as attackers have read them from the directory (LAPS).
 - If the directory was compromised, reset privileged and service accounts, and the KRBTGT account
   twice. Rebuild sync and federation servers instead of repairing them.
 
@@ -337,7 +360,7 @@ data may have been read ([notification obligations](communications.md#notificati
 - CISA, [*Defending Against Malicious Use of Agentic Offensive Frameworks*][cisa], November 2026.
 - FBI, [public service announcement on AI-enabled attacks][fbi-psa], December 2026, and
   [FLASH: ARTEX threat overview][fbi-flash] (PDF), 13 November 2026.
-- UK NCSC, [*Familiar weaknesses, exploited faster*][ncsc], 2026.
+- UK NCSC, [*Familiar weaknesses, exploited faster*][ncsc], 24 November 2026.
 
 **Platform documentation**
 
