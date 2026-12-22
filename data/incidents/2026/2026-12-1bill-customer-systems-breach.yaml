@@ -1,0 +1,31 @@
+id: 2026-12-1bill-customer-systems-breach
+title: 1Bill customer systems breach (Origin Energy subsidiary)
+date_disclosed: '2026-12-14'
+date_occurred: null
+date_precision: day
+victims:
+- name: 1Bill
+  sector: consumer-services
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Origin Energy announced on 14 December 2026 that its bill management subsidiary 1Bill was investigating
+  unauthorised access to customer systems, found during security testing. 1Bill's systems were taken offline
+  as a precaution. The number of people affected was not stated.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'Origin Energy: 1Bill investigating cyber security incident'
+  url: >-
+    https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-22T11:40:48Z'
+first_seen: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T11:40:48Z'

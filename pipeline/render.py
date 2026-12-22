@@ -18,7 +18,7 @@ import yaml
 
 from . import render_feed, render_md, store
 
-CONFIG = store.ROOT / "ledger.yaml"
+CONFIG = store.ROOT / store.LEDGER_CONFIG
 
 
 def load_config(path: Path = CONFIG) -> dict:
@@ -57,10 +57,10 @@ def incidents_json(incidents: dict[str, dict], last_run: datetime, cfg: dict) ->
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--root", type=Path, default=store.ROOT)
-    ap.add_argument("--sort", choices=["asc", "desc"], help="override ledger.yaml incidents_md.sort")
+    ap.add_argument("--sort", choices=["asc", "desc"], help="override config/ledger.yaml incidents_md.sort")
     ap.add_argument("--check", action="store_true", help="report out-of-date generated files; write nothing")
     args = ap.parse_args(argv)
-    cfg = load_config(args.root / "ledger.yaml")
+    cfg = load_config(args.root / store.LEDGER_CONFIG)
     data = args.root / "data"
     incidents = store.load_all(data / "incidents")
     last_run = last_run_time(data)

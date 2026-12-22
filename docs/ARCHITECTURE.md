@@ -2,7 +2,7 @@
 
 ```mermaid
 flowchart LR
-  subgraph S[Sources: sources.yaml]
+  subgraph S[Sources: config/sources.yaml]
     T1[Tier 1<br/>CISA KEV, NVD, GitHub Advisories, OSV, EPSS,<br/>CISA / ACSC / NCSC-UK / CERT-EU / ENISA / JPCERT,<br/>MITRE ATT&CK]
     T2[Tier 2<br/>HIBP, SEC EDGAR, HHS OCR, VCDB,<br/>Maine AG*, OAIC*, ransomware.live*]
     T3[Tier 3<br/>news RSS]
@@ -20,7 +20,7 @@ flowchart LR
   G --> P[deploy-pages: Astro + Pagefind → GitHub Pages]
 ```
 
-\* disabled in `sources.yaml`, with the reason recorded there.
+\* disabled in `config/sources.yaml`, with the reason recorded there.
 
 ## Collectors
 
@@ -42,6 +42,20 @@ Candidates carry a **role**:
 
 Article text and feed descriptions are read in memory for signals (CVE ids, record counts, outage words, nation-state wording) and then discarded. Summaries are generated from templates.
 
+### Review list
+
+`pipeline/review.py` keeps `data/review_list.json`: organisations in news reports that probably have an official disclosure behind them. A report is listed when it describes an incident at a named organisation and at least one of these holds:
+
+| Reason | Criterion to check |
+|--------|--------------------|
+| It mentions a regulator, a stock exchange or a market announcement | C7 |
+| The organisation looks like a government body | C10 |
+| The outlet's `region` in `config/sources.yaml` has no official source we may read automatically (Australia: the ASX terms of use forbid robots, and the OAIC names no organisations) | C7 |
+
+One report is enough, because being listed asserts nothing and never creates an entry. An organisation leaves the list when an entry for it exists, or 60 days after its last report. The file holds links and derived facts only.
+
+Two options in `config/sources.yaml` control what is read from an outlet: `general_news: true` reads only its reports about incidents, and `store_headline: false` keeps the link and derived facts but never the headline, for publishers whose terms do not allow reuse.
+
 ## Deduplication
 
 `pipeline/dedupe.py` treats two records as the same incident when any rule matches, checked in this order:
@@ -50,7 +64,7 @@ Article text and feed descriptions are read in memory for signals (CVE ids, reco
 |------|-----------|
 | Same source item | The new record's main URL is already attached to exactly one entry. Makes re-runs idempotent. |
 | Shared CVE | At least one CVE in common and disclosure dates within 30 days (or the record's own wider window). |
-| Same victim | A normalised victim name matches: an exact match on a name variant (for example the brand in `Helpfeel Inc. (Gyazo)`, or either side of `d/b/a`), or a rapidfuzz `token_sort_ratio` ≥ **90**. The records must also share an incident type (or one is `other`) and be disclosed within **±7 days**. SEC 8-K/A amendments and VCDB records use a 400-day window. |
+| Same victim | A normalised victim name matches: an exact match on a name variant (for example the brand in `Helpfeel Inc. (Gyazo)`, or either side of `d/b/a`), or a rapidfuzz `token_sort_ratio` ≥ **90**. The records must also share an incident type (or one is `other`) and be disclosed within **±7 days**. A news report may follow an entry by up to **30 days** (the closest entry wins, and `late_follow_ups` in the run report lists each one past 7 days). SEC 8-K/A amendments and VCDB records use a 400-day window. |
 | Same title | Normalised titles (stop words removed) with `token_sort_ratio` ≥ **90**, within ±7 days, and victim names that do not contradict each other (similarity ≥ 70 when both sides name victims). |
 
 Victim names are normalised by folding to ASCII and lower case, removing punctuation and dropping legal suffixes (`Inc`, `Ltd`, `LLC`, `plc`, `GmbH`, `Holdings` …). Placeholder names such as "Multiple organisations" never match.
@@ -93,9 +107,10 @@ Primary records are processed by tier, then oldest first. A primary record that 
 | `data/source_health.json` | per-source status, error, item counts, bytes and timing |
 | `data/run_report.json` | created and updated ids, per-source counts, exclusions with reasons, the news review queue, and the commit message |
 | `data/news_pending.json` | news reports from a single outlet, kept for 14 days and offered to later runs so a second outlet can confirm them; headline, link and derived facts only |
+| `data/review_list.json` | organisations an editor should check against an official source (see [Review list](#review-list)) |
 | `data/.last_run` | UTC timestamp of the last successful run (read by the 2-day gate) |
 
-After a successful run, `pipeline/render.py` regenerates the published files from the dataset. It runs automatically at the end of `python -m pipeline.run` (skip it with `--no-render`) and can be run alone with `python -m pipeline.render`. Settings live in `ledger.yaml`.
+After a successful run, `pipeline/render.py` regenerates the published files from the dataset. It runs automatically at the end of `python -m pipeline.run` (skip it with `--no-render`) and can be run alone with `python -m pipeline.render`. Settings live in `config/ledger.yaml`.
 
 | File | Content |
 |------|---------|

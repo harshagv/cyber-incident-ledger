@@ -16,17 +16,43 @@ const repo = "https://github.com/harshagv/cyber-incident-ledger";
     <div class="prose">
       <h2>How it works</h2>
       <p>
-        A daily job reads official feeds (CISA's Known Exploited Vulnerabilities catalog, national CERT and
+        A scheduled job, run about every two days, reads official feeds (CISA's Known Exploited Vulnerabilities catalog, national CERT and
         cyber-security agency advisories, regulator breach notices, SEC filings and vulnerability databases),
-        keeps what meets the criteria below, merges duplicates and publishes the result here, in
+        keeps what meets the criteria below, merges duplicates and publishes the result here, in{" "}
         <a href="/INCIDENTS.md">INCIDENTS.md</a> and in <a href="/incidents.json">incidents.json</a>.
-        Landmark incidents from before automated collection were added by hand, each with checked sources.
+        Landmark incidents from before automated collection, and official disclosures the feeds cannot
+        reach, are added by hand, each with checked sources.
       </p>
       <p>
         The ledger stores only a headline, a short summary written in its own words and links. It never copies
         article text, never links to leaked data or leak sites, and never names private individuals. A claim seen
         only in the news stays <em>alleged</em> until an official source or the victim confirms it.
       </p>
+      <h2 id="disclaimer">Disclaimer</h2>
+      <ul>
+        <li>
+          <strong>Best effort, no warranty.</strong> The ledger is compiled from public sources, partly by
+          automated tools. It can be wrong, incomplete or out of date, and is provided as is. Check the linked
+          sources before relying on an entry.
+        </li>
+        <li>
+          <strong>Not a complete list.</strong> An incident that is missing here may still have happened.
+          Coverage is weaker in countries whose regulators publish no list of breached organisations, such as
+          Australia.
+        </li>
+        <li>
+          <strong>No finding of fault.</strong> Being listed does not mean an organisation was negligent or broke
+          any law. <em>Alleged</em> means reported but not confirmed.
+        </li>
+        <li>
+          <strong>Not advice.</strong> Nothing here, including the incident response guide, is legal, financial or
+          professional security advice.
+        </li>
+        <li>
+          <strong>No affiliation.</strong> The project is independent. It is not endorsed by any organisation it
+          names or links to, and names and trade marks belong to their owners.
+        </li>
+      </ul>
       <h2>Correcting an entry</h2>
       <p>
         Every incident page has a <em>Suggest a correction</em> link that opens its data file on GitHub. Change

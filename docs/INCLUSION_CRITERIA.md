@@ -111,7 +111,13 @@ The first two and the last rows are real landmark entries, scored from the data 
 
 ## 6. Duplicates
 
-Two records are treated as the same incident when their normalised victim names match (fuzzy match), they share an incident type, and their disclosure dates are within ±7 days. Titles are also fuzzy-matched as a second signal. When records merge, their sources are combined, the earliest disclosure date is kept, the status is upgraded if a stronger source has arrived, and the merge is logged in `data/merge_log.jsonl`. See [ARCHITECTURE.md](ARCHITECTURE.md) for the exact thresholds.
+Two records are treated as the same incident when their normalised victim names match (fuzzy match), they share an incident type, and their disclosure dates are within ±7 days. A news report can also join an entry for the same victim for up to 30 days after its disclosure, because coverage of a large incident runs for weeks; the run report lists every report that joined after the first 7 days, so an editor can check it is not a second incident. Titles are also fuzzy-matched as a second signal. When records merge, their sources are combined, the earliest disclosure date is kept, the status is upgraded if a stronger source has arrived, and the merge is logged in `data/merge_log.jsonl`. See [ARCHITECTURE.md](ARCHITECTURE.md) for the exact thresholds.
+
+### News that points to an official disclosure
+
+News never proves C7 or C10. When a report mentions a regulator or a stock exchange, names a government body, or comes from a country with no official source we may read automatically, the organisation goes on `data/review_list.json`. An editor then looks for the filing, the organisation's own notice or the government statement, and adds an entry from that source. Being on the list asserts nothing about the organisation.
+
+Lists kept by other trackers are used only by hand, to see what the ledger missed. They are never cited as a source and never confirm an incident.
 
 ## 7. Corrections
 

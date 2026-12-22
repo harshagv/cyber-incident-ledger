@@ -1,6 +1,6 @@
 # Sources
 
-<!-- Generated from sources.yaml by `python -m tools.sources_doc`. Edit sources.yaml, not this file. -->
+<!-- Generated from config/sources.yaml by `python -m tools.sources_doc`. Do not edit by hand. -->
 
 Every entry in the ledger cites at least one of these sources. The collectors follow the same rules
 for all of them:
@@ -61,13 +61,15 @@ the run carries on without it. Live results of every run are in `data/source_hea
 | Dark Reading<br>`https://www.darkreading.com/rss.xml` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://www.darkreading.com/) |
 | DataBreaches.net<br>`https://databreaches.net/feed/` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://databreaches.net/about/) |
 | SANS Internet Storm Center diaries<br>`https://isc.sans.edu/rssfeed_full.xml` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://isc.sans.edu/about.html) |
+| iTnews<br>`https://www.itnews.com.au/RSS/rss.ashx` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://www.nextmedia.com.au/terms-conditions/) |
+| Australian Cyber Security Magazine<br>`https://australiancybersecuritymagazine.com.au/feed/` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://mysecuritymarketplace.com/terms-conditions/) |
 
 
 ## Adding a source
 
 1. Read the source's terms of use and robots.txt. If automated access or reuse of headlines and
    links is not allowed, stop here.
-2. Add an entry to `sources.yaml` with its tier, role, rate limit and `terms_url`. A news source is
+2. Add an entry to `config/sources.yaml` with its tier, role, rate limit and `terms_url`. A news source is
    always tier 3 with role `discovery`: news alone never confirms an incident.
 3. Write a collector in `collectors/` (subclass `Collector`; see `collectors/base.py`) that turns
    the response into candidates without copying article text.

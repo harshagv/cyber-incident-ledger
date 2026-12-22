@@ -1,0 +1,36 @@
+id: 2026-12-department-of-home-affairs-online-services-incident
+title: Australian Department of Home Affairs online services incident
+date_disclosed: '2026-12-20'
+date_occurred: null
+date_precision: day
+victims:
+- name: Department of Home Affairs
+  sector: government
+  country_iso2: AU
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Australia's Department of Home Affairs said a cyber incident had affected a public-facing system that
+  is not part of its core operations. It contained the incident and took some online forms and portals
+  offline as a precaution. It has not said whether personal information was accessed.
+severity: notable
+status: confirmed
+criteria_met:
+- C10
+sources:
+- name: 'Department of Home Affairs: Cyber incident affecting online services'
+  url: https://www.homeaffairs.gov.au/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-22T11:40:48Z'
+- name: 'Australian Cyber Security Magazine: Home Affairs incident report (21 December 2026)'
+  url: >-
+    https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-22T11:40:48Z'
+first_seen: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T11:40:48Z'

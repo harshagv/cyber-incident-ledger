@@ -1,0 +1,31 @@
+id: 2026-12-alliance-aviation-staff-data-breach
+title: Alliance Aviation Services staff data breach
+date_disclosed: '2026-12-16'
+date_occurred: null
+date_precision: day
+victims:
+- name: Alliance Aviation Services
+  sector: transportation
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Alliance Aviation Services told the ASX on 16 December 2026 that it became aware of a cyber security
+  incident two days earlier. A small amount of personal information about current and former staff and
+  contractors was affected, with some commercial data. Flight operations and customer data were not.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: Alliance Aviation Services ASX release (16 December 2026)
+  url: >-
+    https://www.allianceairlines.com.au/docs/default-source/default-document-library/2026-12-16---alliance-investigating-cyber-security-incident%20.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-22T11:40:48Z'
+first_seen: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T11:40:48Z'

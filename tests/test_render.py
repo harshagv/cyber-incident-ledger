@@ -136,7 +136,8 @@ def test_render_main_is_idempotent(tmp_path):
     for inc in incidents().values():
         store.write(copy.deepcopy(inc), tmp_path / "data" / "incidents")
     (tmp_path / "data" / ".last_run").write_text("2026-12-17T16:55:09Z\n")
-    (tmp_path / "ledger.yaml").write_text(
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "ledger.yaml").write_text(
         "site_url: https://ledger.example\nrepo_url: https://github.com/x/y\n"
         "incidents_md: {sort: asc, split_bytes: 1000000, latest_limit: 50}\nfeed: {limit: 50}\n"
     )
@@ -159,7 +160,8 @@ def _rendered_root(tmp_path):
     for inc in incidents().values():
         store.write(copy.deepcopy(inc), tmp_path / "data" / "incidents")
     (tmp_path / "data" / ".last_run").write_text("2026-12-17T16:55:09Z\n")
-    (tmp_path / "ledger.yaml").write_text(
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "ledger.yaml").write_text(
         "site_url: https://ledger.example\nrepo_url: https://github.com/x/y\n"
         "incidents_md: {sort: asc, split_bytes: 1000000, latest_limit: 50}\nfeed: {limit: 50}\n"
     )

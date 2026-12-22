@@ -460,3 +460,41 @@ sources:
     enabled: true
     terms_url: https://isc.sans.edu/about.html
     probe: { date: 2026-12-17, result: "200 text/xml" }
+
+  # Australian outlets. The ASX terms of use forbid automated access and the OAIC publishes no
+  # list of named breaches, so nothing official can be read automatically for Australia. These
+  # feeds tell an editor where to look (data/review_list.json); they confirm nothing.
+  - name: itnews
+    title: iTnews
+    tier: 3
+    url: https://www.itnews.com.au/RSS/rss.ashx
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    region: AU
+    general_news: true
+    store_headline: false
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.nextmedia.com.au/terms-conditions/  # no reuse of content: link and derived facts only
+    probe: { date: 2026-12-22, result: "200 application/xml; publisher offers the feed for readers; robots.txt allows it" }
+
+  - name: aus_cyber_security_magazine
+    title: Australian Cyber Security Magazine
+    tier: 3
+    url: https://australiancybersecuritymagazine.com.au/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    region: AU
+    general_news: true
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://mysecuritymarketplace.com/terms-conditions/  # the terms its site links to; they do not restrict feeds
+    probe: { date: 2026-12-22, result: "200 application/rss+xml; robots.txt allows it" }

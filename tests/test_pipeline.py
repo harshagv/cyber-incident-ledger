@@ -4,7 +4,8 @@ from __future__ import annotations
 
 import copy
 import json
-from datetime import timedelta
+import shutil
+from datetime import date, timedelta
 from pathlib import Path
 
 import pytest
@@ -192,6 +193,43 @@ def test_same_victim_outside_window_does_not_match():
     assert idx.match(rec(new, window=400)) is not None  # e.g. an SEC amendment
 
 
+def test_later_news_follows_an_entry_for_thirty_days():
+    old = base_incident()
+    idx = Index({old["id"]: old})
+    start = date.fromisoformat(old["date_disclosed"])
+
+    def at(days):
+        new = base_incident(
+            title="Example Corp says more data was taken",
+            date_disclosed=(start + timedelta(days=days)).isoformat(),
+        )
+        new["sources"][0]["url"] = f"https://news.example.org/{days}"
+        return rec(new)
+
+    assert idx.match(at(14)) is None  # other records keep the 7-day window
+    hit = idx.match(at(14), follow_up=True)
+    assert hit[0] == old["id"] and "follow-up 14 days later" in hit[1]
+    assert "follow-up" not in idx.match(at(3), follow_up=True)[1]
+    assert idx.match(at(31), follow_up=True) is None
+    assert idx.match(at(-14), follow_up=True) is None  # a report from before is not a follow-up
+
+
+def test_report_attaches_to_the_closest_of_two_incidents():
+    first = base_incident()
+    start = date.fromisoformat(first["date_disclosed"])
+    second = base_incident(id=first["id"] + "-2", date_disclosed=(start + timedelta(days=12)).isoformat())
+    second["sources"][0]["url"] = "https://regulator.example.gov/second"
+    idx = Index({first["id"]: first, second["id"]: second})
+    new = base_incident(title="More on it", date_disclosed=(start + timedelta(days=14)).isoformat())
+    new["sources"][0]["url"] = "https://news.example.org/more"
+    assert idx.match(rec(new), follow_up=True)[0] == second["id"]
+
+
+def test_department_is_matched_without_its_prefix():
+    assert "home affairs" in name_variants("Department of Home Affairs")
+    assert "health" not in name_variants("Department of Health")
+
+
 def test_different_victims_do_not_match_on_similar_titles():
     old = base_incident()
     idx = Index({old["id"]: old})
@@ -362,6 +400,16 @@ def test_main_writes_outputs(tmp_path, monkeypatch):
     assert json.loads((tmp_path / "run_report.json").read_text())["commit_message"].startswith(
         "data: +0 new, 0 updated"
     )
+
+
+def test_main_renders_when_the_project_config_is_present(tmp_path, monkeypatch):
+    # a run skips rendering without the settings file, so a wrong path would go unnoticed
+    shutil.copytree(store.ROOT / "config", tmp_path / "config")
+    monkeypatch.setattr(run, "run_collectors", lambda **kw: offline_run(news_extra=NEWS))
+    monkeypatch.setattr(run, "datetime", type("D", (), {"now": staticmethod(lambda tz=None: NOW)}))
+    assert run.main(["--data", str(tmp_path / "data")]) == 0
+    for name in ("INCIDENTS.md", "feed.xml", "data/incidents.json"):
+        assert (tmp_path / name).stat().st_size
 
 
 def test_main_aborts_when_all_tier1_fail(tmp_path, monkeypatch):

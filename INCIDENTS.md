@@ -4,7 +4,10 @@ A curated, sourced list of major cybersecurity incidents, from the Morris Worm t
 present. This file is generated from `data/incidents/` and is never edited by hand.
 Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md).
 
-**361 incidents** · last updated 2026-12-20 22:36 UTC (2026-12-21 09:36 AEDT)
+Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
+listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
+
+**370 incidents** · last updated 2026-12-20 22:36 UTC (2026-12-21 09:36 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
@@ -12,17 +15,17 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 |---|---:|
 | critical | 7 |
 | high | 207 |
-| notable | 147 |
+| notable | 156 |
 
 | Type | Entries |
 |---|---:|
 | exploited-vulnerability | 168 |
-| data-breach | 133 |
+| data-breach | 140 |
 | ransomware | 39 |
 | malware | 33 |
-| supply-chain | 27 |
+| supply-chain | 28 |
+| other | 17 |
 | espionage | 16 |
-| other | 15 |
 | financial-theft | 5 |
 | zero-day-exploitation | 4 |
 | wiper | 3 |
@@ -52,7 +55,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 | 2023 | 5 |
 | 2024 | 10 |
 | 2025 | 117 |
-| 2026 | 198 |
+| 2026 | 207 |
 
 </details>
 
@@ -90,7 +93,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - [2023](#2023) (5): [March](#march-2023), [June](#june-2023), [September](#september-2023)
 - [2024](#2024) (10): [February](#february-2024), [March](#march-2024), [May](#may-2024), [June](#june-2024), [July](#july-2024), [August](#august-2024), [December](#december-2024)
 - [2025](#2025) (117): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
-- [2026](#2026) (198): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
+- [2026](#2026) (207): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
 
 ## 1988
 
@@ -1089,6 +1092,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-07-22** · **Exploited Check Point SmartConsole Improper Authentication Vulnerability (CVE-2026-16232)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-16232\
   CISA added CVE-2026-16232 in Check Point SmartConsole to its Known Exploited Vulnerabilities catalog on 22 July 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-16232 "CISA KEV: CVE-2026-16232") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-16232 "NVD: CVE-2026-16232")
+- **2026-07-22** · **Origin Energy customer data breach** · `data-breach` · severity: **notable** · confirmed · 900,000 records\
+  Origin Energy said on 22 July 2026 that it was investigating a possible intrusion, and later confirmed that data on about 900,000 current and former customers was accessed. It included contact details, birth dates, account information and partial card or bank numbers. Police are investigating.\
+  Sources: [1](https://www.originenergy.com.au/about/investors-media/origin-investigating-potential-security-incident/ "Origin Energy: investigating potential security incident 22 July 2026") [2](https://announcements.asx.com.au/asxpdf/20260723/pdf/071zt5x0qf90sq.pdf "Origin Energy ASX announcement 23 July 2026") [3](https://www.originenergy.com.au/about/investors-media/further-update-on-data-security-incident/ "Origin Energy: further update 28 July 2026")
 - **2026-07-23** · **UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations** · `espionage` · severity: **notable** · confirmed\
   NCSC-UK published an advisory on 23 July 2026 about a state-linked intrusion campaign: “UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations”. The advisory attributes the activity to Russia-linked actors.\
   Sources: [1](https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western…")
@@ -1302,6 +1308,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-11-14** · **Prism Medical Products, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,326,066 records\
   Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Prism Medical Products, LLC")
+- **2026-11-16** · **Coles Group cyber security incident** · `other` · severity: **notable** · confirmed\
+  Coles Group told the ASX on 16 November 2026 that it was investigating a cyber security incident with the Australian Cyber Security Centre. It had found no evidence at that point that customer, staff or supplier data was compromised, and did not say which systems were involved.\
+  Sources: [1](https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf "Coles Group ASX announcement 16 November 2026")
 - **2026-11-18** · **Exploited Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2024-10441\
   CISA added CVE-2024-10441 in Synology DiskStation Manager (DSM) to its Known Exploited Vulnerabilities catalog on 18 November 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-10441 "CISA KEV: CVE-2024-10441") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-10441 "NVD: CVE-2024-10441")
@@ -1371,12 +1380,21 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-12-10** · **Exploited JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-136858\
   CISA added CVE-2026-136858 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 10 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136858 "CISA KEV: CVE-2026-136858") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-136858 "NVD: CVE-2026-136858")
+- **2026-12-10** · **Yotpo breach exposes shopper data from many online stores** · `supply-chain` `data-breach` · severity: **notable** · confirmed\
+  Yotpo, which runs reviews and loyalty tools for online stores, told merchants on 10 December 2026 that intruders had claimed access to its data, then confirmed it. Shopper names, contact details and order information from some stores were taken. IKEA Australia is among the affected retailers.\
+  Sources: [1](https://www.yotpo.com/blog/notice-of-security-incident/ "Yotpo: Notice of Security Incident") [2](https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/ "IKEA Australia: Yotpo data security incident 21 December 2026")
 - **2026-12-11** · **Cyberattacks on US state unemployment insurance systems** · `other` · severity: **notable** · confirmed\
   The US Department of Labor said on 11 December 2026 that cyberattacks had targeted unemployment insurance systems run by several states, some of which went offline. Its Office of Inspector General opened a criminal investigation; no federal systems were compromised.\
   Sources: [1](https://www.dol.gov/newsroom/releases/osec/osec20261211-0 "US Department of Labor statement on cyber incident targeting state UI systems")
+- **2026-12-14** · **1Bill customer systems breach (Origin Energy subsidiary)** · `data-breach` · severity: **notable** · confirmed\
+  Origin Energy announced on 14 December 2026 that its bill management subsidiary 1Bill was investigating unauthorised access to customer systems, found during security testing. 1Bill's systems were taken offline as a precaution. The number of people affected was not stated.\
+  Sources: [1](https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/ "Origin Energy: 1Bill investigating cyber security incident")
 - **2026-12-15** · **Exploited Broadcom VMware vCenter Server Improper Authentication Vulnerability (CVE-2026-123903)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-123903\
   CISA added CVE-2026-123903 in Broadcom VMware vCenter Server to its Known Exploited Vulnerabilities catalog on 15 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-123903 "CISA KEV: CVE-2026-123903") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-123903 "NVD: CVE-2026-123903") [3](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html "The Hacker News: CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks")
+- **2026-12-16** · **Alliance Aviation Services staff data breach** · `data-breach` · severity: **notable** · confirmed\
+  Alliance Aviation Services told the ASX on 16 December 2026 that it became aware of a cyber security incident two days earlier. A small amount of personal information about current and former staff and contractors was affected, with some commercial data. Flight operations and customer data were not.\
+  Sources: [1](https://www.allianceairlines.com.au/docs/default-source/default-document-library/2026-12-16---alliance-investigating-cyber-security-incident%20.pdf "Alliance Aviation Services ASX release 16 December 2026")
 - **2026-12-16** · **Exploited Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (CVE-2024-38474)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-38474\
   CISA added CVE-2024-38474 in Apache HTTP Server to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-38474 "CISA KEV: CVE-2024-38474") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-38474 "NVD: CVE-2024-38474")
@@ -1401,12 +1419,24 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-12-16** · **Exploited Zyxel Multiple Firewalls Improper Authentication Vulnerability (CVE-2022-0342)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2022-0342\
   CISA added CVE-2022-0342 in Zyxel Multiple Firewalls to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-0342 "CISA KEV: CVE-2022-0342") [2](https://nvd.nist.gov/vuln/detail/CVE-2022-0342 "NVD: CVE-2022-0342")
+- **2026-12-16** · **Origin Energy customer portal breach** · `data-breach` · severity: **notable** · confirmed\
+  Origin Energy announced on 16 December 2026 that security testing had found unauthorised access to its online customer portal. It believed names, addresses and phone numbers were accessed and had not said how many customers were affected. It called the incident unrelated to the 1Bill breach.\
+  Sources: [1](https://www.originenergy.com.au/about/investors-media/origin-investigating-cyber-security-incident/ "Origin Energy: investigating cyber security incident")
+- **2026-12-16** · **Universal Store customer and staff data breach** · `data-breach` · severity: **notable** · confirmed\
+  Universal Store told the ASX on 16 December 2026 that an outsider had accessed a database of customer and staff personal information, which it learned of on 11 December. It notified the OAIC. Customer data was limited to names, addresses, phone numbers and items ordered.\
+  Sources: [1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x8bsmj63kjp.pdf "Universal Store Holdings ASX announcement 16 December 2026") [2](https://www.universalstore.com/pages/cyber-security-notice "Universal Store: Cyber Security Notice")
 - **2026-12-17** · **Critical Vulnerability in Cisco ASA and FTD** · `exploited-vulnerability` · severity: **notable** · confirmed\
   CERT-EU published an advisory on 17 December 2026 about active exploitation of a vulnerability: “Critical Vulnerability in Cisco ASA and FTD”.\
   Sources: [1](https://cert.europa.eu/publications/security-advisories/2026-028/ "2026-028: Critical Vulnerability in Cisco ASA and FTD")
 - **2026-12-17** · **Exploited Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-151754\
   CISA added CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 17 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754 "CISA KEV: CVE-2026-151754") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-151754 "NVD: CVE-2026-151754")
+- **2026-12-20** · **Australian Department of Home Affairs online services incident** · `other` · severity: **notable** · confirmed\
+  Australia's Department of Home Affairs said a cyber incident had affected a public-facing system that is not part of its core operations. It contained the incident and took some online forms and portals offline as a precaution. It has not said whether personal information was accessed.\
+  Sources: [1](https://www.homeaffairs.gov.au/ "Department of Home Affairs: Cyber incident affecting online services") [2](https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/ "Australian Cyber Security Magazine: Home Affairs incident report 21 December 2026")
 - **2026-12-20** · **Nestlé data breach** · `data-breach` · severity: **notable** · confirmed · 1,048,287 records\
   Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Nestle "Have I Been Pwned: Nestlé") [2](https://www.nestle.com/media/news/cyber-security-incident-december-2026 "Nestlé disclosure")
+- **2026-12-22** · **nib Group policyholder data breach** · `data-breach` · severity: **notable** · confirmed · 60,000 records\
+  Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a technology supplier involved fewer than 50 GU Health policyholders. Both were contained.\
+  Sources: [1](https://www.nib.com.au/docs/cyber-update-2026 "nib Group ASX announcement: Cyber Update 22 December 2026")

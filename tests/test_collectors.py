@@ -323,12 +323,56 @@ def test_news_synthetic_signals():
         ("Jane Smith says hackers stole her data", None),
         ("Switzerland cyberattack hits rail operator", None),
         ("How to choose a password manager", None),
+        # names the first version missed
+        ("Coles launches investigation into cyber incident", "Coles"),
+        ("Aldi Australia confirms security incident", "Aldi Australia"),
+        ("Home Affairs department takes forms offline over cyber attack", "Home Affairs"),
+        ('Home Affairs "non-core online services" hit by cyber attack', "Home Affairs"),
+        ("Australia\u2019s Department of Home Affairs hit by cyber attack", "Department of Home Affairs"),
+        ("nib hit by cyber breach", "nib"),
+        ("AMP Bank home loan customers caught in data breach", "AMP Bank"),
+        ("Stolen Woolworths data left on open server for days", "Woolworths"),
+        ("Ivanti shuts down ITSM cloud services after AI-driven cyberattack", "Ivanti"),
+        ("Quest Diagnostics breach exposes health data of 2.45 million patients", "Quest Diagnostics"),
+        # still not organisations
+        ("Side-channel attack recovers keys", None),
+        ("Jordan Smith confirms data breach", None),
+        ("Western Australia hit by cyber attack", None),
+        ("New Zealand hit by cyberattack", None),
+        ("US Government Agencies Hit by AI-Driven Attacks", None),
+        ("iPhone data breach explained", None),
     ],
 )
 def test_victim_from_headline(headline, victim):
     from collectors.signals import victim_from_headline
 
     assert victim_from_headline(headline) == victim
+
+
+def test_headline_naming_two_organisations_gives_both():
+    from collectors.signals import victims_from_headline
+
+    assert victims_from_headline("Kmart and Aldi Australia disclose cyberattacks") == [
+        "Kmart",
+        "Aldi Australia",
+    ]
+    assert victims_from_headline("Marks & Spencer confirms data breach") == ["Marks & Spencer"]
+    assert victims_from_headline("Marks & Spencer say hackers stole data") == ["Marks & Spencer"]
+    # an unrecognised name is dropped, not glued to its neighbour
+    assert victims_from_headline("Jordan Smith and Example Bank disclose cyberattacks") == ["Example Bank"]
+
+
+def test_outlet_without_reuse_rights_keeps_no_headline():
+    _, out = parse("itnews", (FIX / "itnews/feed0.xml").read_bytes())
+    assert not CONFIGS["itnews"].store_headline
+    assert len(out) == 3  # the item that is not about an incident is dropped
+    for c in out:
+        assert c.source_title == "iTnews report (17 December 2026)"
+        assert c.signals["headline"] == "" and not c.article
+        assert "takes forms offline" not in f"{c.title} {c.summary}"
+    grocer = out[0]
+    assert grocer.signals["disclosed"] and grocer.signals["region"] == "AU"
+    assert [v["name"] for v in out[1].victims] == ["Samplemart", "Example Stores Australia"]
 
 
 def test_records_estimate():

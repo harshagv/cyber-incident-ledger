@@ -137,6 +137,11 @@ def name_variants(name: str) -> set[str]:
     m = re.search(r"\bd/b/a\b\s*(.+)$", name, re.I)
     if m:
         out.add(norm_name(m.group(1)))
+    # "Department of Home Affairs" is usually just "Home Affairs" in the news; one-word
+    # remainders ("Health", "Justice") are too common to identify anyone
+    m = re.match(r"department of (?:the )?(\w+ \w+.*)$", norm_name(name))
+    if m:
+        out.add(m.group(1))
     return {v for v in out if len(v) >= 3}
 
 

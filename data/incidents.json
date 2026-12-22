@@ -1,7 +1,7 @@
 {
  "title": "Cyber Incident Ledger",
  "generated_at": "2026-12-20T22:36:25Z",
- "count": 361,
+ "count": 370,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
  "schema": "https://github.com/harshagv/cyber-incident-ledger/blob/main/schema/incident.schema.json",
@@ -13949,6 +13949,57 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-07-origin-energy-customer-data-breach",
+   "title": "Origin Energy customer data breach",
+   "date_disclosed": "2026-07-22",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Origin Energy",
+     "sector": "energy",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 900000,
+   "impact_summary": "Origin Energy said on 22 July 2026 that it was investigating a possible intrusion, and later confirmed that data on about 900,000 current and former customers was accessed. It included contact details, birth dates, account information and partial card or bank numbers. Police are investigating.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Origin Energy: investigating potential security incident (22 July 2026)",
+     "url": "https://www.originenergy.com.au/about/investors-media/origin-investigating-potential-security-incident/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    },
+    {
+     "name": "Origin Energy ASX announcement (23 July 2026)",
+     "url": "https://announcements.asx.com.au/asxpdf/20260723/pdf/071zt5x0qf90sq.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    },
+    {
+     "name": "Origin Energy: further update (28 July 2026)",
+     "url": "https://www.originenergy.com.au/about/investors-media/further-update-on-data-security-incident/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
+  },
+  {
    "id": "2026-07-uk-and-partners-expose-russian-state-supported-actors-for",
    "title": "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations",
    "date_disclosed": "2026-07-23",
@@ -17439,6 +17490,43 @@
    "last_updated": "2026-12-20T22:36:25Z"
   },
   {
+   "id": "2026-11-coles-group-cyber-security-incident",
+   "title": "Coles Group cyber security incident",
+   "date_disclosed": "2026-11-16",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Coles Group",
+     "sector": "retail",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Coles Group told the ASX on 16 November 2026 that it was investigating a cyber security incident with the Australian Cyber Security Centre. It had found no evidence at that point that customer, staff or supplier data was compromised, and did not say which systems were involved.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Coles Group ASX announcement (16 November 2026)",
+     "url": "https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
+  },
+  {
    "id": "2026-11-exploited-synology-diskstation-manager-dsm-improper-encoding",
    "title": "Exploited Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)",
    "date_disclosed": "2026-11-18",
@@ -18637,6 +18725,56 @@
    "last_updated": "2026-12-18T07:02:09Z"
   },
   {
+   "id": "2026-12-yotpo-merchant-customer-data-breach",
+   "title": "Yotpo breach exposes shopper data from many online stores",
+   "date_disclosed": "2026-12-10",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Yotpo",
+     "sector": "technology",
+     "country_iso2": null
+    },
+    {
+     "name": "IKEA Australia",
+     "sector": "retail",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "supply-chain",
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Yotpo, which runs reviews and loyalty tools for online stores, told merchants on 10 December 2026 that intruders had claimed access to its data, then confirmed it. Shopper names, contact details and order information from some stores were taken. IKEA Australia is among the affected retailers.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C4"
+   ],
+   "sources": [
+    {
+     "name": "Yotpo: Notice of Security Incident",
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    },
+    {
+     "name": "IKEA Australia: Yotpo data security incident (21 December 2026)",
+     "url": "https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
+  },
+  {
    "id": "2026-12-us-state-unemployment-insurance-systems-attacks",
    "title": "Cyberattacks on US state unemployment insurance systems",
    "date_disclosed": "2026-12-11",
@@ -18672,6 +18810,43 @@
    ],
    "first_seen": "2026-12-18T12:00:00Z",
    "last_updated": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "2026-12-1bill-customer-systems-breach",
+   "title": "1Bill customer systems breach (Origin Energy subsidiary)",
+   "date_disclosed": "2026-12-14",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "1Bill",
+     "sector": "consumer-services",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Origin Energy announced on 14 December 2026 that its bill management subsidiary 1Bill was investigating unauthorised access to customer systems, found during security testing. 1Bill's systems were taken offline as a precaution. The number of people affected was not stated.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Origin Energy: 1Bill investigating cyber security incident",
+     "url": "https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
   },
   {
    "id": "2026-12-exploited-broadcom-vmware-vcenter-server-improper",
@@ -18737,6 +18912,43 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-12-alliance-aviation-staff-data-breach",
+   "title": "Alliance Aviation Services staff data breach",
+   "date_disclosed": "2026-12-16",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Alliance Aviation Services",
+     "sector": "transportation",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Alliance Aviation Services told the ASX on 16 December 2026 that it became aware of a cyber security incident two days earlier. A small amount of personal information about current and former staff and contractors was affected, with some commercial data. Flight operations and customer data were not.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Alliance Aviation Services ASX release (16 December 2026)",
+     "url": "https://www.allianceairlines.com.au/docs/default-source/default-document-library/2026-12-16---alliance-investigating-cyber-security-incident%20.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
   },
   {
    "id": "2026-12-exploited-apache-http-server-improper-encoding-or-escaping",
@@ -19242,6 +19454,87 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-12-origin-energy-customer-portal-breach",
+   "title": "Origin Energy customer portal breach",
+   "date_disclosed": "2026-12-16",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Origin Energy",
+     "sector": "energy",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Origin Energy announced on 16 December 2026 that security testing had found unauthorised access to its online customer portal. It believed names, addresses and phone numbers were accessed and had not said how many customers were affected. It called the incident unrelated to the 1Bill breach.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Origin Energy: investigating cyber security incident",
+     "url": "https://www.originenergy.com.au/about/investors-media/origin-investigating-cyber-security-incident/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
+  },
+  {
+   "id": "2026-12-universal-store-customer-and-staff-data-breach",
+   "title": "Universal Store customer and staff data breach",
+   "date_disclosed": "2026-12-16",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Universal Store Holdings",
+     "sector": "retail",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Universal Store told the ASX on 16 December 2026 that an outsider had accessed a database of customer and staff personal information, which it learned of on 11 December. It notified the OAIC. Customer data was limited to names, addresses, phone numbers and items ordered.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "Universal Store Holdings ASX announcement (16 December 2026)",
+     "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x8bsmj63kjp.pdf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    },
+    {
+     "name": "Universal Store: Cyber Security Notice",
+     "url": "https://www.universalstore.com/pages/cyber-security-notice",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
+  },
+  {
    "id": "2026-12-critical-vulnerability-in-cisco-asa-and-ftd",
    "title": "Critical Vulnerability in Cisco ASA and FTD",
    "date_disclosed": "2026-12-17",
@@ -19331,6 +19624,50 @@
    "last_updated": "2026-12-18T07:02:09Z"
   },
   {
+   "id": "2026-12-department-of-home-affairs-online-services-incident",
+   "title": "Australian Department of Home Affairs online services incident",
+   "date_disclosed": "2026-12-20",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Department of Home Affairs",
+     "sector": "government",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Australia's Department of Home Affairs said a cyber incident had affected a public-facing system that is not part of its core operations. It contained the incident and took some online forms and portals offline as a precaution. It has not said whether personal information was accessed.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C10"
+   ],
+   "sources": [
+    {
+     "name": "Department of Home Affairs: Cyber incident affecting online services",
+     "url": "https://www.homeaffairs.gov.au/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    },
+    {
+     "name": "Australian Cyber Security Magazine: Home Affairs incident report (21 December 2026)",
+     "url": "https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
+  },
+  {
    "id": "2026-12-nestle-data-breach",
    "title": "Nestlé data breach",
    "date_disclosed": "2026-12-20",
@@ -19373,6 +19710,43 @@
    ],
    "first_seen": "2026-12-20T22:36:25Z",
    "last_updated": "2026-12-20T22:36:25Z"
+  },
+  {
+   "id": "2026-12-nib-group-policyholder-data-breach",
+   "title": "nib Group policyholder data breach",
+   "date_disclosed": "2026-12-22",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "nib Group",
+     "sector": "healthcare",
+     "country_iso2": "AU"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 60000,
+   "impact_summary": "Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a technology supplier involved fewer than 50 GU Health policyholders. Both were contained.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "nib Group ASX announcement: Cyber Update (22 December 2026)",
+     "url": "https://www.nib.com.au/docs/cyber-update-2026",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-22T11:40:48Z"
+    }
+   ],
+   "first_seen": "2026-12-22T11:40:48Z",
+   "last_updated": "2026-12-22T11:40:48Z"
   }
  ]
 }

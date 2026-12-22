@@ -1,4 +1,4 @@
-"""Generate docs/SOURCES.md from sources.yaml.
+"""Generate docs/SOURCES.md from config/sources.yaml.
 
     python -m tools.sources_doc [--check]
 
@@ -14,7 +14,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-REGISTRY = ROOT / "sources.yaml"
+REGISTRY = ROOT / "config" / "sources.yaml"
 OUT = ROOT / "docs" / "SOURCES.md"
 
 TIERS = {
@@ -31,7 +31,7 @@ ROLES = {
 
 HEADER = """# Sources
 
-<!-- Generated from sources.yaml by `python -m tools.sources_doc`. Edit sources.yaml, not this file. -->
+<!-- Generated from config/sources.yaml by `python -m tools.sources_doc`. Do not edit by hand. -->
 
 Every entry in the ledger cites at least one of these sources. The collectors follow the same rules
 for all of them:
@@ -57,7 +57,7 @@ ADDING = """
 
 1. Read the source's terms of use and robots.txt. If automated access or reuse of headlines and
    links is not allowed, stop here.
-2. Add an entry to `sources.yaml` with its tier, role, rate limit and `terms_url`. A news source is
+2. Add an entry to `config/sources.yaml` with its tier, role, rate limit and `terms_url`. A news source is
    always tier 3 with role `discovery`: news alone never confirms an incident.
 3. Write a collector in `collectors/` (subclass `Collector`; see `collectors/base.py`) that turns
    the response into candidates without copying article text.

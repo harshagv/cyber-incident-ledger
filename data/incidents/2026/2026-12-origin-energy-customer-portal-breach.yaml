@@ -1,0 +1,31 @@
+id: 2026-12-origin-energy-customer-portal-breach
+title: Origin Energy customer portal breach
+date_disclosed: '2026-12-16'
+date_occurred: null
+date_precision: day
+victims:
+- name: Origin Energy
+  sector: energy
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Origin Energy announced on 16 December 2026 that security testing had found unauthorised access to its
+  online customer portal. It believed names, addresses and phone numbers were accessed and had not said
+  how many customers were affected. It called the incident unrelated to the 1Bill breach.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'Origin Energy: investigating cyber security incident'
+  url: >-
+    https://www.originenergy.com.au/about/investors-media/origin-investigating-cyber-security-incident/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-22T11:40:48Z'
+first_seen: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T11:40:48Z'

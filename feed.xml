@@ -11,6 +11,111 @@
     <name>Cyber Incident Ledger</name>
   </author>
   <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-nib-group-policyholder-data-breach</id>
+    <title type="text">nib Group policyholder data breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-nib-group-policyholder-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.nib.com.au/docs/cyber-update-2026" title="nib Group ASX announcement: Cyber Update (22 December 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-22 · notable · confirmed. Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a technology supplier involved fewer than 50 GU Health policyholders. Both were contained.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-department-of-home-affairs-online-services-incident</id>
+    <title type="text">Australian Department of Home Affairs online services incident</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-department-of-home-affairs-online-services-incident/" type="text/html" />
+    <link rel="related" href="https://www.homeaffairs.gov.au/" title="Department of Home Affairs: Cyber incident affecting online services" />
+    <link rel="related" href="https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/" title="Australian Cyber Security Magazine: Home Affairs incident report (21 December 2026)" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-20 · notable · confirmed. Australia's Department of Home Affairs said a cyber incident had affected a public-facing system that is not part of its core operations. It contained the incident and took some online forms and portals offline as a precaution. It has not said whether personal information was accessed.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-universal-store-customer-and-staff-data-breach</id>
+    <title type="text">Universal Store customer and staff data breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-universal-store-customer-and-staff-data-breach/" type="text/html" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261216/pdf/077x8bsmj63kjp.pdf" title="Universal Store Holdings ASX announcement (16 December 2026)" />
+    <link rel="related" href="https://www.universalstore.com/pages/cyber-security-notice" title="Universal Store: Cyber Security Notice" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-16 · notable · confirmed. Universal Store told the ASX on 16 December 2026 that an outsider had accessed a database of customer and staff personal information, which it learned of on 11 December. It notified the OAIC. Customer data was limited to names, addresses, phone numbers and items ordered.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-origin-energy-customer-portal-breach</id>
+    <title type="text">Origin Energy customer portal breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-origin-energy-customer-portal-breach/" type="text/html" />
+    <link rel="related" href="https://www.originenergy.com.au/about/investors-media/origin-investigating-cyber-security-incident/" title="Origin Energy: investigating cyber security incident" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-16 · notable · confirmed. Origin Energy announced on 16 December 2026 that security testing had found unauthorised access to its online customer portal. It believed names, addresses and phone numbers were accessed and had not said how many customers were affected. It called the incident unrelated to the 1Bill breach.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-alliance-aviation-staff-data-breach</id>
+    <title type="text">Alliance Aviation Services staff data breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-alliance-aviation-staff-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.allianceairlines.com.au/docs/default-source/default-document-library/2026-12-16---alliance-investigating-cyber-security-incident%20.pdf" title="Alliance Aviation Services ASX release (16 December 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-16 · notable · confirmed. Alliance Aviation Services told the ASX on 16 December 2026 that it became aware of a cyber security incident two days earlier. A small amount of personal information about current and former staff and contractors was affected, with some commercial data. Flight operations and customer data were not.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-1bill-customer-systems-breach</id>
+    <title type="text">1Bill customer systems breach (Origin Energy subsidiary)</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-1bill-customer-systems-breach/" type="text/html" />
+    <link rel="related" href="https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/" title="Origin Energy: 1Bill investigating cyber security incident" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-14 · notable · confirmed. Origin Energy announced on 14 December 2026 that its bill management subsidiary 1Bill was investigating unauthorised access to customer systems, found during security testing. 1Bill's systems were taken offline as a precaution. The number of people affected was not stated.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-yotpo-merchant-customer-data-breach</id>
+    <title type="text">Yotpo breach exposes shopper data from many online stores</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-yotpo-merchant-customer-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.yotpo.com/blog/notice-of-security-incident/" title="Yotpo: Notice of Security Incident" />
+    <link rel="related" href="https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/" title="IKEA Australia: Yotpo data security incident (21 December 2026)" />
+    <category term="supply-chain" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-10 · notable · confirmed. Yotpo, which runs reviews and loyalty tools for online stores, told merchants on 10 December 2026 that intruders had claimed access to its data, then confirmed it. Shopper names, contact details and order information from some stores were taken. IKEA Australia is among the affected retailers.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-coles-group-cyber-security-incident</id>
+    <title type="text">Coles Group cyber security incident</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-coles-group-cyber-security-incident/" type="text/html" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf" title="Coles Group ASX announcement (16 November 2026)" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-11-16 · notable · confirmed. Coles Group told the ASX on 16 November 2026 that it was investigating a cyber security incident with the Australian Cyber Security Centre. It had found no evidence at that point that customer, staff or supplier data was compromised, and did not say which systems were involved.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-07-origin-energy-customer-data-breach</id>
+    <title type="text">Origin Energy customer data breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-07-origin-energy-customer-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.originenergy.com.au/about/investors-media/origin-investigating-potential-security-incident/" title="Origin Energy: investigating potential security incident (22 July 2026)" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20260723/pdf/071zt5x0qf90sq.pdf" title="Origin Energy ASX announcement (23 July 2026)" />
+    <link rel="related" href="https://www.originenergy.com.au/about/investors-media/further-update-on-data-security-incident/" title="Origin Energy: further update (28 July 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-07-22 · notable · confirmed. Origin Energy said on 22 July 2026 that it was investigating a possible intrusion, and later confirmed that data on about 900,000 current and former customers was accessed. It included contact details, birth dates, account information and partial card or bank numbers. Police are investigating.</summary>
+  </entry>
+  <entry>
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-nestle-data-breach</id>
     <title type="text">Nestlé data breach</title>
     <published>2026-12-20T22:36:25Z</published>
@@ -508,120 +613,5 @@
     <category term="ransomware" />
     <category term="severity:high" />
     <summary type="text">2026-08-05 · high · confirmed. CISA added CVE-2026-63077 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 5 August 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-07-exploited-wordpress-core-vulnerabilities-cve-2026-60137-cve</id>
-    <title type="text">Exploited WordPress Core vulnerabilities (CVE-2026-60137, CVE-2026-63030)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-07-exploited-wordpress-core-vulnerabilities-cve-2026-60137-cve/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-60137" title="CISA KEV: CVE-2026-60137, CVE-2026-63030" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-60137" title="NVD: CVE-2026-60137" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-63030" title="NVD: CVE-2026-63030" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-07-21 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-60137, CVE-2026-63030) in WordPress Core to its Known Exploited Vulnerabilities catalog on 21 July 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-06-exploited-ubiquiti-unifi-os-vulnerabilities-cve-2026-34908</id>
-    <title type="text">Exploited Ubiquiti UniFi OS vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-06-exploited-ubiquiti-unifi-os-vulnerabilities-cve-2026-34908/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-34908" title="CISA KEV: CVE-2026-34908, CVE-2026-34909, CVE-2026-34910" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-34908" title="NVD: CVE-2026-34908" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-34909" title="NVD: CVE-2026-34909" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-34910" title="NVD: CVE-2026-34910" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-06-23 · high · confirmed. CISA added 3 vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910) in Ubiquiti UniFi OS to its Known Exploited Vulnerabilities catalog on 23 June 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-06-exploited-splunk-enterprise-missing-authentication-for</id>
-    <title type="text">Exploited Splunk Enterprise Missing Authentication for Critical Function Vulnerability (CVE-2026-20253)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-06-exploited-splunk-enterprise-missing-authentication-for/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20253" title="CISA KEV: CVE-2026-20253" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-20253" title="NVD: CVE-2026-20253" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-06-18 · high · confirmed. CISA added CVE-2026-20253 in Splunk Enterprise to its Known Exploited Vulnerabilities catalog on 18 June 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-06-exploited-oracle-peoplesoft-enterprise-peopletools-missing</id>
-    <title type="text">Exploited Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability (CVE-2026-35273)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-06-exploited-oracle-peoplesoft-enterprise-peopletools-missing/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-35273" title="CISA KEV: CVE-2026-35273" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-35273" title="NVD: CVE-2026-35273" />
-    <category term="exploited-vulnerability" />
-    <category term="ransomware" />
-    <category term="severity:high" />
-    <summary type="text">2026-06-12 · high · confirmed. CISA added CVE-2026-35273 in Oracle PeopleSoft Enterprise PeopleTools to its Known Exploited Vulnerabilities catalog on 12 June 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-05-exploited-drupal-core-sql-injection-vulnerability-cve-2026</id>
-    <title type="text">Exploited Drupal Core SQL Injection Vulnerability (CVE-2026-9082)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-05-exploited-drupal-core-sql-injection-vulnerability-cve-2026/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-9082" title="CISA KEV: CVE-2026-9082" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-9082" title="NVD: CVE-2026-9082" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-05-22 · high · confirmed. CISA added CVE-2026-9082 in Drupal Core to its Known Exploited Vulnerabilities catalog on 22 May 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-04-exploited-webpros-cpanel-whm-and-wp2-wordpress-squared</id>
-    <title type="text">Exploited WebPros cPanel &amp; WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability (CVE-2026-41940)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-04-exploited-webpros-cpanel-whm-and-wp2-wordpress-squared/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-41940" title="CISA KEV: CVE-2026-41940" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-41940" title="NVD: CVE-2026-41940" />
-    <category term="exploited-vulnerability" />
-    <category term="ransomware" />
-    <category term="severity:high" />
-    <summary type="text">2026-04-30 · high · confirmed. CISA added CVE-2026-41940 in WebPros cPanel &amp; WHM and WP2 (WordPress Squared) to its Known Exploited Vulnerabilities catalog on 30 April 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-02-exploited-synacor-zimbra-collaboration-suite-zcs-server-side</id>
-    <title type="text">Exploited Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability (CVE-2020-7796)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-02-exploited-synacor-zimbra-collaboration-suite-zcs-server-side/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-7796" title="CISA KEV: CVE-2020-7796" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2020-7796" title="NVD: CVE-2020-7796" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-02-17 · high · confirmed. CISA added CVE-2020-7796 in Synacor Zimbra Collaboration Suite to its Known Exploited Vulnerabilities catalog on 17 February 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-02-exploited-beyondtrust-remote-support-rs-and-privileged</id>
-    <title type="text">Exploited BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability (CVE-2026-1731)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-02-exploited-beyondtrust-remote-support-rs-and-privileged/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-1731" title="CISA KEV: CVE-2026-1731" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-1731" title="NVD: CVE-2026-1731" />
-    <category term="exploited-vulnerability" />
-    <category term="ransomware" />
-    <category term="severity:high" />
-    <summary type="text">2026-02-13 · high · confirmed. CISA added CVE-2026-1731 in BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) to its Known Exploited Vulnerabilities catalog on 13 February 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-12-exploited-watchguard-firebox-out-of-bounds-write</id>
-    <title type="text">Exploited WatchGuard Firebox Out of Bounds Write Vulnerability (CVE-2025-14733)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-12-exploited-watchguard-firebox-out-of-bounds-write/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-14733" title="CISA KEV: CVE-2025-14733" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2025-14733" title="NVD: CVE-2025-14733" />
-    <category term="exploited-vulnerability" />
-    <category term="ransomware" />
-    <category term="severity:high" />
-    <summary type="text">2025-12-19 · high · confirmed. CISA added CVE-2025-14733 in WatchGuard Firebox to its Known Exploited Vulnerabilities catalog on 19 December 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
   </entry>
 </feed>

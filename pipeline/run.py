@@ -8,6 +8,10 @@ A news report needs a second outlet before it can create an entry. Feeds hold on
 newest items, so a report that is still alone is kept in data/news_pending.json (headline,
 link and derived facts, never article text) and offered again for NEWS_MEMORY_DAYS.
 
+News cannot show that an incident was disclosed to a regulator (C7) or officially confirmed by
+a government (C10). Reports that suggest it go to data/review_list.json for an editor to check
+against the official source (see pipeline/review.py).
+
 Exit status:
     0  success (data written unless --dry-run)
     2  every Tier 1 source failed: nothing written
@@ -27,7 +31,7 @@ from pathlib import Path
 from collectors.base import Candidate
 from collectors.runner import RunOutput, load_registry, run_collectors
 
-from . import criteria, enrich, llm_summary, scoring, seed, store, validate
+from . import criteria, enrich, llm_summary, review, scoring, seed, store, validate
 from .dedupe import Index, MergeLog, merge
 from .normalise import Record, iso, make_id, to_record
 
@@ -57,6 +61,7 @@ class Outcome:
     renamed: dict[str, str] = field(default_factory=dict)
     excluded: list[dict] = field(default_factory=list)
     review_queue: list[dict] = field(default_factory=list)
+    late_follow_ups: list[dict] = field(default_factory=list)
     per_source: dict[str, Counter] = field(default_factory=lambda: defaultdict(Counter))
     errors: dict[str, list[str]] = field(default_factory=dict)
     excluded_reasons: Counter = field(default_factory=Counter)
@@ -173,8 +178,12 @@ def process(
     # 3. news discovery: attach as corroboration, else cluster across outlets
     pool: list[list[Record]] = []
     for rec in by_role["discovery"]:
-        hit = index.match(rec)
+        hit = index.match(rec, follow_up=True)
         if hit:
+            if "follow-up" in hit[1]:  # an editor should rule out a second, separate incident
+                out.late_follow_ups.append(
+                    {"entry": hit[0], "reason": hit[1], "url": rec.incident["sources"][0]["url"]}
+                )
             rec.role = "corroboration"
             do_merge(hit[0], rec, hit[1])
             continue
@@ -187,9 +196,17 @@ def process(
             pool.append([rec])
     for cluster in pool:
         outlets = {r.signals.get("outlet") for r in cluster}
-        lead = max(cluster, key=lambda r: (bool(r.incident["victims"]), r.incident["records_affected"] or 0))
+        # a report naming one victim leads; one naming several may cover separate incidents
+        lead = max(
+            cluster,
+            key=lambda r: (
+                len(r.incident["victims"]) == 1,
+                bool(r.incident["victims"]),
+                r.incident["records_affected"] or 0,
+            ),
+        )
         met = criteria.derive(lead.incident, lead.signals) - {"C2", "C3", "C6", "C7"}
-        if len(outlets) >= NEWS_MIN_OUTLETS and met and lead.incident["victims"]:
+        if len(outlets) >= NEWS_MIN_OUTLETS and met and len(lead.incident["victims"]) == 1:
             names = sorted(o for o in outlets if o)
             lead.incident["impact_summary"] = lead.incident["impact_summary"].replace(
                 f"{lead.signals.get('outlet')} reported", f"{' and '.join(names[:3])} reported", 1
@@ -205,6 +222,8 @@ def process(
                 if len(outlets) < NEWS_MIN_OUTLETS
                 else "no victim organisation"
                 if not lead.incident["victims"]
+                else "names several organisations"
+                if len(lead.incident["victims"]) > 1
                 else "meets no inclusion criterion"
             )
             for r in cluster:
@@ -393,6 +412,7 @@ def report(out: Outcome, run: RunOutput, now: datetime, since: date) -> dict:
         "excluded_examples_capped_at": MAX_EXCLUDED_EXAMPLES,
         "excluded": out.excluded,
         "review_queue": out.review_queue[:100],
+        "late_follow_ups": out.late_follow_ups[:100],
         "validation_errors": out.errors,
     }
 
@@ -444,6 +464,11 @@ def main(argv: list[str] | None = None) -> int:
         llm = rewrite_summaries(records, entries, out, now, llm_summary.Summariser())
     rep = report(out, run, now, since)
     rep["news_pending"] = {"carried_in": len(carried), "kept": len(pending["items"])}
+    review_path = args.data / review.REVIEW_LIST
+    listed = review.update(
+        store.read_json(review_path) if review_path.exists() else None, fresh, entries, now
+    )
+    rep["review_list"] = [i["organisation"] for i in listed["items"]]
     if llm:
         rep["llm_summary"] = llm
 
@@ -457,6 +482,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.dry_run:
         print(rep["commit_message"], "(dry run, nothing written)")
         print(f"excluded: {rep['excluded_reasons']}")
+        print(f"for editors to check: {', '.join(rep['review_list']) or 'nothing'}")
         for src, counts in rep["per_source"].items():
             print(f"  {src:18} {dict(counts)}")
         enriched = {n: r.items_seen for n, r in run.results.items() if r.enrichment is not None}
@@ -473,10 +499,11 @@ def main(argv: list[str] | None = None) -> int:
     store.write_json(args.data / "source_health.json", health(run, now))
     store.write_json(args.data / "run_report.json", rep)
     store.write_json(args.data / NEWS_PENDING, pending)
+    store.write_json(review_path, listed)
     (args.data / ".last_run").write_text(iso(now) + "\n")
     print(rep["commit_message"])
     root = args.data.parent
-    if not args.no_render and (root / "ledger.yaml").exists():
+    if not args.no_render and (root / store.LEDGER_CONFIG).exists():
         from . import render
 
         render.main(["--root", str(root)])

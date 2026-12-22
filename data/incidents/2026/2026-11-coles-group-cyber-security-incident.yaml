@@ -1,0 +1,30 @@
+id: 2026-11-coles-group-cyber-security-incident
+title: Coles Group cyber security incident
+date_disclosed: '2026-11-16'
+date_occurred: null
+date_precision: day
+victims:
+- name: Coles Group
+  sector: retail
+  country_iso2: AU
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Coles Group told the ASX on 16 November 2026 that it was investigating a cyber security incident with
+  the Australian Cyber Security Centre. It had found no evidence at that point that customer, staff or
+  supplier data was compromised, and did not say which systems were involved.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: Coles Group ASX announcement (16 November 2026)
+  url: https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-22T11:40:48Z'
+first_seen: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T11:40:48Z'

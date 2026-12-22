@@ -27,6 +27,10 @@ exclude = [
   '^https://www\.fbi\.gov/',
   '^https://www\.dol\.gov/',
   '^https://www\.sec\.gov/',
+  # the ASX terms of use forbid automated access; an editor opens these when adding them
+  '^https://([a-z0-9-]+\.)*asx\.com\.au/',
+  # answers 404 to automated clients, opens normally in a browser (22 Dec 2026)
+  '^https://www\.originenergy\.com\.au/',
   # answers 406 to automated clients
   '^https://www\.uber\.com/',
 ]

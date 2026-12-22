@@ -108,7 +108,7 @@ def test_c6_needs_a_threat_actor(doc):
 
 
 def test_sources_yaml_is_well_formed():
-    reg = yaml.safe_load((ROOT / "sources.yaml").read_text())
+    reg = yaml.safe_load((ROOT / "config" / "sources.yaml").read_text())
     names = [s["name"] for s in reg["sources"]]
     assert len(names) == len(set(names))
     required = {

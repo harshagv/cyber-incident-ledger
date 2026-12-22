@@ -13,6 +13,7 @@ from .normalise import ordered
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 INCIDENTS = DATA / "incidents"
+LEDGER_CONFIG = Path("config") / "ledger.yaml"  # output settings, relative to the project root
 
 
 class _Dumper(yaml.SafeDumper):

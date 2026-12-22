@@ -97,6 +97,7 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
             <h2>Project</h2>
             <ul>
               <li><a href="/about/">Methodology and criteria</a></li>
+              <li><a href="/about/#disclaimer">Disclaimer</a></li>
               <li><a href={repo}>Source on GitHub</a></li>
               <li><a href={`${repo}/blob/main/README.md#correcting-an-entry`}>Correct an entry</a></li>
             </ul>
@@ -109,6 +110,10 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
             </ul>
           </section>
         </div>
+        <p class="footer-note">
+          Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being listed is
+          not a finding of fault. <a href="/about/#disclaimer">Read the disclaimer</a>.
+        </p>
         <p class="footer-note">
           Linked sources keep their own rights; this site stores only headlines, short summaries in its own
           words and links. No trackers, no analytics, no cookies. Data updated {updatedText}.
