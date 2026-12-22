@@ -1,5 +1,5 @@
 ---
-// Six landmark incidents told one at a time: a sticky stage (year, scale, a dot on a 1988-to-now
+// Seven major incidents told one at a time: a sticky stage (year, scale, a dot on a 1988-to-now
 // axis) changes as each step reaches the middle of the screen. Every word comes from the entries
 // themselves; the stage repeats what the steps say, so it is hidden from screen readers.
 import { displayDate, formatNumber, incidents, typeLabel, type Incident } from "../lib/data";
@@ -11,6 +11,7 @@ const IDS = [
   "2017-05-wannacry-ransomware",
   "2024-02-change-healthcare-cyberattack",
   "2025-02-bybit-exchange-theft-tradertraitor",
+  "2026-10-binance-exchange-theft-tradertraitor",
 ];
 const steps = IDS.map((id) => incidents.find((i) => i.id === id)).filter((i): i is Incident => !!i);
 const startYear = Number(incidents[0].date_disclosed.slice(0, 4));
@@ -34,7 +35,7 @@ const decades = [1990, 2000, 2010, 2020, 2030].filter((d) => d > startYear && d 
   <section class="story wrap" aria-labelledby="story-title">
     <header class="story-head">
       <h2 id="story-title">Four decades in {howMany} incidents</h2>
-      <p class="lede">Landmark entries from the ledger, in order. Each one links to its full, sourced record.</p>
+      <p class="lede">Major entries from the ledger, in order. Each one links to its full, sourced record.</p>
     </header>
     <div class="story-body">
       <div class="story-stage" aria-hidden="true">
