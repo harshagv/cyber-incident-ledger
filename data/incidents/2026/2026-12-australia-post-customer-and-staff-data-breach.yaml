@@ -33,5 +33,13 @@ sources:
   tier: 2
   kind: victim-statement
   retrieved_at: '2026-12-18T12:00:00Z'
+- name: >-
+    Australian Cyber Security Magazine: Australia Post acknowledges reports of stolen records advertised
+    on dark web
+  url: >-
+    https://australiancybersecuritymagazine.com.au/australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web/
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-22T23:54:00Z'
 first_seen: '2026-12-18T12:00:00Z'
-last_updated: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-22T23:54:00Z'

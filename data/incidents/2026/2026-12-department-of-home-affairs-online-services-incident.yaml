@@ -32,5 +32,11 @@ sources:
   tier: 3
   kind: news
   retrieved_at: '2026-12-22T11:40:48Z'
+- name: iTnews report (20 December 2026)
+  url: >-
+    https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-22T23:54:00Z'
 first_seen: '2026-12-22T11:40:48Z'
-last_updated: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T23:54:00Z'

@@ -1,0 +1,36 @@
+id: 2026-04-international-cyber-agencies-share-fresh-advice-to-defend
+title: >-
+  International cyber agencies share fresh advice to defend against China-linked covert networks
+date_disclosed: '2026-04-23'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: China state-sponsored actors
+  aliases: []
+  attribution_source_url: >-
+    https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  NCSC-UK published an advisory on 23 April 2026 about a state-linked intrusion campaign: “International
+  cyber agencies share fresh advice to defend against China-linked covert networks”. The advisory attributes
+  the activity to China-linked actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+- C6
+sources:
+- name: >-
+    International cyber agencies share fresh advice to defend against China-linked covert networks
+  url: >-
+    https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-22T23:54:00Z'
+first_seen: '2026-12-22T23:54:00Z'
+last_updated: '2026-12-22T23:54:00Z'

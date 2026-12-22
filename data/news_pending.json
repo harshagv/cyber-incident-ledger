@@ -5,6 +5,540 @@
       "source": "bleepingcomputer",
       "tier": 3,
       "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source_title": "BleepingComputer: USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "title": "USPS ransomware attack",
+      "date_disclosed": "2026-12-22",
+      "summary": "BleepingComputer reported on 22 December 2026 a ransomware attack on USPS. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "USPS",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "ransomware"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government",
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source_title": "BleepingComputer: Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "title": "Ivanti cyberattack",
+      "date_disclosed": "2026-12-22",
+      "summary": "BleepingComputer reported on 22 December 2026 a cyberattack that disrupted services at Ivanti. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Ivanti",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "source_title": "BleepingComputer: Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "title": "Sompo data breach",
+      "date_disclosed": "2026-12-22",
+      "summary": "BleepingComputer reported on 22 December 2026 a data breach at Sompo said to affect about 27,600,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Sompo",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 27600000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": 27600000,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "Insurance giant Sompo warns of breach exposing 27.6 million records"
+      }
+    },
+    {
+      "source": "the_record",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "source_title": "The Record (Recorded Future News): USPS says it contained cyberattack after finding suspicious activity on servers",
+      "title": "USPS cyberattack",
+      "date_disclosed": "2026-12-22",
+      "summary": "The Record (Recorded Future News) reported on 22 December 2026 a security incident involving USPS. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "USPS",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "signals": {
+        "outlet": "The Record (Recorded Future News)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "USPS says it contained cyberattack after finding suspicious activity on servers"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source_title": "The Hacker News: Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "date_disclosed": "2026-12-22",
+      "summary": "The Hacker News reported on 22 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "supply-chain"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "energy"
+        ],
+        "nation_state": null,
+        "headline": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source_title": "The Hacker News: Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "date_disclosed": "2026-12-22",
+      "summary": "The Hacker News reported on 22 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+      "source_title": "DataBreaches.net: Yazio data breach exposes personal data of 26.5 million users",
+      "title": "Yazio data breach",
+      "date_disclosed": "2026-12-22",
+      "summary": "DataBreaches.net reported on 22 December 2026 a data breach at Yazio said to affect about 26,500,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Yazio",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 26500000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": 26500000,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Yazio data breach exposes personal data of 26.5 million users"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source_title": "DataBreaches.net: USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+      "title": "USPS ransomware attack",
+      "date_disclosed": "2026-12-22",
+      "summary": "DataBreaches.net reported on 22 December 2026 a ransomware attack on USPS. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "USPS",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "ransomware"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government",
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "USPS confirms cyberattack after ‘The Cabal’ claims data theft"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+      "source_title": "DataBreaches.net: UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+      "title": "HMRC data breach",
+      "date_disclosed": "2026-12-22",
+      "summary": "DataBreaches.net reported on 22 December 2026 a data breach at HMRC. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "HMRC",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+      "source_title": "DataBreaches.net: AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
+      "title": "Queensland Health data breach",
+      "date_disclosed": "2026-12-22",
+      "summary": "DataBreaches.net reported on 22 December 2026 a data breach at Queensland Health. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Queensland Health",
+          "sector": "healthcare",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "healthcare",
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source_title": "BleepingComputer: Yazio data breach exposes personal data of 26.5 million users",
+      "title": "Yazio data breach",
+      "date_disclosed": "2026-12-21",
+      "summary": "BleepingComputer reported on 21 December 2026 a data breach at Yazio said to affect about 26,500,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Yazio",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 26500000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": 26500000,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Yazio data breach exposes personal data of 26.5 million users"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "source_title": "BleepingComputer: LastPass warns of new phishing attacks targeting master passwords",
+      "title": "LastPass cyberattack",
+      "date_disclosed": "2026-12-21",
+      "summary": "BleepingComputer reported on 21 December 2026 a security incident involving LastPass. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "LastPass",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "LastPass warns of new phishing attacks targeting master passwords"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source_title": "BleepingComputer: Coinbase discloses vendor data breach exposing KYC verification info",
+      "title": "Coinbase data breach",
+      "date_disclosed": "2026-12-21",
+      "summary": "BleepingComputer reported on 21 December 2026 a data breach at Coinbase. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Coinbase",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Coinbase discloses vendor data breach exposing KYC verification info"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source_title": "The Hacker News: Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "date_disclosed": "2026-12-21",
+      "summary": "The Hacker News reported on 21 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "supply-chain"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
+      }
+    },
+    {
+      "source": "itnews",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
+      "source_title": "iTnews report (20 December 2026)",
+      "title": "Kmart and Aldi Australia cyberattack",
+      "date_disclosed": "2026-12-20",
+      "summary": "iTnews reported on 20 December 2026 a security incident involving Kmart and Aldi Australia. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Kmart",
+          "sector": "other",
+          "country_iso2": null
+        },
+        {
+          "name": "Aldi Australia",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
+      "signals": {
+        "outlet": "iTnews",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": ""
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+      "source_title": "DataBreaches.net: Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+      "title": "Evolve Bank data breach",
+      "date_disclosed": "2026-12-20",
+      "summary": "DataBreaches.net reported on 20 December 2026 a data breach at Evolve Bank. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Evolve Bank",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source_title": "BleepingComputer: Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "title": "Konami data breach",
@@ -65,6 +599,41 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Deloitte data breach exposed info of nearly 390,000 employees"
+      }
+    },
+    {
+      "source": "itnews",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200",
+      "source_title": "iTnews report (18 December 2026)",
+      "title": "AMP Bank data breach",
+      "date_disclosed": "2026-12-18",
+      "summary": "iTnews reported on 18 December 2026 a data breach at AMP Bank. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "AMP Bank",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200",
+      "signals": {
+        "outlet": "iTnews",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": ""
       }
     },
     {
@@ -171,7 +740,13 @@
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "date_disclosed": "2026-12-18",
       "summary": "BleepingComputer reported on 18 December 2026 a data breach at an unnamed organisation said to affect about 2,450,000 people or records. Not yet confirmed by an authoritative source.",
-      "victims": [],
+      "victims": [
+        {
+          "name": "Quest Diagnostics",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
       "incident_types": [
         "data-breach"
       ],
@@ -404,36 +979,73 @@
       }
     },
     {
-      "source": "databreaches_net",
+      "source": "aus_cyber_security_magazine",
       "tier": 3,
       "kind": "news",
-      "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
-      "source_title": "DataBreaches.net: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
-      "title": "Woolworths cyberattack",
+      "url": "https://australiancybersecuritymagazine.com.au/amp-bank-confirms-cyber-breach-exposing-personal-data-of-nearly-5000-individuals/",
+      "source_title": "Australian Cyber Security Magazine: AMP Bank confirms cyber breach exposing personal data of nearly 5,000 individuals",
+      "title": "AMP Bank data breach",
       "date_disclosed": "2026-12-18",
-      "summary": "DataBreaches.net reported on 18 December 2026 a cyberattack that disrupted services at Woolworths. Not yet confirmed by an authoritative source.",
+      "summary": "Australian Cyber Security Magazine reported on 18 December 2026 a data breach at AMP Bank. Not yet confirmed by an authoritative source.",
       "victims": [
         {
-          "name": "Woolworths",
-          "sector": "other",
+          "name": "AMP Bank",
+          "sector": "finance",
           "country_iso2": null
         }
       ],
       "incident_types": [
-        "other"
+        "data-breach"
       ],
       "cves": [],
       "records_affected": null,
       "status": "alleged",
       "role": "discovery",
-      "key": "news:https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
+      "key": "news:https://australiancybersecuritymagazine.com.au/amp-bank-confirms-cyber-breach-exposing-personal-data-of-nearly-5000-individuals/",
       "signals": {
-        "outlet": "DataBreaches.net",
+        "outlet": "Australian Cyber Security Magazine",
         "records_claimed": null,
-        "outage": true,
-        "sectors": [],
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
         "nation_state": null,
-        "headline": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit"
+        "headline": "AMP Bank confirms cyber breach exposing personal data of nearly 5,000 individuals"
+      }
+    },
+    {
+      "source": "dark_reading",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source_title": "Dark Reading: Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "title": "Abbott data breach",
+      "date_disclosed": "2026-12-17",
+      "summary": "Dark Reading reported on 17 December 2026 a data breach at Abbott. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Abbott",
+          "sector": "healthcare",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "signals": {
+        "outlet": "Dark Reading",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "healthcare"
+        ],
+        "nation_state": null,
+        "headline": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall"
       }
     },
     {
@@ -725,6 +1337,41 @@
       }
     },
     {
+      "source": "aus_cyber_security_magazine",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/",
+      "source_title": "Australian Cyber Security Magazine: NSW Police takes online services offline following suspected third-party data breach",
+      "title": "NSW Police data breach",
+      "date_disclosed": "2026-12-16",
+      "summary": "Australian Cyber Security Magazine reported on 16 December 2026 a data breach at NSW Police. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "NSW Police",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/",
+      "signals": {
+        "outlet": "Australian Cyber Security Magazine",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "NSW Police takes online services offline following suspected third-party data breach"
+      }
+    },
+    {
       "source": "dark_reading",
       "tier": 3,
       "kind": "news",
@@ -865,6 +1512,72 @@
       }
     },
     {
+      "source": "aus_cyber_security_magazine",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/",
+      "source_title": "Australian Cyber Security Magazine: Attorney-General’s Department Confirms Cyber Breach of Family Dispute Resolution Register",
+      "title": "Attorney-General's Department data breach",
+      "date_disclosed": "2026-12-11",
+      "summary": "Australian Cyber Security Magazine reported on 11 December 2026 a data breach at Attorney-General's Department. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Attorney-General's Department",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/",
+      "signals": {
+        "outlet": "Australian Cyber Security Magazine",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Attorney-General’s Department Confirms Cyber Breach of Family Dispute Resolution Register"
+      }
+    },
+    {
+      "source": "dark_reading",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+      "source_title": "Dark Reading: Emperador Ransomware Attack Spills From One Company to Another",
+      "title": "Emperador ransomware attack",
+      "date_disclosed": "2026-12-10",
+      "summary": "Dark Reading reported on 10 December 2026 a ransomware attack on Emperador. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Emperador",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "ransomware"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+      "signals": {
+        "outlet": "Dark Reading",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Emperador Ransomware Attack Spills From One Company to Another"
+      }
+    },
+    {
       "source": "dark_reading",
       "tier": 3,
       "kind": "news",
@@ -889,6 +1602,74 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Sharing Isn't Caring: Break One System, Chill a Whole Industry"
+      }
+    },
+    {
+      "source": "aus_cyber_security_magazine",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://australiancybersecuritymagazine.com.au/nab-hit-by-cyberattack-as-australian-banks-face-heightened-cyber-threats/",
+      "source_title": "Australian Cyber Security Magazine: NAB hit by cyberattack as Australian banks face heightened cyber threats",
+      "title": "NAB cyberattack",
+      "date_disclosed": "2026-12-10",
+      "summary": "Australian Cyber Security Magazine reported on 10 December 2026 a security incident involving NAB. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "NAB",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "ddos"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://australiancybersecuritymagazine.com.au/nab-hit-by-cyberattack-as-australian-banks-face-heightened-cyber-threats/",
+      "signals": {
+        "outlet": "Australian Cyber Security Magazine",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "NAB hit by cyberattack as Australian banks face heightened cyber threats"
+      }
+    },
+    {
+      "source": "dark_reading",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "source_title": "Dark Reading: Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "title": "Fortra cyberattack",
+      "date_disclosed": "2026-12-09",
+      "summary": "Dark Reading reported on 9 December 2026 a cyberattack that disrupted services at Fortra. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Fortra",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "signals": {
+        "outlet": "Dark Reading",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack"
       }
     }
   ]

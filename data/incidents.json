@@ -1,7 +1,7 @@
 {
  "title": "Cyber Incident Ledger",
- "generated_at": "2026-12-20T22:36:25Z",
- "count": 370,
+ "generated_at": "2026-12-22T23:54:00Z",
+ "count": 371,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
  "schema": "https://github.com/harshagv/cyber-incident-ledger/blob/main/schema/incident.schema.json",
@@ -297,7 +297,7 @@
      "kev_date_added": "2026-05-20",
      "kev_ransomware_use": "Unknown",
      "epss": 0.98751,
-     "epss_percentile": 0.99925
+     "epss_percentile": 0.99926
     }
    ],
    "records_affected": null,
@@ -340,7 +340,7 @@
     }
    ],
    "first_seen": "2026-12-17T17:49:23Z",
-   "last_updated": "2026-12-20T22:36:25Z"
+   "last_updated": "2026-12-22T23:54:00Z"
   },
   {
    "id": "2010-01-operation-aurora-google",
@@ -1429,7 +1429,7 @@
      "kev_date_added": "2021-11-03",
      "kev_ransomware_use": "Known",
      "epss": 0.99912,
-     "epss_percentile": 0.99968
+     "epss_percentile": 0.99969
     }
    ],
    "records_affected": null,
@@ -1466,7 +1466,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-20T22:36:25Z"
+   "last_updated": "2026-12-22T23:54:00Z"
   },
   {
    "id": "2021-05-colonial-pipeline-ransomware",
@@ -11240,6 +11240,45 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-04-international-cyber-agencies-share-fresh-advice-to-defend",
+   "title": "International cyber agencies share fresh advice to defend against China-linked covert networks",
+   "date_disclosed": "2026-04-23",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "incident_types": [
+    "espionage"
+   ],
+   "threat_actors": [
+    {
+     "name": "China state-sponsored actors",
+     "aliases": [],
+     "attribution_source_url": "https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "NCSC-UK published an advisory on 23 April 2026 about a state-linked intrusion campaign: “International cyber agencies share fresh advice to defend against China-linked covert networks”. The advisory attributes the activity to China-linked actors.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C3",
+    "C6"
+   ],
+   "sources": [
+    {
+     "name": "International cyber agencies share fresh advice to defend against China-linked covert networks",
+     "url": "https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-22T23:54:00Z"
+    }
+   ],
+   "first_seen": "2026-12-22T23:54:00Z",
+   "last_updated": "2026-12-22T23:54:00Z"
+  },
+  {
    "id": "2026-04-carnival-data-breach",
    "title": "Carnival data breach",
    "date_disclosed": "2026-04-24",
@@ -18104,10 +18143,24 @@
      "tier": 2,
      "kind": "regulatory-filing",
      "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "Australian Cyber Security Magazine: Woolworths cyber breach escalates as hackers advertise millions of customer…",
+     "url": "https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-22T23:54:00Z"
+    },
+    {
+     "name": "DataBreaches.net: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
+     "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-22T23:54:00Z"
     }
    ],
    "first_seen": "2026-12-18T12:00:00Z",
-   "last_updated": "2026-12-18T12:00:00Z"
+   "last_updated": "2026-12-22T23:54:00Z"
   },
   {
    "id": "2026-12-doordash-data-breach",
@@ -18258,10 +18311,17 @@
      "tier": 2,
      "kind": "victim-statement",
      "retrieved_at": "2026-12-18T12:00:00Z"
+    },
+    {
+     "name": "Australian Cyber Security Magazine: Australia Post acknowledges reports of stolen records advertised on dark web",
+     "url": "https://australiancybersecuritymagazine.com.au/australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web/",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-22T23:54:00Z"
     }
    ],
    "first_seen": "2026-12-18T12:00:00Z",
-   "last_updated": "2026-12-18T12:00:00Z"
+   "last_updated": "2026-12-22T23:54:00Z"
   },
   {
    "id": "2026-12-exploited-f5-big-ip-apm-improper-neutralization-of",
@@ -19669,10 +19729,17 @@
      "tier": 3,
      "kind": "news",
      "retrieved_at": "2026-12-22T11:40:48Z"
+    },
+    {
+     "name": "iTnews report (20 December 2026)",
+     "url": "https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-22T23:54:00Z"
     }
    ],
    "first_seen": "2026-12-22T11:40:48Z",
-   "last_updated": "2026-12-22T11:40:48Z"
+   "last_updated": "2026-12-22T23:54:00Z"
   },
   {
    "id": "2026-12-nestle-data-breach",
@@ -19750,10 +19817,24 @@
      "tier": 2,
      "kind": "regulatory-filing",
      "retrieved_at": "2026-12-22T11:40:48Z"
+    },
+    {
+     "name": "iTnews report (22 December 2026)",
+     "url": "https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-22T23:54:00Z"
+    },
+    {
+     "name": "Australian Cyber Security Magazine: nib hit by cyber breach as Burke warns of accelerating attacks",
+     "url": "https://australiancybersecuritymagazine.com.au/nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks/",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-22T23:54:00Z"
     }
    ],
    "first_seen": "2026-12-22T11:40:48Z",
-   "last_updated": "2026-12-22T11:40:48Z"
+   "last_updated": "2026-12-22T23:54:00Z"
   }
  ]
 }

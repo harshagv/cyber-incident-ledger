@@ -57,7 +57,7 @@ cve_metrics:
   kev_date_added: '2021-11-03'
   kev_ransomware_use: Known
   epss: 0.99912
-  epss_percentile: 0.99968
+  epss_percentile: 0.99969
 records_affected: null
 impact_summary: >-
   Microsoft disclosed four Exchange Server zero-days being chained by HAFNIUM, a state-sponsored group
@@ -91,4 +91,4 @@ sources:
   kind: government-advisory
   retrieved_at: '2026-12-18T00:00:00Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-20T22:36:25Z'
+last_updated: '2026-12-22T23:54:00Z'

@@ -7,7 +7,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**370 incidents** · last updated 2026-12-20 22:36 UTC (2026-12-21 09:36 AEDT)
+**371 incidents** · last updated 2026-12-22 23:54 UTC (2026-12-23 10:54 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
@@ -15,7 +15,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 |---|---:|
 | critical | 7 |
 | high | 207 |
-| notable | 156 |
+| notable | 157 |
 
 | Type | Entries |
 |---|---:|
@@ -24,8 +24,8 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 | ransomware | 39 |
 | malware | 33 |
 | supply-chain | 28 |
+| espionage | 17 |
 | other | 17 |
-| espionage | 16 |
 | financial-theft | 5 |
 | zero-day-exploitation | 4 |
 | wiper | 3 |
@@ -55,20 +55,17 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 | 2023 | 5 |
 | 2024 | 10 |
 | 2025 | 117 |
-| 2026 | 207 |
+| 2026 | 208 |
 
 </details>
 
 ## Latest additions
 
-2 incident(s) added in the most recent run, newest first.
+1 incident(s) added in the most recent run, newest first.
 
-- **2026-12-20** · **Nestlé data breach** · `data-breach` · severity: **notable** · confirmed · 1,048,287 records\
-  Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.\
-  Sources: [1](https://haveibeenpwned.com/Breach/Nestle "Have I Been Pwned: Nestlé") [2](https://www.nestle.com/media/news/cyber-security-incident-december-2026 "Nestlé disclosure")
-- **2026-11-14** · **Prism Medical Products, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,326,066 records\
-  Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Prism Medical Products, LLC")
+- **2026-04-23** · **International cyber agencies share fresh advice to defend against China-linked covert networks** · `espionage` · severity: **notable** · confirmed\
+  NCSC-UK published an advisory on 23 April 2026 about a state-linked intrusion campaign: “International cyber agencies share fresh advice to defend against China-linked covert networks”. The advisory attributes the activity to China-linked actors.\
+  Sources: [1](https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks "International cyber agencies share fresh advice to defend against China-linked covert networks")
 
 ## Contents (oldest first)
 
@@ -93,7 +90,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - [2023](#2023) (5): [March](#march-2023), [June](#june-2023), [September](#september-2023)
 - [2024](#2024) (10): [February](#february-2024), [March](#march-2024), [May](#may-2024), [June](#june-2024), [July](#july-2024), [August](#august-2024), [December](#december-2024)
 - [2025](#2025) (117): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
-- [2026](#2026) (207): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
+- [2026](#2026) (208): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
 
 ## 1988
 
@@ -939,6 +936,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-04-21** · **Defending Against China-Nexus Covert Networks of Compromised Devices** · `espionage` · severity: **notable** · confirmed\
   CISA published an advisory on 21 April 2026 about a state-linked intrusion campaign: “Defending Against China-Nexus Covert Networks of Compromised Devices”. The advisory attributes the activity to China-linked actors.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a "Defending Against China-Nexus Covert Networks of Compromised Devices") [2](https://www.ncsc.gov.uk/news/executive-summary-defending-against-china-nexus-covert-networks-of-compromised-devices "Executive Summary: Defending against China-nexus covert networks of compromised devices") [3](https://www.ncsc.gov.uk/news/defending-against-china-nexus-covert-networks-of-compromised-devices "Defending against China-nexus covert networks of compromised devices")
+- **2026-04-23** · **International cyber agencies share fresh advice to defend against China-linked covert networks** · `espionage` · severity: **notable** · confirmed\
+  NCSC-UK published an advisory on 23 April 2026 about a state-linked intrusion campaign: “International cyber agencies share fresh advice to defend against China-linked covert networks”. The advisory attributes the activity to China-linked actors.\
+  Sources: [1](https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks "International cyber agencies share fresh advice to defend against China-linked covert networks")
 - **2026-04-24** · **Carnival data breach** · `data-breach` · severity: **notable** · confirmed · 7,531,359 records\
   Have I Been Pwned added a breach of Carnival covering 7,531,359 accounts on 24 April 2026; exposed data included dates of birth, email addresses and genders. The breach dates from 18 April 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Carnival "Have I Been Pwned: Carnival") [2](https://api.kscope.io/ks-doc-view?key=fde6d8e0-6260-46ee-9286-9578b2baf99c&content=benznews&docid=146ca2a0b6b2c9132af22b2efdfcee546d60ba59&allow_back=true "Disclosure report: Carnival")
@@ -1346,7 +1346,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-139934 "CISA KEV: CVE-2026-139934") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-139934 "NVD: CVE-2026-139934")
 - **2026-12-04** · **Woolworths Group customer database breach and systems shutdown** · `data-breach` · severity: **notable** · confirmed\
   Woolworths Group said on 4 December 2026 that criminals had reached a customer database holding about 14 million Australian rewards records. A second intrusion on 8 December forced it to shut online shopping in Australia and New Zealand, costing about A$180 million in sales by 13 December.\
-  Sources: [1](https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf "Woolworths Group ASX announcement 4 December 2026") [2](https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf "Woolworths Group ASX announcement 8 December 2026") [3](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf "Woolworths Group ASX announcement 14 December 2026")
+  Sources: [1](https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf "Woolworths Group ASX announcement 4 December 2026") [2](https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf "Woolworths Group ASX announcement 8 December 2026") [3](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf "Woolworths Group ASX announcement 14 December 2026") [4](https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/ "Australian Cyber Security Magazine: Woolworths cyber breach escalates as hackers advertise millions of customer…") [5](https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/ "DataBreaches.net: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit")
 - **2026-12-07** · **DoorDash data breach** · `data-breach` · severity: **high** · confirmed · 273,905,108 records\
   Have I Been Pwned added a breach of DoorDash covering 273,905,108 accounts on 7 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 22 October 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/DoorDash2026 "Have I Been Pwned: DoorDash") [2](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident "DoorDash disclosure")
@@ -1355,7 +1355,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145693 "CISA KEV: CVE-2026-145693") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-145693 "NVD: CVE-2026-145693") [3](https://cert.europa.eu/publications/security-advisories/2026-023/ "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server")
 - **2026-12-08** · **Australia Post customer and staff data breach** · `data-breach` · severity: **notable** · confirmed · 5,335,000 records\
   Australia Post found unauthorised access to customer and staff data on 4 December 2026 and began notifying people on 8 December. It says about five million customers and 335,000 current and former staff are affected, notified the OAIC, and later won court injunctions against use of the data.\
-  Sources: [1](https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident "Australia Post: Cyber security incident") [2](https://auspost.com.au/help/products-services/accounts-and-settings/australia-post-account "Australia Post help centre: Australia Post account")
+  Sources: [1](https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident "Australia Post: Cyber security incident") [2](https://auspost.com.au/help/products-services/accounts-and-settings/australia-post-account "Australia Post help centre: Australia Post account") [3](https://australiancybersecuritymagazine.com.au/australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web/ "Australian Cyber Security Magazine: Australia Post acknowledges reports of stolen records advertised on dark web")
 - **2026-12-09** · **Exploited F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')... (CVE-2026-145717)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-145717\
   CISA added CVE-2026-145717 in F5 BIG-IP APM to its Known Exploited Vulnerabilities catalog on 9 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145717 "CISA KEV: CVE-2026-145717") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-145717 "NVD: CVE-2026-145717")
@@ -1433,10 +1433,10 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754 "CISA KEV: CVE-2026-151754") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-151754 "NVD: CVE-2026-151754")
 - **2026-12-20** · **Australian Department of Home Affairs online services incident** · `other` · severity: **notable** · confirmed\
   Australia's Department of Home Affairs said a cyber incident had affected a public-facing system that is not part of its core operations. It contained the incident and took some online forms and portals offline as a precaution. It has not said whether personal information was accessed.\
-  Sources: [1](https://www.homeaffairs.gov.au/ "Department of Home Affairs: Cyber incident affecting online services") [2](https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/ "Australian Cyber Security Magazine: Home Affairs incident report 21 December 2026")
+  Sources: [1](https://www.homeaffairs.gov.au/ "Department of Home Affairs: Cyber incident affecting online services") [2](https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/ "Australian Cyber Security Magazine: Home Affairs incident report 21 December 2026") [3](https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218 "iTnews report 20 December 2026")
 - **2026-12-20** · **Nestlé data breach** · `data-breach` · severity: **notable** · confirmed · 1,048,287 records\
   Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Nestle "Have I Been Pwned: Nestlé") [2](https://www.nestle.com/media/news/cyber-security-incident-december-2026 "Nestlé disclosure")
 - **2026-12-22** · **nib Group policyholder data breach** · `data-breach` · severity: **notable** · confirmed · 60,000 records\
   Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a technology supplier involved fewer than 50 GU Health policyholders. Both were contained.\
-  Sources: [1](https://www.nib.com.au/docs/cyber-update-2026 "nib Group ASX announcement: Cyber Update 22 December 2026")
+  Sources: [1](https://www.nib.com.au/docs/cyber-update-2026 "nib Group ASX announcement: Cyber Update 22 December 2026") [2](https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240 "iTnews report 22 December 2026") [3](https://australiancybersecuritymagazine.com.au/nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks/ "Australian Cyber Security Magazine: nib hit by cyber breach as Burke warns of accelerating attacks")

@@ -3,7 +3,7 @@
   <id>https://cyber-incident-ledger.harshagv.me/feed.xml</id>
   <title>Cyber Incident Ledger: new additions</title>
   <subtitle>Major cybersecurity incidents, each with sources. Data licensed CC BY 4.0.</subtitle>
-  <updated>2026-12-20T22:36:25Z</updated>
+  <updated>2026-12-22T23:54:00Z</updated>
   <link rel="self" href="https://cyber-incident-ledger.harshagv.me/feed.xml" type="application/atom+xml" />
   <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/" type="text/html" />
   <rights>Dataset CC BY 4.0. Linked sources keep their own rights.</rights>
@@ -11,12 +11,25 @@
     <name>Cyber Incident Ledger</name>
   </author>
   <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-04-international-cyber-agencies-share-fresh-advice-to-defend</id>
+    <title type="text">International cyber agencies share fresh advice to defend against China-linked covert networks</title>
+    <published>2026-12-22T23:54:00Z</published>
+    <updated>2026-12-22T23:54:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-04-international-cyber-agencies-share-fresh-advice-to-defend/" type="text/html" />
+    <link rel="related" href="https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks" title="International cyber agencies share fresh advice to defend against China-linked covert networks" />
+    <category term="espionage" />
+    <category term="severity:notable" />
+    <summary type="text">2026-04-23 · notable · confirmed. NCSC-UK published an advisory on 23 April 2026 about a state-linked intrusion campaign: “International cyber agencies share fresh advice to defend against China-linked covert networks”. The advisory attributes the activity to China-linked actors.</summary>
+  </entry>
+  <entry>
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-nib-group-policyholder-data-breach</id>
     <title type="text">nib Group policyholder data breach</title>
     <published>2026-12-22T11:40:48Z</published>
-    <updated>2026-12-22T11:40:48Z</updated>
+    <updated>2026-12-22T23:54:00Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-nib-group-policyholder-data-breach/" type="text/html" />
     <link rel="related" href="https://www.nib.com.au/docs/cyber-update-2026" title="nib Group ASX announcement: Cyber Update (22 December 2026)" />
+    <link rel="related" href="https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240" title="iTnews report (22 December 2026)" />
+    <link rel="related" href="https://australiancybersecuritymagazine.com.au/nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks/" title="Australian Cyber Security Magazine: nib hit by cyber breach as Burke warns of accelerating attacks" />
     <category term="data-breach" />
     <category term="severity:notable" />
     <summary type="text">2026-12-22 · notable · confirmed. Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a technology supplier involved fewer than 50 GU Health policyholders. Both were contained.</summary>
@@ -25,10 +38,11 @@
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-department-of-home-affairs-online-services-incident</id>
     <title type="text">Australian Department of Home Affairs online services incident</title>
     <published>2026-12-22T11:40:48Z</published>
-    <updated>2026-12-22T11:40:48Z</updated>
+    <updated>2026-12-22T23:54:00Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-department-of-home-affairs-online-services-incident/" type="text/html" />
     <link rel="related" href="https://www.homeaffairs.gov.au/" title="Department of Home Affairs: Cyber incident affecting online services" />
     <link rel="related" href="https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/" title="Australian Cyber Security Magazine: Home Affairs incident report (21 December 2026)" />
+    <link rel="related" href="https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218" title="iTnews report (20 December 2026)" />
     <category term="other" />
     <category term="severity:notable" />
     <summary type="text">2026-12-20 · notable · confirmed. Australia's Department of Home Affairs said a cyber incident had affected a public-facing system that is not part of its core operations. It contained the incident and took some online forms and portals offline as a precaution. It has not said whether personal information was accessed.</summary>
@@ -176,10 +190,11 @@
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-australia-post-customer-and-staff-data-breach</id>
     <title type="text">Australia Post customer and staff data breach</title>
     <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
+    <updated>2026-12-22T23:54:00Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-australia-post-customer-and-staff-data-breach/" type="text/html" />
     <link rel="related" href="https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident" title="Australia Post: Cyber security incident" />
     <link rel="related" href="https://auspost.com.au/help/products-services/accounts-and-settings/australia-post-account" title="Australia Post help centre: Australia Post account" />
+    <link rel="related" href="https://australiancybersecuritymagazine.com.au/australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web/" title="Australian Cyber Security Magazine: Australia Post acknowledges reports of stolen records advertised on dark web" />
     <category term="data-breach" />
     <category term="severity:notable" />
     <summary type="text">2026-12-08 · notable · confirmed. Australia Post found unauthorised access to customer and staff data on 4 December 2026 and began notifying people on 8 December. It says about five million customers and 335,000 current and former staff are affected, notified the OAIC, and later won court injunctions against use of the data.</summary>
@@ -188,11 +203,13 @@
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-woolworths-group-cyber-incidents</id>
     <title type="text">Woolworths Group customer database breach and systems shutdown</title>
     <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
+    <updated>2026-12-22T23:54:00Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-woolworths-group-cyber-incidents/" type="text/html" />
     <link rel="related" href="https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf" title="Woolworths Group ASX announcement (4 December 2026)" />
     <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf" title="Woolworths Group ASX announcement (8 December 2026)" />
     <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf" title="Woolworths Group ASX announcement (14 December 2026)" />
+    <link rel="related" href="https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/" title="Australian Cyber Security Magazine: Woolworths cyber breach escalates as hackers advertise millions of customer…" />
+    <link rel="related" href="https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/" title="DataBreaches.net: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit" />
     <category term="data-breach" />
     <category term="severity:notable" />
     <summary type="text">2026-12-04 · notable · confirmed. Woolworths Group said on 4 December 2026 that criminals had reached a customer database holding about 14 million Australian rewards records. A second intrusion on 8 December forced it to shut online shopping in Australia and New Zealand, costing about A$180 million in sales by 13 December.</summary>
@@ -600,18 +617,5 @@
     <category term="exploited-vulnerability" />
     <category term="severity:high" />
     <summary type="text">2026-08-31 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-81578, CVE-2026-82078) in PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 31 August 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-08-exploited-jetbrains-teamcity-deserialization-of-untrusted</id>
-    <title type="text">Exploited JetBrains TeamCity Deserialization of Untrusted Data Vulnerability (CVE-2026-63077)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-08-exploited-jetbrains-teamcity-deserialization-of-untrusted/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-63077" title="CISA KEV: CVE-2026-63077" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-63077" title="NVD: CVE-2026-63077" />
-    <category term="exploited-vulnerability" />
-    <category term="ransomware" />
-    <category term="severity:high" />
-    <summary type="text">2026-08-05 · high · confirmed. CISA added CVE-2026-63077 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 5 August 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
   </entry>
 </feed>

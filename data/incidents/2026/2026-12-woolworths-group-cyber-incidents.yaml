@@ -37,5 +37,21 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-18T12:00:00Z'
+- name: >-
+    Australian Cyber Security Magazine: Woolworths cyber breach escalates as hackers advertise millions
+    of customer…
+  url: >-
+    https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-22T23:54:00Z'
+- name: >-
+    DataBreaches.net: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales
+    hit
+  url: >-
+    https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-22T23:54:00Z'
 first_seen: '2026-12-18T12:00:00Z'
-last_updated: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-22T23:54:00Z'

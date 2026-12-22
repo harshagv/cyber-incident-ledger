@@ -1,0 +1,325 @@
+{
+  "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
+  "generated_at": "2026-12-22T23:54:00Z",
+  "kept_days": 60,
+  "items": [
+    {
+      "id": "yazio",
+      "organisation": "Yazio",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-22",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-21",
+          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+          "origin": "not stated",
+          "records_claimed": 26500000
+        },
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-22",
+          "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+          "origin": "the organisation's own statement",
+          "records_claimed": 26500000
+        }
+      ],
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "amp-bank",
+      "organisation": "AMP Bank",
+      "first_reported": "2026-12-18",
+      "last_reported": "2026-12-18",
+      "check": [
+        "C7"
+      ],
+      "reasons": [
+        "no official source for AU can be read automatically"
+      ],
+      "reports": [
+        {
+          "outlet": "iTnews",
+          "date": "2026-12-18",
+          "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "Australian Cyber Security Magazine",
+          "date": "2026-12-18",
+          "url": "https://australiancybersecuritymagazine.com.au/amp-bank-confirms-cyber-breach-exposing-personal-data-of-nearly-5000-individuals/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "sompo",
+      "organisation": "Sompo",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-22",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+          "origin": "the organisation's own statement",
+          "records_claimed": 27600000
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "kmart",
+      "organisation": "Kmart",
+      "first_reported": "2026-12-20",
+      "last_reported": "2026-12-20",
+      "check": [
+        "C7"
+      ],
+      "reasons": [
+        "no official source for AU can be read automatically"
+      ],
+      "reports": [
+        {
+          "outlet": "iTnews",
+          "date": "2026-12-20",
+          "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "nsw-police",
+      "organisation": "NSW Police",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "check": [
+        "C7"
+      ],
+      "reasons": [
+        "no official source for AU can be read automatically"
+      ],
+      "reports": [
+        {
+          "outlet": "Australian Cyber Security Magazine",
+          "date": "2026-12-16",
+          "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "attorney-general-s-department",
+      "organisation": "Attorney-General's Department",
+      "first_reported": "2026-12-11",
+      "last_reported": "2026-12-11",
+      "check": [
+        "C10"
+      ],
+      "reasons": [
+        "the organisation looks like a government body"
+      ],
+      "reports": [
+        {
+          "outlet": "Australian Cyber Security Magazine",
+          "date": "2026-12-11",
+          "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "hmrc",
+      "organisation": "HMRC",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "check": [
+        "C7"
+      ],
+      "reasons": [
+        "the report mentions a regulator or a market announcement"
+      ],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-22",
+          "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "konami",
+      "organisation": "Konami",
+      "first_reported": "2026-12-19",
+      "last_reported": "2026-12-19",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-19",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+          "origin": "not stated",
+          "records_claimed": 2240000
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "report-dac13080",
+      "organisation": "Organisation not recognised (see the report)",
+      "first_reported": "2026-12-18",
+      "last_reported": "2026-12-18",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "The Record (Recorded Future News)",
+          "date": "2026-12-18",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "origin": "not stated",
+          "records_claimed": 8500000
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "quest-diagnostics",
+      "organisation": "Quest Diagnostics",
+      "first_reported": "2026-12-18",
+      "last_reported": "2026-12-18",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-18",
+          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+          "origin": "not stated",
+          "records_claimed": 2450000
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "nab",
+      "organisation": "NAB",
+      "first_reported": "2026-12-10",
+      "last_reported": "2026-12-10",
+      "check": [
+        "C7"
+      ],
+      "reasons": [
+        "no official source for AU can be read automatically"
+      ],
+      "reports": [
+        {
+          "outlet": "Australian Cyber Security Magazine",
+          "date": "2026-12-10",
+          "url": "https://australiancybersecuritymagazine.com.au/nab-hit-by-cyberattack-as-australian-banks-face-heightened-cyber-threats/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "report-03939c13",
+      "organisation": "Organisation not recognised (see the report)",
+      "first_reported": "2026-12-02",
+      "last_reported": "2026-12-02",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "KrebsOnSecurity",
+          "date": "2026-12-02",
+          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+          "origin": "not stated",
+          "records_claimed": 153000000
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "aldi-australia",
+      "organisation": "Aldi Australia",
+      "first_reported": "2026-12-20",
+      "last_reported": "2026-12-20",
+      "check": [
+        "C7"
+      ],
+      "reasons": [
+        "no official source for AU can be read automatically"
+      ],
+      "reports": [
+        {
+          "outlet": "iTnews",
+          "date": "2026-12-20",
+          "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false,
+      "last_check": {
+        "decision": "waiting",
+        "checked_on": "2026-12-22",
+        "reason": "The company confirmed an incident to the media on 19 December. No filing, notice on its own site or stated data loss was found."
+      }
+    }
+  ]
+}

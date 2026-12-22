@@ -1,40 +1,63 @@
 {
-  "generated_at": "2026-12-20T22:36:25Z",
-  "lookback_since": "2024-12-20",
-  "commit_message": "data: +2 new, 5 updated (sources ok 20/23)",
+  "generated_at": "2026-12-22T23:54:00Z",
+  "lookback_since": "2024-12-22",
+  "commit_message": "data: +1 new, 6 updated (sources ok 23/25)",
   "created": [
-    "2026-11-prism-medical-products-llc-health-data-breach",
-    "2026-12-nestle-data-breach"
+    "2026-04-international-cyber-agencies-share-fresh-advice-to-defend"
   ],
   "updated": [
     "2008-01-conficker-worm",
-    "2010-07-stuxnet",
     "2021-03-proxylogon-exchange-hafnium",
-    "2023-06-moveit-transfer-cl0p-mass-exploitation",
-    "2024-03-xz-utils-backdoor"
+    "2026-12-australia-post-customer-and-staff-data-breach",
+    "2026-12-department-of-home-affairs-online-services-incident",
+    "2026-12-nib-group-policyholder-data-breach",
+    "2026-12-woolworths-group-cyber-incidents"
   ],
   "renamed": {},
-  "updated_fields": {},
+  "updated_fields": {
+    "2026-12-australia-post-customer-and-staff-data-breach": [
+      "sources"
+    ],
+    "2026-12-department-of-home-affairs-online-services-incident": [
+      "sources"
+    ],
+    "2026-12-nib-group-policyholder-data-breach": [
+      "sources"
+    ],
+    "2026-12-woolworths-group-cyber-incidents": [
+      "sources"
+    ]
+  },
   "per_source": {
-    "bleepingcomputer": {
-      "candidates": 11,
-      "excluded": 1,
-      "unmatched": 10
-    },
-    "cisa_kev": {
-      "candidates": 528,
-      "merged": 154,
-      "excluded": 374
-    },
-    "dark_reading": {
-      "candidates": 6,
-      "excluded": 1,
-      "merged": 1,
+    "aus_cyber_security_magazine": {
+      "candidates": 8,
+      "merged": 4,
       "unmatched": 4
     },
+    "bleepingcomputer": {
+      "candidates": 17,
+      "excluded": 1,
+      "unmatched": 16
+    },
+    "cert_eu": {
+      "candidates": 8,
+      "merged": 5,
+      "excluded": 3
+    },
+    "cisa_kev": {
+      "candidates": 529,
+      "merged": 154,
+      "excluded": 375
+    },
+    "dark_reading": {
+      "candidates": 8,
+      "unmatched": 7,
+      "merged": 1
+    },
     "databreaches_net": {
-      "candidates": 3,
-      "unmatched": 3
+      "candidates": 8,
+      "unmatched": 7,
+      "merged": 1
     },
     "enisa": {
       "candidates": 4,
@@ -46,17 +69,20 @@
     },
     "hhs_ocr": {
       "candidates": 32,
-      "merged": 31,
-      "created": 1
+      "merged": 32
     },
     "hibp": {
-      "candidates": 68,
-      "merged": 67,
-      "created": 1
+      "candidates": 67,
+      "merged": 67
+    },
+    "itnews": {
+      "candidates": 4,
+      "merged": 2,
+      "unmatched": 2
     },
     "jpcert": {
-      "candidates": 1,
-      "excluded": 1
+      "candidates": 2,
+      "excluded": 2
     },
     "krebsonsecurity": {
       "candidates": 2,
@@ -64,8 +90,9 @@
       "unmatched": 1
     },
     "ncsc_uk": {
-      "candidates": 10,
-      "merged": 10
+      "candidates": 9,
+      "created": 1,
+      "merged": 8
     },
     "sec_edgar": {
       "candidates": 11,
@@ -73,17 +100,17 @@
     },
     "seed": {
       "created": 0,
-      "updated": 5
+      "updated": 2
     },
     "the_hacker_news": {
-      "candidates": 17,
+      "candidates": 16,
       "excluded": 1,
-      "merged": 5,
-      "unmatched": 11
+      "unmatched": 14,
+      "merged": 1
     },
     "the_record": {
-      "candidates": 1,
-      "unmatched": 1
+      "candidates": 2,
+      "unmatched": 2
     },
     "vcdb": {
       "candidates": 95,
@@ -92,8 +119,8 @@
     }
   },
   "excluded_reasons": {
-    "meets no inclusion criterion": 374,
-    "corroborating item with no matching entry": 79
+    "meets no inclusion criterion": 375,
+    "corroborating item with no matching entry": 82
   },
   "excluded_examples_capped_at": 300,
   "excluded": [
@@ -1527,14 +1554,7 @@
     },
     {
       "source": "cisa_kev",
-      "title": "Exploited Cisco Catalyst SD-WAN Manager vulnerabilities (CVE-2026-20128, CVE-2026-20133)",
-      "date": "2026-04-20",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20128"
-    },
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability (CVE-2026-20122)",
+      "title": "Exploited Cisco Catalyst SD-WAN Manager vulnerabilities (CVE-2026-20122, CVE-2026-20128, CVE-2026-20133)",
       "date": "2026-04-20",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20122"
@@ -2196,334 +2216,40 @@
       "date": "2026-09-29",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-86950"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Zammad GmbH Zammad vulnerabilities (CVE-2026-102489, CVE-2026-102490)",
+      "date": "2026-10-02",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-102489"
     }
   ],
-  "review_queue": [
+  "late_follow_ups": [
     {
-      "title": "Konami data breach",
-      "date": "2026-12-19",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
-      ]
-    },
-    {
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "date": "2026-12-18",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-      ]
-    },
-    {
-      "title": "Side-channel data breach",
-      "date": "2026-12-18",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
-      ]
-    },
-    {
-      "title": "Deloitte data breach",
-      "date": "2026-12-18",
-      "outlets": [
-        "BleepingComputer",
-        "DataBreaches.net"
-      ],
-      "reason": "meets no inclusion criterion",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-        "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/"
-      ]
-    },
-    {
-      "title": "SonicWall cyberattack",
-      "date": "2026-12-18",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
-      ]
-    },
-    {
-      "title": "Booking.com data breach",
-      "date": "2026-12-17",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
-      ]
-    },
-    {
-      "title": "Redis data breach",
-      "date": "2026-12-17",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-      ]
-    },
-    {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "date": "2026-12-02",
-      "outlets": [
-        "KrebsOnSecurity"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
-      ]
-    },
-    {
-      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-      "date": "2026-12-18",
-      "outlets": [
-        "The Record (Recorded Future News)"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
-      ]
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "date": "2026-12-18",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-      ]
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "date": "2026-12-18",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-      ]
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "date": "2026-12-18",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-      ]
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "date": "2026-12-18",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-      ]
-    },
-    {
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "date": "2026-12-18",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
-      ]
-    },
-    {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "date": "2026-12-17",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
-      ]
-    },
-    {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "date": "2026-12-16",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-      ]
-    },
-    {
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "date": "2026-12-16",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
-      ]
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "date": "2026-12-15",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
-      ]
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "date": "2026-12-15",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
-      ]
-    },
-    {
-      "title": "Woolworths cyberattack",
-      "date": "2026-12-18",
-      "outlets": [
-        "DataBreaches.net"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/"
-      ]
-    },
-    {
-      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-      "date": "2026-12-18",
-      "outlets": [
-        "Dark Reading"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"
-      ]
-    },
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "date": "2026-12-15",
-      "outlets": [
-        "Dark Reading"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-      ]
-    },
-    {
-      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-      "date": "2026-12-14",
-      "outlets": [
-        "Dark Reading"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
-      ]
-    },
-    {
-      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-      "date": "2026-12-10",
-      "outlets": [
-        "Dark Reading"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk"
-      ]
-    },
-    {
-      "title": "US Justice Department data breach",
-      "date": "2026-12-17",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-      ]
-    },
-    {
-      "title": "City of Moraine cyberattack",
-      "date": "2026-12-17",
-      "outlets": [
-        "DataBreaches.net"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/"
-      ]
-    },
-    {
-      "title": "OMEGA data breach",
-      "date": "2026-12-16",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
-      ]
-    },
-    {
-      "title": "Hostelworld data breach",
-      "date": "2026-12-16",
-      "outlets": [
-        "BleepingComputer"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
-      ]
-    },
-    {
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "date": "2026-12-14",
-      "outlets": [
-        "The Hacker News"
-      ],
-      "reason": "single outlet",
-      "urls": [
-        "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
-      ]
+      "entry": "2026-12-woolworths-group-cyber-incidents",
+      "reason": "same victim (100), follow-up 14 days later",
+      "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/"
     }
   ],
   "validation_errors": {},
   "news_pending": {
-    "carried_in": 5,
-    "kept": 29
-  }
+    "carried_in": 19,
+    "kept": 52
+  },
+  "review_list": [
+    "yazio",
+    "amp-bank",
+    "sompo",
+    "kmart",
+    "nsw-police",
+    "attorney-general-s-department",
+    "hmrc",
+    "konami",
+    "report-dac13080",
+    "quest-diagnostics",
+    "nab",
+    "report-03939c13",
+    "aldi-australia"
+  ]
 }

@@ -26,5 +26,17 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-22T11:40:48Z'
+- name: iTnews report (22 December 2026)
+  url: https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-22T23:54:00Z'
+- name: >-
+    Australian Cyber Security Magazine: nib hit by cyber breach as Burke warns of accelerating attacks
+  url: >-
+    https://australiancybersecuritymagazine.com.au/nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks/
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-22T23:54:00Z'
 first_seen: '2026-12-22T11:40:48Z'
-last_updated: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T23:54:00Z'
