@@ -31,7 +31,7 @@ words such as "authorized" in their traffic.
 | **ARTEX** | A planner agent directs worker agents through a shared map of what they have found. Released in July 2026; the original repository is gone, but copies and variants remain. | State-backed and criminal groups, against web applications, code repositories and cloud identities ([Microsoft][artex], [Google][gtig]) |
 | **AntiFox** | A variant that its maintainers say was developed from ARTEX. | Compromised IIS web applications, and stolen AWS credentials used to read production secrets ([Cloud Security Alliance][antifox]) |
 | **HexStrike AI** | A server that lets general-purpose AI models drive more than 150 security tools. | Discussed by attackers for new Citrix NetScaler flaws within hours of its release in 2025 ([Check Point][hexstrike]); since seen in real intrusions ([Google][gtig]) |
-| **CAIRN** | Workers that reason towards a goal and share findings on a common board. | 25 operations against at least 19 organisations in August and September 2026 ([Unit 42][cairn]) |
+| **CAIRN** | Workers that reason towards a goal and share findings on a common board. | One campaign, probably by one person or a small team, ran 25 operations against at least 19 organisations in August and September 2026. Access or data theft was confirmed at 10. Unit 42 links it to China-nexus intelligence collection with moderate confidence ([Unit 42][cairn]) |
 
 New ones appear often, so **respond to the behaviour, not the name**. You rarely need to know which
 framework it is to contain it.
