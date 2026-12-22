@@ -192,6 +192,70 @@ DISCLOSED = re.compile(
 )
 
 
+# ---------------------------------------------------------------------------- origin
+
+# Where a report got its information. Ten outlets repeating one company statement or one
+# attacker's boast are one origin, not ten.
+STATEMENT, ATTACKER, NOT_STATED = "the organisation's own statement", "an attacker's claim", "not stated"
+_STATEMENT = re.compile(
+    r"\b(in an? (\w+ )?(statement|filing|notice|announcement|blog post|disclosure|notification|letter)|"
+    r"(told|informed|notified|notifying|warned|emailed) (the )?(\w+ )?"
+    r"(ASX|market|investors|shareholders|regulators?|customers|patients|users|staff|employees)|"
+    r"(filing|filed|disclosed|reported) (with|to) (the )?\w+|"
+    r"confirm(s|ed)?|disclose[sd]?|acknowledge[sd]?|admit(s|ted)?)\b",
+    re.I,
+)
+_ATTACKER = re.compile(
+    r"\b(hackers?|threat actors?|attackers?|cybercriminals?|extortion \w+|ransomware (gang|group|crew)|"
+    r"ShinyHunters|Scattered \w+|LockBit|Akira|Qilin|Cl0p|Clop)\b.{0,60}?"
+    r"\b(claim(s|ed|ing)?|boast\w*|advertis\w+|post(s|ed)|list(s|ed)|offer(s|ed|ing)?)\b|"
+    r"\b(allegedly|dark web (post|listing))\b",
+    re.I,
+)
+_OUTLETS = {
+    "bleepingcomputer": "BleepingComputer",
+    "the record": "The Record (Recorded Future News)",
+    "krebsonsecurity": "KrebsOnSecurity",
+    "krebs on security": "KrebsOnSecurity",
+    "the hacker news": "The Hacker News",
+    "dark reading": "Dark Reading",
+    "databreaches.net": "DataBreaches.net",
+    "securityweek": "SecurityWeek",
+    "itnews": "iTnews",
+    "techcrunch": "TechCrunch",
+    "reuters": "Reuters",
+    "bloomberg": "Bloomberg",
+    "404 media": "404 Media",
+    "wired": "WIRED",
+    "the guardian": "The Guardian",
+    "abc news": "ABC News",
+    "the australian financial review": "The Australian Financial Review",
+    "the sydney morning herald": "The Sydney Morning Herald",
+}
+_CREDIT = re.compile(
+    r"\b(?:(?:first |originally )?reported by|according to|told|as reported by|spotted by)\s+("
+    + "|".join(re.escape(o) for o in sorted(_OUTLETS, key=len, reverse=True))
+    + r")(?!\w)",
+    re.I,
+)
+
+
+def origin_of(text: str, outlet: str) -> str:
+    """Who the report relies on, as far as its headline and summary say.
+
+    The strongest basis wins: a company's statement, then an attacker's claim, then another
+    outlet's reporting. Feeds carry only a short summary, so this is often "not stated".
+    """
+    if _STATEMENT.search(text):
+        return STATEMENT
+    if _ATTACKER.search(text):
+        return ATTACKER
+    m = _CREDIT.search(text)
+    if m and _OUTLETS[m[1].lower()] != outlet:
+        return _OUTLETS[m[1].lower()]
+    return NOT_STATED
+
+
 # --------------------------------------------------------------------------- victims
 
 # Headline shapes such as "Acme Corp confirms data breach" or

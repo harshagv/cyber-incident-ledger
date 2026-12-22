@@ -21,9 +21,11 @@ sources that support it. The data is open (CC BY 4.0) and updates itself from of
 | `data/seed/landmarks.yaml` | Hand-curated landmark incidents (criterion C8). |
 | `data/merge_log.jsonl` | Every create, merge, upgrade and correction the pipeline made, and why. |
 | `data/run_report.json`, `data/source_health.json` | What the last run found, and the state of each source. |
-| `data/news_pending.json` | Single-outlet news reports held for up to 14 days until a second outlet reports the same incident (headline, link and derived facts only, never article text). |
-| `data/review_list.json` | Organisations in the news that probably have an official disclosure an editor should look for. Unverified leads, not findings ([how it works](docs/ARCHITECTURE.md#review-list)). |
+| `data/news_pending.json` | News reports that match no entry yet, held for up to 14 days in case an official source creates one (link and derived facts only, never article text). |
+| `data/review_list.json` | Leads from the news for an editor to check against an official source. Unverified, not findings ([how it works](docs/ARCHITECTURE.md#review-list)). |
+| `data/review_decisions.yaml` | What an editor found for each lead: added, rejected or waiting, with the date and reason. |
 | `config/sources.yaml` | Every source: tier, terms of use, rate limit, and whether it is enabled. Described in [docs/SOURCES.md](docs/SOURCES.md). |
+| `config/tracker_sites.yaml` | Third-party incident trackers, which validation refuses as sources. |
 | `config/ledger.yaml` | Output settings: site address, sort order, and limits for `INCIDENTS.md` and the feed. |
 | `collectors/`, `pipeline/` | The Python pipeline that collects, deduplicates, scores, validates and renders. |
 | `data/distinct_incidents.yaml` | Pairs of entries a maintainer has checked and confirmed are separate incidents, so the duplicate check stops flagging them. |
@@ -56,12 +58,17 @@ The full rulebook is [docs/INCLUSION_CRITERIA.md](docs/INCLUSION_CRITERIA.md). I
 
 **Sources are tiered.** Tier 1 is government agencies, national CERTs and official vulnerability
 data. Tier 2 is regulator filings, court records, the victim's or vendor's own statements, vendor
-threat research and curated breach datasets. Tier 3 is news, which is used to discover and
-corroborate incidents, never to confirm them.
+threat research and curated breach datasets. Tier 3 is news.
+
+**News finds incidents; it never proves them.** Every entry needs at least one source that is not
+news or a leak-site tracker. However many outlets carry a story, it only becomes a lead on the
+[review list](docs/ARCHITECTURE.md#review-list), where an editor looks for the official source.
+News never supplies a figure, a date or a criterion. Other incident trackers are used by hand to
+see what the ledger missed, and are refused as sources.
 
 **Status follows the evidence.** An entry is `confirmed` only with a Tier 1 or Tier 2 source or the
-victim's own statement. A news-only incident stays `alleged` until one arrives; the pipeline then
-upgrades it and logs why. Leak-site claims are always `alleged`. `disputed` is set only by an editor.
+victim's own statement. `alleged` is for unverified breach-dataset records; the pipeline upgrades
+one when a stronger source arrives, and logs why. `disputed` is set only by an editor.
 
 **Severity is computed**, not judged: a deterministic score from scale, impact, exploitation and
 attribution maps to `notable`, `high` or `critical`. An editor can override it only by writing a
@@ -126,6 +133,7 @@ python3.12 -m venv .venv
 | `.venv/bin/python -m pipeline.validate` | Validate every entry against the schema and the rules. |
 | `.venv/bin/python -m pipeline.run --dry-run` | Collect from live sources and report, without writing. |
 | `.venv/bin/python -m pipeline.run` | A full update. Set `SEC_USER_AGENT` (and optionally `NVD_API_KEY`, `GITHUB_TOKEN`) first. |
+| `.venv/bin/python -m pipeline.review` | Show the leads to check. Record the result with `decide <id> added\|rejected\|waiting --reason "..."`. |
 | `.venv/bin/python -m pipeline.seed` | Import edits to `data/seed/landmarks.yaml` without collecting. |
 | `.venv/bin/python -m pipeline.render` | Regenerate `INCIDENTS.md`, `data/incidents.json` and `feed.xml`. |
 | `.venv/bin/python -m tools.sources_doc` | Regenerate `docs/SOURCES.md` from `config/sources.yaml`. |
@@ -146,7 +154,7 @@ Read [docs/SOURCES.md](docs/SOURCES.md#adding-a-source) first. In short: check t
 of use and robots.txt and stop if they do not allow this use; add it to `config/sources.yaml` with its tier,
 rate limit and terms link; write a collector that stores only headlines, dates and links; record a
 fixture and add tests; regenerate `docs/SOURCES.md`; open a pull request. News sources are always
-Tier 3 and can never confirm an incident on their own.
+Tier 3 and can only supply leads.
 
 ## Correcting an entry
 

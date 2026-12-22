@@ -188,8 +188,8 @@ def merge(existing: dict, rec: Record, now) -> list[str]:
         upgraded = True
 
     # gaps and lists
-    # news figures never fill a confirmed entry's count
-    may_fill = rec.tier <= 2 or existing["status"] != "confirmed"
+    # news adds links, never facts: figures and dates come from official sources
+    may_fill = rec.tier <= 2
     if (existing.get("records_affected") is None and new.get("records_affected") and may_fill) or (
         (new.get("records_affected") or 0) > (existing.get("records_affected") or 0)
         and rec.tier <= 2
@@ -197,7 +197,7 @@ def merge(existing: dict, rec: Record, now) -> list[str]:
     ):
         existing["records_affected"] = new["records_affected"]
         changed.append("records_affected")
-    if existing.get("date_occurred") is None and new.get("date_occurred"):
+    if existing.get("date_occurred") is None and new.get("date_occurred") and may_fill:
         existing["date_occurred"] = new["date_occurred"]
         changed.append("date_occurred")
 

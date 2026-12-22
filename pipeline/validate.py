@@ -20,18 +20,20 @@ import sys
 from datetime import UTC, date, datetime
 from functools import lru_cache
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
 from collectors.base import safe_url
 
-from . import criteria, scoring, store
+from . import criteria, review, scoring, store
 from .normalise import name_variants
 
 SCHEMA_PATH = store.ROOT / "schema" / "incident.schema.json"
 SEED_PATH = store.DATA / "seed" / "landmarks.yaml"
 DISTINCT_PATH = store.DATA / "distinct_incidents.yaml"
+TRACKERS_PATH = store.ROOT / "config" / "tracker_sites.yaml"
 DUPLICATE_WINDOW_DAYS = 30
 
 
@@ -64,6 +66,18 @@ def seed_ids() -> frozenset[str] | None:
     return frozenset(e["id"] for e in data.get("incidents", []))
 
 
+@lru_cache(maxsize=1)
+def tracker_sites() -> frozenset[str]:
+    """Hosts of third-party incident trackers, which are never a source."""
+    data = yaml.safe_load(TRACKERS_PATH.read_text()) or {}
+    return frozenset(t["host"].lower() for t in data["trackers"])
+
+
+def is_tracker(url: str) -> bool:
+    host = (urlsplit(url).hostname or "").lower().rstrip(".")
+    return any(host == t or host.endswith(f".{t}") for t in tracker_sites())
+
+
 def validate_incident(inc: dict, path: Path | None = None, now: datetime | None = None) -> list[str]:
     errors = []
     for e in sorted(validator().iter_errors(inc), key=lambda e: list(e.absolute_path)):
@@ -91,6 +105,10 @@ def validate_incident(inc: dict, path: Path | None = None, now: datetime | None 
     for url in urls + [a["attribution_source_url"] for a in inc["threat_actors"]]:
         if safe_url(url) is None:
             errors.append(f"unsafe or blocked URL: {url}")
+        elif is_tracker(url):
+            errors.append(f"tracker site used as a source: {url} (cite the official source it points to)")
+    if not criteria.has_official_source(inc):
+        errors.append("no official source: news and leak-site trackers cannot support an entry on their own")
 
     computed = scoring.severity(inc)
     if inc["severity"] != computed and not inc.get("severity_override_reason"):
@@ -182,6 +200,9 @@ def main(argv: list[str]) -> int:
         count = len(argv)
     else:
         problems = validate_all()
+        errs = review.decision_problems(store.DATA / review.DECISIONS, store.load_all())
+        if errs:
+            problems[f"data/{review.DECISIONS}"] = errs
         count = len(list(store.INCIDENTS.glob("*/*.yaml")))
     for path, errs in problems.items():
         for e in errs:

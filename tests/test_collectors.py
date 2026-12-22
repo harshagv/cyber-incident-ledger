@@ -375,6 +375,21 @@ def test_outlet_without_reuse_rights_keeps_no_headline():
     assert [v["name"] for v in out[1].victims] == ["Samplemart", "Example Stores Australia"]
 
 
+def test_origin_of_a_report():
+    from collectors.signals import ATTACKER, NOT_STATED, STATEMENT, origin_of
+
+    def origin(text, outlet="iTnews"):
+        return origin_of(text, outlet)
+
+    assert origin("Coles told the ASX it is investigating") == STATEMENT
+    assert origin("Aldi Australia confirms security incident after hackers claim theft") == STATEMENT
+    assert origin("Kmart and Aldi Australia disclose cyberattacks") == STATEMENT
+    assert origin("ShinyHunters claims to hold 5 million Acme records") == ATTACKER
+    assert origin("Acme data stolen, according to BleepingComputer.") == "BleepingComputer"
+    assert origin("Acme data stolen, according to BleepingComputer.", "BleepingComputer") == NOT_STATED
+    assert origin("Acme cyberattack: what we know") == NOT_STATED
+
+
 def test_records_estimate():
     from collectors.signals import records_estimate
 

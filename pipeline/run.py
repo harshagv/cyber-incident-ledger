@@ -4,13 +4,11 @@
     python -m pipeline.run --backfill           # also walk CISA's sitemap for older advisories
     python -m pipeline.run --lookback-months 6 --only cisa_kev,nvd,epss --dry-run
 
-A news report needs a second outlet before it can create an entry. Feeds hold only their
-newest items, so a report that is still alone is kept in data/news_pending.json (headline,
-link and derived facts, never article text) and offered again for NEWS_MEMORY_DAYS.
-
-News cannot show that an incident was disclosed to a regulator (C7) or officially confirmed by
-a government (C10). Reports that suggest it go to data/review_list.json for an editor to check
-against the official source (see pipeline/review.py).
+News never creates an entry and never supplies a fact. A report about an incident that may
+qualify goes to data/review_list.json, where an editor looks for the official source (see
+pipeline/review.py). Feeds hold only their newest items, so an unmatched report is also kept in
+data/news_pending.json (link and derived facts, never article text) for NEWS_MEMORY_DAYS, and is
+attached if an official source creates the entry in that time.
 
 Exit status:
     0  success (data written unless --dry-run)
@@ -30,6 +28,7 @@ from pathlib import Path
 
 from collectors.base import Candidate
 from collectors.runner import RunOutput, load_registry, run_collectors
+from collectors.signals import victims_from_headline
 
 from . import criteria, enrich, llm_summary, review, scoring, seed, store, validate
 from .dedupe import Index, MergeLog, merge
@@ -38,7 +37,6 @@ from .normalise import Record, iso, make_id, to_record
 log = logging.getLogger("pipeline")
 
 DEFAULT_LOOKBACK_MONTHS = 24
-NEWS_MIN_OUTLETS = 2
 MAX_EXCLUDED_EXAMPLES = 300
 NEWS_MEMORY_DAYS = 14
 NEWS_PENDING = "news_pending.json"
@@ -60,7 +58,6 @@ class Outcome:
     updated: list[str] = field(default_factory=list)
     renamed: dict[str, str] = field(default_factory=dict)
     excluded: list[dict] = field(default_factory=list)
-    review_queue: list[dict] = field(default_factory=list)
     late_follow_ups: list[dict] = field(default_factory=list)
     per_source: dict[str, Counter] = field(default_factory=lambda: defaultdict(Counter))
     errors: dict[str, list[str]] = field(default_factory=dict)
@@ -95,6 +92,8 @@ def process(
     taken = set(entries)
 
     def fold_signals(eid: str, rec: Record) -> None:
+        if not criteria.has_official_source(rec.incident):
+            return  # a word in a news story must not earn an entry a criterion
         s = signals[eid]
         for k, v in rec.signals.items():
             if k in {"match_text", "headline"}:
@@ -175,8 +174,8 @@ def process(
         else:
             _exclude(out, rec, "corroborating item with no matching entry")
 
-    # 3. news discovery: attach as corroboration, else cluster across outlets
-    pool: list[list[Record]] = []
+    # 3. news discovery: attach a link to an existing entry, or hold the report. News never
+    #    creates an entry, however many outlets carry it: see pipeline/review.py.
     for rec in by_role["discovery"]:
         hit = index.match(rec, follow_up=True)
         if hit:
@@ -187,60 +186,9 @@ def process(
             rec.role = "corroboration"
             do_merge(hit[0], rec, hit[1])
             continue
-        for cluster in pool:
-            tmp = Index({c.id: c.incident for c in cluster[:1]})
-            if tmp.match(rec):
-                cluster.append(rec)
-                break
-        else:
-            pool.append([rec])
-    for cluster in pool:
-        outlets = {r.signals.get("outlet") for r in cluster}
-        # a report naming one victim leads; one naming several may cover separate incidents
-        lead = max(
-            cluster,
-            key=lambda r: (
-                len(r.incident["victims"]) == 1,
-                bool(r.incident["victims"]),
-                r.incident["records_affected"] or 0,
-            ),
-        )
-        met = criteria.derive(lead.incident, lead.signals) - {"C2", "C3", "C6", "C7"}
-        if len(outlets) >= NEWS_MIN_OUTLETS and met and len(lead.incident["victims"]) == 1:
-            names = sorted(o for o in outlets if o)
-            lead.incident["impact_summary"] = lead.incident["impact_summary"].replace(
-                f"{lead.signals.get('outlet')} reported", f"{' and '.join(names[:3])} reported", 1
-            )
-            do_create(lead, met)
-            for other in cluster:
-                if other is not lead:
-                    other.role = "corroboration"
-                    do_merge(lead.id, other, "news cluster")
-        else:
-            reason = (
-                "single outlet"
-                if len(outlets) < NEWS_MIN_OUTLETS
-                else "no victim organisation"
-                if not lead.incident["victims"]
-                else "names several organisations"
-                if len(lead.incident["victims"]) > 1
-                else "meets no inclusion criterion"
-            )
-            for r in cluster:
-                taken.discard(r.id)
-                r.held = True
-            if met or lead.incident["victims"] or lead.incident["cves"]:
-                out.review_queue.append(
-                    {
-                        "title": lead.incident["title"],
-                        "date": lead.incident["date_disclosed"],
-                        "outlets": sorted(o for o in outlets if o),
-                        "reason": reason,
-                        "urls": [r.incident["sources"][0]["url"] for r in cluster][:5],
-                    }
-                )
-            for r in cluster:
-                out.per_source[r.origin]["unmatched"] += 1
+        taken.discard(rec.id)
+        rec.held = True
+        out.per_source[rec.origin]["unmatched"] += 1
 
     # 4. criteria, severity, ids for every touched entry
     for eid in sorted(touched):
@@ -337,6 +285,11 @@ def load_pending(path: Path, now: datetime, skip_urls: set[str]) -> list[Candida
                 continue
             signals = dict(row.get("signals") or {})
             signals["match_text"] = signals.get("headline") or row["title"]
+            # name detection may have improved since the report was held
+            victims = list(row.get("victims") or []) or [
+                {"name": n, "sector": "other", "country_iso2": None}
+                for n in victims_from_headline(signals.get("headline") or "")
+            ]
             out.append(
                 Candidate(
                     source=row["source"],
@@ -347,7 +300,7 @@ def load_pending(path: Path, now: datetime, skip_urls: set[str]) -> list[Candida
                     title=row["title"],
                     date_disclosed=when,
                     summary=row["summary"],
-                    victims=list(row.get("victims") or []),
+                    victims=victims,
                     incident_types=list(row.get("incident_types") or []),
                     cves=list(row.get("cves") or []),
                     records_affected=row.get("records_affected"),
@@ -411,14 +364,30 @@ def report(out: Outcome, run: RunOutput, now: datetime, since: date) -> dict:
         "excluded_reasons": dict(out.excluded_reasons),
         "excluded_examples_capped_at": MAX_EXCLUDED_EXAMPLES,
         "excluded": out.excluded,
-        "review_queue": out.review_queue[:100],
         "late_follow_ups": out.late_follow_ups[:100],
         "validation_errors": out.errors,
     }
 
 
-def health(run: RunOutput, now: datetime) -> dict:
-    rows = sorted(run.health(), key=lambda r: (r["tier"], r["source"]))
+def health(run: RunOutput, now: datetime, previous: dict | None = None, partial: bool = False) -> dict:
+    """This run's result per source, with how long each has been failing.
+
+    A source that is skipped (a missing key) is as blind as one that fails, so both count.
+    `partial` (--only) keeps the rows of the sources that did not run.
+    """
+    before = {r["source"]: r for r in (previous or {}).get("sources", [])}
+    rows = run.health()
+    for r in rows:
+        old = before.get(r["source"], {})
+        if r["status"] == "ok":
+            r["consecutive_failures"], r["last_ok"] = 0, iso(now)
+        elif r["status"] in {"failed", "skipped"}:
+            r["consecutive_failures"] = old.get("consecutive_failures", 0) + 1
+            r["last_ok"] = old.get("last_ok")
+    if partial:
+        ran = {r["source"] for r in rows}
+        rows += [r for name, r in before.items() if name not in ran]
+    rows = sorted(rows, key=lambda r: (r["tier"], r["source"]))
     return {"generated_at": iso(now), "summary": dict(Counter(r["status"] for r in rows)), "sources": rows}
 
 
@@ -466,9 +435,13 @@ def main(argv: list[str] | None = None) -> int:
     rep["news_pending"] = {"carried_in": len(carried), "kept": len(pending["items"])}
     review_path = args.data / review.REVIEW_LIST
     listed = review.update(
-        store.read_json(review_path) if review_path.exists() else None, fresh, entries, now
+        store.read_json(review_path) if review_path.exists() else None,
+        cands,
+        entries,
+        now,
+        review.load_decisions(args.data / review.DECISIONS),
     )
-    rep["review_list"] = [i["organisation"] for i in listed["items"]]
+    rep["review_list"] = [i["id"] for i in listed["items"]]
     if llm:
         rep["llm_summary"] = llm
 
@@ -496,7 +469,9 @@ def main(argv: list[str] | None = None) -> int:
     for eid in set(out.created) | set(out.updated):
         store.write(entries[eid], incidents_dir)
     merge_log.flush()
-    store.write_json(args.data / "source_health.json", health(run, now))
+    health_path = args.data / "source_health.json"
+    previous = store.read_json(health_path) if health_path.exists() else None
+    store.write_json(health_path, health(run, now, previous, partial=bool(args.only)))
     store.write_json(args.data / "run_report.json", rep)
     store.write_json(args.data / NEWS_PENDING, pending)
     store.write_json(review_path, listed)

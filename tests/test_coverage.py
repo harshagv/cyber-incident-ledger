@@ -3,7 +3,7 @@
 - widely deployed products that were missing from C2 (PHP2Shell);
 - C9, theft of at least US$100 million;
 - C10, confirmed compromise of a national government body;
-- news reports held between runs until a second outlet reports the same incident.
+- news reports held between runs until an official source creates the entry.
 """
 
 from __future__ import annotations
@@ -201,7 +201,7 @@ def one_run(cands, existing=None):
     return entries, out, run.held_news(cands, records, NOW)
 
 
-def test_single_outlet_report_is_held_then_confirmed_by_a_later_outlet(tmp_path):
+def test_news_never_creates_an_entry_however_many_outlets_carry_it(tmp_path):
     first = news(
         "BleepingComputer", "bleepingcomputer", (NOW - timedelta(days=5)).date(), "https://a.example/1"
     )
@@ -214,14 +214,41 @@ def test_single_outlet_report_is_held_then_confirmed_by_a_later_outlet(tmp_path)
     path = tmp_path / run.NEWS_PENDING
     store.write_json(path, pending)
     second = news("The Record", "the_record", NOW.date(), "https://b.example/2")
+    third = news("Dark Reading", "dark_reading", NOW.date(), "https://c.example/3")
     carried = run.load_pending(path, NOW, {second.url})
     assert [c.url for c in carried] == [first.url]
 
-    entries, out, pending = one_run([second, *carried], entries)
-    assert len(out.created) == 1 and pending["items"] == []
-    inc = entries[out.created[0]]
-    assert inc["status"] == "alleged" and len(inc["sources"]) == 2
-    assert validate.validate_incident(inc, now=NOW) == []
+    entries, out, pending = one_run([second, third, *carried], entries)
+    assert entries == {} and out.created == [] and len(pending["items"]) == 3
+
+
+def test_held_news_attaches_once_an_official_source_creates_the_entry():
+    report = news("The Record", "the_record", NOW.date(), "https://b.example/2")
+    official = news("Regulator", "hibp", NOW.date(), "https://regulator.example.gov/1")
+    official.tier, official.kind, official.role, official.status = (
+        2,
+        "regulatory-filing",
+        "primary",
+        "confirmed",
+    )
+    official.records_affected = 1_500_000
+    entries, _, pending = one_run([report, official])
+    (inc,) = entries.values()
+    assert {s["kind"] for s in inc["sources"]} == {"news", "regulatory-filing"}
+    assert inc["records_affected"] == 1_500_000, "the figure is the filing's, not the news report's"
+    assert pending["items"] == [] and validate.validate_incident(inc, now=NOW) == []
+
+
+def test_held_report_gets_a_name_that_is_recognised_later(tmp_path):
+    c = news("BleepingComputer", "bleepingcomputer", NOW.date(), "https://a.example/q")
+    c.victims, c.signals["headline"] = (
+        [],
+        "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    )
+    _, _, pending = one_run([c])
+    path = tmp_path / run.NEWS_PENDING
+    store.write_json(path, pending)
+    assert [v["name"] for v in run.load_pending(path, NOW, set())[0].victims] == ["Quest Diagnostics"]
 
 
 def test_held_reports_expire_and_skip_known_urls(tmp_path):

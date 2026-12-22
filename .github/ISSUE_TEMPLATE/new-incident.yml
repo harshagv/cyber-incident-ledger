@@ -6,8 +6,9 @@ body:
     attributes:
       value: |
         Check [the inclusion criteria](https://github.com/harshagv/cyber-incident-ledger/blob/main/docs/INCLUSION_CRITERIA.md) first.
-        News alone keeps an entry `alleged` until a government source, regulator filing or the
-        victim's own statement confirms it. Never link to leaked data or leak sites.
+        An entry needs an official source: a government statement, regulator filing, court record or
+        the victim's own notice. News reports and incident trackers are welcome as leads, but cannot
+        support an entry on their own. Never link to leaked data or leak sites.
   - type: input
     id: what
     attributes:
@@ -29,6 +30,8 @@ body:
         - C6 attributed nation-state espionage
         - C7 material incident disclosed to a regulator
         - C8 landmark historical incident
+        - C9 theft of US$100 million or more
+        - C10 confirmed compromise of a national government body
     validations:
       required: true
   - type: textarea

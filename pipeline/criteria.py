@@ -191,6 +191,15 @@ def c5_target(inc: dict, signals: dict) -> bool:
     )
 
 
+# News and trackers say that something may have happened. They never prove it.
+UNOFFICIAL_KINDS = frozenset({"news", "leak-site-tracker"})
+
+
+def has_official_source(inc: dict) -> bool:
+    """True when something other than news or a leak-site tracker supports the entry."""
+    return any(s.get("kind") not in UNOFFICIAL_KINDS for s in inc.get("sources", []))
+
+
 def derive(inc: dict, signals: dict) -> set[str]:
     # C8 (landmark) and C10 (government compromise) are editorial judgements: kept when claimed
     met: set[str] = set(c for c in inc.get("criteria_met", []) if c == "C8")

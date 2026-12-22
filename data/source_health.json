@@ -14,7 +14,9 @@
       "candidates": 0,
       "items_seen": 0,
       "bytes_fetched": 0,
-      "duration_seconds": 134.33
+      "duration_seconds": 134.33,
+      "consecutive_failures": 4,
+      "last_ok": null
     },
     {
       "source": "cert_eu",
@@ -24,7 +26,9 @@
       "candidates": 0,
       "items_seen": 0,
       "bytes_fetched": 0,
-      "duration_seconds": 30.65
+      "duration_seconds": 30.65,
+      "consecutive_failures": 1,
+      "last_ok": "2026-12-18T07:14:34Z"
     },
     {
       "source": "cisa_advisories",
@@ -34,7 +38,9 @@
       "candidates": 0,
       "items_seen": 0,
       "bytes_fetched": 0,
-      "duration_seconds": 0.19
+      "duration_seconds": 0.19,
+      "consecutive_failures": 1,
+      "last_ok": "2026-12-18T07:14:34Z"
     },
     {
       "source": "cisa_kev",
@@ -44,7 +50,9 @@
       "candidates": 528,
       "items_seen": 1861,
       "bytes_fetched": 2001245,
-      "duration_seconds": 0.25
+      "duration_seconds": 0.25,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "enisa",
@@ -54,7 +62,9 @@
       "candidates": 4,
       "items_seen": 2734,
       "bytes_fetched": 504322,
-      "duration_seconds": 1.02
+      "duration_seconds": 1.02,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "epss",
@@ -64,7 +74,9 @@
       "candidates": 0,
       "items_seen": 662,
       "bytes_fetched": 62309,
-      "duration_seconds": 6.2
+      "duration_seconds": 6.2,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "github_advisories",
@@ -74,7 +86,9 @@
       "candidates": 24,
       "items_seen": 49,
       "bytes_fetched": 214263,
-      "duration_seconds": 1.27
+      "duration_seconds": 1.27,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "jpcert",
@@ -84,7 +98,9 @@
       "candidates": 1,
       "items_seen": 6,
       "bytes_fetched": 3246,
-      "duration_seconds": 0.07
+      "duration_seconds": 0.07,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "mitre_attack",
@@ -94,7 +110,9 @@
       "candidates": 0,
       "items_seen": 2,
       "bytes_fetched": 55277605,
-      "duration_seconds": 2.18
+      "duration_seconds": 2.18,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "ncsc_uk",
@@ -104,7 +122,9 @@
       "candidates": 10,
       "items_seen": 40,
       "bytes_fetched": 22798,
-      "duration_seconds": 10.16
+      "duration_seconds": 10.16,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "nvd",
@@ -114,7 +134,9 @@
       "candidates": 0,
       "items_seen": 621,
       "bytes_fetched": 5975131,
-      "duration_seconds": 32.84
+      "duration_seconds": 32.84,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "osv",
@@ -124,7 +146,9 @@
       "candidates": 0,
       "items_seen": 24,
       "bytes_fetched": 148179,
-      "duration_seconds": 4.71
+      "duration_seconds": 4.71,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "hhs_ocr",
@@ -134,7 +158,9 @@
       "candidates": 32,
       "items_seen": 690,
       "bytes_fetched": 222179,
-      "duration_seconds": 21.44
+      "duration_seconds": 21.44,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "hibp",
@@ -144,7 +170,9 @@
       "candidates": 68,
       "items_seen": 1063,
       "bytes_fetched": 1147892,
-      "duration_seconds": 0.36
+      "duration_seconds": 0.36,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "maine_ag",
@@ -184,7 +212,9 @@
       "candidates": 11,
       "items_seen": 11,
       "bytes_fetched": 8037,
-      "duration_seconds": 0.26
+      "duration_seconds": 0.26,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "vcdb",
@@ -194,7 +224,9 @@
       "candidates": 95,
       "items_seen": 11158,
       "bytes_fetched": 5625721,
-      "duration_seconds": 0.63
+      "duration_seconds": 0.63,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "bleepingcomputer",
@@ -204,7 +236,9 @@
       "candidates": 8,
       "items_seen": 15,
       "bytes_fetched": 12788,
-      "duration_seconds": 0.17
+      "duration_seconds": 0.17,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "dark_reading",
@@ -214,7 +248,9 @@
       "candidates": 6,
       "items_seen": 50,
       "bytes_fetched": 78727,
-      "duration_seconds": 0.69
+      "duration_seconds": 0.69,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "databreaches_net",
@@ -224,7 +260,9 @@
       "candidates": 2,
       "items_seen": 10,
       "bytes_fetched": 14471,
-      "duration_seconds": 0.4
+      "duration_seconds": 0.4,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "krebsonsecurity",
@@ -234,7 +272,9 @@
       "candidates": 2,
       "items_seen": 10,
       "bytes_fetched": 131668,
-      "duration_seconds": 0.09
+      "duration_seconds": 0.09,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "sans_isc",
@@ -244,7 +284,9 @@
       "candidates": 0,
       "items_seen": 10,
       "bytes_fetched": 192738,
-      "duration_seconds": 0.43
+      "duration_seconds": 0.43,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "securityweek",
@@ -264,7 +306,9 @@
       "candidates": 16,
       "items_seen": 50,
       "bytes_fetched": 59700,
-      "duration_seconds": 0.24
+      "duration_seconds": 0.24,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     },
     {
       "source": "the_record",
@@ -274,7 +318,9 @@
       "candidates": 1,
       "items_seen": 5,
       "bytes_fetched": 5384,
-      "duration_seconds": 0.43
+      "duration_seconds": 0.43,
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-20T22:36:25Z"
     }
   ]
 }

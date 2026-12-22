@@ -82,7 +82,7 @@ class Record:
     candidate_status: str = "confirmed"
     tier: int = 3
     outlets: set = field(default_factory=set)
-    held: bool = False  # a news report kept for later runs because no second outlet has it yet
+    held: bool = False  # a news report no entry matches yet, kept for later runs
     article: str = ""  # untrusted source text for the optional LLM summary; never stored
 
     @property

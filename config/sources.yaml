@@ -10,7 +10,7 @@
 #   parser        collector module under collectors/ (fetch -> parse -> candidates)
 #   role          primary (creates entries) | enrichment (adds data to existing
 #                 entries) | corroboration (adds sources / upgrades status) |
-#                 discovery (creates alleged entries only)
+#                 discovery (leads for the review list only)
 #   rate_limit    { requests, per_seconds } - the collector never exceeds this
 #   needs_key     true if the source needs a key or a contact header to work
 #   key_env       name of the environment variable / GitHub secret, if any

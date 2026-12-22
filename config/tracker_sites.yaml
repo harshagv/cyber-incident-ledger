@@ -1,0 +1,10 @@
+# Third-party incident trackers. Useful by hand, to see what the ledger missed, but never a
+# source: they repeat the news and carry its errors. python -m pipeline.validate refuses an
+# entry that links to one. Subdomains are covered. Find the official source instead.
+trackers:
+  - { host: cybertrackerau.com, name: CyberTrackerAU }
+  - { host: ironsights.com.au, name: IronSights Australian Data Breach Tracker }
+  - { host: konbriefing.com, name: KonBriefing cyber attack lists }
+  - { host: hackmageddon.com, name: Hackmageddon timelines }
+  - { host: ransomlook.io, name: RansomLook }
+  - { host: ransomfeed.it, name: Ransomfeed }

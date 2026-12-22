@@ -193,6 +193,69 @@ def test_same_victim_outside_window_does_not_match():
     assert idx.match(rec(new, window=400)) is not None  # e.g. an SEC amendment
 
 
+NEWS_SOURCE = {
+    "name": "Example News",
+    "url": "https://news.example.org/n",
+    "tier": 3,
+    "kind": "news",
+    "retrieved_at": "2026-12-17T00:00:00Z",
+}
+
+
+def valid_incident(**kw):
+    inc = base_incident(**kw)
+    inc["severity"] = scoring.severity(inc)
+    return inc
+
+
+def test_an_entry_needs_an_official_source():
+    assert validate.validate_incident(valid_incident(), now=NOW) == []
+    inc = valid_incident(
+        status="alleged", sources=[NEWS_SOURCE, NEWS_SOURCE | {"url": "https://b.example/2"}]
+    )
+    assert any("no official source" in e for e in validate.validate_incident(inc, now=NOW))
+    tracker = NEWS_SOURCE | {"kind": "leak-site-tracker", "tier": 2}
+    inc = valid_incident(status="alleged", sources=[tracker])
+    assert any("no official source" in e for e in validate.validate_incident(inc, now=NOW))
+
+
+@pytest.mark.parametrize(
+    ("url", "refused"),
+    [
+        ("https://cybertrackerau.com/incident/1", True),
+        ("https://www.IronSights.com.au/australian-data-breach-tracker", True),
+        ("https://notcybertrackerau.com/x", False),
+        ("https://example.org/?ref=cybertrackerau.com", False),
+    ],
+)
+def test_trackers_are_refused_as_sources(url, refused):
+    inc = valid_incident()
+    inc["sources"].append(NEWS_SOURCE | {"url": url})
+    errs = validate.validate_incident(inc, now=NOW)
+    assert any("tracker site" in e for e in errs) is refused
+
+
+def test_news_sets_no_fact_even_on_an_alleged_entry():
+    old = base_incident(status="alleged", records_affected=None, date_occurred=None)
+    news = base_incident(
+        status="alleged", records_affected=5_000_000, date_occurred="2026-01", sources=[NEWS_SOURCE]
+    )
+    merge(old, rec(news, tier=3, role="corroboration", candidate_status="alleged"), NOW)
+    assert old["records_affected"] is None and old["date_occurred"] is None
+    assert NEWS_SOURCE["url"] in {s["url"] for s in old["sources"]}
+
+
+def test_a_word_in_the_news_earns_no_criterion():
+    old = base_incident(incident_types=["ransomware"])
+    old["victims"][0]["sector"] = "healthcare"
+    new = base_incident(incident_types=["ransomware"], sources=[NEWS_SOURCE])
+    r = rec(new, tier=3, role="discovery", candidate_status="alleged", signals={"outage": True})
+    entries, _ = run.process({old["id"]: old}, [r], NOW, MergeLog(Path("/dev/null"), NOW))
+    (inc,) = entries.values()
+    assert len(inc["sources"]) == len(base_incident()["sources"]) + 1
+    assert "C5" not in inc["criteria_met"]
+
+
 def test_later_news_follows_an_entry_for_thirty_days():
     old = base_incident()
     idx = Index({old["id"]: old})
@@ -366,9 +429,8 @@ def test_offline_pipeline_produces_valid_entries():
     net = next(e for e in entries.values() if "CVE-2026-142748" in e["cves"])
     assert {"C2", "C3"} <= set(net["criteria_met"])
     assert len({s["url"].split("/")[2] for s in net["sources"]}) >= 3
-    # news-only entries need two outlets and stay alleged
-    news_only = [e for e in entries.values() if all(s["kind"] == "news" for s in e["sources"])]
-    assert news_only and all(e["status"] == "alleged" for e in news_only)
+    # two outlets carry the synthetic incidents, and still no entry rests on news
+    assert all(criteria.has_official_source(e) for e in entries.values())
     assert not any("Jane Smith" in v["name"] for e in entries.values() for v in e["victims"])
     # SEC amendments for one company fold into a single entry
     river = [

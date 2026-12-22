@@ -1,14 +1,13 @@
-"""Reputable security news (RSS) -> discovery and corroboration (Tier 3).
+"""Reputable security news (RSS) -> leads and corroboration (Tier 3).
 
 Rules from the README:
 
 * We keep the headline, the link and facts we derive (victim organisation,
   incident type, a record count). Article text is read in memory for those
   signals and then thrown away. Summaries are generated from templates.
-* A news item alone never makes a `confirmed` entry. News items attach to
-  existing entries as corroboration; an entry is created from news only when
-  at least two different outlets report the same incident and it meets a
-  criterion (see pipeline/run.py), and it stays `alleged`.
+* News never creates an entry and never supplies a fact, however many outlets
+  carry the story. A report attaches to an existing entry as a link, or becomes
+  a lead for an editor (see pipeline/review.py).
 * `general_news: true` in config/sources.yaml marks an outlet that covers more than security; only
   its reports about an incident are read. `store_headline: false` marks one whose terms do
   not allow reuse of its content: we keep the link and derived facts, never the headline.
@@ -139,6 +138,7 @@ class SourceCollector(Collector):
                         "match_text": text,
                         "headline": headline if keep_headline else "",
                         "incident": incident,
+                        "origin": sig.origin_of(text, outlet),
                         "disclosed": bool(sig.DISCLOSED.search(text)),
                         "region": self.config.region,
                     },

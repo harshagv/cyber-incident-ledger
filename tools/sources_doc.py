@@ -26,7 +26,7 @@ ROLES = {
     "primary": "creates entries",
     "enrichment": "adds data to existing entries",
     "corroboration": "adds sources, can confirm status",
-    "discovery": "review queue or alleged entries only",
+    "discovery": "leads for the review list; never creates entries",
 }
 
 HEADER = """# Sources
@@ -58,7 +58,7 @@ ADDING = """
 1. Read the source's terms of use and robots.txt. If automated access or reuse of headlines and
    links is not allowed, stop here.
 2. Add an entry to `config/sources.yaml` with its tier, role, rate limit and `terms_url`. A news source is
-   always tier 3 with role `discovery`: news alone never confirms an incident.
+   always tier 3 with role `discovery`: news supplies leads, never entries or facts.
 3. Write a collector in `collectors/` (subclass `Collector`; see `collectors/base.py`) that turns
    the response into candidates without copying article text.
 4. Record a fixture with `python -m tools.record_fixtures <name>` and add tests in
