@@ -9,8 +9,9 @@ information. Raise it as soon as evidence points higher. Lower it only with evid
 
 ## Categories
 
-The categories match the incident types used in the ledger, so you can look up how comparable
-incidents unfolded elsewhere. An incident can have more than one.
+Most categories match the incident types used in the ledger, so you can look up how comparable
+incidents unfolded elsewhere. An incident can have more than one. *Agentic intrusion* describes how
+an attack is run, so always pair it with another category.
 
 | Category | Typical signs | Playbook |
 |----------|---------------|----------|
@@ -20,6 +21,7 @@ incidents unfolded elsewhere. An incident can have more than one.
 | **Zero-day exploitation** | As above, but no patch exists yet | [Exploited vulnerability](playbooks.md#exploited-vulnerability) |
 | **Supply-chain compromise** | A supplier, software package, update or managed service provider used to reach you | [Supply-chain compromise](playbooks.md#supply-chain-compromise) |
 | **Account compromise** | Impossible-travel sign-ins, new MFA devices, mailbox rules forwarding mail, password-reset floods, fraudulent payment requests | [Account takeover and business email compromise](playbooks.md#account-takeover-and-business-email-compromise) |
+| **Agentic intrusion** | Bursts of varied requests within seconds, instant retries after errors, stolen credentials used within minutes, several attack paths at once | [Agentic intrusions](agentic-intrusions.md), with the playbook for whatever was hit |
 | **Malware** | Endpoint alerts, beaconing to unknown hosts, unexpected processes or scheduled tasks | Use the [response lifecycle](lifecycle.md); add the ransomware playbook if it spreads |
 | **Wiper / destructive attack** | Systems or data deliberately destroyed rather than encrypted | [Ransomware](playbooks.md#ransomware) (containment and recovery are the same) |
 | **Espionage** | Long-term, quiet access, often attributed to a state-backed group | [Response lifecycle](lifecycle.md), with extra care: assume the attacker watches your response |

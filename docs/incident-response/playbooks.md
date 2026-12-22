@@ -156,6 +156,25 @@ divert payments.
 **In the ledger:** [Snowflake customer data theft](https://cyber-incident-ledger.harshagv.me/incidents/2024-06-snowflake-customer-data-theft-unc5537/),
 where stolen credentials on accounts without MFA led to data theft from many organisations.
 
+## Agentic intrusion
+
+For attacks run by AI agents using frameworks such as ARTEX, AntiFox, HexStrike AI or CAIRN. The
+signs are bursts of varied activity within seconds, instant retries after errors, and stolen
+credentials used within minutes. Use it **together with** the playbook for what was hit.
+
+**First hour**
+
+- Declare at least SEV2 and contain on reasonable suspicion: privileged access can follow within hours.
+- Cut all known paths at the same time. Blocking one address only moves the agents elsewhere.
+- Disable compromised application and service identities, and keep them off until the tokens already
+  issued have expired. Changing the secret alone does not end access.
+- Search every burst of failed requests for the few that succeeded.
+
+**Then**
+
+- Follow the full [agentic intrusions playbook](agentic-intrusions.md). It covers identity containment
+  for each cloud, then web, mobile, cloud, containers, code pipelines, SaaS, on-premises and AI services.
+
 ## Denial of service
 
 For traffic floods or resource exhaustion that degrade or take down services.

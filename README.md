@@ -25,7 +25,7 @@ sources that support it. The data is open (CC BY 4.0) and updates itself from of
 | `sources.yaml` | Every source: tier, terms of use, rate limit, and whether it is enabled. Described in [docs/SOURCES.md](docs/SOURCES.md). |
 | `collectors/`, `pipeline/` | The Python pipeline that collects, deduplicates, scores, validates and renders. |
 | `data/distinct_incidents.yaml` | Pairs of entries a maintainer has checked and confirmed are separate incidents, so the duplicate check stops flagging them. |
-| `docs/incident-response/` | An incident response guide: policy, roles, severity, lifecycle, evidence, communications, playbooks, post-incident review, checklists and templates. Published on the site at [/response/](https://cyber-incident-ledger.harshagv.me/response/). |
+| `docs/incident-response/` | An incident response guide: policy, roles, severity, lifecycle, evidence, communications, playbooks (including AI-driven intrusions), post-incident review, checklists and templates. Published on the site at [/response/](https://cyber-incident-ledger.harshagv.me/response/). |
 | `site/` | The Astro and Pagefind static site. |
 
 Each entry has a headline, the dates it occurred and was disclosed, victims (organisations only),
@@ -95,7 +95,8 @@ is a practical, vendor-neutral guide for when it happens to yours, aligned with 
   containment, eradication and recovery to closure;
 - [evidence handling](docs/incident-response/evidence.md) and
   [communication and escalation](docs/incident-response/communications.md), including notification deadlines;
-- [playbooks](docs/incident-response/playbooks.md) for each common incident type, with ledger entries as examples;
+- [playbooks](docs/incident-response/playbooks.md) for each common incident type, with ledger entries as examples,
+  and one for [AI-driven intrusions](docs/incident-response/agentic-intrusions.md) across web, mobile, cloud and other platforms;
 - [post-incident review](docs/incident-response/post-incident-review.md), a
   [readiness checklist](docs/incident-response/preparation-checklist.md),
   [templates](docs/incident-response/templates/incident-record.md) and a

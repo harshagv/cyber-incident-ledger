@@ -34,6 +34,7 @@ const ORDER = [
   "evidence",
   "communications",
   "playbooks",
+  "agentic-intrusions",
   "post-incident-review",
   "preparation-checklist",
   "templates/incident-report",

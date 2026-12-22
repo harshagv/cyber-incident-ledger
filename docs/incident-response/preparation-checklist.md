@@ -42,6 +42,9 @@ review it quarterly. Each item names its owner and the evidence that it is done.
       investigation.
 - [ ] **Evidence storage** isolated from production, with access control and logging
       ([evidence handling](evidence.md)).
+- [ ] **Containment pre-approved:** the actions on-call staff may take without asking, and how long
+      issued tokens stay valid on each platform you run
+      ([agentic intrusions](agentic-intrusions.md#prepare-now)).
 
 ## Visibility
 

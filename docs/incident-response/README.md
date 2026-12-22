@@ -32,7 +32,8 @@ where a law or contract fixes it.
 | [Response lifecycle](lifecycle.md) | Step by step: detect and report, triage, contain, eradicate, recover, close. |
 | [Evidence handling](evidence.md) | Collecting, preserving and recording evidence so it stays usable. |
 | [Communication and escalation](communications.md) | Internal updates, executive escalation, regulators, customers, law enforcement. |
-| [Playbooks](playbooks.md) | First moves for ransomware, data theft, exploited vulnerabilities, supply-chain compromise, account takeover and denial of service. |
+| [Playbooks](playbooks.md) | First moves for ransomware, data theft, exploited vulnerabilities, supply-chain compromise, account takeover, AI-driven intrusions and denial of service. |
+| [Agentic intrusions](agentic-intrusions.md) | Responding to attacks run by AI agents (ARTEX, AntiFox, HexStrike AI, CAIRN) across web, mobile, cloud, containers, code, SaaS and on-premises. |
 | [Post-incident review and metrics](post-incident-review.md) | Blameless reviews, follow-up actions and measuring the programme. |
 | [Readiness checklist](preparation-checklist.md) | What to have in place before you need it. |
 
@@ -73,6 +74,10 @@ This guide is original work written for this project. It draws on public guidanc
 - RFC 3227, *Guidelines for Evidence Collection and Archiving*:
   <https://www.rfc-editor.org/rfc/rfc3227>
 - CISA, *#StopRansomware Guide*: <https://www.cisa.gov/stopransomware/ransomware-guide>
+- Microsoft Detection and Response Team, *Containment and Recovery Operation Guidance in the Fight
+  Against Agentic Intrusions*:
+  <https://techcommunity.microsoft.com/blog/microsoft-defender-experts/containment-and-recovery-operation-guidance-in-the-fight-against-agentic-intrusi/4582026>
+  (the basis of the [agentic intrusions](agentic-intrusions.md) playbook, which lists its other sources)
 
 Nothing in this guide is legal advice. Notification duties depend on where you operate, your
 sector and your contracts; confirm them with counsel before you need them.
