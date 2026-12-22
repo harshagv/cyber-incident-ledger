@@ -213,7 +213,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 
 - **2016-10-21** · **Mirai botnet DDoS attack on Dyn DNS** · `ddos` · severity: **high** · confirmed\
   Floods of traffic from Mirai-infected internet-of-things devices overwhelmed the DNS provider Dyn, making many popular websites unreachable for parts of the day. It showed how insecure consumer devices could be turned against core internet services.\
-  Sources: [1](https://web.archive.org/web/2016/https://dyn.com/blog/dyn-analysis-summary-of-friday-october-21-attack/ "Dyn: analysis summary of the 21 October attack archived copy")
+  Sources: [1](https://www.dhs.gov/archive/news/2016/10/24/statement-secretary-johnson-recent-cyber-incident "US DHS: Statement by Secretary Johnson on the Dyn attack") [2](https://www.justice.gov/archives/opa/pr/individual-pleads-guilty-participating-internet-things-cyberattack-2016 "US DOJ: Individual pleads guilty to the 2016 Internet-of-Things cyberattack")
 
 ## 2017
 

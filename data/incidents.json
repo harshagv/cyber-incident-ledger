@@ -853,15 +853,22 @@
    ],
    "sources": [
     {
-     "name": "Dyn: analysis summary of the 21 October attack (archived copy)",
-     "url": "https://web.archive.org/web/2016/https://dyn.com/blog/dyn-analysis-summary-of-friday-october-21-attack/",
-     "tier": 2,
-     "kind": "archive",
-     "retrieved_at": "2026-12-18T00:00:00Z"
+     "name": "US DHS: Statement by Secretary Johnson on the Dyn attack",
+     "url": "https://www.dhs.gov/archive/news/2016/10/24/statement-secretary-johnson-recent-cyber-incident",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-22T17:29:38Z"
+    },
+    {
+     "name": "US DOJ: Individual pleads guilty to the 2016 Internet-of-Things cyberattack",
+     "url": "https://www.justice.gov/archives/opa/pr/individual-pleads-guilty-participating-internet-things-cyberattack-2016",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-22T17:29:38Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-22T17:29:38Z"
   },
   {
    "id": "2017-04-shadow-brokers-exploit-release",
