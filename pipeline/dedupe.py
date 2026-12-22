@@ -10,7 +10,8 @@ Two records describe the same incident when any of these holds:
    ratio >= 90, or an exact match of a name variant such as the brand in
    parentheses), they share an incident type (or one is typed "other"), and
    the disclosure dates are within +/-7 days (or the record's wider window,
-   used for SEC amendments and VCDB).
+   used for SEC amendments and VCDB). A news report may follow the entry by up to
+   30 days, because coverage of a large incident runs for weeks.
 4. **Same title**: normalised titles match (token-sort ratio >= 90) within
    +/-7 days, and the victims do not contradict each other.
 
@@ -35,6 +36,9 @@ from .normalise import Record, clamp, iso, name_variants, norm_name, norm_title,
 VICTIM_THRESHOLD = 90
 TITLE_THRESHOLD = 90
 CVE_WINDOW_DAYS = 30
+# Later news about a known incident. Matches DUPLICATE_WINDOW_DAYS in validate.py: a second
+# entry for the same victim and type inside it would be refused as a duplicate anyway.
+FOLLOW_UP_DAYS = 30
 MAX_SOURCES = 30
 MAX_NEWS_SOURCES = 5
 # URLs shared by many entries identify nothing
@@ -91,8 +95,11 @@ class Index:
             for ids in bucket.values():
                 ids.discard(inc["id"])
 
-    def match(self, rec: Record) -> tuple[str, str] | None:
-        """Return (entry_id, reason) for the best existing match, or None."""
+    def match(self, rec: Record, *, follow_up: bool = False) -> tuple[str, str] | None:
+        """Return (entry_id, reason) for the best existing match, or None.
+
+        `follow_up` lets a report match an entry disclosed up to FOLLOW_UP_DAYS before it.
+        """
         new = rec.incident
         main_url = new["sources"][0]["url"] if new["sources"] else None
         if main_url and main_url not in GENERIC_URLS:
@@ -113,16 +120,20 @@ class Index:
         for v in new.get("victims", []):
             for n in name_variants(v["name"]):
                 candidates |= self.by_victim.get(n[:4], set())
-        best: tuple[int, str] | None = None
-        for eid in candidates:
+        best: tuple[int, int, str] | None = None  # similarity, then closeness in time
+        for eid in sorted(candidates):
             old = self.entries[eid]
-            if days_apart(old, new) > window or not types_compatible(old, new):
+            gap = (_d(new["date_disclosed"]) - _d(old["date_disclosed"])).days
+            limit = max(window, FOLLOW_UP_DAYS) if follow_up and gap > 0 else window
+            if abs(gap) > limit or not types_compatible(old, new):
                 continue
             sim = victim_similarity(old, new)
-            if sim >= VICTIM_THRESHOLD and (best is None or sim > best[0]):
-                best = (sim, eid)
+            if sim >= VICTIM_THRESHOLD and (best is None or (sim, -abs(gap)) > best[:2]):
+                best = (sim, -abs(gap), eid)
         if best:
-            return best[1], f"same victim ({best[0]})"
+            sim, closeness, eid = best
+            late = f", follow-up {-closeness} days later" if -closeness > window else ""
+            return eid, f"same victim ({sim}){late}"
 
         nt = norm_title(new["title"])
         for eid, old in self.entries.items():
@@ -177,8 +188,8 @@ def merge(existing: dict, rec: Record, now) -> list[str]:
         upgraded = True
 
     # gaps and lists
-    # news figures never fill a confirmed entry's count
-    may_fill = rec.tier <= 2 or existing["status"] != "confirmed"
+    # news adds links, never facts: figures and dates come from official sources
+    may_fill = rec.tier <= 2
     if (existing.get("records_affected") is None and new.get("records_affected") and may_fill) or (
         (new.get("records_affected") or 0) > (existing.get("records_affected") or 0)
         and rec.tier <= 2
@@ -186,7 +197,7 @@ def merge(existing: dict, rec: Record, now) -> list[str]:
     ):
         existing["records_affected"] = new["records_affected"]
         changed.append("records_affected")
-    if existing.get("date_occurred") is None and new.get("date_occurred"):
+    if existing.get("date_occurred") is None and new.get("date_occurred") and may_fill:
         existing["date_occurred"] = new["date_occurred"]
         changed.append("date_occurred")
 

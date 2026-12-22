@@ -1,0 +1,30 @@
+id: 2026-12-nib-group-policyholder-data-breach
+title: nib Group policyholder data breach
+date_disclosed: '2026-12-22'
+date_occurred: null
+date_precision: day
+victims:
+- name: nib Group
+  sector: healthcare
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 60000
+impact_summary: >-
+  Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document
+  storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a
+  technology supplier involved fewer than 50 GU Health policyholders. Both were contained.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'nib Group ASX announcement: Cyber Update (22 December 2026)'
+  url: https://www.nib.com.au/docs/cyber-update-2026
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-22T11:40:48Z'
+first_seen: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T11:40:48Z'

@@ -1,0 +1,8 @@
+# Pairs of entries that the duplicate check flags but a maintainer has reviewed and confirmed are
+# separate incidents (for example, two unrelated breaches at the same organisation a few weeks
+# apart). Each pair needs a reason. See pipeline/validate.py.
+#
+# - ids: [2026-01-example-one, 2026-01-example-two]
+#   reason: "Two separate breach reports with different systems and affected people."
+
+distinct: []

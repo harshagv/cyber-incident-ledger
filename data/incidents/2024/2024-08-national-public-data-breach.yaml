@@ -1,0 +1,32 @@
+id: 2024-08-national-public-data-breach
+title: National Public Data breach
+date_disclosed: '2024-08-01'
+date_occurred: 2023-12
+date_precision: month
+victims:
+- name: National Public Data
+  sector: other
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  National Public Data, a US background-check data broker, told affected people in 2024 that an attacker
+  had tried to reach its data in late December 2023, with leaks following during 2024. The exposed records
+  held names, email and postal addresses, phone numbers and Social Security numbers.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: National Public Data breach notice (copy filed with the California Attorney General)
+  url: https://oag.ca.gov/system/files/NPD%20Breach%20Notification%20Letter%208_10.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

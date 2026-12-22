@@ -1,0 +1,38 @@
+id: 2026-12-changi-airport-passenger-data-breach
+title: Changi Airport passenger data breach
+date_disclosed: '2026-12-10'
+date_occurred: null
+date_precision: day
+victims:
+- name: Changi Airport Group
+  sector: transportation
+  country_iso2: SG
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 1700000
+impact_summary: >-
+  Changi Airport Group detected unauthorised access to a cloud environment hosting support systems on
+  6 December 2026. Booking and passport details of about 1.7 million passengers on flights before 1 August
+  2026 were taken; airport and flight operations were not affected.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+- C7
+sources:
+- name: 'Changi Airport Group: Cybersecurity incident at Changi Airport'
+  url: >-
+    https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T12:00:00Z'
+- name: 'CAAS: Statement on recent cybersecurity incident in aviation sector'
+  url: >-
+    https://www.caas.gov.sg/resources/media-and-publication/newsroom/statement-on-recent-cybersecurity-incident-in-aviation-sector/
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

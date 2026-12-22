@@ -15,9 +15,11 @@ import re
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
-from . import store
+# standard library only: the workflow runs this before installing dependencies
+DATA = Path(__file__).resolve().parents[1] / "data"
 
-MIN_HOURS = 70
+# every second daily trigger (48 h), with 2 h of slack for a scheduled start that runs late
+MIN_HOURS = 46
 _STAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 
 
@@ -54,7 +56,7 @@ def truthy(value: str | None) -> bool:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--data", type=Path, default=store.DATA)
+    ap.add_argument("--data", type=Path, default=DATA)
     args = ap.parse_args(argv)
     force = args.force or truthy(os.environ.get("FORCE"))
     run, reason = decide(last_run(args.data / ".last_run"), datetime.now(UTC), force)

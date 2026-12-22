@@ -1,0 +1,38 @@
+id: 2025-02-bybit-exchange-theft-tradertraitor
+title: Bybit exchange theft of about US$1.5 billion (TraderTraitor)
+date_disclosed: '2025-02-01'
+date_occurred: 2025-02
+date_precision: month
+victims:
+- name: Bybit
+  sector: finance
+  country_iso2: null
+affected_products: []
+incident_types:
+- financial-theft
+threat_actors:
+- name: TraderTraitor
+  aliases: []
+  attribution_source_url: https://www.ic3.gov/PSA/2025/PSA250226
+  confidence: high
+cves: []
+records_affected: null
+funds_stolen_usd: 1500000000
+impact_summary: >-
+  About US$1.5 billion in virtual assets was stolen from the Bybit cryptocurrency exchange on or about
+  21 February 2025. The FBI attributed the theft to North Korea's TraderTraitor activity and asked exchanges
+  and other services to block addresses used to launder it.
+severity: high
+status: confirmed
+criteria_met:
+- C6
+- C8
+- C9
+sources:
+- name: 'FBI PSA I-022625-PSA: North Korea responsible for $1.5 billion Bybit hack'
+  url: https://www.ic3.gov/PSA/2025/PSA250226
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

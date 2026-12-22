@@ -1,6 +1,6 @@
 """Maine Attorney General breach notifications -> C1 / C7 candidates.
 
-DISABLED in sources.yaml: the site answers 403 to scripts. Kept so it can be
+DISABLED in config/sources.yaml: the site answers 403 to scripts. Kept so it can be
 switched back on if that changes. The list page links to one page per notice;
 detail pages state the total number of people affected.
 """

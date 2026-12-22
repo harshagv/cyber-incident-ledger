@@ -1,0 +1,44 @@
+id: 2026-10-binance-exchange-theft-tradertraitor
+title: Binance theft of about US$6.3 billion (TraderTraitor)
+date_disclosed: '2026-10-30'
+date_occurred: '2026-10-29'
+date_precision: day
+victims:
+- name: Binance
+  sector: finance
+  country_iso2: null
+incident_types:
+- financial-theft
+threat_actors:
+- name: TraderTraitor
+  aliases: []
+  attribution_source_url: >-
+    https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack
+  confidence: high
+cves: []
+records_affected: null
+funds_stolen_usd: 6300000000
+impact_summary: >-
+  Binance said on 30 October 2026 that an attacker used a compromised engineer's laptop to submit unauthorised
+  withdrawals, putting losses at about US$6.3 billion with roughly US$3 billion frozen. The FBI attributed
+  the theft to North Korea's TraderTraitor activity.
+severity: high
+status: confirmed
+criteria_met:
+- C6
+- C7
+- C9
+sources:
+- name: 'Binance: Security incident update (30 October 2026)'
+  url: https://www.binance.com/en/support/announcement/detail/c5a8729a97ac486d963784d96c5642d7
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T12:00:00Z'
+- name: 'FBI: North Korea responsible for $6 billion+ Binance attack'
+  url: >-
+    https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

@@ -1,0 +1,32 @@
+id: 2024-07-att-call-and-text-records-theft
+title: AT&T call and text records theft
+date_disclosed: '2024-07-12'
+date_occurred: '2024-04-14'
+date_precision: day
+victims:
+- name: AT&T
+  sector: telecommunications
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  AT&T disclosed on 12 July 2024 that attackers had copied, from its workspace on a third-party cloud
+  platform, records of calls and texts made by nearly all its wireless customers in mid-2022. The records
+  held phone numbers and call counts, not call content or names.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: AT&T SEC Form 8-K, Item 1.05 (12 July 2024)
+  url: https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

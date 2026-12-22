@@ -1,0 +1,39 @@
+id: 2026-11-credit-mutuel-arkea-fraudulent-transfers
+title: Crédit Mutuel Arkéa cyberattack and fraudulent transfers
+date_disclosed: '2026-11-04'
+date_occurred: null
+date_precision: day
+victims:
+- name: Crédit Mutuel Arkéa
+  sector: finance
+  country_iso2: FR
+incident_types:
+- financial-theft
+threat_actors: []
+cves: []
+records_affected: null
+funds_stolen_usd: 133000000
+impact_summary: >-
+  Attackers reached Crédit Mutuel Arkéa through a service provider's platform on 4 November 2026 and sent
+  money from the bank's own account to other banks. The bank would not confirm a reported €118 million
+  (about US$133 million) but accepted that order of magnitude.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+- C9
+sources:
+- name: 'Crédit Mutuel Arkéa press release: additional information (4 November 2026)'
+  url: >-
+    https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/press_release_-_additional_information_following_the_cyberattack_on_credit_mutuel_arkea.docx.pdf
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T12:00:00Z'
+- name: Crédit Mutuel Arkéa communiqué (4 November 2026, French)
+  url: >-
+    https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/04112026_-_communique_-_le_credit_mutuel_arkea_annonce_avoir_ete_victime_dune_cyberattaque_.pdf
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

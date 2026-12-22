@@ -1,0 +1,48 @@
+id: 2025-08-salesloft-drift-oauth-token-theft
+title: Salesloft Drift OAuth token theft and Salesforce data exports (UNC6395)
+date_disclosed: '2025-08-01'
+date_occurred: 2025-08
+date_precision: month
+victims:
+- name: Organisations using the Salesloft Drift integration with Salesforce
+  sector: multiple
+  country_iso2: null
+affected_products:
+- vendor: Salesloft
+  product: Drift
+incident_types:
+- supply-chain
+- data-breach
+threat_actors:
+- name: UNC6395
+  aliases: []
+  attribution_source_url: >-
+    https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  In August 2025 a criminal group tracked as UNC6395 used stolen OAuth tokens for the Salesloft Drift
+  chatbot integration to break into many organisations' Salesforce instances and export their data. Salesloft
+  and Salesforce revoked every Drift token on 20 August.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+- C8
+sources:
+- name: 'FBI FLASH-20250912-001: UNC6040 and UNC6395 compromising Salesforce instances'
+  url: >-
+    https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: >-
+    Google Threat Intelligence: Widespread data theft targets Salesforce instances via Salesloft Drift
+  url: >-
+    https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

@@ -75,6 +75,9 @@ class SourceConfig:
     backoff_base_seconds: float = 2
     user_agent: str = DEFAULT_UA
     disabled_reason: str | None = None
+    general_news: bool = False  # covers more than security: keep only items about an incident
+    store_headline: bool = True  # False: keep the link and derived facts, never the headline
+    region: str | None = None  # country whose official disclosures we cannot read automatically
     raw: dict = field(default_factory=dict, compare=False, repr=False)
 
     @classmethod
@@ -103,6 +106,9 @@ class SourceConfig:
             backoff_base_seconds=float(merged.get("backoff_base_seconds", 2)),
             user_agent=merged.get("user_agent", DEFAULT_UA),
             disabled_reason=merged.get("disabled_reason"),
+            general_news=bool(merged.get("general_news", False)),
+            store_headline=bool(merged.get("store_headline", True)),
+            region=merged.get("region"),
             raw=entry,
         )
 

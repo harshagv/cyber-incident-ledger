@@ -1,0 +1,57 @@
+id: 2025-04-marks-and-spencer-cyberattack
+title: Marks & Spencer cyberattack
+date_disclosed: '2025-04-22'
+date_occurred: null
+date_precision: day
+victims:
+- name: Marks and Spencer Group
+  sector: retail
+  country_iso2: GB
+affected_products: []
+incident_types:
+- ransomware
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Marks & Spencer disclosed a cyber incident on 22 April 2025 and suspended contactless payments and click-and-collect
+  while moving some processes offline. Customer contact details, birth dates and order history were taken.
+  The NCSC called it a ransomware attack; M&S booked £101.6 million of direct costs.
+severity: high
+status: confirmed
+criteria_met:
+- C5
+- C7
+- C8
+sources:
+- name: 'Marks and Spencer Group RNS: Cyber incident update (22 April 2025)'
+  url: https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Marks and Spencer: Cyber incident further update'
+  url: >-
+    https://corporate.marksandspencer.com/newsroom/press-releases/cyber-incident-further-update
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Marks and Spencer: Cyber update for customers'
+  url: https://corporate.marksandspencer.com/cyber-update
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: Marks and Spencer Group half-year results 2025/26
+  url: >-
+    https://corporate.marksandspencer.com/sites/marksandspencer/files/2025-11/marks-and-spencer-hy-2526-rns.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'NCSC Annual Review 2025: the cyber threat to the UK'
+  url: >-
+    https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

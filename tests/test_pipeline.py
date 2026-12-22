@@ -4,7 +4,8 @@ from __future__ import annotations
 
 import copy
 import json
-from datetime import timedelta
+import shutil
+from datetime import date, timedelta
 from pathlib import Path
 
 import pytest
@@ -192,6 +193,106 @@ def test_same_victim_outside_window_does_not_match():
     assert idx.match(rec(new, window=400)) is not None  # e.g. an SEC amendment
 
 
+NEWS_SOURCE = {
+    "name": "Example News",
+    "url": "https://news.example.org/n",
+    "tier": 3,
+    "kind": "news",
+    "retrieved_at": "2026-12-17T00:00:00Z",
+}
+
+
+def valid_incident(**kw):
+    inc = base_incident(**kw)
+    inc["severity"] = scoring.severity(inc)
+    return inc
+
+
+def test_an_entry_needs_an_official_source():
+    assert validate.validate_incident(valid_incident(), now=NOW) == []
+    inc = valid_incident(
+        status="alleged", sources=[NEWS_SOURCE, NEWS_SOURCE | {"url": "https://b.example/2"}]
+    )
+    assert any("no official source" in e for e in validate.validate_incident(inc, now=NOW))
+    tracker = NEWS_SOURCE | {"kind": "leak-site-tracker", "tier": 2}
+    inc = valid_incident(status="alleged", sources=[tracker])
+    assert any("no official source" in e for e in validate.validate_incident(inc, now=NOW))
+
+
+@pytest.mark.parametrize(
+    ("url", "refused"),
+    [
+        ("https://cybertrackerau.com/incident/1", True),
+        ("https://www.IronSights.com.au/australian-data-breach-tracker", True),
+        ("https://notcybertrackerau.com/x", False),
+        ("https://example.org/?ref=cybertrackerau.com", False),
+    ],
+)
+def test_trackers_are_refused_as_sources(url, refused):
+    inc = valid_incident()
+    inc["sources"].append(NEWS_SOURCE | {"url": url})
+    errs = validate.validate_incident(inc, now=NOW)
+    assert any("tracker site" in e for e in errs) is refused
+
+
+def test_news_sets_no_fact_even_on_an_alleged_entry():
+    old = base_incident(status="alleged", records_affected=None, date_occurred=None)
+    news = base_incident(
+        status="alleged", records_affected=5_000_000, date_occurred="2026-01", sources=[NEWS_SOURCE]
+    )
+    merge(old, rec(news, tier=3, role="corroboration", candidate_status="alleged"), NOW)
+    assert old["records_affected"] is None and old["date_occurred"] is None
+    assert NEWS_SOURCE["url"] in {s["url"] for s in old["sources"]}
+
+
+def test_a_word_in_the_news_earns_no_criterion():
+    old = base_incident(incident_types=["ransomware"])
+    old["victims"][0]["sector"] = "healthcare"
+    new = base_incident(incident_types=["ransomware"], sources=[NEWS_SOURCE])
+    r = rec(new, tier=3, role="discovery", candidate_status="alleged", signals={"outage": True})
+    entries, _ = run.process({old["id"]: old}, [r], NOW, MergeLog(Path("/dev/null"), NOW))
+    (inc,) = entries.values()
+    assert len(inc["sources"]) == len(base_incident()["sources"]) + 1
+    assert "C5" not in inc["criteria_met"]
+
+
+def test_later_news_follows_an_entry_for_thirty_days():
+    old = base_incident()
+    idx = Index({old["id"]: old})
+    start = date.fromisoformat(old["date_disclosed"])
+
+    def at(days):
+        new = base_incident(
+            title="Example Corp says more data was taken",
+            date_disclosed=(start + timedelta(days=days)).isoformat(),
+        )
+        new["sources"][0]["url"] = f"https://news.example.org/{days}"
+        return rec(new)
+
+    assert idx.match(at(14)) is None  # other records keep the 7-day window
+    hit = idx.match(at(14), follow_up=True)
+    assert hit[0] == old["id"] and "follow-up 14 days later" in hit[1]
+    assert "follow-up" not in idx.match(at(3), follow_up=True)[1]
+    assert idx.match(at(31), follow_up=True) is None
+    assert idx.match(at(-14), follow_up=True) is None  # a report from before is not a follow-up
+
+
+def test_report_attaches_to_the_closest_of_two_incidents():
+    first = base_incident()
+    start = date.fromisoformat(first["date_disclosed"])
+    second = base_incident(id=first["id"] + "-2", date_disclosed=(start + timedelta(days=12)).isoformat())
+    second["sources"][0]["url"] = "https://regulator.example.gov/second"
+    idx = Index({first["id"]: first, second["id"]: second})
+    new = base_incident(title="More on it", date_disclosed=(start + timedelta(days=14)).isoformat())
+    new["sources"][0]["url"] = "https://news.example.org/more"
+    assert idx.match(rec(new), follow_up=True)[0] == second["id"]
+
+
+def test_department_is_matched_without_its_prefix():
+    assert "home affairs" in name_variants("Department of Home Affairs")
+    assert "health" not in name_variants("Department of Health")
+
+
 def test_different_victims_do_not_match_on_similar_titles():
     old = base_incident()
     idx = Index({old["id"]: old})
@@ -328,9 +429,8 @@ def test_offline_pipeline_produces_valid_entries():
     net = next(e for e in entries.values() if "CVE-2026-142748" in e["cves"])
     assert {"C2", "C3"} <= set(net["criteria_met"])
     assert len({s["url"].split("/")[2] for s in net["sources"]}) >= 3
-    # news-only entries need two outlets and stay alleged
-    news_only = [e for e in entries.values() if all(s["kind"] == "news" for s in e["sources"])]
-    assert news_only and all(e["status"] == "alleged" for e in news_only)
+    # two outlets carry the synthetic incidents, and still no entry rests on news
+    assert all(criteria.has_official_source(e) for e in entries.values())
     assert not any("Jane Smith" in v["name"] for e in entries.values() for v in e["victims"])
     # SEC amendments for one company fold into a single entry
     river = [
@@ -362,6 +462,16 @@ def test_main_writes_outputs(tmp_path, monkeypatch):
     assert json.loads((tmp_path / "run_report.json").read_text())["commit_message"].startswith(
         "data: +0 new, 0 updated"
     )
+
+
+def test_main_renders_when_the_project_config_is_present(tmp_path, monkeypatch):
+    # a run skips rendering without the settings file, so a wrong path would go unnoticed
+    shutil.copytree(store.ROOT / "config", tmp_path / "config")
+    monkeypatch.setattr(run, "run_collectors", lambda **kw: offline_run(news_extra=NEWS))
+    monkeypatch.setattr(run, "datetime", type("D", (), {"now": staticmethod(lambda tz=None: NOW)}))
+    assert run.main(["--data", str(tmp_path / "data")]) == 0
+    for name in ("INCIDENTS.md", "feed.xml", "data/incidents.json"):
+        assert (tmp_path / name).stat().st_size
 
 
 def test_main_aborts_when_all_tier1_fail(tmp_path, monkeypatch):

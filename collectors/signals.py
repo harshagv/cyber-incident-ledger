@@ -174,6 +174,88 @@ def incident_types(text: str, *, nation: str | None = None) -> list[str]:
     return types or ["other"]
 
 
+# A report about an incident at an organisation, as opposed to other technology news.
+INCIDENT = re.compile(
+    r"\b(cyber[- ]?(attack|incident|breach|security incident)s?|"
+    r"(data|security|privacy) (breach|incident|leak)(es|s)?|"
+    r"breach(ed|es)?|hack(ed|s)?|ransomware|(data|records?|information) (theft|stolen)|"
+    r"stolen (\w+ ){0,3}(data|records?|details|credentials)|unauthori[sz]ed access)\b",
+    re.I,
+)
+# Wording that suggests an official disclosure exists for an editor to find.
+DISCLOSED = re.compile(
+    r"\b(ASX|(stock|securities) exchange|(told|informed) (investors|shareholders|the market)|"
+    r"(market|regulatory|exchange) (announcement|filing|disclosure)|8-K|"
+    r"OAIC|(information|privacy) commissioner|data protection (authority|commission)|"
+    r"(notified|informed|reported (it |the \w+ )?to) (the )?(\w+ )?(regulators?|authorities))\b",
+    re.I,
+)
+
+
+# ---------------------------------------------------------------------------- origin
+
+# Where a report got its information. Ten outlets repeating one company statement or one
+# attacker's boast are one origin, not ten.
+STATEMENT, ATTACKER, NOT_STATED = "the organisation's own statement", "an attacker's claim", "not stated"
+_STATEMENT = re.compile(
+    r"\b(in an? (\w+ )?(statement|filing|notice|announcement|blog post|disclosure|notification|letter)|"
+    r"(told|informed|notified|notifying|warned|emailed) (the )?(\w+ )?"
+    r"(ASX|market|investors|shareholders|regulators?|customers|patients|users|staff|employees)|"
+    r"(filing|filed|disclosed|reported) (with|to) (the )?\w+|"
+    r"confirm(s|ed)?|disclose[sd]?|acknowledge[sd]?|admit(s|ted)?)\b",
+    re.I,
+)
+_ATTACKER = re.compile(
+    r"\b(hackers?|threat actors?|attackers?|cybercriminals?|extortion \w+|ransomware (gang|group|crew)|"
+    r"ShinyHunters|Scattered \w+|LockBit|Akira|Qilin|Cl0p|Clop)\b.{0,60}?"
+    r"\b(claim(s|ed|ing)?|boast\w*|advertis\w+|post(s|ed)|list(s|ed)|offer(s|ed|ing)?)\b|"
+    r"\b(allegedly|dark web (post|listing))\b",
+    re.I,
+)
+_OUTLETS = {
+    "bleepingcomputer": "BleepingComputer",
+    "the record": "The Record (Recorded Future News)",
+    "krebsonsecurity": "KrebsOnSecurity",
+    "krebs on security": "KrebsOnSecurity",
+    "the hacker news": "The Hacker News",
+    "dark reading": "Dark Reading",
+    "databreaches.net": "DataBreaches.net",
+    "securityweek": "SecurityWeek",
+    "itnews": "iTnews",
+    "techcrunch": "TechCrunch",
+    "reuters": "Reuters",
+    "bloomberg": "Bloomberg",
+    "404 media": "404 Media",
+    "wired": "WIRED",
+    "the guardian": "The Guardian",
+    "abc news": "ABC News",
+    "the australian financial review": "The Australian Financial Review",
+    "the sydney morning herald": "The Sydney Morning Herald",
+}
+_CREDIT = re.compile(
+    r"\b(?:(?:first |originally )?reported by|according to|told|as reported by|spotted by)\s+("
+    + "|".join(re.escape(o) for o in sorted(_OUTLETS, key=len, reverse=True))
+    + r")(?!\w)",
+    re.I,
+)
+
+
+def origin_of(text: str, outlet: str) -> str:
+    """Who the report relies on, as far as its headline and summary say.
+
+    The strongest basis wins: a company's statement, then an attacker's claim, then another
+    outlet's reporting. Feeds carry only a short summary, so this is often "not stated".
+    """
+    if _STATEMENT.search(text):
+        return STATEMENT
+    if _ATTACKER.search(text):
+        return ATTACKER
+    m = _CREDIT.search(text)
+    if m and _OUTLETS[m[1].lower()] != outlet:
+        return _OUTLETS[m[1].lower()]
+    return NOT_STATED
+
+
 # --------------------------------------------------------------------------- victims
 
 # Headline shapes such as "Acme Corp confirms data breach" or
@@ -182,49 +264,121 @@ def incident_types(text: str, *, nation: str | None = None) -> list[str]:
 # reject anything that looks like a person's honorific or a generic subject.
 _LEAD = re.compile(
     r"(?:^|(?<=\s))(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|and|&|de|du|the)){0,6}?)"
-    r"(?:'s)?\s+(?:says|said|confirms?|discloses?|reveals?|notifies|notifying|warns|"
+    r"(?:'s)?(?:\s+(?:department|ministry|agency|council|group))?(?:\s+\"[^\"]{1,60}\")?"
+    r"\s+(?:says|said|confirms?|discloses?|reveals?|notifies|notifying|warns|"
     r"hit by|hit with|suffers|struck by|investigating|investigates|reports?|admits|"
-    r"data breach|breach|cyberattack|cyber attack|ransomware attack|attack|hack|outage)\b"
+    r"probes|acknowledges|launches (?:an )?investigation|takes? (?=.{0,60}\boffline\b)|"
+    r"data breach|breach|cyberattack|cyber attack|cyber breach|cyber incident|ransomware attack|"
+    r"attack|hack|outage|"
+    # headlines in title case; only phrases that are about an incident on their own
+    r"Confirms|Discloses|Suffers|Notifies|Investigates|Investigating|Probes|Hit [Bb]y|"
+    r"Data Breach|Cyber Breach|Cyber Incident|Cyber Attack|Cyberattack|Ransomware Attack)\b"
 )
 _AFTER = re.compile(
     r"\b(?:attack on|breach at|breach of|attack at|hits|hit|disrupts|cripples|targets|"
     r"knocks|shuts down)\s+(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|and|&|the)){0,5})"
 )
+# "nib hit by cyber breach": a headline that starts in lower case starts with a brand name
+_LOWER_BRAND = re.compile(
+    r"^(?P<org>(?!(?:how|why|what|when|iphone|ipad|ios|macos)\b)[a-z][a-z0-9]{1,14})\s+"
+    r"(?:hit by|breach|data breach|confirms|discloses|investigates|investigating|probes|suffers|says)\b"
+)
+# "AMP Bank home loan customers caught in data breach", "Stolen Woolworths data left on server"
+_PEOPLE_OF = re.compile(
+    r"^(?P<org>[A-Z][\w&.'\-]*(?:\s+[A-Z][\w&.'\-]*){0,4})(?:\s+[a-z][\w\-]*){0,3}\s+"
+    r"(?:customers|members|clients|patients|policyholders|staff|employees|passengers|students)\s+"
+    r"(?:caught(?: up)? in|exposed in|affected by|hit by)\b"
+)
+# "Ivanti shuts down cloud services after cyberattack": the subject took its own systems down
+_OWN_SHUTDOWN = re.compile(
+    r"^(?P<org>[A-Z][\w&.'\-]*(?:\s+[A-Z][\w&.'\-]*){0,4})\s+(?:shuts down|suspends|takes)\s.*"
+    r"\b(?:after|following|over|amid)\b.*\b(?:attack|cyberattack|breach|hack|incident)\b"
+)
+_STOLEN = re.compile(
+    r"\b[Ss]tolen\s+(?P<org>[A-Z][\w&.'\-]*(?:\s+[A-Z][\w&.'\-]*){0,3})\s+(?:data|records|customer|files)\b"
+)
+# A plural verb means the subject is a list: "Kmart and Aldi Australia disclose cyberattacks"
+_PLURAL = re.compile(
+    r"^(?P<orgs>[A-Z][\w&.'\-]*(?:(?:,|\s+and|\s+&)?\s+[A-Z][\w&.'\-]*){1,8})\s+"
+    r"(?:confirm|disclose|reveal|investigate|suffer|say)\s"
+)
+# Place words that mark a two-word name as an organisation's local arm ("Aldi Australia",
+# "Australia Post"). Words that are also given names (Jordan, Georgia, India) are left out.
+_PLACE_IN_NAME = re.compile(r"\b(Australia|Zealand|NZ|ANZ|UK|USA|Singapore|Canada|Malaysia|Japan|Europe)\b")
+# Last words that are not surnames, so "Quest Diagnostics" is not taken for a person
+_COMPANY_ENDING = re.compile(
+    r"\s(Diagnostics|Laboratories|Labs|Foods|Stores|Retail|Entertainment|Airways|Logistics|"
+    r"Industries|Solutions|Brands|Pharmacy|Clinic)$"
+)
+_REGIONS = re.compile(r"^(Western|South|Southern|Northern|Eastern|North|Central|New)\s+\w+$")
 _ORG_WORDS = re.compile(
     r"\b(Inc|Corp|Corporation|Ltd|LLC|PLC|Group|Holdings|Bank|Health|Healthcare|Hospital|"
     r"University|College|Council|City|County|Airlines?|Airport|Insurance|Energy|Telecom|"
     r"Systems|Technologies|Software|Networks|Services|Financial|Motors|Pharma|Medical|"
-    r"Ministry|Department|Agency|Government|Authority|Company|Co|AG|SE|SA|GmbH|NV|BV)\b"
+    r"Police|Affairs|Treasury|Commission|Ministry|Department|Agency|Government|Authority|"
+    r"Company|Co|AG|SE|SA|GmbH|NV|BV)\b"
 )
 _GENERIC = re.compile(
     r"^(The|A|An|New|Hackers?|Ransomware|Cyber|Data|Security|Researchers?|Experts?|Police|"
     r"Report|Feds?|Microsoft Patch|Google Chrome|US|UK|EU|Chinese|Russian|Iranian|North|"
     r"Why|How|What|Week|Weekly|Critical|Massive|Major|Over|More|Millions?|Exclusive|Update)\b"
 )
+# "AI-driven cyberattack", "US Government Agencies hit by ..."
+_NOT_A_NAME = re.compile(
+    r"(-(channel|driven|based|enabled|powered|linked|backed|fuel+ed)|\b(Agencies|Companies|Firms|Banks))$",
+    re.I,
+)
 _HONORIFIC = re.compile(r"\b(Mr|Mrs|Ms|Dr|Sir|CEO|Founder|Senator|Rep)\b")
 
 
-def victim_from_headline(headline: str) -> str | None:
+def _acceptable(org: str) -> str | None:
+    """The organisation name, tidied, or None if it does not look like one."""
+    org = org.strip(" -–—:,'")  # noqa: RUF001 - dashes are intended
+    org = re.sub(r"\s+(After|Amid|Following|In|From|Over)$", "", org)  # title-case joining words
+    if _NOT_A_NAME.search(org):
+        return None
+    # "Australia's Department of Home Affairs" names the department
+    m = re.match(r"^(?P<place>[A-Z]\w+)'s\s+(?P<rest>.+)$", org)
+    if m and m["place"].lower() in _COUNTRIES and _ORG_WORDS.search(m["rest"]):
+        org = m["rest"]
+    has_org_word = bool(_ORG_WORDS.search(org))
+    if len(org) < 3 or _HONORIFIC.search(org) or (_GENERIC.match(org) and not has_org_word):
+        return None
+    if org.lower() in _COUNTRIES or org.lower() in _COMMON_WORDS:
+        return None
+    # A single capitalised word is taken as a brand unless it is a common word. A two-word
+    # name needs an organisation word or a place ("Aldi Australia"), because "First Last" is
+    # how people's names look; a compass point plus a place is a region, not an organisation.
+    local_arm = _PLACE_IN_NAME.search(org) and not _REGIONS.match(org)
+    company = has_org_word or local_arm or _COMPANY_ENDING.search(org)
+    if len(org.split()) == 2 and not company:
+        return None
+    return org
+
+
+def victims_from_headline(headline: str) -> list[str]:
+    """Organisations a headline names as victims, in order. Never a private individual."""
     text = headline.strip().rstrip(".")
-    for rx in (_LEAD, _AFTER):
+    text = text.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+    m = _PLURAL.search(text)
+    # "&" is left alone: it is usually part of one name ("Marks & Spencer")
+    names = re.split(r",\s*(?:and\s+)?|\s+and\s+", m["orgs"]) if m else []
+    known = [o for o in map(_acceptable, names) if o]
+    if known or len(names) > 1:  # keep the names we recognise; never join them into one
+        return known
+    m = _LOWER_BRAND.search(text)
+    if m:
+        return [m["org"]]
+    for rx in (_PEOPLE_OF, _STOLEN, _OWN_SHUTDOWN, _LEAD, _AFTER):
         m = rx.search(text)
-        if not m:
-            continue
-        org = m.group("org").strip(" -–—:,'")  # noqa: RUF001 - dashes are intended
-        has_org_word = bool(_ORG_WORDS.search(org))
-        if len(org) < 3 or _HONORIFIC.search(org) or (_GENERIC.match(org) and not has_org_word):
-            continue
-        if org.lower() in _COUNTRIES or org.lower() in _COMMON_WORDS:
-            continue
-        words = org.split()
-        # A single capitalised word is accepted only if it is not a common English word
-        # and looks like a brand (contains a capital after the first letter, a digit,
-        # or is followed by an organisation word); two-word names need an org word,
-        # because "First Last" is how people's names look.
-        if len(words) == 2 and not has_org_word:
-            continue
-        return org
-    return None
+        org = _acceptable(m["org"]) if m else None
+        if org:
+            return [org]
+    return []
+
+
+def victim_from_headline(headline: str) -> str | None:
+    return next(iter(victims_from_headline(headline)), None)
 
 
 _COMMON_WORDS = {

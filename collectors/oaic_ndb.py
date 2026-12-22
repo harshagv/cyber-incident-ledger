@@ -1,6 +1,6 @@
 """OAIC Notifiable Data Breaches reports (Australia).
 
-DISABLED in sources.yaml. The reports are aggregate statistics: they never name
+DISABLED in config/sources.yaml. The reports are aggregate statistics: they never name
 the entities that notified, so they cannot create or confirm an entry. The page
 is also behind a browser challenge we do not bypass. This module keeps the
 registry consistent and documents why; parse() validates the page and returns

@@ -295,7 +295,8 @@ def main(argv: list[str]) -> None:
     go("hhs_ocr", rec_hhs)
     go("vcdb", rec_vcdb)
     for cfg in configs:
-        if cfg.tier == 3 and cfg.enabled:
+        # outlets that do not allow reuse of their content have hand-written fixtures
+        if cfg.tier == 3 and cfg.enabled and cfg.store_headline:
             go(cfg.name, rec_feed, 6, True)
     (OUT / "RECORDED_AT").write_text(datetime.now(UTC).isoformat(timespec="seconds") + "\n")
 

@@ -1,0 +1,95 @@
+---
+// Where the named victims are: one circle per country, its area proportional to the number of
+// incidents. Drawn at build time with d3-geo (Equal Earth projection, Natural Earth 1:110m
+// boundaries from world-atlas), so the page ships an SVG and no map code.
+import { geoArea, geoEqualEarth, geoPath } from "d3-geo";
+import type { Feature, FeatureCollection, MultiPolygon, Polygon } from "geojson";
+import { feature } from "topojson-client";
+import type { GeometryCollection, Topology } from "topojson-specification";
+import countries from "i18n-iso-countries";
+import world from "world-atlas/countries-110m.json";
+// finer boundaries, only to place countries too small for the 1:110m map (Singapore, Malta ...)
+import worldFine from "world-atlas/countries-50m.json";
+import { countryName, formatNumber, incidents } from "../lib/data";
+
+type Shape = Feature<Polygon | MultiPolygon, { name: string }>;
+const topo = world as unknown as Topology<{ countries: GeometryCollection<{ name: string }> }>;
+const all = (feature(topo, topo.objects.countries) as FeatureCollection<Polygon | MultiPolygon, { name: string }>).features;
+const land = all.filter((f) => f.id !== "010"); // Antarctica holds no victims and half the height
+const W = 960;
+const H = 440;
+const projection = geoEqualEarth().fitSize([W, H], { type: "FeatureCollection", features: land });
+const path = geoPath(projection).digits(1);
+
+// incidents with at least one victim in each country (an incident counts once per country)
+const counts = new Map<string, number>();
+for (const inc of incidents) {
+  for (const iso2 of new Set(inc.victims.map((v) => v.country_iso2).filter((c): c is string => !!c))) {
+    counts.set(iso2, (counts.get(iso2) ?? 0) + 1);
+  }
+}
+const noCountry = incidents.filter((i) => i.victims.length > 0 && i.victims.every((v) => !v.country_iso2)).length;
+const fineTopo = worldFine as unknown as Topology<{ countries: GeometryCollection<{ name: string }> }>;
+const fine = (feature(fineTopo, fineTopo.objects.countries) as FeatureCollection<Polygon | MultiPolygon, { name: string }>).features;
+const byIso2 = new Map<string, Shape>();
+for (const f of [...fine, ...all]) {
+  // the 1:110m shape wins where both exist; the 1:50m one fills the gaps
+  const a2 = countries.numericToAlpha2(String(f.id));
+  if (a2) byIso2.set(a2, f as Shape);
+}
+// the circle sits on the country's largest landmass (mainland France, the contiguous US ...)
+const anchor = (f: Shape): [number, number] | null => {
+  const polys = f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates;
+  const biggest = polys
+    .map((coordinates) => ({ type: "Polygon" as const, coordinates }))
+    .sort((a, b) => geoArea(b) - geoArea(a))[0];
+  const c = path.centroid(biggest);
+  return Number.isFinite(c[0]) ? [Math.round(c[0] * 10) / 10, Math.round(c[1] * 10) / 10] : null;
+};
+const dots = [...counts]
+  .map(([iso2, n]) => {
+    const f = byIso2.get(iso2);
+    const xy = f ? anchor(f) : null;
+    return xy ? { iso2, n, name: countryName(iso2), cx: xy[0], cy: xy[1] } : null;
+  })
+  .filter((d): d is NonNullable<typeof d> => d !== null)
+  .sort((a, b) => b.n - a.n); // big circles first, so small ones are drawn on top
+const max = Math.max(...dots.map((d) => d.n), 1);
+const r = (n: number) => Math.round(Math.sqrt(n / max) * 36 * 10) / 10; // area is proportional to the count
+const word = (n: number) => `${formatNumber(n)} ${n === 1 ? "incident" : "incidents"}`;
+---
+<figure class="chart reveal map" aria-labelledby="map-t">
+  <h2 id="map-t">Where the victims are</h2>
+  <p class="chart-note">
+    Incidents with a named victim in each country; circle area is proportional to the count. Many entries,
+    such as exploited vulnerabilities, name no victim{noCountry > 0 && `, and ${noCountry} name victims but no country`}. Boundaries: Natural Earth.
+  </p>
+  <div class="map-frame">
+    <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label="World map of incidents by victim country">
+      <g class="map-land" aria-hidden="true">{land.map((f) => <path d={path(f) ?? ""} />)}</g>
+      <g class="map-dots">
+        {dots.map((d) => (
+          <circle
+            class="map-dot"
+            cx={d.cx}
+            cy={d.cy}
+            r={r(d.n)}
+            data-tip={`${d.name}: ${word(d.n)}`}
+            tabindex="0"
+            role="img"
+            aria-label={`${d.name}: ${word(d.n)}`}
+          />
+        ))}
+      </g>
+    </svg>
+  </div>
+  <details class="chart-table">
+    <summary>Show as a table</summary>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">Country</th><th scope="col" class="num">Incidents</th></tr></thead>
+        <tbody>{dots.map((d) => <tr><th scope="row">{d.name}</th><td class="num">{d.n}</td></tr>)}</tbody>
+      </table>
+    </div>
+  </details>
+</figure>

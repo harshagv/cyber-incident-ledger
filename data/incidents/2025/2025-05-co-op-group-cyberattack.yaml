@@ -1,0 +1,50 @@
+id: 2025-05-co-op-group-cyberattack
+title: Co-op Group cyberattack (DragonForce)
+date_disclosed: '2025-05-02'
+date_occurred: null
+date_precision: day
+victims:
+- name: Co-operative Group (Co-op)
+  sector: retail
+  country_iso2: GB
+affected_products: []
+incident_types:
+- ransomware
+- data-breach
+threat_actors:
+- name: DragonForce
+  aliases: []
+  attribution_source_url: >-
+    https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk
+  confidence: high
+cves: []
+records_affected: 6500000
+impact_summary: >-
+  The Co-op said on 2 May 2025 that hackers had extracted names and contact details of current and past
+  members; restricting its systems hit store stock and payments. The NCSC attributed the attack to the
+  DragonForce ransomware group and said data on all 6.5 million members was stolen.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C5
+- C8
+sources:
+- name: 'Co-op: Cyber incident update (2 May 2025)'
+  url: https://www.co-operative.coop/media/news-releases/cyber-incident-update
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Co-op: Cyber incident further update (14 May 2025)'
+  url: https://www.co-operative.coop/media/news-releases/cyber-incident-further-update
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'NCSC Annual Review 2025: the cyber threat to the UK'
+  url: >-
+    https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

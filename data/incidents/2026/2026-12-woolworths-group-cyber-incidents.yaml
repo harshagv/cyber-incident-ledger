@@ -1,0 +1,41 @@
+id: 2026-12-woolworths-group-cyber-incidents
+title: Woolworths Group customer database breach and systems shutdown
+date_disclosed: '2026-12-04'
+date_occurred: null
+date_precision: day
+victims:
+- name: Woolworths Group
+  sector: retail
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Woolworths Group said on 4 December 2026 that criminals had reached a customer database holding about
+  14 million Australian rewards records. A second intrusion on 8 December forced it to shut online shopping
+  in Australia and New Zealand, costing about A$180 million in sales by 13 December.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: Woolworths Group ASX announcement (4 December 2026)
+  url: >-
+    https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T12:00:00Z'
+- name: Woolworths Group ASX announcement (8 December 2026)
+  url: https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T12:00:00Z'
+- name: Woolworths Group ASX announcement (14 December 2026)
+  url: https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

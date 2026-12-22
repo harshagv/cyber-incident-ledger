@@ -104,6 +104,10 @@
     "records_affected": {
       "oneOf": [{ "type": "null" }, { "type": "integer", "minimum": 0, "maximum": 100000000000 }]
     },
+    "funds_stolen_usd": {
+      "description": "Funds or crypto-assets stolen, in US dollars at the time of the theft, as stated by the victim, a regulator or a government agency (criterion C9). Omitted when unknown.",
+      "oneOf": [{ "type": "null" }, { "type": "integer", "minimum": 0, "maximum": 1000000000000 }]
+    },
     "impact_summary": {
       "description": "At most 50 words, written for this project. Never copied text.",
       "type": "string",
@@ -127,7 +131,7 @@
       "type": "array",
       "minItems": 1,
       "uniqueItems": true,
-      "items": { "enum": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8"] }
+      "items": { "enum": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10"] }
     },
     "sources": {
       "type": "array",
@@ -172,6 +176,22 @@
       "description": "C6 entries must name a threat actor.",
       "if": { "properties": { "criteria_met": { "contains": { "const": "C6" } } }, "required": ["criteria_met"] },
       "then": { "properties": { "threat_actors": { "minItems": 1 } } }
+    },
+    {
+      "description": "C9 entries must be typed financial-theft and state at least US$100 million stolen.",
+      "if": { "properties": { "criteria_met": { "contains": { "const": "C9" } } }, "required": ["criteria_met"] },
+      "then": {
+        "required": ["funds_stolen_usd"],
+        "properties": {
+          "funds_stolen_usd": { "type": "integer", "minimum": 100000000 },
+          "incident_types": { "contains": { "const": "financial-theft" } }
+        }
+      }
+    },
+    {
+      "description": "C10 entries must name a government victim.",
+      "if": { "properties": { "criteria_met": { "contains": { "const": "C10" } } }, "required": ["criteria_met"] },
+      "then": { "properties": { "victims": { "contains": { "properties": { "sector": { "const": "government" } } } } } }
     },
     {
       "description": "C4 entries must be typed supply-chain.",

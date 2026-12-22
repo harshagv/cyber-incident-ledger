@@ -1,0 +1,42 @@
+id: 2026-07-origin-energy-customer-data-breach
+title: Origin Energy customer data breach
+date_disclosed: '2026-07-22'
+date_occurred: null
+date_precision: day
+victims:
+- name: Origin Energy
+  sector: energy
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 900000
+impact_summary: >-
+  Origin Energy said on 22 July 2026 that it was investigating a possible intrusion, and later confirmed
+  that data on about 900,000 current and former customers was accessed. It included contact details, birth
+  dates, account information and partial card or bank numbers. Police are investigating.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'Origin Energy: investigating potential security incident (22 July 2026)'
+  url: >-
+    https://www.originenergy.com.au/about/investors-media/origin-investigating-potential-security-incident/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-22T11:40:48Z'
+- name: Origin Energy ASX announcement (23 July 2026)
+  url: https://announcements.asx.com.au/asxpdf/20260723/pdf/071zt5x0qf90sq.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-22T11:40:48Z'
+- name: 'Origin Energy: further update (28 July 2026)'
+  url: >-
+    https://www.originenergy.com.au/about/investors-media/further-update-on-data-security-incident/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-22T11:40:48Z'
+first_seen: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T11:40:48Z'

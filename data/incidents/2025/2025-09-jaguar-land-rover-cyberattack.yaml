@@ -1,0 +1,50 @@
+id: 2025-09-jaguar-land-rover-cyberattack
+title: Jaguar Land Rover cyberattack and production shutdown
+date_disclosed: '2025-09-02'
+date_occurred: null
+date_precision: day
+victims:
+- name: Jaguar Land Rover
+  sector: manufacturing
+  country_iso2: GB
+affected_products: []
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Jaguar Land Rover shut down its systems after a cyber incident in early September 2025, halting vehicle
+  production for several weeks. The UK government backed a loan guarantee of up to £1.5 billion to support
+  its supply chain, and JLR booked £196 million of cyber-related costs in the quarter.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: 'JLR: Statement on cyber incident (2 September 2025)'
+  url: https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'Tata Motors stock exchange filing: update on JLR cyber incident (29 September 2025)'
+  url: >-
+    https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/NSEBSEJLRUPDATE-290925.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'GOV.UK: Government backs Jaguar Land Rover with £1.5 billion loan guarantee'
+  url: >-
+    https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: 'JLR Q2 FY26 results: performance impacted in challenging quarter'
+  url: >-
+    https://media.jaguarlandrover.com/news/2025/11/jlr-performance-impacted-challenging-quarter
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

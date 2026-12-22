@@ -4,28 +4,31 @@ A curated, sourced list of major cybersecurity incidents, from the Morris Worm t
 present. This file is generated from `data/incidents/` and is never edited by hand.
 Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md).
 
-**295 incidents** · last updated 2026-12-17 16:55 UTC (2026-12-18 03:55 AEDT)
+Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
+listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
+
+**370 incidents** · last updated 2026-12-20 22:36 UTC (2026-12-21 09:36 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
 | Severity | Entries |
 |---|---:|
 | critical | 7 |
-| high | 152 |
-| notable | 136 |
+| high | 207 |
+| notable | 156 |
 
 | Type | Entries |
 |---|---:|
-| exploited-vulnerability | 127 |
-| data-breach | 116 |
+| exploited-vulnerability | 168 |
+| data-breach | 140 |
+| ransomware | 39 |
 | malware | 33 |
-| ransomware | 27 |
-| supply-chain | 26 |
+| supply-chain | 28 |
+| other | 17 |
 | espionage | 16 |
-| other | 11 |
+| financial-theft | 5 |
 | zero-day-exploitation | 4 |
 | wiper | 3 |
-| financial-theft | 1 |
 | ddos | 1 |
 | misconfiguration | 1 |
 
@@ -48,170 +51,24 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 | 2019 | 1 |
 | 2020 | 1 |
 | 2021 | 4 |
-| 2022 | 2 |
-| 2023 | 3 |
-| 2024 | 6 |
-| 2025 | 96 |
-| 2026 | 161 |
+| 2022 | 4 |
+| 2023 | 5 |
+| 2024 | 10 |
+| 2025 | 117 |
+| 2026 | 207 |
 
 </details>
 
 ## Latest additions
 
-293 incident(s) added in the most recent run, newest first.
+2 incident(s) added in the most recent run, newest first.
 
-- **2026-12-17** · **Critical Vulnerability in Cisco ASA and FTD** · `exploited-vulnerability` · severity: **notable** · confirmed\
-  CERT-EU published an advisory on 17 December 2026 about active exploitation of a vulnerability: “Critical Vulnerability in Cisco ASA and FTD”.\
-  Sources: [1](https://cert.europa.eu/publications/security-advisories/2026-028/ "2026-028: Critical Vulnerability in Cisco ASA and FTD")
-- **2026-12-16** · **Exploited Zyxel Multiple Firewalls Improper Authentication Vulnerability (CVE-2022-0342)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2022-0342\
-  CISA added CVE-2022-0342 in Zyxel Multiple Firewalls to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-0342 "CISA KEV: CVE-2022-0342") [2](https://nvd.nist.gov/vuln/detail/CVE-2022-0342 "NVD: CVE-2022-0342")
-- **2026-12-16** · **Exploited Veeam Service Provider Console vulnerabilities (CVE-2026-58072, CVE-2026-58073)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-58072, CVE-2026-58073\
-  CISA added 2 vulnerabilities (CVE-2026-58072, CVE-2026-58073) in Veeam Service Provider Console to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-58072 "CISA KEV: CVE-2026-58072, CVE-2026-58073") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-58072 "NVD: CVE-2026-58072") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-58073 "NVD: CVE-2026-58073")
-- **2026-12-16** · **Exploited SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-120017)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-120017\
-  CISA added CVE-2026-120017 in SAP NetWeaver AS ABAP and ABAP Platform to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-120017 "CISA KEV: CVE-2026-120017") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-120017 "NVD: CVE-2026-120017") [3](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html "The Hacker News: Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts")
-- **2026-12-16** · **Exploited Google Chromium Out-of-Bounds Write Vulnerability (CVE-2024-3157)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-3157\
-  CISA added CVE-2024-3157 in Google Chromium to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-3157 "CISA KEV: CVE-2024-3157") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-3157 "NVD: CVE-2024-3157")
-- **2026-12-16** · **Exploited Fortinet FortiWeb Path Traversal Vulnerability (CVE-2026-142383)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-142383\
-  CISA added CVE-2026-142383 in Fortinet FortiWeb to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-142383 "CISA KEV: CVE-2026-142383") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-142383 "NVD: CVE-2026-142383") [3](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html "The Hacker News: Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching")
-- **2026-12-16** · **Exploited Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD)... (CVE-2026-131524)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-131524\
-  CISA added CVE-2026-131524 in Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-131524 "CISA KEV: CVE-2026-131524") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-131524 "NVD: CVE-2026-131524") [3](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html "The Hacker News: Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls")
-- **2026-12-16** · **Exploited Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (CVE-2024-38474)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-38474\
-  CISA added CVE-2024-38474 in Apache HTTP Server to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-38474 "CISA KEV: CVE-2024-38474") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-38474 "NVD: CVE-2024-38474")
-- **2026-12-15** · **Exploited Broadcom VMware vCenter Server Improper Authentication Vulnerability (CVE-2026-123903)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-123903\
-  CISA added CVE-2026-123903 in Broadcom VMware vCenter Server to its Known Exploited Vulnerabilities catalog on 15 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-123903 "CISA KEV: CVE-2026-123903") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-123903 "NVD: CVE-2026-123903") [3](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html "The Hacker News: CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks")
-- **2026-12-10** · **Exploited Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-147577\
-  CISA added CVE-2026-147577 in Fortinet FortiAnalyzer and FortiManager to its Known Exploited Vulnerabilities catalog on 10 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-147577 "CISA KEV: CVE-2026-147577") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-147577 "NVD: CVE-2026-147577")
-- **2026-12-10** · **Critical Vulnerability in F5 BIG-IP Access Policy Manager** · `exploited-vulnerability` · severity: **notable** · confirmed\
-  CERT-EU published an advisory on 10 December 2026 about active exploitation of a vulnerability: “Critical Vulnerability in F5 BIG-IP Access Policy Manager”.\
-  Sources: [1](https://cert.europa.eu/publications/security-advisories/2026-025/ "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager")
-- **2026-12-10** · **Critical Code Injection Vulnerability in Cisco Secure Email Gateway** · `exploited-vulnerability` · severity: **notable** · confirmed\
-  CERT-EU published an advisory on 10 December 2026 about active exploitation of a vulnerability: “Critical Code Injection Vulnerability in Cisco Secure Email Gateway”.\
-  Sources: [1](https://cert.europa.eu/publications/security-advisories/2026-026/ "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway")
-- **2026-12-09** · **Exploited Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)** · `exploited-vulnerability` `ransomware` `data-breach` · severity: **high** · confirmed · CVE-2026-142748, CVE-2026-145705, CVE-2026-105519\
-  CISA added CVE-2026-142748 in Microsoft .NET Framework to its Known Exploited Vulnerabilities catalog on 9 December 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-142748 "CISA KEV: CVE-2026-142748") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-142748 "NVD: CVE-2026-142748") [3](https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET") [4](https://cert.europa.eu/publications/security-advisories/2026-024/ "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys") [5](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145705 "CISA KEV: CVE-2026-145705") [6](https://nvd.nist.gov/vuln/detail/CVE-2026-145705 "NVD: CVE-2026-145705") [7](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-105519 "CISA KEV: CVE-2026-105519") [8](https://nvd.nist.gov/vuln/detail/CVE-2026-105519 "NVD: CVE-2026-105519") [9](https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation "Dark Reading: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation") [10](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html "The Hacker News: Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers") [11](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html "The Hacker News: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers")
-- **2026-12-09** · **Exploited F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')... (CVE-2026-145717)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-145717\
-  CISA added CVE-2026-145717 in F5 BIG-IP APM to its Known Exploited Vulnerabilities catalog on 9 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145717 "CISA KEV: CVE-2026-145717") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-145717 "NVD: CVE-2026-145717")
-- **2026-12-07** · **Exploited Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)... (CVE-2026-145693)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-145693\
-  CISA added CVE-2026-145693 in Microsoft Exchange Server to its Known Exploited Vulnerabilities catalog on 7 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145693 "CISA KEV: CVE-2026-145693") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-145693 "NVD: CVE-2026-145693") [3](https://cert.europa.eu/publications/security-advisories/2026-023/ "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server")
-- **2026-12-07** · **DoorDash data breach** · `data-breach` · severity: **high** · confirmed · 273,905,108 records\
-  Have I Been Pwned added a breach of DoorDash covering 273,905,108 accounts on 7 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 22 October 2026.\
-  Sources: [1](https://haveibeenpwned.com/Breach/DoorDash2026 "Have I Been Pwned: DoorDash") [2](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident "DoorDash disclosure")
-- **2026-12-04** · **Exploited Microsoft Azure API Management Incorrect Authorization Vulnerability (CVE-2026-139934)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-139934\
-  CISA added CVE-2026-139934 in Microsoft Azure API Management (APIM) to its Known Exploited Vulnerabilities catalog on 4 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-139934 "CISA KEV: CVE-2026-139934") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-139934 "NVD: CVE-2026-139934")
-- **2026-11-20** · **Exploited VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-123890)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-123890\
-  CISA added CVE-2026-123890 in Broadcom VMware vCenter to its Known Exploited Vulnerabilities catalog on 20 November 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-123890 "CISA KEV: CVE-2026-123890") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-123890 "NVD: CVE-2026-123890")
-- **2026-11-20** · **Exploited Cisco Expressway Series Use of Hard-coded Credentials Vulnerability (CVE-2026-76466)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-76466\
-  CISA added CVE-2026-76466 in Cisco Expressway Series to its Known Exploited Vulnerabilities catalog on 20 November 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76466 "CISA KEV: CVE-2026-76466") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-76466 "NVD: CVE-2026-76466")
-- **2026-11-20** · **Careers360 data breach** · `data-breach` · severity: **notable** · confirmed · 3,609,421 records\
-  Have I Been Pwned added a breach of Careers360 covering 3,609,421 accounts on 20 November 2026; exposed data included academic records, castes and email addresses. The breach dates from 14 November 2026.\
-  Sources: [1](https://haveibeenpwned.com/Breach/Careers360 "Have I Been Pwned: Careers360")
-- **2026-11-13** · **MPOWERHealth Holdings LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,831,295 records\
-  MPOWERHealth Holdings LLC, a business associate, reported a breach affecting 1,831,295 people to the US health regulator (HHS OCR) on 13 November 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: MPOWERHealth Holdings LLC")
-- **2026-11-11** · **YouHack data breach** · `data-breach` · severity: **notable** · confirmed · 7,160,849 records\
-  Have I Been Pwned added a breach of YouHack covering 7,160,849 accounts on 11 November 2026; exposed data included email addresses, ip addresses and passwords. The breach dates from 29 May 2013.\
-  Sources: [1](https://haveibeenpwned.com/Breach/YouHack "Have I Been Pwned: YouHack")
-- **2026-11-11** · **СберСпасибо (SberSpasibo) data breach** · `data-breach` · severity: **notable** · confirmed · 3,288,711 records\
-  Have I Been Pwned added a breach of СберСпасибо (SberSpasibo) covering 3,288,711 accounts on 11 November 2026; exposed data included bank card numbers, dates of birth and email addresses. The breach dates from 9 March 2023.\
-  Sources: [1](https://haveibeenpwned.com/Breach/SberSpasibo "Have I Been Pwned: СберСпасибо SberSpasibo")
-- **2026-11-06** · **Premise Health Holding Corp. health data breach** · `data-breach` · severity: **notable** · confirmed · 2,760,000 records\
-  Premise Health Holding Corp., a business associate, reported a breach affecting 2,760,000 people to the US health regulator (HHS OCR) on 6 November 2026. The report lists the breach type as unauthorized access/disclosure.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Premise Health Holding Corp.")
-- **2026-11-05** · **Proliance Surgeons Inc., P.S. health data breach** · `data-breach` · severity: **notable** · confirmed · 1,950,798 records\
-  Proliance Surgeons Inc., P.S., a healthcare provider, reported a breach affecting 1,950,798 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Proliance Surgeons Inc., P.S.")
-- **2026-11-05** · **Park Dental Partners, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 1,276,335 records\
-  Park Dental Partners, Inc., a business associate, reported a breach affecting 1,276,335 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Park Dental Partners, Inc.")
-- **2026-11-04** · **RevSpring, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 2,231,237 records\
-  RevSpring, Inc., a business associate, reported a breach affecting 2,231,237 people to the US health regulator (HHS OCR) on 4 November 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: RevSpring, Inc.")
-- **2026-10-29** · **Marathon Health health data breach** · `data-breach` · severity: **notable** · confirmed · 5,687,724 records\
-  Marathon Health, a business associate, reported a breach affecting 5,687,724 people to the US health regulator (HHS OCR) on 29 October 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Marathon Health") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/FA359F85-EB6E-4A0D-A8C4-11636711DA0E.json "VCDB incident fa359f85: Marathon Health")
-- **2026-10-29** · **Exploited GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability (CVE-2026-97229)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-97229\
-  CISA added CVE-2026-97229 in GitLab Community Edition and Enterprise Edition to its Known Exploited Vulnerabilities catalog on 29 October 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-97229 "CISA KEV: CVE-2026-97229") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-97229 "NVD: CVE-2026-97229")
-- **2026-10-27** · **Exploited Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability (CVE-2026-48356)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-48356\
-  CISA added CVE-2026-48356 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 27 October 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-48356 "CISA KEV: CVE-2026-48356") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-48356 "NVD: CVE-2026-48356")
-- **2026-10-19** · **\#StopRansomware: SafePay Ransomware** · `ransomware` · severity: **notable** · confirmed · CVE-2020-3259, CVE-2023-20269, CVE-2023-27532, CVE-2024-40711, CVE-2024-40766\
-  CISA published an advisory on 19 October 2026 about ransomware activity: “#StopRansomware: SafePay Ransomware”.\
-  Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a "#StopRansomware: SafePay Ransomware")
-- **2026-10-16** · **Central Ohio Primary Care Physicians, Inc. (COPC) health data breach** · `data-breach` · severity: **notable** · confirmed · 1,351,650 records\
-  Central Ohio Primary Care Physicians, Inc. (COPC), a healthcare provider, reported a breach affecting 1,351,650 people to the US health regulator (HHS OCR) on 16 October 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Central Ohio Primary Care Physicians, Inc. COPC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/C58B1CA8-3D70-48E0-9E40-C6A0B6A04759.json "VCDB incident c58b1ca8: Central Ohio Primary Care Physicians, Inc.")
-- **2026-10-14** · **Exploited Cisco Secure Email Gateway Relative Path Traversal Vulnerability (CVE-2026-76519)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-76519\
-  CISA added CVE-2026-76519 in Cisco Secure Email Gateway to its Known Exploited Vulnerabilities catalog on 14 October 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76519 "CISA KEV: CVE-2026-76519") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-76519 "NVD: CVE-2026-76519")
-- **2026-10-08** · **China-linked malicious actors called out by UK and international partners for targeting sensitive data globally** · `espionage` · severity: **notable** · confirmed\
-  NCSC-UK published an advisory on 8 October 2026 about a state-linked intrusion campaign: “China-linked malicious actors called out by UK and international partners for targeting sensitive data globally”. The advisory attributes the activity to China-linked actors.\
-  Sources: [1](https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data "China-linked malicious actors called out by UK and international partners for targeting sensitive data globally")
-- **2026-10-07** · **Angel One data breach** · `data-breach` · severity: **notable** · confirmed · 6,765,054 records\
-  Have I Been Pwned added a breach of Angel One covering 6,765,054 accounts on 7 October 2026; exposed data included bank account numbers, dates of birth and email addresses. The breach dates from 1 April 2023.\
-  Sources: [1](https://haveibeenpwned.com/Breach/AngelOne "Have I Been Pwned: Angel One")
-- **2026-10-03** · **iRhythm Technologies, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 8,179,772 records\
-  iRhythm Technologies, Inc., a healthcare provider, reported a breach affecting 8,179,772 people to the US health regulator (HHS OCR) on 3 October 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: iRhythm Technologies, Inc.") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/17418A2C-85E4-4A4E-A3D4-5633AFA4B2B4.json "VCDB incident 17418a2c: iRhythm Technologies, Inc.")
-- **2026-10-01** · **Exploited Fortinet FortiMail Path Traversal Vulnerability (CVE-2026-104286)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-104286\
-  CISA added CVE-2026-104286 in Fortinet FortiMail to its Known Exploited Vulnerabilities catalog on 1 October 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-104286 "CISA KEV: CVE-2026-104286") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-104286 "NVD: CVE-2026-104286")
-- **2026-09-30** · **Exploited Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability (CVE-2026-76504)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-76504\
-  CISA added CVE-2026-76504 in Cisco Catalyst SD-WAN Manager to its Known Exploited Vulnerabilities catalog on 30 September 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76504 "CISA KEV: CVE-2026-76504") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-76504 "NVD: CVE-2026-76504")
-- **2026-09-28** · **Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway** · `exploited-vulnerability` · severity: **notable** · confirmed\
-  NCSC-UK published an advisory on 28 September 2026 about active exploitation of a vulnerability: “Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway”.\
-  Sources: [1](https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway")
-- **2026-09-27** · **Exploited Citrix NetScaler vulnerabilities (CVE-2026-88771, CVE-2026-88772)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-88771, CVE-2026-88772\
-  CISA added 2 vulnerabilities (CVE-2026-88771, CVE-2026-88772) in Citrix NetScaler to its Known Exploited Vulnerabilities catalog on 27 September 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-88771 "CISA KEV: CVE-2026-88771, CVE-2026-88772") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-88771 "NVD: CVE-2026-88771") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-88772 "NVD: CVE-2026-88772")
-- **2026-09-24** · **Exploited Adobe Commerce and Magento Incorrect Authorization Vulnerability (CVE-2026-71362)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-71362\
-  CISA added CVE-2026-71362 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 24 September 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-71362 "CISA KEV: CVE-2026-71362") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-71362 "NVD: CVE-2026-71362")
-- **2026-09-22** · **LimeLeads data breach** · `data-breach` · severity: **notable** · confirmed · 17,838,396 records\
-  Have I Been Pwned added a breach of LimeLeads covering 17,838,396 accounts on 22 September 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 1 August 2019.\
-  Sources: [1](https://haveibeenpwned.com/Breach/LimeLeads "Have I Been Pwned: LimeLeads")
-- **2026-09-22** · **Exploited F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability (CVE-2026-94127)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-94127\
-  CISA added CVE-2026-94127 in F5 BIG-IP APM to its Known Exploited Vulnerabilities catalog on 22 September 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-94127 "CISA KEV: CVE-2026-94127") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-94127 "NVD: CVE-2026-94127")
-- **2026-09-22** · **Exploited Check Point Multiple Products vulnerabilities (CVE-2026-85102, CVE-2026-93616)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-85102, CVE-2026-93616\
-  CISA added 2 vulnerabilities (CVE-2026-85102, CVE-2026-93616) in Check Point Multiple Products to its Known Exploited Vulnerabilities catalog on 22 September 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-85102 "CISA KEV: CVE-2026-85102, CVE-2026-93616") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-85102 "NVD: CVE-2026-85102") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-93616 "NVD: CVE-2026-93616")
-- **2026-09-21** · **Burger King Russia data breach** · `data-breach` · severity: **notable** · confirmed · 3,155,792 records\
-  Have I Been Pwned added a breach of Burger King Russia covering 3,155,792 accounts on 21 September 2026; exposed data included dates of birth, email addresses and genders. The breach dates from 25 August 2024.\
-  Sources: [1](https://haveibeenpwned.com/Breach/BurgerKingRussia "Have I Been Pwned: Burger King Russia")
-- **2026-09-18** · **Exploited Linux Kernel vulnerabilities (CVE-2025-39682, CVE-2025-39964, CVE-2026-53266)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-39682, CVE-2025-39964, CVE-2026-53266\
-  CISA added 3 vulnerabilities (CVE-2025-39682, CVE-2025-39964, CVE-2026-53266) in Linux Kernel to its Known Exploited Vulnerabilities catalog on 18 September 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-39682 "CISA KEV: CVE-2025-39682, CVE-2025-39964, CVE-2026-53266") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-39682 "NVD: CVE-2025-39682") [3](https://nvd.nist.gov/vuln/detail/CVE-2025-39964 "NVD: CVE-2025-39964") [4](https://nvd.nist.gov/vuln/detail/CVE-2026-53266 "NVD: CVE-2026-53266")
-- **2026-09-16** · **Exploited Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability (CVE-2026-76460)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-76460\
-  CISA added CVE-2026-76460 in Cisco Identity Services Engine to its Known Exploited Vulnerabilities catalog on 16 September 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76460 "CISA KEV: CVE-2026-76460") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-76460 "NVD: CVE-2026-76460")
-- **2026-09-15** · **Iranian cyber targeting of dissidents, activists and journalists** · `espionage` · severity: **notable** · confirmed\
-  NCSC-UK published an advisory on 15 September 2026 about a state-linked intrusion campaign: “Iranian cyber targeting of dissidents, activists and journalists”. The advisory attributes the activity to Iran-linked actors.\
-  Sources: [1](https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists "Iranian cyber targeting of dissidents, activists and journalists")
-- **2026-09-13** · **Chess.com data breach** · `data-breach` · severity: **notable** · confirmed · 4,653,212 records\
-  Have I Been Pwned added a breach of Chess.com covering 4,653,212 accounts on 13 September 2026; exposed data included email addresses, geographic locations and names. The breach dates from 3 August 2026.\
-  Sources: [1](https://haveibeenpwned.com/Breach/Chess2026 "Have I Been Pwned: Chess.com")
-- **2026-09-11** · **Exploited GitLab Community Edition and Enterprise Edition Path Traversal Vulnerability (CVE-2026-85706)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-85706\
-  CISA added CVE-2026-85706 in GitLab Community Edition and Enterprise Edition to its Known Exploited Vulnerabilities catalog on 11 September 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-85706 "CISA KEV: CVE-2026-85706") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-85706 "NVD: CVE-2026-85706")
-
-…and 243 more, listed in the ledger below.
+- **2026-12-20** · **Nestlé data breach** · `data-breach` · severity: **notable** · confirmed · 1,048,287 records\
+  Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.\
+  Sources: [1](https://haveibeenpwned.com/Breach/Nestle "Have I Been Pwned: Nestlé") [2](https://www.nestle.com/media/news/cyber-security-incident-december-2026 "Nestlé disclosure")
+- **2026-11-14** · **Prism Medical Products, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,326,066 records\
+  Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Prism Medical Products, LLC")
 
 ## Contents (oldest first)
 
@@ -232,11 +89,11 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - [2019](#2019) (1): [July](#july-2019)
 - [2020](#2020) (1): [December](#december-2020)
 - [2021](#2021) (4): [March](#march-2021), [May](#may-2021), [July](#july-2021), [December](#december-2021)
-- [2022](#2022) (2): [September](#september-2022), [October](#october-2022)
-- [2023](#2023) (3): [March](#march-2023), [June](#june-2023)
-- [2024](#2024) (6): [February](#february-2024), [March](#march-2024), [June](#june-2024), [July](#july-2024), [December](#december-2024)
-- [2025](#2025) (96): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
-- [2026](#2026) (161): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
+- [2022](#2022) (4): [March](#march-2022), [September](#september-2022), [October](#october-2022)
+- [2023](#2023) (5): [March](#march-2023), [June](#june-2023), [September](#september-2023)
+- [2024](#2024) (10): [February](#february-2024), [March](#march-2024), [May](#may-2024), [June](#june-2024), [July](#july-2024), [August](#august-2024), [December](#december-2024)
+- [2025](#2025) (117): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
+- [2026](#2026) (207): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
 
 ## 1988
 
@@ -436,8 +293,17 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 
 ## 2022
 
+### March 2022
+
+- **2022-03-29** · **Ronin network bridge theft (Lazarus Group)** · `financial-theft` · severity: **high** · confirmed\
+  Attackers drained about US$620 million in cryptocurrency from the Ronin network bridge behind the Axie Infinity game, a theft reported on 29 March 2022. The FBI attributed it to North Korea's Lazarus Group; the US Treasury later traced part of the proceeds through the Tornado Cash mixer.\
+  Sources: [1](https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea "FBI statement on attribution of malicious cyber activity posed by the DPRK 14 April 2022") [2](https://home.treasury.gov/news/press-releases/jy1702 "US Treasury: designation of a Tornado Cash co-founder Ronin bridge proceeds")
+
 ### September 2022
 
+- **2022-09-15** · **Uber internal systems breach (Lapsus$)** · `data-breach` · severity: **high** · confirmed\
+  In September 2022 an attacker using a contractor's stolen password, after the contractor accepted a repeated two-factor prompt, reached Uber's internal tools, posted in company Slack and downloaded some internal messages. Uber linked the attacker to the Lapsus$ group and found no access to its public-facing production systems.\
+  Sources: [1](https://www.uber.com/newsroom/security-update/ "Uber newsroom: Security update from 15 September 2022") [2](https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm "Uber SEC Form 8-K, exhibit 99.1 19 September 2022")
 - **2022-09-22** · **Optus customer data breach** · `data-breach` · severity: **high** · confirmed · 9,500,000 records\
   Australian telecommunications company Optus disclosed unauthorised access to personal information of current, former and prospective customers, some of which was later released. The Information Commissioner took civil penalty action, alleging privacy failures affecting about 9.5 million Australians.\
   Sources: [1](https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus "OAIC: Australian Information Commissioner takes civil penalty action against Optus")
@@ -465,6 +331,15 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
   The CL0P extortion group exploited a SQL injection zero-day in the MOVEit Transfer file-sharing product from late May 2023, installing a web shell and stealing data from organisations that used it.\
   Sources: [1](https://www.cisa.gov/news-events/alerts/2023/06/01/progress-software-releases-security-advisory-moveit-transfer "CISA: Progress Software releases security advisory for MOVEit Transfer") [2](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a "CISA and FBI advisory AA23-158A: CL0P exploits CVE-2023-34362")
 
+### September 2023
+
+- **2023-09-12** · **MGM Resorts cyberattack** · `data-breach` · severity: **high** · confirmed\
+  MGM Resorts shut down systems after an intrusion in September 2023, disrupting its US casino resorts. Its SEC filing estimated about US$100 million of lost earnings and said attackers took personal details of some earlier customers.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/789570/000119312523233855/d502352dex991.htm "MGM Resorts SEC Form 8-K, exhibit 99.1 12 September 2023") [2](https://www.sec.gov/Archives/edgar/data/789570/000119312523251667/d461062d8k.htm "MGM Resorts SEC Form 8-K 5 October 2023")
+- **2023-09-14** · **Caesars Entertainment loyalty program database theft** · `data-breach` · severity: **high** · confirmed\
+  Caesars Entertainment told the SEC in September 2023 that a social-engineering attack on an outsourced IT support vendor let an intruder copy its loyalty program database, including driver's licence or Social Security numbers for many members. Its casinos and online gaming were not disrupted.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm "Caesars Entertainment SEC Form 8-K 14 September 2023")
+
 ## 2024
 
 ### February 2024
@@ -479,6 +354,12 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
   A backdoor hidden in xz Utils releases 5.6.0 and 5.6.1 targeted SSH servers on some Linux distributions. A developer noticed sshd using unusual CPU time, traced it to liblzma and reported it before the code reached most stable releases.\
   Sources: [1](https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094 "CISA: Reported supply chain compromise affecting XZ Utils CVE-2024-3094") [2](https://www.openwall.com/lists/oss-security/2024/03/29/4 "oss-security: backdoor in upstream xz/liblzma") [3](https://techcommunity.microsoft.com/t5/microsoft-defender-vulnerability/microsoft-faq-and-guidance-for-xz-utils-backdoor/ba-p/4101961 "Microsoft: FAQ and guidance for XZ Utils backdoor") [4](https://nvd.nist.gov/vuln/detail/CVE-2024-3094 "NVD: CVE-2024-3094")
 
+### May 2024
+
+- **2024-05-31** · **Ticketmaster customer data theft** · `data-breach` · severity: **high** · confirmed\
+  Live Nation said on 31 May 2024 that on 20 May it had found unauthorised activity in a third-party cloud database holding mostly Ticketmaster data, after a criminal offered alleged user data for sale. It notified law enforcement and began notifying regulators and affected users.\
+  Sources: [1](https://investors.livenationentertainment.com/sec-filings/all-sec-filings/content/0001335258-24-000081/0001335258-24-000081.pdf "Live Nation Entertainment SEC Form 8-K 31 May 2024")
+
 ### June 2024
 
 - **2024-06-02** · **Data theft from Snowflake customer accounts (UNC5537)** · `data-breach` · severity: **high** · confirmed\
@@ -487,12 +368,24 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 
 ### July 2024
 
+- **2024-07-12** · **AT&amp;T call and text records theft** · `data-breach` · severity: **high** · confirmed\
+  AT&amp;T disclosed on 12 July 2024 that attackers had copied, from its workspace on a third-party cloud platform, records of calls and texts made by nearly all its wireless customers in mid-2022. The records held phone numbers and call counts, not call content or names.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm "AT&T SEC Form 8-K, Item 1.05 12 July 2024")
 - **2024-07-19** · **CrowdStrike Falcon update causes global Windows outage** · `other` · severity: **high** · confirmed\
   A faulty content update to CrowdStrike's Falcon sensor crashed about 8.5 million Windows devices worldwide. It was not a cyberattack, but it is included as a landmark for showing how one security vendor's update could halt critical services.\
   Sources: [1](https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update "CISA: Widespread IT outage due to CrowdStrike update") [2](https://www.crowdstrike.com/falcon-content-update-remediation-and-guidance-hub/ "CrowdStrike: Falcon content update remediation and guidance hub") [3](https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/ "Microsoft: Helping our customers through the CrowdStrike outage")
 
+### August 2024
+
+- **2024-08** · **National Public Data breach** · `data-breach` · severity: **high** · confirmed\
+  National Public Data, a US background-check data broker, told affected people in 2024 that an attacker had tried to reach its data in late December 2023, with leaks following during 2024. The exposed records held names, email and postal addresses, phone numbers and Social Security numbers.\
+  Sources: [1](https://oag.ca.gov/system/files/NPD%20Breach%20Notification%20Letter%208_10.pdf "National Public Data breach notice copy filed with the California Attorney General")
+
 ### December 2024
 
+- **2024-12-19** · **Exploited BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) Command Injection Vulnerability (CVE-2024-12356)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-12356\
+  CISA added CVE-2024-12356 in BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) to its Known Exploited Vulnerabilities catalog on 19 December 2024, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-12356 "CISA KEV: CVE-2024-12356") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-12356 "NVD: CVE-2024-12356")
 - **2024-12-19** · **Young Living Essential Oils data breach** · `data-breach` · severity: **notable** · confirmed · 1,128,951 records\
   Have I Been Pwned added a breach of Young Living Essential Oils covering 1,128,951 accounts on 19 December 2024; exposed data included dates of birth, email addresses and geographic locations. The breach dates from 11 December 2024.\
   Sources: [1](https://haveibeenpwned.com/Breach/YoungLivingEssentialOils "Have I Been Pwned: Young Living Essential Oils")
@@ -534,12 +427,21 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 
 ### February 2025
 
+- **2025-02** · **Bybit exchange theft of about US$1.5 billion (TraderTraitor)** · `financial-theft` · severity: **high** · confirmed\
+  About US$1.5 billion in virtual assets was stolen from the Bybit cryptocurrency exchange on or about 21 February 2025. The FBI attributed the theft to North Korea's TraderTraitor activity and asked exchanges and other services to block addresses used to launder it.\
+  Sources: [1](https://www.ic3.gov/PSA/2025/PSA250226 "FBI PSA I-022625-PSA: North Korea responsible for $1.5 billion Bybit hack")
 - **2025-02-03** · **1win data breach** · `data-breach` · severity: **notable** · confirmed · 96,166,543 records\
   Have I Been Pwned added a breach of 1win covering 96,166,543 accounts on 3 February 2025; exposed data included dates of birth, email addresses and geographic locations. The breach dates from 2 November 2024.\
   Sources: [1](https://haveibeenpwned.com/Breach/1win "Have I Been Pwned: 1win")
+- **2025-02-06** · **Exploited CyberoamOS (CROS) SQL Injection Vulnerability (CVE-2020-29574)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2020-29574\
+  CISA added CVE-2020-29574 in Sophos CyberoamOS to its Known Exploited Vulnerabilities catalog on 6 February 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-29574 "CISA KEV: CVE-2020-29574") [2](https://nvd.nist.gov/vuln/detail/CVE-2020-29574 "NVD: CVE-2020-29574")
 - **2025-02-06** · **Exploited Microsoft Outlook Improper Input Validation Vulnerability (CVE-2024-21413)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-21413\
   CISA added CVE-2024-21413 in Microsoft Office Outlook to its Known Exploited Vulnerabilities catalog on 6 February 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-21413 "CISA KEV: CVE-2024-21413") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-21413 "NVD: CVE-2024-21413")
+- **2025-02-06** · **Exploited Sophos XG Firewall Buffer Overflow Vulnerability (CVE-2020-15069)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2020-15069\
+  CISA added CVE-2020-15069 in Sophos XG Firewall to its Known Exploited Vulnerabilities catalog on 6 February 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-15069 "CISA KEV: CVE-2020-15069") [2](https://nvd.nist.gov/vuln/detail/CVE-2020-15069 "NVD: CVE-2020-15069")
 - **2025-02-06** · **Thermomix Recipe World Forum data breach** · `data-breach` · severity: **notable** · confirmed · 3,123,439 records\
   Have I Been Pwned added a breach of Thermomix Recipe World Forum covering 3,123,439 accounts on 6 February 2025; exposed data included bios, dates of birth and email addresses. The breach dates from 30 January 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/Thermomix "Have I Been Pwned: Thermomix Recipe World Forum")
@@ -564,6 +466,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-02-25** · **Exploited Microsoft Partner Center Improper Access Control Vulnerability (CVE-2024-49035)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-49035\
   CISA added CVE-2024-49035 in Microsoft Partner Center to its Known Exploited Vulnerabilities catalog on 25 February 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-49035 "CISA KEV: CVE-2024-49035") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-49035 "NVD: CVE-2024-49035")
+- **2025-02-25** · **Exploited Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability (CVE-2023-34192)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2023-34192\
+  CISA added CVE-2023-34192 in Synacor Zimbra Collaboration Suite (ZCS) to its Known Exploited Vulnerabilities catalog on 25 February 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2023-34192 "CISA KEV: CVE-2023-34192") [2](https://nvd.nist.gov/vuln/detail/CVE-2023-34192 "NVD: CVE-2023-34192")
 
 ### March 2025
 
@@ -594,6 +499,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-04-04** · **Exploited Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability (CVE-2025-22457)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-22457\
   CISA added CVE-2025-22457 in Ivanti Connect Secure, Policy Secure, and ZTA Gateways to its Known Exploited Vulnerabilities catalog on 4 April 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-22457 "CISA KEV: CVE-2025-22457") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-22457 "NVD: CVE-2025-22457")
+- **2025-04-07** · **Exploited CrushFTP Authentication Bypass Vulnerability (CVE-2025-31161)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-31161\
+  CISA added CVE-2025-31161 in CrushFTP CrushFTP to its Known Exploited Vulnerabilities catalog on 7 April 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-31161 "CISA KEV: CVE-2025-31161") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-31161 "NVD: CVE-2025-31161")
 - **2025-04-08** · **Boulanger data breach** · `data-breach` · severity: **notable** · confirmed · 2,077,078 records\
   Have I Been Pwned added a breach of Boulanger covering 2,077,078 accounts on 8 April 2025; exposed data included email addresses, geographic locations and latitude and longitude pairs. The breach dates from 6 September 2024.\
   Sources: [1](https://haveibeenpwned.com/Breach/Boulanger "Have I Been Pwned: Boulanger")
@@ -603,6 +511,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-04-22** · **Compromised xrpl.js versions 4.2.1, 4.2.2, 4.2.3, 4.2.4, and 2.14.2** · `supply-chain` `malware` · severity: **notable** · confirmed · CVE-2025-32965\
   GitHub's advisory database recorded malicious code inserted into xrpl on npm (CVE-2025-32965), published 22 April 2025. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
   Sources: [1](https://github.com/advisories/GHSA-33qr-m49q-rxfx "GHSA-33qr-m49q-rxfx: Compromised xrpl.js versions 4.2.1, 4.2.2, 4.2.3, 4.2.4, and 2.14.2")
+- **2025-04-22** · **Marks &amp; Spencer cyberattack** · `ransomware` `data-breach` · severity: **high** · confirmed\
+  Marks &amp; Spencer disclosed a cyber incident on 22 April 2025 and suspended contactless payments and click-and-collect while moving some processes offline. Customer contact details, birth dates and order history were taken. The NCSC called it a ransomware attack; M&amp;S booked £101.6 million of direct costs.\
+  Sources: [1](https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905 "Marks and Spencer Group RNS: Cyber incident update 22 April 2025") [2](https://corporate.marksandspencer.com/newsroom/press-releases/cyber-incident-further-update "Marks and Spencer: Cyber incident further update") [3](https://corporate.marksandspencer.com/cyber-update "Marks and Spencer: Cyber update for customers") [4](https://corporate.marksandspencer.com/sites/marksandspencer/files/2025-11/marks-and-spencer-hy-2526-rns.pdf "Marks and Spencer Group half-year results 2025/26") [5](https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk "NCSC Annual Review 2025: the cyber threat to the UK")
 - **2025-04-29** · **Exploited SAP NetWeaver Unrestricted File Upload Vulnerability (CVE-2025-31324)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-31324\
   CISA added CVE-2025-31324 in SAP NetWeaver to its Known Exploited Vulnerabilities catalog on 29 April 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-31324 "CISA KEV: CVE-2025-31324") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-31324 "NVD: CVE-2025-31324")
@@ -612,6 +523,12 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-05-01** · **Exploited Apache HTTP Server Improper Escaping of Output Vulnerability (CVE-2024-38475)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-38475\
   CISA added CVE-2024-38475 in Apache HTTP Server to its Known Exploited Vulnerabilities catalog on 1 May 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-38475 "CISA KEV: CVE-2024-38475") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-38475 "NVD: CVE-2024-38475")
+- **2025-05-02** · **Co-op Group cyberattack (DragonForce)** · `ransomware` `data-breach` · severity: **high** · confirmed · 6,500,000 records\
+  The Co-op said on 2 May 2025 that hackers had extracted names and contact details of current and past members; restricting its systems hit store stock and payments. The NCSC attributed the attack to the DragonForce ransomware group and said data on all 6.5 million members was stolen.\
+  Sources: [1](https://www.co-operative.coop/media/news-releases/cyber-incident-update "Co-op: Cyber incident update 2 May 2025") [2](https://www.co-operative.coop/media/news-releases/cyber-incident-further-update "Co-op: Cyber incident further update 14 May 2025") [3](https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk "NCSC Annual Review 2025: the cyber threat to the UK")
+- **2025-05-02** · **Exploited Commvault Command Center Path Traversal Vulnerability (CVE-2025-34028)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-34028\
+  CISA added CVE-2025-34028 in Commvault Command Center to its Known Exploited Vulnerabilities catalog on 2 May 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-34028 "CISA KEV: CVE-2025-34028") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-34028 "NVD: CVE-2025-34028")
 - **2025-05-08** · **OnRPG data breach** · `data-breach` · severity: **notable** · confirmed · 1,047,640 records\
   Have I Been Pwned added a breach of OnRPG covering 1,047,640 accounts on 8 May 2025; exposed data included email addresses, ip addresses and passwords. The breach dates from 1 July 2016.\
   Sources: [1](https://haveibeenpwned.com/Breach/OnRPG "Have I Been Pwned: OnRPG")
@@ -636,6 +553,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-06-06** · **Episource, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 6,725,572 records\
   Episource, LLC, a business associate, reported a breach affecting 6,725,572 people to the US health regulator (HHS OCR) on 6 June 2025. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Episource, LLC")
+- **2025-06-09** · **Exploited RoundCube Webmail Cross-Site Scripting Vulnerability (CVE-2024-42009)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-42009\
+  CISA added CVE-2024-42009 in Roundcube Webmail to its Known Exploited Vulnerabilities catalog on 9 June 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-42009 "CISA KEV: CVE-2024-42009") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-42009 "NVD: CVE-2024-42009")
 - **2025-06-12** · **Ransomware Actors Exploit Unpatched SimpleHelp Remote Monitoring and Management to Compromise Utility Billing Software Provider** · `ransomware` `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-57727\
   CISA published an advisory on 12 June 2025 about ransomware activity: “Ransomware Actors Exploit Unpatched SimpleHelp Remote Monitoring and Management to Compromise Utility Billing Software Provider”.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-163a "Ransomware Actors Exploit Unpatched SimpleHelp Remote Monitoring and Management to Compromise Utility Billing Software…")
@@ -651,6 +571,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-07-01** · **Radiology Associates of Richmond, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 1,419,091 records\
   Radiology Associates of Richmond, Inc., a healthcare provider, reported a breach affecting 1,419,091 people to the US health regulator (HHS OCR) on 1 July 2025. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Radiology Associates of Richmond, Inc.")
+- **2025-07-02** · **Qantas customer data breach** · `data-breach` · severity: **high** · confirmed · 5,700,000 records\
+  Qantas told the ASX on 2 July 2025 that a criminal targeting an airline contact centre had reached a third-party customer servicing platform. It later said 5.7 million customers were affected, with data such as names, email addresses, phone numbers, birth dates and frequent flyer numbers; flights were unaffected.\
+  Sources: [1](https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf "Qantas ASX announcement: Qantas cyber incident 2 July 2025") [2](https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/2025FY/QAN_FY25_ASX_Media_Release.pdf "Qantas FY25 results ASX media release")
 - **2025-07-10** · **Exploited Citrix NetScaler ADC and Gateway Out-of-Bounds Read Vulnerability (CVE-2025-5777)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-5777\
   CISA added CVE-2025-5777 in Citrix NetScaler ADC and Gateway to its Known Exploited Vulnerabilities catalog on 10 July 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-5777 "CISA KEV: CVE-2025-5777") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-5777 "NVD: CVE-2025-5777")
@@ -669,6 +592,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-07-21** · **Kettering Adventist Healthcare health data breach** · `data-breach` · severity: **notable** · confirmed · 1,695,382 records\
   Kettering Adventist Healthcare, a healthcare provider, reported a breach affecting 1,695,382 people to the US health regulator (HHS OCR) on 21 July 2025. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Kettering Adventist Healthcare")
+- **2025-07-22** · **Exploited CrushFTP Unprotected Alternate Channel Vulnerability (CVE-2025-54309)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-54309\
+  CISA added CVE-2025-54309 in CrushFTP CrushFTP to its Known Exploited Vulnerabilities catalog on 22 July 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54309 "CISA KEV: CVE-2025-54309") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-54309 "NVD: CVE-2025-54309")
 - **2025-07-22** · **\#StopRansomware: Interlock** · `ransomware` · severity: **notable** · confirmed\
   CISA published an advisory on 22 July 2025 about ransomware activity: “#StopRansomware: Interlock”.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-203a "#StopRansomware: Interlock")
@@ -681,12 +607,21 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-08-01** · **DaVita Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 2,689,826 records\
   DaVita Inc., a healthcare provider, reported a breach affecting 2,689,826 people to the US health regulator (HHS OCR) on 1 August 2025. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: DaVita Inc.")
+- **2025-08** · **Salesloft Drift OAuth token theft and Salesforce data exports (UNC6395)** · `supply-chain` `data-breach` · severity: **high** · confirmed\
+  In August 2025 a criminal group tracked as UNC6395 used stolen OAuth tokens for the Salesloft Drift chatbot integration to break into many organisations' Salesforce instances and export their data. Salesloft and Salesforce revoked every Drift token on 20 August.\
+  Sources: [1](https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf "FBI FLASH-20250912-001: UNC6040 and UNC6395 compromising Salesforce instances") [2](https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift "Google Threat Intelligence: Widespread data theft targets Salesforce instances via Salesloft Drift")
 - **2025-08-08** · **Aflac Incorporated (“Aflac”) health data breach** · `data-breach` · severity: **high** · confirmed · 13,924,906 records\
   Aflac Incorporated (“Aflac”), a health plan, reported a breach affecting 13,924,906 people to the US health regulator (HHS OCR) on 8 August 2025. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Aflac Incorporated “Aflac”")
+- **2025-08-13** · **Exploited N-able N-Central vulnerabilities (CVE-2025-8875, CVE-2025-8876)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-8875, CVE-2025-8876\
+  CISA added 2 vulnerabilities (CVE-2025-8875, CVE-2025-8876) in N-able N-Central to its Known Exploited Vulnerabilities catalog on 13 August 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-8875 "CISA KEV: CVE-2025-8875, CVE-2025-8876") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-8875 "NVD: CVE-2025-8875") [3](https://nvd.nist.gov/vuln/detail/CVE-2025-8876 "NVD: CVE-2025-8876")
 - **2025-08-18** · **Allianz Life data breach** · `data-breach` · severity: **notable** · confirmed · 1,115,061 records\
   Have I Been Pwned added a breach of Allianz Life covering 1,115,061 accounts on 18 August 2025; exposed data included dates of birth, email addresses and genders. The breach dates from 16 July 2025.\
-  Sources: [1](https://haveibeenpwned.com/Breach/AllianzLife "Have I Been Pwned: Allianz Life")
+  Sources: [1](https://haveibeenpwned.com/Breach/AllianzLife "Have I Been Pwned: Allianz Life") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/FE699781-7B5F-42FD-9771-B288C55E82F4.json "VCDB incident fe699781: Allianz Life")
+- **2025-08-18** · **Exploited Trend Micro Apex One OS Command Injection Vulnerability (CVE-2025-54948)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-54948\
+  CISA added CVE-2025-54948 in Trend Micro Apex One to its Known Exploited Vulnerabilities catalog on 18 August 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54948 "CISA KEV: CVE-2025-54948") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-54948 "NVD: CVE-2025-54948")
 - **2025-08-21** · **Exploited Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability (CVE-2025-43300)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-43300\
   CISA added CVE-2025-43300 in Apple iOS, iPadOS, and macOS to its Known Exploited Vulnerabilities catalog on 21 August 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-43300 "CISA KEV: CVE-2025-43300") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-43300 "NVD: CVE-2025-43300")
@@ -702,6 +637,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-09-01** · **Giglio data breach** · `data-breach` · severity: **notable** · confirmed · 1,026,468 records\
   Have I Been Pwned added a breach of Giglio covering 1,026,468 accounts on 1 September 2025; exposed data included email addresses, names and phone numbers. The breach dates from 9 August 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/Giglio "Have I Been Pwned: Giglio")
+- **2025-09-02** · **Jaguar Land Rover cyberattack and production shutdown** · `other` · severity: **high** · confirmed\
+  Jaguar Land Rover shut down its systems after a cyber incident in early September 2025, halting vehicle production for several weeks. The UK government backed a loan guarantee of up to £1.5 billion to support its supply chain, and JLR booked £196 million of cyber-related costs in the quarter.\
+  Sources: [1](https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident "JLR: Statement on cyber incident 2 September 2025") [2](https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/NSEBSEJLRUPDATE-290925.pdf "Tata Motors stock exchange filing: update on JLR cyber incident 29 September 2025") [3](https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee "GOV.UK: Government backs Jaguar Land Rover with £1.5 billion loan guarantee") [4](https://media.jaguarlandrover.com/news/2025/11/jlr-performance-impacted-challenging-quarter "JLR Q2 FY26 results: performance impacted in challenging quarter")
 - **2025-09-09** · **DuckDB NPM packages 1.3.3 and 1.29.2 briefly compromised with malware** · `supply-chain` `malware` · severity: **notable** · confirmed · CVE-2025-59037\
   GitHub's advisory database recorded malicious code inserted into duckdb, \@duckdb/node-api, \@duckdb/node-bindings on npm (CVE-2025-59037), published 9 September 2025. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
   Sources: [1](https://github.com/advisories/GHSA-w62p-hx95-gf2c "GHSA-w62p-hx95-gf2c: DuckDB NPM packages 1.3.3 and 1.29.2 briefly compromised with malware")
@@ -765,6 +703,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-10-02** · **Exploited Samsung Mobile Devices Out-of-Bounds Write Vulnerability (CVE-2025-21043)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-21043\
   CISA added CVE-2025-21043 in Samsung Mobile Devices to its Known Exploited Vulnerabilities catalog on 2 October 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-21043 "CISA KEV: CVE-2025-21043") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-21043 "NVD: CVE-2025-21043")
+- **2025-10-06** · **Exploited Mozilla Multiple Products Remote Code Execution Vulnerability (CVE-2010-3765)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2010-3765\
+  CISA added CVE-2010-3765 in Mozilla Multiple Products to its Known Exploited Vulnerabilities catalog on 6 October 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2010-3765 "CISA KEV: CVE-2010-3765") [2](https://nvd.nist.gov/vuln/detail/CVE-2010-3765 "NVD: CVE-2010-3765")
 - **2025-10-06** · **Exploited Oracle E-Business Suite Unspecified Vulnerability (CVE-2025-61882)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-61882\
   CISA added CVE-2025-61882 in Oracle E-Business Suite to its Known Exploited Vulnerabilities catalog on 6 October 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-61882 "CISA KEV: CVE-2025-61882") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-61882 "NVD: CVE-2025-61882")
@@ -777,6 +718,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-10-11** · **Vietnam Airlines data breach** · `data-breach` · severity: **notable** · confirmed · 7,316,915 records\
   Have I Been Pwned added a breach of Vietnam Airlines covering 7,316,915 accounts on 11 October 2025; exposed data included dates of birth, email addresses and loyalty program details. The breach dates from 20 June 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/VietnamAirlines "Have I Been Pwned: Vietnam Airlines") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/03C65528-E57E-44DD-988F-B8D7458209E5.json "VCDB incident 03c65528: Vietnam Airlines")
+- **2025-10-15** · **Exploited Adobe Experience Manager Forms Code Execution Vulnerability (CVE-2025-54253)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-54253\
+  CISA added CVE-2025-54253 in Adobe Experience Manager (AEM) Forms to its Known Exploited Vulnerabilities catalog on 15 October 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54253 "CISA KEV: CVE-2025-54253") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-54253 "NVD: CVE-2025-54253")
 - **2025-10-16** · **Prosper data breach** · `data-breach` · severity: **notable** · confirmed · 17,605,276 records\
   Have I Been Pwned added a breach of Prosper covering 17,605,276 accounts on 16 October 2025; exposed data included browser user agent details, credit status information and dates of birth. The breach dates from 1 September 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/Prosper "Have I Been Pwned: Prosper") [2](https://www.prosper.com/legal/incident-response "Prosper disclosure")
@@ -798,12 +742,18 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2025-11-10** · **Exploited Samsung Mobile Devices Out-of-Bounds Write Vulnerability (CVE-2025-21042)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-21042\
   CISA added CVE-2025-21042 in Samsung Mobile Devices to its Known Exploited Vulnerabilities catalog on 10 November 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-21042 "CISA KEV: CVE-2025-21042") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-21042 "NVD: CVE-2025-21042")
+- **2025-11-12** · **Exploited WatchGuard Firebox Out-of-Bounds Write Vulnerability (CVE-2025-9242)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-9242\
+  CISA added CVE-2025-9242 in WatchGuard Firebox to its Known Exploited Vulnerabilities catalog on 12 November 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-9242 "CISA KEV: CVE-2025-9242") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-9242 "NVD: CVE-2025-9242")
 - **2025-11-14** · **Exploited Fortinet FortiWeb Path Traversal Vulnerability (CVE-2025-64446)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-64446\
   CISA added CVE-2025-64446 in Fortinet FortiWeb to its Known Exploited Vulnerabilities catalog on 14 November 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-64446 "CISA KEV: CVE-2025-64446") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-64446 "NVD: CVE-2025-64446")
 - **2025-11-20** · **Beckett Collectibles data breach** · `data-breach` · severity: **notable** · confirmed · 1,041,238 records\
   Have I Been Pwned added a breach of Beckett Collectibles covering 1,041,238 accounts on 20 November 2025; exposed data included email addresses, names and phone numbers. The breach dates from 9 November 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/Beckett "Have I Been Pwned: Beckett Collectibles")
+- **2025-11-21** · **Exploited Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability (CVE-2025-61757)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-61757\
+  CISA added CVE-2025-61757 in Oracle Fusion Middleware to its Known Exploited Vulnerabilities catalog on 21 November 2025, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-61757 "CISA KEV: CVE-2025-61757") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-61757 "NVD: CVE-2025-61757")
 - **2025-11-23** · **ADDA data breach** · `data-breach` · severity: **notable** · confirmed · 1,829,314 records\
   Have I Been Pwned added a breach of ADDA covering 1,829,314 accounts on 23 November 2025; exposed data included email addresses, names and passwords. The breach dates from 24 March 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/ADDA "Have I Been Pwned: ADDA")
@@ -813,12 +763,18 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 
 ### December 2025
 
+- **2025-12-05** · **Exploited Meta React Server Components Remote Code Execution Vulnerability (CVE-2025-55182)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-55182\
+  CISA added CVE-2025-55182 in Meta React Server Components to its Known Exploited Vulnerabilities catalog on 5 December 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-55182 "CISA KEV: CVE-2025-55182") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-55182 "NVD: CVE-2025-55182")
 - **2025-12-16** · **Exploited Fortinet Multiple Products Improper Verification of Cryptographic Signature Vulnerability (CVE-2025-59718)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-59718\
   CISA added CVE-2025-59718 in Fortinet Multiple Products to its Known Exploited Vulnerabilities catalog on 16 December 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-59718 "CISA KEV: CVE-2025-59718") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-59718 "NVD: CVE-2025-59718")
 - **2025-12-17** · **Exploited Cisco Multiple Products Improper Input Validation Vulnerability (CVE-2025-20393)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-20393\
   CISA added CVE-2025-20393 in Cisco Multiple Products to its Known Exploited Vulnerabilities catalog on 17 December 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-20393 "CISA KEV: CVE-2025-20393") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-20393 "NVD: CVE-2025-20393")
+- **2025-12-19** · **Exploited WatchGuard Firebox Out of Bounds Write Vulnerability (CVE-2025-14733)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-14733\
+  CISA added CVE-2025-14733 in WatchGuard Firebox to its Known Exploited Vulnerabilities catalog on 19 December 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-14733 "CISA KEV: CVE-2025-14733") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-14733 "NVD: CVE-2025-14733")
 - **2025-12-27** · **WIRED data breach** · `data-breach` · severity: **notable** · confirmed · 2,364,431 records\
   Have I Been Pwned added a breach of WIRED covering 2,364,431 accounts on 27 December 2025; exposed data included dates of birth, display names and email addresses. The breach dates from 8 September 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/WIRED "Have I Been Pwned: WIRED")
@@ -884,6 +840,12 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-02-12** · **Exploited SolarWinds Web Help Desk Security Control Bypass Vulnerability (CVE-2025-40536)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-40536\
   CISA added CVE-2025-40536 in SolarWinds Web Help Desk to its Known Exploited Vulnerabilities catalog on 12 February 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-40536 "CISA KEV: CVE-2025-40536") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-40536 "NVD: CVE-2025-40536")
+- **2026-02-13** · **Exploited BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability (CVE-2026-1731)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-1731\
+  CISA added CVE-2026-1731 in BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) to its Known Exploited Vulnerabilities catalog on 13 February 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-1731 "CISA KEV: CVE-2026-1731") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-1731 "NVD: CVE-2026-1731")
+- **2026-02-17** · **Exploited Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery Vulnerability (CVE-2020-7796)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2020-7796\
+  CISA added CVE-2020-7796 in Synacor Zimbra Collaboration Suite to its Known Exploited Vulnerabilities catalog on 17 February 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2020-7796 "CISA KEV: CVE-2020-7796") [2](https://nvd.nist.gov/vuln/detail/CVE-2020-7796 "NVD: CVE-2020-7796")
 - **2026-02-18** · **Exploited GitLab Server-Side Request Forgery (SSRF) Vulnerability (CVE-2021-22175)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2021-22175\
   CISA added CVE-2021-22175 in GitLab GitLab to its Known Exploited Vulnerabilities catalog on 18 February 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2021-22175 "CISA KEV: CVE-2021-22175") [2](https://nvd.nist.gov/vuln/detail/CVE-2021-22175 "NVD: CVE-2021-22175")
@@ -989,6 +951,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-04-27** · **Pitney Bowes data breach** · `data-breach` · severity: **notable** · confirmed · 8,243,989 records\
   Have I Been Pwned added a breach of Pitney Bowes covering 8,243,989 accounts on 27 April 2026; exposed data included email addresses, job titles and names. The breach dates from 20 April 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/PitneyBowes "Have I Been Pwned: Pitney Bowes")
+- **2026-04-30** · **Exploited WebPros cPanel &amp; WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability (CVE-2026-41940)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-41940\
+  CISA added CVE-2026-41940 in WebPros cPanel &amp; WHM and WP2 (WordPress Squared) to its Known Exploited Vulnerabilities catalog on 30 April 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-41940 "CISA KEV: CVE-2026-41940") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-41940 "NVD: CVE-2026-41940")
 
 ### May 2026
 
@@ -1028,6 +993,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-05-20** · **West Pharmaceutical Services Inc discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
   West Pharmaceutical Services Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 May 2026 under Item 1.05, the rule for material incidents.\
   Sources: [1](https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm "SEC Form 8-K/A Item 1.05: West Pharmaceutical Services Inc")
+- **2026-05-22** · **Exploited Drupal Core SQL Injection Vulnerability (CVE-2026-9082)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-9082\
+  CISA added CVE-2026-9082 in Drupal Core to its Known Exploited Vulnerabilities catalog on 22 May 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-9082 "CISA KEV: CVE-2026-9082") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-9082 "NVD: CVE-2026-9082")
 - **2026-05-28** · **Charter data breach** · `data-breach` · severity: **notable** · confirmed · 4,851,517 records\
   Have I Been Pwned added a breach of Charter covering 4,851,517 accounts on 28 May 2026; exposed data included email addresses, job titles and names. The breach dates from 23 May 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Charter "Have I Been Pwned: Charter")
@@ -1046,9 +1014,18 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-06-11** · **Exploited Ivanti Sentry OS Command Injection Vulnerability (CVE-2026-10520)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-10520\
   CISA added CVE-2026-10520 in Ivanti Sentry to its Known Exploited Vulnerabilities catalog on 11 June 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-10520 "CISA KEV: CVE-2026-10520") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-10520 "NVD: CVE-2026-10520")
+- **2026-06-12** · **Exploited Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability (CVE-2026-35273)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-35273\
+  CISA added CVE-2026-35273 in Oracle PeopleSoft Enterprise PeopleTools to its Known Exploited Vulnerabilities catalog on 12 June 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-35273 "CISA KEV: CVE-2026-35273") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-35273 "NVD: CVE-2026-35273")
 - **2026-06-18** · **Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways** · `other` · severity: **notable** · confirmed\
   NCSC-UK published an advisory on 18 June 2026 about malicious cyber activity: “Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways”.\
   Sources: [1](https://www.ncsc.gov.uk/news/advice-following-global-targeting-of-fortinet-firewalls-and-vpn-gateways "Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways")
+- **2026-06-18** · **Exploited Splunk Enterprise Missing Authentication for Critical Function Vulnerability (CVE-2026-20253)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-20253\
+  CISA added CVE-2026-20253 in Splunk Enterprise to its Known Exploited Vulnerabilities catalog on 18 June 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20253 "CISA KEV: CVE-2026-20253") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-20253 "NVD: CVE-2026-20253")
+- **2026-06-23** · **Exploited Ubiquiti UniFi OS vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-34908, CVE-2026-34909, CVE-2026-34910\
+  CISA added 3 vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910) in Ubiquiti UniFi OS to its Known Exploited Vulnerabilities catalog on 23 June 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-34908 "CISA KEV: CVE-2026-34908, CVE-2026-34909, CVE-2026-34910") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-34908 "NVD: CVE-2026-34908") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-34909 "NVD: CVE-2026-34909") [4](https://nvd.nist.gov/vuln/detail/CVE-2026-34910 "NVD: CVE-2026-34910")
 - **2026-06-24** · **Madison Square Garden Sports data breach** · `data-breach` · severity: **notable** · confirmed · 9,796,738 records\
   Have I Been Pwned added a breach of Madison Square Garden Sports covering 9,796,738 accounts on 24 June 2026; exposed data included customer service records, email addresses and names. The breach dates from 5 June 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/MadisonSquareGardenSports "Have I Been Pwned: Madison Square Garden Sports")
@@ -1103,6 +1080,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-07-20** · **Suno data breach** · `data-breach` · severity: **notable** · confirmed · 55,282,226 records\
   Have I Been Pwned added a breach of Suno covering 55,282,226 accounts on 20 July 2026; exposed data included email addresses, names and partial credit card data. The breach dates from 25 November 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/Suno "Have I Been Pwned: Suno")
+- **2026-07-21** · **Exploited WordPress Core vulnerabilities (CVE-2026-60137, CVE-2026-63030)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-60137, CVE-2026-63030\
+  CISA added 2 vulnerabilities (CVE-2026-60137, CVE-2026-63030) in WordPress Core to its Known Exploited Vulnerabilities catalog on 21 July 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-60137 "CISA KEV: CVE-2026-60137, CVE-2026-63030") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-60137 "NVD: CVE-2026-60137") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-63030 "NVD: CVE-2026-63030")
 - **2026-07-21** · **Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite** · `espionage` · severity: **notable** · confirmed · CVE-2025-66376\
   CISA published an advisory on 21 July 2026 about a state-linked intrusion campaign: “Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite”. The advisory attributes the activity to Russia-linked actors.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a "Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite")
@@ -1112,6 +1092,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-07-22** · **Exploited Check Point SmartConsole Improper Authentication Vulnerability (CVE-2026-16232)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-16232\
   CISA added CVE-2026-16232 in Check Point SmartConsole to its Known Exploited Vulnerabilities catalog on 22 July 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-16232 "CISA KEV: CVE-2026-16232") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-16232 "NVD: CVE-2026-16232")
+- **2026-07-22** · **Origin Energy customer data breach** · `data-breach` · severity: **notable** · confirmed · 900,000 records\
+  Origin Energy said on 22 July 2026 that it was investigating a possible intrusion, and later confirmed that data on about 900,000 current and former customers was accessed. It included contact details, birth dates, account information and partial card or bank numbers. Police are investigating.\
+  Sources: [1](https://www.originenergy.com.au/about/investors-media/origin-investigating-potential-security-incident/ "Origin Energy: investigating potential security incident 22 July 2026") [2](https://announcements.asx.com.au/asxpdf/20260723/pdf/071zt5x0qf90sq.pdf "Origin Energy ASX announcement 23 July 2026") [3](https://www.originenergy.com.au/about/investors-media/further-update-on-data-security-incident/ "Origin Energy: further update 28 July 2026")
 - **2026-07-23** · **UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations** · `espionage` · severity: **notable** · confirmed\
   NCSC-UK published an advisory on 23 July 2026 about a state-linked intrusion campaign: “UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations”. The advisory attributes the activity to Russia-linked actors.\
   Sources: [1](https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western…")
@@ -1124,6 +1107,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 
 ### August 2026
 
+- **2026-08-05** · **Exploited JetBrains TeamCity Deserialization of Untrusted Data Vulnerability (CVE-2026-63077)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-63077\
+  CISA added CVE-2026-63077 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 5 August 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-63077 "CISA KEV: CVE-2026-63077") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-63077 "NVD: CVE-2026-63077")
 - **2026-08-05** · **\#StopRansomware: Gunra Ransomware** · `ransomware` · severity: **high** · confirmed · CVE-2024-55591, CVE-2025-24472\
   CISA published an advisory on 5 August 2026 about ransomware activity: “#StopRansomware: Gunra Ransomware”.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-222a "#StopRansomware: Gunra Ransomware")
@@ -1157,12 +1143,18 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-08-25** · **Carhartt data breach** · `data-breach` · severity: **notable** · confirmed · 12,933,413 records\
   Have I Been Pwned added a breach of Carhartt covering 12,933,413 accounts on 25 August 2026; exposed data included email addresses, names and phone numbers. The breach dates from 13 August 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Carhartt "Have I Been Pwned: Carhartt") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/DD4608F4-EC2A-456B-B01B-CF730E53B3D5.json "VCDB incident dd4608f4: Carhartt")
+- **2026-08-31** · **Exploited PaperCut NG/MF vulnerabilities (CVE-2026-81578, CVE-2026-82078)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-81578, CVE-2026-82078\
+  CISA added 2 vulnerabilities (CVE-2026-81578, CVE-2026-82078) in PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 31 August 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-81578 "CISA KEV: CVE-2026-81578, CVE-2026-82078") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-81578 "NVD: CVE-2026-81578") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-82078 "NVD: CVE-2026-82078")
 
 ### September 2026
 
 - **2026-09-01** · **Questel data breach** · `data-breach` · severity: **notable** · confirmed · 1,226,209 records\
   Have I Been Pwned added a breach of Questel covering 1,226,209 accounts on 1 September 2026; exposed data included email addresses, employers and job titles. The breach dates from 1 August 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Questel "Have I Been Pwned: Questel")
+- **2026-09-02** · **Exploited JFrog Artifactory Improper Authentication Vulnerability (CVE-2026-82329)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-82329\
+  CISA added CVE-2026-82329 in JFrog Artifactory to its Known Exploited Vulnerabilities catalog on 2 September 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-82329 "CISA KEV: CVE-2026-82329") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-82329 "NVD: CVE-2026-82329")
 - **2026-09-02** · **Exploited SonicWall SMA1000 Appliances vulnerabilities (CVE-2026-83548, CVE-2026-83549)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-83548, CVE-2026-83549\
   CISA added 2 vulnerabilities (CVE-2026-83548, CVE-2026-83549) in SonicWall SMA1000 Appliances to its Known Exploited Vulnerabilities catalog on 2 September 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-83548 "CISA KEV: CVE-2026-83548, CVE-2026-83549") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-83548 "NVD: CVE-2026-83548") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-83549 "NVD: CVE-2026-83549")
@@ -1175,6 +1167,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-09-08** · **Exploited Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability (CVE-2026-75650)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-75650\
   CISA added CVE-2026-75650 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 8 September 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-75650 "CISA KEV: CVE-2026-75650") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-75650 "NVD: CVE-2026-75650")
+- **2026-09-08** · **Exploited N-able N-central Static Code Injection Vulnerability (CVE-2026-86218)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-86218\
+  CISA added CVE-2026-86218 in N-able N-central to its Known Exploited Vulnerabilities catalog on 8 September 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-86218 "CISA KEV: CVE-2026-86218") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-86218 "NVD: CVE-2026-86218")
 - **2026-09-09** · **Exploited Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-20079)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-20079\
   CISA added CVE-2026-20079 in Cisco Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management to its Known Exploited Vulnerabilities catalog on 9 September 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20079 "CISA KEV: CVE-2026-20079") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-20079 "NVD: CVE-2026-20079")
@@ -1184,6 +1179,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-09-09** · **Exploited Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability (CVE-2025-25249)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-25249\
   CISA added CVE-2025-25249 in Fortinet Multiple Products to its Known Exploited Vulnerabilities catalog on 9 September 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-25249 "CISA KEV: CVE-2025-25249") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-25249 "NVD: CVE-2025-25249")
+- **2026-09-10** · **Exploited MikroTik RouterOS vulnerabilities (CVE-2026-67277, CVE-2026-86060)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-67277, CVE-2026-86060\
+  CISA added 2 vulnerabilities (CVE-2026-67277, CVE-2026-86060) in MikroTik RouterOS to its Known Exploited Vulnerabilities catalog on 10 September 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-67277 "CISA KEV: CVE-2026-67277, CVE-2026-86060") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-67277 "NVD: CVE-2026-67277") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-86060 "NVD: CVE-2026-86060")
 - **2026-09-11** · **Exploited ConnectWise ScreenConnect Improper Privilege Management and Missing Authorization Vulnerability (CVE-2026-84869)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-84869\
   CISA added CVE-2026-84869 in ConnectWise ScreenConnect to its Known Exploited Vulnerabilities catalog on 11 September 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-84869 "CISA KEV: CVE-2026-84869") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-84869 "NVD: CVE-2026-84869")
@@ -1193,6 +1191,9 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-09-13** · **Chess.com data breach** · `data-breach` · severity: **notable** · confirmed · 4,653,212 records\
   Have I Been Pwned added a breach of Chess.com covering 4,653,212 accounts on 13 September 2026; exposed data included email addresses, geographic locations and names. The breach dates from 3 August 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Chess2026 "Have I Been Pwned: Chess.com")
+- **2026-09-14** · **Exploited Cisco Secure Email Gateway SQL Injection Vulnerability (CVE-2026-76461)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-76461\
+  CISA added CVE-2026-76461 in Cisco Secure Email Gateway to its Known Exploited Vulnerabilities catalog on 14 September 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76461 "CISA KEV: CVE-2026-76461") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-76461 "NVD: CVE-2026-76461")
 - **2026-09-15** · **Iranian cyber targeting of dissidents, activists and journalists** · `espionage` · severity: **notable** · confirmed\
   NCSC-UK published an advisory on 15 September 2026 about a state-linked intrusion campaign: “Iranian cyber targeting of dissidents, activists and journalists”. The advisory attributes the activity to Iran-linked actors.\
   Sources: [1](https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists "Iranian cyber targeting of dissidents, activists and journalists")
@@ -1244,12 +1245,21 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-10-14** · **Exploited Cisco Secure Email Gateway Relative Path Traversal Vulnerability (CVE-2026-76519)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-76519\
   CISA added CVE-2026-76519 in Cisco Secure Email Gateway to its Known Exploited Vulnerabilities catalog on 14 October 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76519 "CISA KEV: CVE-2026-76519") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-76519 "NVD: CVE-2026-76519")
+- **2026-10-15** · **Exploited Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability (CVE-2026-21589)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-21589\
+  CISA added CVE-2026-21589 in Atlassian Multiple Products to its Known Exploited Vulnerabilities catalog on 15 October 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-21589 "CISA KEV: CVE-2026-21589") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-21589 "NVD: CVE-2026-21589")
 - **2026-10-16** · **Central Ohio Primary Care Physicians, Inc. (COPC) health data breach** · `data-breach` · severity: **notable** · confirmed · 1,351,650 records\
   Central Ohio Primary Care Physicians, Inc. (COPC), a healthcare provider, reported a breach affecting 1,351,650 people to the US health regulator (HHS OCR) on 16 October 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Central Ohio Primary Care Physicians, Inc. COPC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/C58B1CA8-3D70-48E0-9E40-C6A0B6A04759.json "VCDB incident c58b1ca8: Central Ohio Primary Care Physicians, Inc.")
+- **2026-10-16** · **Exploited BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability (CVE-2026-102764)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-102764\
+  CISA added CVE-2026-102764 in BeyondTrust Remote Support to its Known Exploited Vulnerabilities catalog on 16 October 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-102764 "CISA KEV: CVE-2026-102764") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-102764 "NVD: CVE-2026-102764")
 - **2026-10-19** · **\#StopRansomware: SafePay Ransomware** · `ransomware` · severity: **notable** · confirmed · CVE-2020-3259, CVE-2023-20269, CVE-2023-27532, CVE-2024-40711, CVE-2024-40766\
   CISA published an advisory on 19 October 2026 about ransomware activity: “#StopRansomware: SafePay Ransomware”.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a "#StopRansomware: SafePay Ransomware")
+- **2026-10-26** · **Exploited PHP Group PHP vulnerabilities (CVE-2026-109618, CVE-2026-109619)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-109618, CVE-2026-109619\
+  CISA added 2 vulnerabilities (CVE-2026-109618, CVE-2026-109619) in PHP Group PHP to its Known Exploited Vulnerabilities catalog on 26 October 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-109618 "CISA KEV: CVE-2026-109618, CVE-2026-109619") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-109618 "NVD: CVE-2026-109618") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-109619 "NVD: CVE-2026-109619") [4](https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php "Critical security issue affecting PHP")
 - **2026-10-27** · **Exploited Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability (CVE-2026-48356)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-48356\
   CISA added CVE-2026-48356 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 27 October 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-48356 "CISA KEV: CVE-2026-48356") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-48356 "NVD: CVE-2026-48356")
@@ -1259,9 +1269,15 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-10-29** · **Marathon Health health data breach** · `data-breach` · severity: **notable** · confirmed · 5,687,724 records\
   Marathon Health, a business associate, reported a breach affecting 5,687,724 people to the US health regulator (HHS OCR) on 29 October 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Marathon Health") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/FA359F85-EB6E-4A0D-A8C4-11636711DA0E.json "VCDB incident fa359f85: Marathon Health")
+- **2026-10-30** · **Binance theft of about US$6.3 billion (TraderTraitor)** · `financial-theft` · severity: **high** · confirmed\
+  Binance said on 30 October 2026 that an attacker used a compromised engineer's laptop to submit unauthorised withdrawals, putting losses at about US$6.3 billion with roughly US$3 billion frozen. The FBI attributed the theft to North Korea's TraderTraitor activity.\
+  Sources: [1](https://www.binance.com/en/support/announcement/detail/c5a8729a97ac486d963784d96c5642d7 "Binance: Security incident update 30 October 2026") [2](https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack "FBI: North Korea responsible for $6 billion+ Binance attack")
 
 ### November 2026
 
+- **2026-11-04** · **Crédit Mutuel Arkéa cyberattack and fraudulent transfers** · `financial-theft` · severity: **notable** · confirmed\
+  Attackers reached Crédit Mutuel Arkéa through a service provider's platform on 4 November 2026 and sent money from the bank's own account to other banks. The bank would not confirm a reported €118 million (about US$133 million) but accepted that order of magnitude.\
+  Sources: [1](https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/press_release_-_additional_information_following_the_cyberattack_on_credit_mutuel_arkea.docx.pdf "Crédit Mutuel Arkéa press release: additional information 4 November 2026") [2](https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/04112026_-_communique_-_le_credit_mutuel_arkea_annonce_avoir_ete_victime_dune_cyberattaque_.pdf "Crédit Mutuel Arkéa communiqué 4 November 2026, French")
 - **2026-11-04** · **RevSpring, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 2,231,237 records\
   RevSpring, Inc., a business associate, reported a breach affecting 2,231,237 people to the US health regulator (HHS OCR) on 4 November 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: RevSpring, Inc.")
@@ -1274,6 +1290,12 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-11-06** · **Premise Health Holding Corp. health data breach** · `data-breach` · severity: **notable** · confirmed · 2,760,000 records\
   Premise Health Holding Corp., a business associate, reported a breach affecting 2,760,000 people to the US health regulator (HHS OCR) on 6 November 2026. The report lists the breach type as unauthorized access/disclosure.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Premise Health Holding Corp.")
+- **2026-11-10** · **Exploited Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel... (CVE-2026-116606)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-116606\
+  CISA added CVE-2026-116606 in Barracuda Networks Barracuda Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 10 November 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-116606 "CISA KEV: CVE-2026-116606") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-116606 "NVD: CVE-2026-116606")
+- **2026-11-10** · **Sabotage of refrigeration controls at about 700 French retail sites** · `other` · severity: **notable** · confirmed\
+  On the night of 11 to 12 October 2026, attackers changed settings on refrigeration controllers at about 700 French retail sites, spoiling stock and causing at least 15 fires. France attributed the attack to Shahid Kaveh, an offensive cyber unit of Iran's Revolutionary Guard Corps.\
+  Sources: [1](https://us.diplomatie.gouv.fr/en/declaration-attribution-iran-cyber-attacks-against-france "France: Declaration on the attribution of cyber attacks against France to Iran") [2](https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf "CERT-FR: CERTFR-2026-CTI-009 report on Iranian offensive cyber activity")
 - **2026-11-11** · **СберСпасибо (SberSpasibo) data breach** · `data-breach` · severity: **notable** · confirmed · 3,288,711 records\
   Have I Been Pwned added a breach of СберСпасибо (SberSpasibo) covering 3,288,711 accounts on 11 November 2026; exposed data included bank card numbers, dates of birth and email addresses. The breach dates from 9 March 2023.\
   Sources: [1](https://haveibeenpwned.com/Breach/SberSpasibo "Have I Been Pwned: СберСпасибо SberSpasibo")
@@ -1283,6 +1305,15 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-11-13** · **MPOWERHealth Holdings LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,831,295 records\
   MPOWERHealth Holdings LLC, a business associate, reported a breach affecting 1,831,295 people to the US health regulator (HHS OCR) on 13 November 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: MPOWERHealth Holdings LLC")
+- **2026-11-14** · **Prism Medical Products, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,326,066 records\
+  Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Prism Medical Products, LLC")
+- **2026-11-16** · **Coles Group cyber security incident** · `other` · severity: **notable** · confirmed\
+  Coles Group told the ASX on 16 November 2026 that it was investigating a cyber security incident with the Australian Cyber Security Centre. It had found no evidence at that point that customer, staff or supplier data was compromised, and did not say which systems were involved.\
+  Sources: [1](https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf "Coles Group ASX announcement 16 November 2026")
+- **2026-11-18** · **Exploited Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2024-10441\
+  CISA added CVE-2024-10441 in Synology DiskStation Manager (DSM) to its Known Exploited Vulnerabilities catalog on 18 November 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-10441 "CISA KEV: CVE-2024-10441") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-10441 "NVD: CVE-2024-10441")
 - **2026-11-20** · **Careers360 data breach** · `data-breach` · severity: **notable** · confirmed · 3,609,421 records\
   Have I Been Pwned added a breach of Careers360 covering 3,609,421 accounts on 20 November 2026; exposed data included academic records, castes and email addresses. The breach dates from 14 November 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Careers360 "Have I Been Pwned: Careers360")
@@ -1292,24 +1323,51 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-11-20** · **Exploited VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-123890)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-123890\
   CISA added CVE-2026-123890 in Broadcom VMware vCenter to its Known Exploited Vulnerabilities catalog on 20 November 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-123890 "CISA KEV: CVE-2026-123890") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-123890 "NVD: CVE-2026-123890")
+- **2026-11-24** · **Exploited Drupal Core Remote Code Execution Vulnerability (CVE-2026-132165)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-132165\
+  CISA added CVE-2026-132165 in Drupal Core to its Known Exploited Vulnerabilities catalog on 24 November 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-132165 "CISA KEV: CVE-2026-132165") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-132165 "NVD: CVE-2026-132165")
+- **2026-11-24** · **FinCEN systems accessed in cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  FinCEN, the US Treasury's financial intelligence unit, said intruders gained access to a limited subset of its systems and it took some systems offline. It extended deadlines for Bank Secrecy Act and beneficial ownership filings due from 18 November to 30 December 2026.\
+  Sources: [1](https://bsaefiling.fincen.gov/newsroom "FinCEN BSA E-Filing newsroom: service disruption alert") [2](https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf "FinCEN Order FIN-2026-R002 24 November 2026")
+- **2026-11-25** · **Exploited Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command... (CVE-2026-103406)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-103406\
+  CISA added CVE-2026-103406 in Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router to its Known Exploited Vulnerabilities catalog on 25 November 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-103406 "CISA KEV: CVE-2026-103406") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-103406 "NVD: CVE-2026-103406")
+- **2026-11-26** · **Flight Centre third-party accommodation booking system breach** · `data-breach` · severity: **notable** · confirmed\
+  Flight Centre Travel Group told the ASX on 26 November 2026 that it was investigating unusual activity in a third-party accommodation booking system used by several leisure brands. Many customer records may have been accessed, mostly names, with a small share including limited passport details.\
+  Sources: [1](https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf "Flight Centre Travel Group ASX statement 26 November 2026")
+- **2026-11-27** · **Exploited Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-136716\
+  CISA added CVE-2026-136716 in Drupal Core to its Known Exploited Vulnerabilities catalog on 27 November 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136716 "CISA KEV: CVE-2026-136716") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-136716 "NVD: CVE-2026-136716")
 
 ### December 2026
 
 - **2026-12-04** · **Exploited Microsoft Azure API Management Incorrect Authorization Vulnerability (CVE-2026-139934)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-139934\
   CISA added CVE-2026-139934 in Microsoft Azure API Management (APIM) to its Known Exploited Vulnerabilities catalog on 4 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-139934 "CISA KEV: CVE-2026-139934") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-139934 "NVD: CVE-2026-139934")
+- **2026-12-04** · **Woolworths Group customer database breach and systems shutdown** · `data-breach` · severity: **notable** · confirmed\
+  Woolworths Group said on 4 December 2026 that criminals had reached a customer database holding about 14 million Australian rewards records. A second intrusion on 8 December forced it to shut online shopping in Australia and New Zealand, costing about A$180 million in sales by 13 December.\
+  Sources: [1](https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf "Woolworths Group ASX announcement 4 December 2026") [2](https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf "Woolworths Group ASX announcement 8 December 2026") [3](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf "Woolworths Group ASX announcement 14 December 2026")
 - **2026-12-07** · **DoorDash data breach** · `data-breach` · severity: **high** · confirmed · 273,905,108 records\
   Have I Been Pwned added a breach of DoorDash covering 273,905,108 accounts on 7 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 22 October 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/DoorDash2026 "Have I Been Pwned: DoorDash") [2](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident "DoorDash disclosure")
 - **2026-12-07** · **Exploited Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)... (CVE-2026-145693)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-145693\
   CISA added CVE-2026-145693 in Microsoft Exchange Server to its Known Exploited Vulnerabilities catalog on 7 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145693 "CISA KEV: CVE-2026-145693") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-145693 "NVD: CVE-2026-145693") [3](https://cert.europa.eu/publications/security-advisories/2026-023/ "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server")
+- **2026-12-08** · **Australia Post customer and staff data breach** · `data-breach` · severity: **notable** · confirmed · 5,335,000 records\
+  Australia Post found unauthorised access to customer and staff data on 4 December 2026 and began notifying people on 8 December. It says about five million customers and 335,000 current and former staff are affected, notified the OAIC, and later won court injunctions against use of the data.\
+  Sources: [1](https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident "Australia Post: Cyber security incident") [2](https://auspost.com.au/help/products-services/accounts-and-settings/australia-post-account "Australia Post help centre: Australia Post account")
 - **2026-12-09** · **Exploited F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')... (CVE-2026-145717)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-145717\
   CISA added CVE-2026-145717 in F5 BIG-IP APM to its Known Exploited Vulnerabilities catalog on 9 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145717 "CISA KEV: CVE-2026-145717") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-145717 "NVD: CVE-2026-145717")
 - **2026-12-09** · **Exploited Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)** · `exploited-vulnerability` `ransomware` `data-breach` · severity: **high** · confirmed · CVE-2026-142748, CVE-2026-145705, CVE-2026-105519\
   CISA added CVE-2026-142748 in Microsoft .NET Framework to its Known Exploited Vulnerabilities catalog on 9 December 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-142748 "CISA KEV: CVE-2026-142748") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-142748 "NVD: CVE-2026-142748") [3](https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET") [4](https://cert.europa.eu/publications/security-advisories/2026-024/ "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys") [5](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145705 "CISA KEV: CVE-2026-145705") [6](https://nvd.nist.gov/vuln/detail/CVE-2026-145705 "NVD: CVE-2026-145705") [7](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-105519 "CISA KEV: CVE-2026-105519") [8](https://nvd.nist.gov/vuln/detail/CVE-2026-105519 "NVD: CVE-2026-105519") [9](https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation "Dark Reading: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation") [10](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html "The Hacker News: Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers") [11](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html "The Hacker News: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers")
+- **2026-12-10** · **Bunnings customer and supplier data breach** · `data-breach` · severity: **notable** · confirmed · 70,000 records\
+  Bunnings found on 9 December 2026 that attackers had used a system vulnerability to reach records of about 70,000 customers and suppliers through its Australian and New Zealand websites and apps. It later found a second breach and reported both to regulators in each country.\
+  Sources: [1](https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident "Bunnings: Cyber security incident")
+- **2026-12-10** · **Changi Airport passenger data breach** · `data-breach` · severity: **notable** · confirmed · 1,700,000 records\
+  Changi Airport Group detected unauthorised access to a cloud environment hosting support systems on 6 December 2026. Booking and passport details of about 1.7 million passengers on flights before 1 August 2026 were taken; airport and flight operations were not affected.\
+  Sources: [1](https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html "Changi Airport Group: Cybersecurity incident at Changi Airport") [2](https://www.caas.gov.sg/resources/media-and-publication/newsroom/statement-on-recent-cybersecurity-incident-in-aviation-sector/ "CAAS: Statement on recent cybersecurity incident in aviation sector")
 - **2026-12-10** · **Critical Code Injection Vulnerability in Cisco Secure Email Gateway** · `exploited-vulnerability` · severity: **notable** · confirmed\
   CERT-EU published an advisory on 10 December 2026 about active exploitation of a vulnerability: “Critical Code Injection Vulnerability in Cisco Secure Email Gateway”.\
   Sources: [1](https://cert.europa.eu/publications/security-advisories/2026-026/ "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway")
@@ -1319,9 +1377,24 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-12-10** · **Exploited Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-147577\
   CISA added CVE-2026-147577 in Fortinet FortiAnalyzer and FortiManager to its Known Exploited Vulnerabilities catalog on 10 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-147577 "CISA KEV: CVE-2026-147577") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-147577 "NVD: CVE-2026-147577")
+- **2026-12-10** · **Exploited JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-136858\
+  CISA added CVE-2026-136858 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 10 December 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136858 "CISA KEV: CVE-2026-136858") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-136858 "NVD: CVE-2026-136858")
+- **2026-12-10** · **Yotpo breach exposes shopper data from many online stores** · `supply-chain` `data-breach` · severity: **notable** · confirmed\
+  Yotpo, which runs reviews and loyalty tools for online stores, told merchants on 10 December 2026 that intruders had claimed access to its data, then confirmed it. Shopper names, contact details and order information from some stores were taken. IKEA Australia is among the affected retailers.\
+  Sources: [1](https://www.yotpo.com/blog/notice-of-security-incident/ "Yotpo: Notice of Security Incident") [2](https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/ "IKEA Australia: Yotpo data security incident 21 December 2026")
+- **2026-12-11** · **Cyberattacks on US state unemployment insurance systems** · `other` · severity: **notable** · confirmed\
+  The US Department of Labor said on 11 December 2026 that cyberattacks had targeted unemployment insurance systems run by several states, some of which went offline. Its Office of Inspector General opened a criminal investigation; no federal systems were compromised.\
+  Sources: [1](https://www.dol.gov/newsroom/releases/osec/osec20261211-0 "US Department of Labor statement on cyber incident targeting state UI systems")
+- **2026-12-14** · **1Bill customer systems breach (Origin Energy subsidiary)** · `data-breach` · severity: **notable** · confirmed\
+  Origin Energy announced on 14 December 2026 that its bill management subsidiary 1Bill was investigating unauthorised access to customer systems, found during security testing. 1Bill's systems were taken offline as a precaution. The number of people affected was not stated.\
+  Sources: [1](https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/ "Origin Energy: 1Bill investigating cyber security incident")
 - **2026-12-15** · **Exploited Broadcom VMware vCenter Server Improper Authentication Vulnerability (CVE-2026-123903)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-123903\
   CISA added CVE-2026-123903 in Broadcom VMware vCenter Server to its Known Exploited Vulnerabilities catalog on 15 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-123903 "CISA KEV: CVE-2026-123903") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-123903 "NVD: CVE-2026-123903") [3](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html "The Hacker News: CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks")
+- **2026-12-16** · **Alliance Aviation Services staff data breach** · `data-breach` · severity: **notable** · confirmed\
+  Alliance Aviation Services told the ASX on 16 December 2026 that it became aware of a cyber security incident two days earlier. A small amount of personal information about current and former staff and contractors was affected, with some commercial data. Flight operations and customer data were not.\
+  Sources: [1](https://www.allianceairlines.com.au/docs/default-source/default-document-library/2026-12-16---alliance-investigating-cyber-security-incident%20.pdf "Alliance Aviation Services ASX release 16 December 2026")
 - **2026-12-16** · **Exploited Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (CVE-2024-38474)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-38474\
   CISA added CVE-2024-38474 in Apache HTTP Server to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-38474 "CISA KEV: CVE-2024-38474") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-38474 "NVD: CVE-2024-38474")
@@ -1340,9 +1413,30 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 - **2026-12-16** · **Exploited Veeam Service Provider Console vulnerabilities (CVE-2026-58072, CVE-2026-58073)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-58072, CVE-2026-58073\
   CISA added 2 vulnerabilities (CVE-2026-58072, CVE-2026-58073) in Veeam Service Provider Console to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-58072 "CISA KEV: CVE-2026-58072, CVE-2026-58073") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-58072 "NVD: CVE-2026-58072") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-58073 "NVD: CVE-2026-58073")
+- **2026-12-16** · **Exploited Vercel Next.js Improper Authorization Vulnerability (CVE-2025-29927)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-29927\
+  CISA added CVE-2025-29927 in Vercel Next.js to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-29927 "CISA KEV: CVE-2025-29927") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-29927 "NVD: CVE-2025-29927")
 - **2026-12-16** · **Exploited Zyxel Multiple Firewalls Improper Authentication Vulnerability (CVE-2022-0342)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2022-0342\
   CISA added CVE-2022-0342 in Zyxel Multiple Firewalls to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-0342 "CISA KEV: CVE-2022-0342") [2](https://nvd.nist.gov/vuln/detail/CVE-2022-0342 "NVD: CVE-2022-0342")
+- **2026-12-16** · **Origin Energy customer portal breach** · `data-breach` · severity: **notable** · confirmed\
+  Origin Energy announced on 16 December 2026 that security testing had found unauthorised access to its online customer portal. It believed names, addresses and phone numbers were accessed and had not said how many customers were affected. It called the incident unrelated to the 1Bill breach.\
+  Sources: [1](https://www.originenergy.com.au/about/investors-media/origin-investigating-cyber-security-incident/ "Origin Energy: investigating cyber security incident")
+- **2026-12-16** · **Universal Store customer and staff data breach** · `data-breach` · severity: **notable** · confirmed\
+  Universal Store told the ASX on 16 December 2026 that an outsider had accessed a database of customer and staff personal information, which it learned of on 11 December. It notified the OAIC. Customer data was limited to names, addresses, phone numbers and items ordered.\
+  Sources: [1](https://announcements.asx.com.au/asxpdf/20261216/pdf/077x8bsmj63kjp.pdf "Universal Store Holdings ASX announcement 16 December 2026") [2](https://www.universalstore.com/pages/cyber-security-notice "Universal Store: Cyber Security Notice")
 - **2026-12-17** · **Critical Vulnerability in Cisco ASA and FTD** · `exploited-vulnerability` · severity: **notable** · confirmed\
   CERT-EU published an advisory on 17 December 2026 about active exploitation of a vulnerability: “Critical Vulnerability in Cisco ASA and FTD”.\
   Sources: [1](https://cert.europa.eu/publications/security-advisories/2026-028/ "2026-028: Critical Vulnerability in Cisco ASA and FTD")
+- **2026-12-17** · **Exploited Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-151754\
+  CISA added CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 17 December 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754 "CISA KEV: CVE-2026-151754") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-151754 "NVD: CVE-2026-151754")
+- **2026-12-20** · **Australian Department of Home Affairs online services incident** · `other` · severity: **notable** · confirmed\
+  Australia's Department of Home Affairs said a cyber incident had affected a public-facing system that is not part of its core operations. It contained the incident and took some online forms and portals offline as a precaution. It has not said whether personal information was accessed.\
+  Sources: [1](https://www.homeaffairs.gov.au/ "Department of Home Affairs: Cyber incident affecting online services") [2](https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/ "Australian Cyber Security Magazine: Home Affairs incident report 21 December 2026")
+- **2026-12-20** · **Nestlé data breach** · `data-breach` · severity: **notable** · confirmed · 1,048,287 records\
+  Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.\
+  Sources: [1](https://haveibeenpwned.com/Breach/Nestle "Have I Been Pwned: Nestlé") [2](https://www.nestle.com/media/news/cyber-security-incident-december-2026 "Nestlé disclosure")
+- **2026-12-22** · **nib Group policyholder data breach** · `data-breach` · severity: **notable** · confirmed · 60,000 records\
+  Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a technology supplier involved fewer than 50 GU Health policyholders. Both were contained.\
+  Sources: [1](https://www.nib.com.au/docs/cyber-update-2026 "nib Group ASX announcement: Cyber Update 22 December 2026")

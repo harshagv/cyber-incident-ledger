@@ -1,4 +1,4 @@
-"""Load sources.yaml and run collectors concurrently.
+"""Load config/sources.yaml and run collectors concurrently.
 
 Phase A runs every primary / corroboration / discovery collector plus the
 enrichers that need no input (NVD's KEV window, MITRE ATT&CK). Phase B runs
@@ -27,7 +27,7 @@ from .base import Collector, CollectorResult, SourceConfig
 log = logging.getLogger("collectors")
 
 ROOT = Path(__file__).resolve().parents[1]
-REGISTRY = ROOT / "sources.yaml"
+REGISTRY = ROOT / "config" / "sources.yaml"
 PHASE_B = {"epss", "osv"}
 PER_SOURCE_WALL_SECONDS = 600
 ENV_KEYS = ("NVD_API_KEY", "GITHUB_TOKEN", "SEC_USER_AGENT")

@@ -1,0 +1,40 @@
+id: 2025-07-qantas-customer-data-breach
+title: Qantas customer data breach
+date_disclosed: '2025-07-02'
+date_occurred: 2025-06
+date_precision: day
+victims:
+- name: Qantas Airways
+  sector: transportation
+  country_iso2: AU
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 5700000
+impact_summary: >-
+  Qantas told the ASX on 2 July 2025 that a criminal targeting an airline contact centre had reached a
+  third-party customer servicing platform. It later said 5.7 million customers were affected, with data
+  such as names, email addresses, phone numbers, birth dates and frequent flyer numbers; flights were
+  unaffected.
+severity: high
+status: confirmed
+criteria_met:
+- C1
+- C7
+- C8
+sources:
+- name: 'Qantas ASX announcement: Qantas cyber incident (2 July 2025)'
+  url: https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: Qantas FY25 results ASX media release
+  url: >-
+    https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/2025FY/QAN_FY25_ASX_Media_Release.pdf
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:14:34Z'
+last_updated: '2026-12-18T07:14:34Z'

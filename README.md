@@ -21,8 +21,15 @@ sources that support it. The data is open (CC BY 4.0) and updates itself from of
 | `data/seed/landmarks.yaml` | Hand-curated landmark incidents (criterion C8). |
 | `data/merge_log.jsonl` | Every create, merge, upgrade and correction the pipeline made, and why. |
 | `data/run_report.json`, `data/source_health.json` | What the last run found, and the state of each source. |
-| `sources.yaml` | Every source: tier, terms of use, rate limit, and whether it is enabled. Described in [docs/SOURCES.md](docs/SOURCES.md). |
+| `data/news_pending.json` | News reports that match no entry yet, held for up to 14 days in case an official source creates one (link and derived facts only, never article text). |
+| `data/review_list.json` | Leads from the news for an editor to check against an official source. Unverified, not findings ([how it works](docs/ARCHITECTURE.md#review-list)). |
+| `data/review_decisions.yaml` | What an editor found for each lead: added, rejected or waiting, with the date and reason. |
+| `config/sources.yaml` | Every source: tier, terms of use, rate limit, and whether it is enabled. Described in [docs/SOURCES.md](docs/SOURCES.md). |
+| `config/tracker_sites.yaml` | Third-party incident trackers, which validation refuses as sources. |
+| `config/ledger.yaml` | Output settings: site address, sort order, and limits for `INCIDENTS.md` and the feed. |
 | `collectors/`, `pipeline/` | The Python pipeline that collects, deduplicates, scores, validates and renders. |
+| `data/distinct_incidents.yaml` | Pairs of entries a maintainer has checked and confirmed are separate incidents, so the duplicate check stops flagging them. |
+| `docs/incident-response/` | An incident response guide: policy, roles, severity, lifecycle, evidence, communications, playbooks (including AI-driven intrusions), post-incident review, checklists and templates. Published on the site at [/response/](https://cyber-incident-ledger.harshagv.me/response/). |
 | `site/` | The Astro and Pagefind static site. |
 
 Each entry has a headline, the dates it occurred and was disclosed, victims (organisations only),
@@ -46,15 +53,22 @@ The full rulebook is [docs/INCLUSION_CRITERIA.md](docs/INCLUSION_CRITERIA.md). I
 | C6 | A nation-state espionage campaign attributed by a government or a major vendor's threat-intelligence team |
 | C7 | A material incident disclosed to a regulator (for example an SEC 8-K Item 1.05 filing) |
 | C8 | A landmark historical incident, curated by hand |
+| C9 | A theft of funds or crypto-assets worth at least US$100 million |
+| C10 | A confirmed compromise of a national government body |
 
 **Sources are tiered.** Tier 1 is government agencies, national CERTs and official vulnerability
 data. Tier 2 is regulator filings, court records, the victim's or vendor's own statements, vendor
-threat research and curated breach datasets. Tier 3 is news, which is used to discover and
-corroborate incidents, never to confirm them.
+threat research and curated breach datasets. Tier 3 is news.
+
+**News finds incidents; it never proves them.** Every entry needs at least one source that is not
+news or a leak-site tracker. However many outlets carry a story, it only becomes a lead on the
+[review list](docs/ARCHITECTURE.md#review-list), where an editor looks for the official source.
+News never supplies a figure, a date or a criterion. Other incident trackers are used by hand to
+see what the ledger missed, and are refused as sources.
 
 **Status follows the evidence.** An entry is `confirmed` only with a Tier 1 or Tier 2 source or the
-victim's own statement. A news-only incident stays `alleged` until one arrives; the pipeline then
-upgrades it and logs why. Leak-site claims are always `alleged`. `disputed` is set only by an editor.
+victim's own statement. `alleged` is for unverified breach-dataset records; the pipeline upgrades
+one when a stronger source arrives, and logs why. `disputed` is set only by an editor.
 
 **Severity is computed**, not judged: a deterministic score from scale, impact, exploitation and
 attribution maps to `notable`, `high` or `critical`. An editor can override it only by writing a
@@ -66,20 +80,42 @@ sites or dumps; paywalled content; vulnerabilities with no evidence of exploitat
 ### How it updates
 
 1. A scheduled workflow ([`update-incidents.yml`](.github/workflows/update-incidents.yml)) wakes
-   daily, but runs only if at least 70 hours have passed since the last run (`data/.last_run`), so
-   in practice every three days. A manual run with `force: true` skips the wait.
+   daily, but runs only if at least 46 hours have passed since the last run (`data/.last_run`), so
+   in practice every two days. A manual run with `force: true` skips the wait.
 2. Collectors fetch each enabled source politely: a descriptive User-Agent, published rate limits,
    timeouts and response-size caps. Fetched content is untrusted, parsed strictly and validated.
 3. Candidates are enriched (CVSS, EPSS, OSV aliases, ATT&CK groups), deduplicated against existing
    entries, checked against the criteria, scored and validated against the schema. If every Tier 1
    source fails or any entry is invalid, nothing is written.
 4. The bot commits the changes as `data: +N new, M updated (sources ok X/Y)`. Every run commits,
-   because the run marker changes, which is what keeps the 70-hour gate honest.
+   because the run marker changes, which is what keeps the 46-hour gate honest.
 5. When it pushed a commit, the same workflow calls
    [`deploy-pages.yml`](.github/workflows/deploy-pages.yml), which rebuilds the site. (Pushes made
    by the workflow's own token do not trigger other workflows, so the call is explicit.)
 
 The architecture is described in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+## Incident response guide
+
+The ledger records what happened to other organisations. [docs/incident-response/](docs/incident-response/README.md)
+is a practical, vendor-neutral guide for when it happens to yours, aligned with NIST SP 800-61 Rev. 3:
+
+- [policy](docs/incident-response/policy.md), [roles](docs/incident-response/roles.md) and
+  [classification and severity](docs/incident-response/classification.md) (SEV1 to SEV4);
+- the [response lifecycle](docs/incident-response/lifecycle.md) from report and triage through
+  containment, eradication and recovery to closure;
+- [evidence handling](docs/incident-response/evidence.md) and
+  [communication and escalation](docs/incident-response/communications.md), including notification deadlines;
+- [playbooks](docs/incident-response/playbooks.md) for each common incident type, with ledger entries as examples,
+  and one for [AI-driven intrusions](docs/incident-response/agentic-intrusions.md) across web, mobile, cloud and other platforms;
+- [post-incident review](docs/incident-response/post-incident-review.md), a
+  [readiness checklist](docs/incident-response/preparation-checklist.md),
+  [templates](docs/incident-response/templates/incident-record.md) and a
+  [worked example](docs/incident-response/examples/example-incident-record.md).
+
+The same files are published on the site at
+[/response/](https://cyber-incident-ledger.harshagv.me/response/), and every incident page links to
+the playbook for its type.
 
 ## Running locally
 
@@ -97,9 +133,10 @@ python3.12 -m venv .venv
 | `.venv/bin/python -m pipeline.validate` | Validate every entry against the schema and the rules. |
 | `.venv/bin/python -m pipeline.run --dry-run` | Collect from live sources and report, without writing. |
 | `.venv/bin/python -m pipeline.run` | A full update. Set `SEC_USER_AGENT` (and optionally `NVD_API_KEY`, `GITHUB_TOKEN`) first. |
+| `.venv/bin/python -m pipeline.review` | Show the leads to check. Record the result with `decide <id> added\|rejected\|waiting --reason "..."`. |
 | `.venv/bin/python -m pipeline.seed` | Import edits to `data/seed/landmarks.yaml` without collecting. |
 | `.venv/bin/python -m pipeline.render` | Regenerate `INCIDENTS.md`, `data/incidents.json` and `feed.xml`. |
-| `.venv/bin/python -m tools.sources_doc` | Regenerate `docs/SOURCES.md` from `sources.yaml`. |
+| `.venv/bin/python -m tools.sources_doc` | Regenerate `docs/SOURCES.md` from `config/sources.yaml`. |
 
 The site:
 
@@ -114,10 +151,10 @@ npm run dev
 ## Adding a source
 
 Read [docs/SOURCES.md](docs/SOURCES.md#adding-a-source) first. In short: check the source's terms
-of use and robots.txt and stop if they do not allow this use; add it to `sources.yaml` with its tier,
+of use and robots.txt and stop if they do not allow this use; add it to `config/sources.yaml` with its tier,
 rate limit and terms link; write a collector that stores only headlines, dates and links; record a
 fixture and add tests; regenerate `docs/SOURCES.md`; open a pull request. News sources are always
-Tier 3 and can never confirm an incident on their own.
+Tier 3 and can only supply leads.
 
 ## Correcting an entry
 
@@ -185,6 +222,22 @@ These steps are needed once, on GitHub.
 
 **Security features.** Turn on Dependabot alerts and security updates, secret scanning with push
 protection, and private vulnerability reporting (Settings → Code security).
+
+## Disclaimer
+
+- **Best effort, no warranty.** The ledger is compiled from public sources, partly by automated
+  tools. It can be wrong, incomplete or out of date, and is provided as is. Check the linked
+  sources before relying on an entry.
+- **Not a complete list.** An incident that is missing here may still have happened. Coverage is
+  weaker in countries whose regulators publish no list of breached organisations, such as Australia.
+- **No finding of fault.** Being listed does not mean an organisation was negligent or broke any
+  law. `alleged` means reported but not confirmed.
+- **Not advice.** Nothing here, including the incident response guide, is legal, financial or
+  professional security advice.
+- **No affiliation.** The project is independent. It is not endorsed by any organisation it names or
+  links to, and names and trade marks belong to their owners.
+
+If an entry about your organisation is wrong, see [Correcting an entry](#correcting-an-entry).
 
 ## Security
 

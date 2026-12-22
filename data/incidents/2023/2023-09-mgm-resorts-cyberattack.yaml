@@ -1,0 +1,37 @@
+id: 2023-09-mgm-resorts-cyberattack
+title: MGM Resorts cyberattack
+date_disclosed: '2023-09-12'
+date_occurred: null
+date_precision: day
+victims:
+- name: MGM Resorts International
+  sector: hospitality
+  country_iso2: US
+affected_products: []
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  MGM Resorts shut down systems after an intrusion in September 2023, disrupting its US casino resorts.
+  Its SEC filing estimated about US$100 million of lost earnings and said attackers took personal details
+  of some earlier customers.
+severity: high
+status: confirmed
+criteria_met:
+- C7
+- C8
+sources:
+- name: MGM Resorts SEC Form 8-K, exhibit 99.1 (12 September 2023)
+  url: https://www.sec.gov/Archives/edgar/data/789570/000119312523233855/d502352dex991.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+- name: MGM Resorts SEC Form 8-K (5 October 2023)
+  url: https://www.sec.gov/Archives/edgar/data/789570/000119312523251667/d461062d8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-18T00:00:00Z'
+first_seen: '2026-12-18T07:02:09Z'
+last_updated: '2026-12-18T07:02:09Z'

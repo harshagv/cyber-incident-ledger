@@ -54,6 +54,7 @@ jobs:
 
       - name: Seed, ledger and source list are up to date
         run: |
+          python -m pipeline.render --check
           python -m pipeline.seed
           python -m pipeline.render
           python -m tools.sources_doc

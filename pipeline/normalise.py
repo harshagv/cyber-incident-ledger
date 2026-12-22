@@ -28,6 +28,7 @@ KEY_ORDER = [
     "cve_metrics",
     "mitre_attack",
     "records_affected",
+    "funds_stolen_usd",
     "impact_summary",
     "severity",
     "severity_override_reason",
@@ -81,6 +82,7 @@ class Record:
     candidate_status: str = "confirmed"
     tier: int = 3
     outlets: set = field(default_factory=set)
+    held: bool = False  # a news report no entry matches yet, kept for later runs
     article: str = ""  # untrusted source text for the optional LLM summary; never stored
 
     @property
@@ -135,6 +137,11 @@ def name_variants(name: str) -> set[str]:
     m = re.search(r"\bd/b/a\b\s*(.+)$", name, re.I)
     if m:
         out.add(norm_name(m.group(1)))
+    # "Department of Home Affairs" is usually just "Home Affairs" in the news; one-word
+    # remainders ("Health", "Justice") are too common to identify anyone
+    m = re.match(r"department of (?:the )?(\w+ \w+.*)$", norm_name(name))
+    if m:
+        out.add(m.group(1))
     return {v for v in out if len(v) >= 3}
 
 

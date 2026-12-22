@@ -1,14 +1,16 @@
-"""Reputable security news (RSS) -> discovery and corroboration (Tier 3).
+"""Reputable security news (RSS) -> leads and corroboration (Tier 3).
 
 Rules from the README:
 
 * We keep the headline, the link and facts we derive (victim organisation,
   incident type, a record count). Article text is read in memory for those
   signals and then thrown away. Summaries are generated from templates.
-* A news item alone never makes a `confirmed` entry. News items attach to
-  existing entries as corroboration; an entry is created from news only when
-  at least two different outlets report the same incident and it meets a
-  criterion (see pipeline/run.py), and it stays `alleged`.
+* News never creates an entry and never supplies a fact, however many outlets
+  carry the story. A report attaches to an existing entry as a link, or becomes
+  a lead for an editor (see pipeline/review.py).
+* `general_news: true` in config/sources.yaml marks an outlet that covers more than security; only
+  its reports about an incident are read. `store_headline: false` marks one whose terms do
+  not allow reuse of its content: we keep the link and derived facts, never the headline.
 """
 
 from __future__ import annotations
@@ -82,7 +84,11 @@ class SourceCollector(Collector):
             outage = bool(sig.OUTAGE.search(text))
             nation = sig.nation_of(headline)
             types = sig.incident_types(text, nation=nation)
-            victim = sig.victim_from_headline(headline)
+            incident = bool(sig.INCIDENT.search(text))
+            if self.config.general_news and not incident:
+                continue
+            victims = sig.victims_from_headline(headline)
+            victim = " and ".join(victims) or None
             sectors = sig.sectors_in(text)
             signal = (
                 bool(cves)
@@ -94,22 +100,30 @@ class SourceCollector(Collector):
             if not (signal or victim or exploited):
                 continue
             what = describe(victim, types, records, outage)
+            keep_headline = self.config.store_headline
+            if victim:
+                title = f"{victim} {title_phrase(types)}"
+            elif keep_headline:
+                title = headline
+            else:
+                title = f"{outlet} report {url.rstrip('/').rsplit('-', 1)[-1][:40]}"
             out.append(
                 Candidate(
                     source=self.config.name,
                     tier=3,
                     kind="news",
                     url=url,
-                    source_title=f"{outlet}: {headline}",
-                    title=clean_text(f"{victim} {title_phrase(types)}" if victim else headline, 140),
+                    source_title=f"{outlet}: {headline}"
+                    if keep_headline
+                    else f"{outlet} report ({human_date(when)})",
+                    title=clean_text(title, 140),
                     date_disclosed=when,
                     summary=f"{outlet} reported on {human_date(when)} {what}. "
                     f"Not yet confirmed by an authoritative source.",
                     victims=[
-                        {"name": victim, "sector": sectors[0] if sectors else "other", "country_iso2": None}
-                    ]
-                    if victim
-                    else [],
+                        {"name": v, "sector": sectors[0] if sectors else "other", "country_iso2": None}
+                        for v in victims
+                    ],
                     incident_types=types,
                     cves=cves[:20],
                     records_affected=records,
@@ -122,7 +136,11 @@ class SourceCollector(Collector):
                         "sectors": sectors,
                         "nation_state": nation,
                         "match_text": text,
-                        "headline": headline,
+                        "headline": headline if keep_headline else "",
+                        "incident": incident,
+                        "origin": sig.origin_of(text, outlet),
+                        "disclosed": bool(sig.DISCLOSED.search(text)),
+                        "region": self.config.region,
                     },
                     key=f"news:{url}",
                 )

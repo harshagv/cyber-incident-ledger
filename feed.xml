@@ -3,7 +3,7 @@
   <id>https://cyber-incident-ledger.harshagv.me/feed.xml</id>
   <title>Cyber Incident Ledger: new additions</title>
   <subtitle>Major cybersecurity incidents, each with sources. Data licensed CC BY 4.0.</subtitle>
-  <updated>2026-12-17T16:55:09Z</updated>
+  <updated>2026-12-20T22:36:25Z</updated>
   <link rel="self" href="https://cyber-incident-ledger.harshagv.me/feed.xml" type="application/atom+xml" />
   <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/" type="text/html" />
   <rights>Dataset CC BY 4.0. Linked sources keep their own rights.</rights>
@@ -11,604 +11,607 @@
     <name>Cyber Incident Ledger</name>
   </author>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2017-04-shadow-brokers-exploit-release</id>
-    <title type="text">Shadow Brokers release Windows exploits including EternalBlue</title>
-    <published>2026-12-17T17:49:23Z</published>
-    <updated>2026-12-17T17:49:23Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2017-04-shadow-brokers-exploit-release/" type="text/html" />
-    <link rel="related" href="https://www.microsoft.com/en-us/msrc/blog/2017/04/protecting-customers-and-evaluating-risk" title="Microsoft MSRC: Protecting customers and evaluating risk" />
-    <link rel="related" href="https://www.cisa.gov/news-events/alerts/2017/07/01/petya-ransomware" title="CISA: Petya ransomware (EternalBlue, MS17-010)" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-nib-group-policyholder-data-breach</id>
+    <title type="text">nib Group policyholder data breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-nib-group-policyholder-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.nib.com.au/docs/cyber-update-2026" title="nib Group ASX announcement: Cyber Update (22 December 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-22 · notable · confirmed. Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a technology supplier involved fewer than 50 GU Health policyholders. Both were contained.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-department-of-home-affairs-online-services-incident</id>
+    <title type="text">Australian Department of Home Affairs online services incident</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-department-of-home-affairs-online-services-incident/" type="text/html" />
+    <link rel="related" href="https://www.homeaffairs.gov.au/" title="Department of Home Affairs: Cyber incident affecting online services" />
+    <link rel="related" href="https://australiancybersecuritymagazine.com.au/home-affairs-cyber-incident-forces-government-services-offline/" title="Australian Cyber Security Magazine: Home Affairs incident report (21 December 2026)" />
     <category term="other" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2017-04-01 · high · confirmed. A group calling itself the Shadow Brokers published a large set of Windows exploits. Microsoft found most were already patched; EternalBlue, fixed a month earlier by MS17-010, was soon reused by WannaCry and NotPetya.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2008-01-conficker-worm</id>
-    <title type="text">Conficker (Downadup) worm</title>
-    <published>2026-12-17T17:49:23Z</published>
-    <updated>2026-12-17T17:49:23Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2008-01-conficker-worm/" type="text/html" />
-    <link rel="related" href="https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Worm:Win32/Conficker.B" title="Microsoft: Worm:Win32/Conficker.B" />
-    <link rel="related" href="https://learn.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-067" title="Microsoft Security Bulletin MS08-067" />
-    <link rel="related" href="https://www.cisa.gov/news-events/alerts/2009/03/29/conficker-worm-targets-microsoft-windows-systems" title="US-CERT TA09-088A: Conficker worm targets Microsoft Windows systems" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2008-4250" title="NVD: CVE-2008-4250" />
-    <category term="malware" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2008-01-01 · high · confirmed. A worm exploiting the Windows Server service flaw patched in MS08-067 spread across networks, file shares and USB drives. Microsoft catalogued its variants from December 2008, and by March 2009 US-CERT was warning of widespread infections.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-critical-vulnerability-in-cisco-asa-and-ftd</id>
-    <title type="text">Critical Vulnerability in Cisco ASA and FTD</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-critical-vulnerability-in-cisco-asa-and-ftd/" type="text/html" />
-    <link rel="related" href="https://cert.europa.eu/publications/security-advisories/2026-028/" title="2026-028: Critical Vulnerability in Cisco ASA and FTD" />
-    <category term="exploited-vulnerability" />
     <category term="severity:notable" />
-    <summary type="text">2026-12-17 · notable · confirmed. CERT-EU published an advisory on 17 December 2026 about active exploitation of a vulnerability: “Critical Vulnerability in Cisco ASA and FTD”.</summary>
+    <summary type="text">2026-12-20 · notable · confirmed. Australia's Department of Home Affairs said a cyber incident had affected a public-facing system that is not part of its core operations. It contained the incident and took some online forms and portals offline as a precaution. It has not said whether personal information was accessed.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-zyxel-multiple-firewalls-improper-authentication</id>
-    <title type="text">Exploited Zyxel Multiple Firewalls Improper Authentication Vulnerability (CVE-2022-0342)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-zyxel-multiple-firewalls-improper-authentication/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-0342" title="CISA KEV: CVE-2022-0342" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342" title="NVD: CVE-2022-0342" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-16 · high · confirmed. CISA added CVE-2022-0342 in Zyxel Multiple Firewalls to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-veeam-service-provider-console-vulnerabilities-cve</id>
-    <title type="text">Exploited Veeam Service Provider Console vulnerabilities (CVE-2026-58072, CVE-2026-58073)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-veeam-service-provider-console-vulnerabilities-cve/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-58072" title="CISA KEV: CVE-2026-58072, CVE-2026-58073" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-58072" title="NVD: CVE-2026-58072" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073" title="NVD: CVE-2026-58073" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-16 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-58072, CVE-2026-58073) in Veeam Service Provider Console to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-sap-netweaver-as-abap-and-abap-platform-improper</id>
-    <title type="text">Exploited SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-120017)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-sap-netweaver-as-abap-and-abap-platform-improper/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-120017" title="CISA KEV: CVE-2026-120017" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-120017" title="NVD: CVE-2026-120017" />
-    <link rel="related" href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" title="The Hacker News: Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-16 · high · confirmed. CISA added CVE-2026-120017 in SAP NetWeaver AS ABAP and ABAP Platform to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-google-chromium-out-of-bounds-write-vulnerability</id>
-    <title type="text">Exploited Google Chromium Out-of-Bounds Write Vulnerability (CVE-2024-3157)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-google-chromium-out-of-bounds-write-vulnerability/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-3157" title="CISA KEV: CVE-2024-3157" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2024-3157" title="NVD: CVE-2024-3157" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-16 · high · confirmed. CISA added CVE-2024-3157 in Google Chromium to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-fortinet-fortiweb-path-traversal-vulnerability-cve</id>
-    <title type="text">Exploited Fortinet FortiWeb Path Traversal Vulnerability (CVE-2026-142383)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-fortinet-fortiweb-path-traversal-vulnerability-cve/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-142383" title="CISA KEV: CVE-2026-142383" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-142383" title="NVD: CVE-2026-142383" />
-    <link rel="related" href="https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html" title="The Hacker News: Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-16 · high · confirmed. CISA added CVE-2026-142383 in Fortinet FortiWeb to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-cisco-secure-firewall-adaptive-security-appliance</id>
-    <title type="text">Exploited Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD)... (CVE-2026-131524)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-cisco-secure-firewall-adaptive-security-appliance/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-131524" title="CISA KEV: CVE-2026-131524" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-131524" title="NVD: CVE-2026-131524" />
-    <link rel="related" href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html" title="The Hacker News: Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-16 · high · confirmed. CISA added CVE-2026-131524 in Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-apache-http-server-improper-encoding-or-escaping</id>
-    <title type="text">Exploited Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability (CVE-2024-38474)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-apache-http-server-improper-encoding-or-escaping/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-38474" title="CISA KEV: CVE-2024-38474" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2024-38474" title="NVD: CVE-2024-38474" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-16 · high · confirmed. CISA added CVE-2024-38474 in Apache HTTP Server to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-broadcom-vmware-vcenter-server-improper</id>
-    <title type="text">Exploited Broadcom VMware vCenter Server Improper Authentication Vulnerability (CVE-2026-123903)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-broadcom-vmware-vcenter-server-improper/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-123903" title="CISA KEV: CVE-2026-123903" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-123903" title="NVD: CVE-2026-123903" />
-    <link rel="related" href="https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html" title="The Hacker News: CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-15 · high · confirmed. CISA added CVE-2026-123903 in Broadcom VMware vCenter Server to its Known Exploited Vulnerabilities catalog on 15 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-fortinet-fortianalyzer-and-fortimanager-improper</id>
-    <title type="text">Exploited Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-fortinet-fortianalyzer-and-fortimanager-improper/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-147577" title="CISA KEV: CVE-2026-147577" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577" title="NVD: CVE-2026-147577" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-10 · high · confirmed. CISA added CVE-2026-147577 in Fortinet FortiAnalyzer and FortiManager to its Known Exploited Vulnerabilities catalog on 10 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-critical-vulnerability-in-f5-big-ip-access-policy-manager</id>
-    <title type="text">Critical Vulnerability in F5 BIG-IP Access Policy Manager</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-critical-vulnerability-in-f5-big-ip-access-policy-manager/" type="text/html" />
-    <link rel="related" href="https://cert.europa.eu/publications/security-advisories/2026-025/" title="2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager" />
-    <category term="exploited-vulnerability" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-universal-store-customer-and-staff-data-breach</id>
+    <title type="text">Universal Store customer and staff data breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-universal-store-customer-and-staff-data-breach/" type="text/html" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261216/pdf/077x8bsmj63kjp.pdf" title="Universal Store Holdings ASX announcement (16 December 2026)" />
+    <link rel="related" href="https://www.universalstore.com/pages/cyber-security-notice" title="Universal Store: Cyber Security Notice" />
+    <category term="data-breach" />
     <category term="severity:notable" />
-    <summary type="text">2026-12-10 · notable · confirmed. CERT-EU published an advisory on 10 December 2026 about active exploitation of a vulnerability: “Critical Vulnerability in F5 BIG-IP Access Policy Manager”.</summary>
+    <summary type="text">2026-12-16 · notable · confirmed. Universal Store told the ASX on 16 December 2026 that an outsider had accessed a database of customer and staff personal information, which it learned of on 11 December. It notified the OAIC. Customer data was limited to names, addresses, phone numbers and items ordered.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-critical-code-injection-vulnerability-in-cisco-secure-email</id>
-    <title type="text">Critical Code Injection Vulnerability in Cisco Secure Email Gateway</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-critical-code-injection-vulnerability-in-cisco-secure-email/" type="text/html" />
-    <link rel="related" href="https://cert.europa.eu/publications/security-advisories/2026-026/" title="2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway" />
-    <category term="exploited-vulnerability" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-origin-energy-customer-portal-breach</id>
+    <title type="text">Origin Energy customer portal breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-origin-energy-customer-portal-breach/" type="text/html" />
+    <link rel="related" href="https://www.originenergy.com.au/about/investors-media/origin-investigating-cyber-security-incident/" title="Origin Energy: investigating cyber security incident" />
+    <category term="data-breach" />
     <category term="severity:notable" />
-    <summary type="text">2026-12-10 · notable · confirmed. CERT-EU published an advisory on 10 December 2026 about active exploitation of a vulnerability: “Critical Code Injection Vulnerability in Cisco Secure Email Gateway”.</summary>
+    <summary type="text">2026-12-16 · notable · confirmed. Origin Energy announced on 16 December 2026 that security testing had found unauthorised access to its online customer portal. It believed names, addresses and phone numbers were accessed and had not said how many customers were affected. It called the incident unrelated to the 1Bill breach.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-microsoft-net-framework-code-injection</id>
-    <title type="text">Exploited Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-microsoft-net-framework-code-injection/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-142748" title="CISA KEV: CVE-2026-142748" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748" title="NVD: CVE-2026-142748" />
-    <link rel="related" href="https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet" title="Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET" />
-    <link rel="related" href="https://cert.europa.eu/publications/security-advisories/2026-024/" title="2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145705" title="CISA KEV: CVE-2026-145705" />
-    <category term="exploited-vulnerability" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-alliance-aviation-staff-data-breach</id>
+    <title type="text">Alliance Aviation Services staff data breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-alliance-aviation-staff-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.allianceairlines.com.au/docs/default-source/default-document-library/2026-12-16---alliance-investigating-cyber-security-incident%20.pdf" title="Alliance Aviation Services ASX release (16 December 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-16 · notable · confirmed. Alliance Aviation Services told the ASX on 16 December 2026 that it became aware of a cyber security incident two days earlier. A small amount of personal information about current and former staff and contractors was affected, with some commercial data. Flight operations and customer data were not.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-1bill-customer-systems-breach</id>
+    <title type="text">1Bill customer systems breach (Origin Energy subsidiary)</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-1bill-customer-systems-breach/" type="text/html" />
+    <link rel="related" href="https://www.originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident/" title="Origin Energy: 1Bill investigating cyber security incident" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-14 · notable · confirmed. Origin Energy announced on 14 December 2026 that its bill management subsidiary 1Bill was investigating unauthorised access to customer systems, found during security testing. 1Bill's systems were taken offline as a precaution. The number of people affected was not stated.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-yotpo-merchant-customer-data-breach</id>
+    <title type="text">Yotpo breach exposes shopper data from many online stores</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-yotpo-merchant-customer-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.yotpo.com/blog/notice-of-security-incident/" title="Yotpo: Notice of Security Incident" />
+    <link rel="related" href="https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/" title="IKEA Australia: Yotpo data security incident (21 December 2026)" />
+    <category term="supply-chain" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-10 · notable · confirmed. Yotpo, which runs reviews and loyalty tools for online stores, told merchants on 10 December 2026 that intruders had claimed access to its data, then confirmed it. Shopper names, contact details and order information from some stores were taken. IKEA Australia is among the affected retailers.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-coles-group-cyber-security-incident</id>
+    <title type="text">Coles Group cyber security incident</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-coles-group-cyber-security-incident/" type="text/html" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261116/pdf/076mbypg72n06s.pdf" title="Coles Group ASX announcement (16 November 2026)" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-11-16 · notable · confirmed. Coles Group told the ASX on 16 November 2026 that it was investigating a cyber security incident with the Australian Cyber Security Centre. It had found no evidence at that point that customer, staff or supplier data was compromised, and did not say which systems were involved.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-07-origin-energy-customer-data-breach</id>
+    <title type="text">Origin Energy customer data breach</title>
+    <published>2026-12-22T11:40:48Z</published>
+    <updated>2026-12-22T11:40:48Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-07-origin-energy-customer-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.originenergy.com.au/about/investors-media/origin-investigating-potential-security-incident/" title="Origin Energy: investigating potential security incident (22 July 2026)" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20260723/pdf/071zt5x0qf90sq.pdf" title="Origin Energy ASX announcement (23 July 2026)" />
+    <link rel="related" href="https://www.originenergy.com.au/about/investors-media/further-update-on-data-security-incident/" title="Origin Energy: further update (28 July 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-07-22 · notable · confirmed. Origin Energy said on 22 July 2026 that it was investigating a possible intrusion, and later confirmed that data on about 900,000 current and former customers was accessed. It included contact details, birth dates, account information and partial card or bank numbers. Police are investigating.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-nestle-data-breach</id>
+    <title type="text">Nestlé data breach</title>
+    <published>2026-12-20T22:36:25Z</published>
+    <updated>2026-12-20T22:36:25Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-nestle-data-breach/" type="text/html" />
+    <link rel="related" href="https://haveibeenpwned.com/Breach/Nestle" title="Have I Been Pwned: Nestlé" />
+    <link rel="related" href="https://www.nestle.com/media/news/cyber-security-incident-december-2026" title="Nestlé disclosure" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-20 · notable · confirmed. Have I Been Pwned added a breach of Nestlé covering 1,048,287 accounts on 20 December 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 7 December 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-prism-medical-products-llc-health-data-breach</id>
+    <title type="text">Prism Medical Products, LLC health data breach</title>
+    <published>2026-12-20T22:36:25Z</published>
+    <updated>2026-12-20T22:36:25Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-prism-medical-products-llc-health-data-breach/" type="text/html" />
+    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: Prism Medical Products, LLC" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-11-14 · notable · confirmed. Prism Medical Products, LLC, a healthcare provider, reported a breach affecting 1,326,066 people to the US health regulator (HHS OCR) on 14 November 2026. The report lists the breach type as hacking/it incident.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-us-state-unemployment-insurance-systems-attacks</id>
+    <title type="text">Cyberattacks on US state unemployment insurance systems</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-us-state-unemployment-insurance-systems-attacks/" type="text/html" />
+    <link rel="related" href="https://www.dol.gov/newsroom/releases/osec/osec20261211-0" title="US Department of Labor statement on cyber incident targeting state UI systems" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-11 · notable · confirmed. The US Department of Labor said on 11 December 2026 that cyberattacks had targeted unemployment insurance systems run by several states, some of which went offline. Its Office of Inspector General opened a criminal investigation; no federal systems were compromised.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-changi-airport-passenger-data-breach</id>
+    <title type="text">Changi Airport passenger data breach</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-changi-airport-passenger-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html" title="Changi Airport Group: Cybersecurity incident at Changi Airport" />
+    <link rel="related" href="https://www.caas.gov.sg/resources/media-and-publication/newsroom/statement-on-recent-cybersecurity-incident-in-aviation-sector/" title="CAAS: Statement on recent cybersecurity incident in aviation sector" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-10 · notable · confirmed. Changi Airport Group detected unauthorised access to a cloud environment hosting support systems on 6 December 2026. Booking and passport details of about 1.7 million passengers on flights before 1 August 2026 were taken; airport and flight operations were not affected.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-bunnings-customer-and-supplier-data-breach</id>
+    <title type="text">Bunnings customer and supplier data breach</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-bunnings-customer-and-supplier-data-breach/" type="text/html" />
+    <link rel="related" href="https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident" title="Bunnings: Cyber security incident" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-10 · notable · confirmed. Bunnings found on 9 December 2026 that attackers had used a system vulnerability to reach records of about 70,000 customers and suppliers through its Australian and New Zealand websites and apps. It later found a second breach and reported both to regulators in each country.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-australia-post-customer-and-staff-data-breach</id>
+    <title type="text">Australia Post customer and staff data breach</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-australia-post-customer-and-staff-data-breach/" type="text/html" />
+    <link rel="related" href="https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident" title="Australia Post: Cyber security incident" />
+    <link rel="related" href="https://auspost.com.au/help/products-services/accounts-and-settings/australia-post-account" title="Australia Post help centre: Australia Post account" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-08 · notable · confirmed. Australia Post found unauthorised access to customer and staff data on 4 December 2026 and began notifying people on 8 December. It says about five million customers and 335,000 current and former staff are affected, notified the OAIC, and later won court injunctions against use of the data.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-woolworths-group-cyber-incidents</id>
+    <title type="text">Woolworths Group customer database breach and systems shutdown</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-woolworths-group-cyber-incidents/" type="text/html" />
+    <link rel="related" href="https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf" title="Woolworths Group ASX announcement (4 December 2026)" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf" title="Woolworths Group ASX announcement (8 December 2026)" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf" title="Woolworths Group ASX announcement (14 December 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-04 · notable · confirmed. Woolworths Group said on 4 December 2026 that criminals had reached a customer database holding about 14 million Australian rewards records. A second intrusion on 8 December forced it to shut online shopping in Australia and New Zealand, costing about A$180 million in sales by 13 December.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-flight-centre-accommodation-booking-system-breach</id>
+    <title type="text">Flight Centre third-party accommodation booking system breach</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-flight-centre-accommodation-booking-system-breach/" type="text/html" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf" title="Flight Centre Travel Group ASX statement (26 November 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-11-26 · notable · confirmed. Flight Centre Travel Group told the ASX on 26 November 2026 that it was investigating unusual activity in a third-party accommodation booking system used by several leisure brands. Many customer records may have been accessed, mostly names, with a small share including limited passport details.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-fincen-systems-unauthorized-access</id>
+    <title type="text">FinCEN systems accessed in cybersecurity incident</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-fincen-systems-unauthorized-access/" type="text/html" />
+    <link rel="related" href="https://bsaefiling.fincen.gov/newsroom" title="FinCEN BSA E-Filing newsroom: service disruption alert" />
+    <link rel="related" href="https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf" title="FinCEN Order FIN-2026-R002 (24 November 2026)" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-11-24 · notable · confirmed. FinCEN, the US Treasury's financial intelligence unit, said intruders gained access to a limited subset of its systems and it took some systems offline. It extended deadlines for Bank Secrecy Act and beneficial ownership filings due from 18 November to 30 December 2026.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-french-supermarket-refrigeration-sabotage</id>
+    <title type="text">Sabotage of refrigeration controls at about 700 French retail sites</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-french-supermarket-refrigeration-sabotage/" type="text/html" />
+    <link rel="related" href="https://us.diplomatie.gouv.fr/en/declaration-attribution-iran-cyber-attacks-against-france" title="France: Declaration on the attribution of cyber attacks against France to Iran" />
+    <link rel="related" href="https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf" title="CERT-FR: CERTFR-2026-CTI-009 report on Iranian offensive cyber activity" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-11-10 · notable · confirmed. On the night of 11 to 12 October 2026, attackers changed settings on refrigeration controllers at about 700 French retail sites, spoiling stock and causing at least 15 fires. France attributed the attack to Shahid Kaveh, an offensive cyber unit of Iran's Revolutionary Guard Corps.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-credit-mutuel-arkea-fraudulent-transfers</id>
+    <title type="text">Crédit Mutuel Arkéa cyberattack and fraudulent transfers</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-credit-mutuel-arkea-fraudulent-transfers/" type="text/html" />
+    <link rel="related" href="https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/press_release_-_additional_information_following_the_cyberattack_on_credit_mutuel_arkea.docx.pdf" title="Crédit Mutuel Arkéa press release: additional information (4 November 2026)" />
+    <link rel="related" href="https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/04112026_-_communique_-_le_credit_mutuel_arkea_annonce_avoir_ete_victime_dune_cyberattaque_.pdf" title="Crédit Mutuel Arkéa communiqué (4 November 2026, French)" />
+    <category term="financial-theft" />
+    <category term="severity:notable" />
+    <summary type="text">2026-11-04 · notable · confirmed. Attackers reached Crédit Mutuel Arkéa through a service provider's platform on 4 November 2026 and sent money from the bank's own account to other banks. The bank would not confirm a reported €118 million (about US$133 million) but accepted that order of magnitude.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-binance-exchange-theft-tradertraitor</id>
+    <title type="text">Binance theft of about US$6.3 billion (TraderTraitor)</title>
+    <published>2026-12-18T12:00:00Z</published>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-binance-exchange-theft-tradertraitor/" type="text/html" />
+    <link rel="related" href="https://www.binance.com/en/support/announcement/detail/c5a8729a97ac486d963784d96c5642d7" title="Binance: Security incident update (30 October 2026)" />
+    <link rel="related" href="https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack" title="FBI: North Korea responsible for $6 billion+ Binance attack" />
+    <category term="financial-theft" />
+    <category term="severity:high" />
+    <summary type="text">2026-10-30 · high · confirmed. Binance said on 30 October 2026 that an attacker used a compromised engineer's laptop to submit unauthorised withdrawals, putting losses at about US$6.3 billion with roughly US$3 billion frozen. The FBI attributed the theft to North Korea's TraderTraitor activity.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-09-jaguar-land-rover-cyberattack</id>
+    <title type="text">Jaguar Land Rover cyberattack and production shutdown</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-09-jaguar-land-rover-cyberattack/" type="text/html" />
+    <link rel="related" href="https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident" title="JLR: Statement on cyber incident (2 September 2025)" />
+    <link rel="related" href="https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/NSEBSEJLRUPDATE-290925.pdf" title="Tata Motors stock exchange filing: update on JLR cyber incident (29 September 2025)" />
+    <link rel="related" href="https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee" title="GOV.UK: Government backs Jaguar Land Rover with £1.5 billion loan guarantee" />
+    <link rel="related" href="https://media.jaguarlandrover.com/news/2025/11/jlr-performance-impacted-challenging-quarter" title="JLR Q2 FY26 results: performance impacted in challenging quarter" />
+    <category term="other" />
+    <category term="severity:high" />
+    <summary type="text">2025-09-02 · high · confirmed. Jaguar Land Rover shut down its systems after a cyber incident in early September 2025, halting vehicle production for several weeks. The UK government backed a loan guarantee of up to £1.5 billion to support its supply chain, and JLR booked £196 million of cyber-related costs in the quarter.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-08-salesloft-drift-oauth-token-theft</id>
+    <title type="text">Salesloft Drift OAuth token theft and Salesforce data exports (UNC6395)</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-08-salesloft-drift-oauth-token-theft/" type="text/html" />
+    <link rel="related" href="https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf" title="FBI FLASH-20250912-001: UNC6040 and UNC6395 compromising Salesforce instances" />
+    <link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift" title="Google Threat Intelligence: Widespread data theft targets Salesforce instances via Salesloft Drift" />
+    <category term="supply-chain" />
+    <category term="data-breach" />
+    <category term="severity:high" />
+    <summary type="text">2025-08-01 · high · confirmed. In August 2025 a criminal group tracked as UNC6395 used stolen OAuth tokens for the Salesloft Drift chatbot integration to break into many organisations' Salesforce instances and export their data. Salesloft and Salesforce revoked every Drift token on 20 August.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-07-qantas-customer-data-breach</id>
+    <title type="text">Qantas customer data breach</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-07-qantas-customer-data-breach/" type="text/html" />
+    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf" title="Qantas ASX announcement: Qantas cyber incident (2 July 2025)" />
+    <link rel="related" href="https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/2025FY/QAN_FY25_ASX_Media_Release.pdf" title="Qantas FY25 results ASX media release" />
+    <category term="data-breach" />
+    <category term="severity:high" />
+    <summary type="text">2025-07-02 · high · confirmed. Qantas told the ASX on 2 July 2025 that a criminal targeting an airline contact centre had reached a third-party customer servicing platform. It later said 5.7 million customers were affected, with data such as names, email addresses, phone numbers, birth dates and frequent flyer numbers; flights were unaffected.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-05-co-op-group-cyberattack</id>
+    <title type="text">Co-op Group cyberattack (DragonForce)</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-05-co-op-group-cyberattack/" type="text/html" />
+    <link rel="related" href="https://www.co-operative.coop/media/news-releases/cyber-incident-update" title="Co-op: Cyber incident update (2 May 2025)" />
+    <link rel="related" href="https://www.co-operative.coop/media/news-releases/cyber-incident-further-update" title="Co-op: Cyber incident further update (14 May 2025)" />
+    <link rel="related" href="https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk" title="NCSC Annual Review 2025: the cyber threat to the UK" />
     <category term="ransomware" />
     <category term="data-breach" />
     <category term="severity:high" />
-    <summary type="text">2026-12-09 · high · confirmed. CISA added CVE-2026-142748 in Microsoft .NET Framework to its Known Exploited Vulnerabilities catalog on 9 December 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
+    <summary type="text">2025-05-02 · high · confirmed. The Co-op said on 2 May 2025 that hackers had extracted names and contact details of current and past members; restricting its systems hit store stock and payments. The NCSC attributed the attack to the DragonForce ransomware group and said data on all 6.5 million members was stolen.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-f5-big-ip-apm-improper-neutralization-of</id>
-    <title type="text">Exploited F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')... (CVE-2026-145717)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-f5-big-ip-apm-improper-neutralization-of/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145717" title="CISA KEV: CVE-2026-145717" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717" title="NVD: CVE-2026-145717" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-09 · high · confirmed. CISA added CVE-2026-145717 in F5 BIG-IP APM to its Known Exploited Vulnerabilities catalog on 9 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-microsoft-exchange-server-improper-neutralization</id>
-    <title type="text">Exploited Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting)... (CVE-2026-145693)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-microsoft-exchange-server-improper-neutralization/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145693" title="CISA KEV: CVE-2026-145693" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693" title="NVD: CVE-2026-145693" />
-    <link rel="related" href="https://cert.europa.eu/publications/security-advisories/2026-023/" title="2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-07 · high · confirmed. CISA added CVE-2026-145693 in Microsoft Exchange Server to its Known Exploited Vulnerabilities catalog on 7 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-doordash-data-breach</id>
-    <title type="text">DoorDash data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-doordash-data-breach/" type="text/html" />
-    <link rel="related" href="https://haveibeenpwned.com/Breach/DoorDash2026" title="Have I Been Pwned: DoorDash" />
-    <link rel="related" href="https://help.doordash.com/en-us/consumers/article/november-2026-security-incident" title="DoorDash disclosure" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-07 · high · confirmed. Have I Been Pwned added a breach of DoorDash covering 273,905,108 accounts on 7 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 22 October 2026.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-microsoft-azure-api-management-incorrect</id>
-    <title type="text">Exploited Microsoft Azure API Management Incorrect Authorization Vulnerability (CVE-2026-139934)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-microsoft-azure-api-management-incorrect/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-139934" title="CISA KEV: CVE-2026-139934" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934" title="NVD: CVE-2026-139934" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-04 · high · confirmed. CISA added CVE-2026-139934 in Microsoft Azure API Management (APIM) to its Known Exploited Vulnerabilities catalog on 4 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-vmware-vcenter-authentication-bypass-using-an</id>
-    <title type="text">Exploited VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-123890)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-vmware-vcenter-authentication-bypass-using-an/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-123890" title="CISA KEV: CVE-2026-123890" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-123890" title="NVD: CVE-2026-123890" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-11-20 · high · confirmed. CISA added CVE-2026-123890 in Broadcom VMware vCenter to its Known Exploited Vulnerabilities catalog on 20 November 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-cisco-expressway-series-use-of-hard-coded</id>
-    <title type="text">Exploited Cisco Expressway Series Use of Hard-coded Credentials Vulnerability (CVE-2026-76466)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-cisco-expressway-series-use-of-hard-coded/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76466" title="CISA KEV: CVE-2026-76466" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-76466" title="NVD: CVE-2026-76466" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-11-20 · high · confirmed. CISA added CVE-2026-76466 in Cisco Expressway Series to its Known Exploited Vulnerabilities catalog on 20 November 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-careers360-data-breach</id>
-    <title type="text">Careers360 data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-careers360-data-breach/" type="text/html" />
-    <link rel="related" href="https://haveibeenpwned.com/Breach/Careers360" title="Have I Been Pwned: Careers360" />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-20 · notable · confirmed. Have I Been Pwned added a breach of Careers360 covering 3,609,421 accounts on 20 November 2026; exposed data included academic records, castes and email addresses. The breach dates from 14 November 2026.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-mpowerhealth-holdings-llc-health-data-breach</id>
-    <title type="text">MPOWERHealth Holdings LLC health data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-mpowerhealth-holdings-llc-health-data-breach/" type="text/html" />
-    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: MPOWERHealth Holdings LLC" />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-13 · notable · confirmed. MPOWERHealth Holdings LLC, a business associate, reported a breach affecting 1,831,295 people to the US health regulator (HHS OCR) on 13 November 2026. The report lists the breach type as hacking/it incident.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-youhack-data-breach</id>
-    <title type="text">YouHack data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-youhack-data-breach/" type="text/html" />
-    <link rel="related" href="https://haveibeenpwned.com/Breach/YouHack" title="Have I Been Pwned: YouHack" />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-11 · notable · confirmed. Have I Been Pwned added a breach of YouHack covering 7,160,849 accounts on 11 November 2026; exposed data included email addresses, ip addresses and passwords. The breach dates from 29 May 2013.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-sberspasibo-data-breach</id>
-    <title type="text">СберСпасибо (SberSpasibo) data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-sberspasibo-data-breach/" type="text/html" />
-    <link rel="related" href="https://haveibeenpwned.com/Breach/SberSpasibo" title="Have I Been Pwned: СберСпасибо (SberSpasibo)" />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-11 · notable · confirmed. Have I Been Pwned added a breach of СберСпасибо (SberSpasibo) covering 3,288,711 accounts on 11 November 2026; exposed data included bank card numbers, dates of birth and email addresses. The breach dates from 9 March 2023.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-premise-health-holding-corp-health-data-breach</id>
-    <title type="text">Premise Health Holding Corp. health data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-premise-health-holding-corp-health-data-breach/" type="text/html" />
-    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: Premise Health Holding Corp." />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-06 · notable · confirmed. Premise Health Holding Corp., a business associate, reported a breach affecting 2,760,000 people to the US health regulator (HHS OCR) on 6 November 2026. The report lists the breach type as unauthorized access/disclosure.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-proliance-surgeons-inc-p-s-health-data-breach</id>
-    <title type="text">Proliance Surgeons Inc., P.S. health data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-proliance-surgeons-inc-p-s-health-data-breach/" type="text/html" />
-    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: Proliance Surgeons Inc., P.S." />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-05 · notable · confirmed. Proliance Surgeons Inc., P.S., a healthcare provider, reported a breach affecting 1,950,798 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-park-dental-partners-inc-health-data-breach</id>
-    <title type="text">Park Dental Partners, Inc. health data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-park-dental-partners-inc-health-data-breach/" type="text/html" />
-    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: Park Dental Partners, Inc." />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-05 · notable · confirmed. Park Dental Partners, Inc., a business associate, reported a breach affecting 1,276,335 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-revspring-inc-health-data-breach</id>
-    <title type="text">RevSpring, Inc. health data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-revspring-inc-health-data-breach/" type="text/html" />
-    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: RevSpring, Inc." />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-04 · notable · confirmed. RevSpring, Inc., a business associate, reported a breach affecting 2,231,237 people to the US health regulator (HHS OCR) on 4 November 2026. The report lists the breach type as hacking/it incident.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-marathon-health-health-data-breach</id>
-    <title type="text">Marathon Health health data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-marathon-health-health-data-breach/" type="text/html" />
-    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: Marathon Health" />
-    <link rel="related" href="https://github.com/vz-risk/VCDB/blob/master/data/json/validated/FA359F85-EB6E-4A0D-A8C4-11636711DA0E.json" title="VCDB incident fa359f85: Marathon Health" />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-10-29 · notable · confirmed. Marathon Health, a business associate, reported a breach affecting 5,687,724 people to the US health regulator (HHS OCR) on 29 October 2026. The report lists the breach type as hacking/it incident.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-exploited-gitlab-community-edition-and-enterprise-edition</id>
-    <title type="text">Exploited GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability (CVE-2026-97229)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-exploited-gitlab-community-edition-and-enterprise-edition/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-97229" title="CISA KEV: CVE-2026-97229" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-97229" title="NVD: CVE-2026-97229" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-10-29 · high · confirmed. CISA added CVE-2026-97229 in GitLab Community Edition and Enterprise Edition to its Known Exploited Vulnerabilities catalog on 29 October 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-exploited-adobe-commerce-and-magento-unrestricted-upload-of</id>
-    <title type="text">Exploited Adobe Commerce and Magento Unrestricted Upload of File with Dangerous Type Vulnerability (CVE-2026-48356)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-exploited-adobe-commerce-and-magento-unrestricted-upload-of/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-48356" title="CISA KEV: CVE-2026-48356" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-48356" title="NVD: CVE-2026-48356" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-10-27 · high · confirmed. CISA added CVE-2026-48356 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 27 October 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-stopransomware-safepay-ransomware</id>
-    <title type="text">#StopRansomware: SafePay Ransomware</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-stopransomware-safepay-ransomware/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a" title="#StopRansomware: SafePay Ransomware" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-04-marks-and-spencer-cyberattack</id>
+    <title type="text">Marks &amp; Spencer cyberattack</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-04-marks-and-spencer-cyberattack/" type="text/html" />
+    <link rel="related" href="https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905" title="Marks and Spencer Group RNS: Cyber incident update (22 April 2025)" />
+    <link rel="related" href="https://corporate.marksandspencer.com/newsroom/press-releases/cyber-incident-further-update" title="Marks and Spencer: Cyber incident further update" />
+    <link rel="related" href="https://corporate.marksandspencer.com/cyber-update" title="Marks and Spencer: Cyber update for customers" />
+    <link rel="related" href="https://corporate.marksandspencer.com/sites/marksandspencer/files/2025-11/marks-and-spencer-hy-2526-rns.pdf" title="Marks and Spencer Group half-year results 2025/26" />
+    <link rel="related" href="https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk" title="NCSC Annual Review 2025: the cyber threat to the UK" />
     <category term="ransomware" />
-    <category term="severity:notable" />
-    <summary type="text">2026-10-19 · notable · confirmed. CISA published an advisory on 19 October 2026 about ransomware activity: “#StopRansomware: SafePay Ransomware”.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-central-ohio-primary-care-physicians-inc-copc-health-data</id>
-    <title type="text">Central Ohio Primary Care Physicians, Inc. (COPC) health data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-central-ohio-primary-care-physicians-inc-copc-health-data/" type="text/html" />
-    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: Central Ohio Primary Care Physicians, Inc. (COPC)" />
-    <link rel="related" href="https://github.com/vz-risk/VCDB/blob/master/data/json/validated/C58B1CA8-3D70-48E0-9E40-C6A0B6A04759.json" title="VCDB incident c58b1ca8: Central Ohio Primary Care Physicians, Inc." />
     <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-10-16 · notable · confirmed. Central Ohio Primary Care Physicians, Inc. (COPC), a healthcare provider, reported a breach affecting 1,351,650 people to the US health regulator (HHS OCR) on 16 October 2026. The report lists the breach type as hacking/it incident.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-exploited-cisco-secure-email-gateway-relative-path-traversal</id>
-    <title type="text">Exploited Cisco Secure Email Gateway Relative Path Traversal Vulnerability (CVE-2026-76519)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-exploited-cisco-secure-email-gateway-relative-path-traversal/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76519" title="CISA KEV: CVE-2026-76519" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-76519" title="NVD: CVE-2026-76519" />
-    <category term="exploited-vulnerability" />
     <category term="severity:high" />
-    <summary type="text">2026-10-14 · high · confirmed. CISA added CVE-2026-76519 in Cisco Secure Email Gateway to its Known Exploited Vulnerabilities catalog on 14 October 2026, citing evidence of active exploitation.</summary>
+    <summary type="text">2025-04-22 · high · confirmed. Marks &amp; Spencer disclosed a cyber incident on 22 April 2025 and suspended contactless payments and click-and-collect while moving some processes offline. Customer contact details, birth dates and order history were taken. The NCSC called it a ransomware attack; M&amp;S booked £101.6 million of direct costs.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-china-linked-malicious-actors-called-out-by-uk-and</id>
-    <title type="text">China-linked malicious actors called out by UK and international partners for targeting sensitive data globally</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-china-linked-malicious-actors-called-out-by-uk-and/" type="text/html" />
-    <link rel="related" href="https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data" title="China-linked malicious actors called out by UK and international partners for targeting sensitive data globally" />
-    <category term="espionage" />
-    <category term="severity:notable" />
-    <summary type="text">2026-10-08 · notable · confirmed. NCSC-UK published an advisory on 8 October 2026 about a state-linked intrusion campaign: “China-linked malicious actors called out by UK and international partners for targeting sensitive data globally”. The advisory attributes the activity to China-linked actors.</summary>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-02-bybit-exchange-theft-tradertraitor</id>
+    <title type="text">Bybit exchange theft of about US$1.5 billion (TraderTraitor)</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-02-bybit-exchange-theft-tradertraitor/" type="text/html" />
+    <link rel="related" href="https://www.ic3.gov/PSA/2025/PSA250226" title="FBI PSA I-022625-PSA: North Korea responsible for $1.5 billion Bybit hack" />
+    <category term="financial-theft" />
+    <category term="severity:high" />
+    <summary type="text">2025-02-01 · high · confirmed. About US$1.5 billion in virtual assets was stolen from the Bybit cryptocurrency exchange on or about 21 February 2025. The FBI attributed the theft to North Korea's TraderTraitor activity and asked exchanges and other services to block addresses used to launder it.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-angel-one-data-breach</id>
-    <title type="text">Angel One data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-angel-one-data-breach/" type="text/html" />
-    <link rel="related" href="https://haveibeenpwned.com/Breach/AngelOne" title="Have I Been Pwned: Angel One" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2024-08-national-public-data-breach</id>
+    <title type="text">National Public Data breach</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2024-08-national-public-data-breach/" type="text/html" />
+    <link rel="related" href="https://oag.ca.gov/system/files/NPD%20Breach%20Notification%20Letter%208_10.pdf" title="National Public Data breach notice (copy filed with the California Attorney General)" />
     <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-10-07 · notable · confirmed. Have I Been Pwned added a breach of Angel One covering 6,765,054 accounts on 7 October 2026; exposed data included bank account numbers, dates of birth and email addresses. The breach dates from 1 April 2023.</summary>
+    <category term="severity:high" />
+    <summary type="text">2024-08-01 · high · confirmed. National Public Data, a US background-check data broker, told affected people in 2024 that an attacker had tried to reach its data in late December 2023, with leaks following during 2024. The exposed records held names, email and postal addresses, phone numbers and Social Security numbers.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-irhythm-technologies-inc-health-data-breach</id>
-    <title type="text">iRhythm Technologies, Inc. health data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-irhythm-technologies-inc-health-data-breach/" type="text/html" />
-    <link rel="related" href="https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf" title="HHS OCR breach report: iRhythm Technologies, Inc." />
-    <link rel="related" href="https://github.com/vz-risk/VCDB/blob/master/data/json/validated/17418A2C-85E4-4A4E-A3D4-5633AFA4B2B4.json" title="VCDB incident 17418a2c: iRhythm Technologies, Inc." />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2024-07-att-call-and-text-records-theft</id>
+    <title type="text">AT&amp;T call and text records theft</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2024-07-att-call-and-text-records-theft/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm" title="AT&amp;T SEC Form 8-K, Item 1.05 (12 July 2024)" />
     <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-10-03 · notable · confirmed. iRhythm Technologies, Inc., a healthcare provider, reported a breach affecting 8,179,772 people to the US health regulator (HHS OCR) on 3 October 2026. The report lists the breach type as hacking/it incident.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-exploited-fortinet-fortimail-path-traversal-vulnerability</id>
-    <title type="text">Exploited Fortinet FortiMail Path Traversal Vulnerability (CVE-2026-104286)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-exploited-fortinet-fortimail-path-traversal-vulnerability/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-104286" title="CISA KEV: CVE-2026-104286" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-104286" title="NVD: CVE-2026-104286" />
-    <category term="exploited-vulnerability" />
     <category term="severity:high" />
-    <summary type="text">2026-10-01 · high · confirmed. CISA added CVE-2026-104286 in Fortinet FortiMail to its Known Exploited Vulnerabilities catalog on 1 October 2026, citing evidence of active exploitation.</summary>
+    <summary type="text">2024-07-12 · high · confirmed. AT&amp;T disclosed on 12 July 2024 that attackers had copied, from its workspace on a third-party cloud platform, records of calls and texts made by nearly all its wireless customers in mid-2022. The records held phone numbers and call counts, not call content or names.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-cisco-catalyst-sd-wan-manager-hex-encoding</id>
-    <title type="text">Exploited Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability (CVE-2026-76504)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-cisco-catalyst-sd-wan-manager-hex-encoding/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76504" title="CISA KEV: CVE-2026-76504" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-76504" title="NVD: CVE-2026-76504" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-09-30 · high · confirmed. CISA added CVE-2026-76504 in Cisco Catalyst SD-WAN Manager to its Known Exploited Vulnerabilities catalog on 30 September 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploitation-of-vulnerabilities-affecting-citrix-netscaler</id>
-    <title type="text">Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploitation-of-vulnerabilities-affecting-citrix-netscaler/" type="text/html" />
-    <link rel="related" href="https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway" title="Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:notable" />
-    <summary type="text">2026-09-28 · notable · confirmed. NCSC-UK published an advisory on 28 September 2026 about active exploitation of a vulnerability: “Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway”.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-citrix-netscaler-vulnerabilities-cve-2026-88771</id>
-    <title type="text">Exploited Citrix NetScaler vulnerabilities (CVE-2026-88771, CVE-2026-88772)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-citrix-netscaler-vulnerabilities-cve-2026-88771/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-88771" title="CISA KEV: CVE-2026-88771, CVE-2026-88772" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-88771" title="NVD: CVE-2026-88771" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-88772" title="NVD: CVE-2026-88772" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-09-27 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-88771, CVE-2026-88772) in Citrix NetScaler to its Known Exploited Vulnerabilities catalog on 27 September 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-adobe-commerce-and-magento-incorrect-authorization</id>
-    <title type="text">Exploited Adobe Commerce and Magento Incorrect Authorization Vulnerability (CVE-2026-71362)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-adobe-commerce-and-magento-incorrect-authorization/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-71362" title="CISA KEV: CVE-2026-71362" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-71362" title="NVD: CVE-2026-71362" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-09-24 · high · confirmed. CISA added CVE-2026-71362 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 24 September 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-limeleads-data-breach</id>
-    <title type="text">LimeLeads data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-limeleads-data-breach/" type="text/html" />
-    <link rel="related" href="https://haveibeenpwned.com/Breach/LimeLeads" title="Have I Been Pwned: LimeLeads" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2024-05-ticketmaster-customer-data-theft</id>
+    <title type="text">Ticketmaster customer data theft</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2024-05-ticketmaster-customer-data-theft/" type="text/html" />
+    <link rel="related" href="https://investors.livenationentertainment.com/sec-filings/all-sec-filings/content/0001335258-24-000081/0001335258-24-000081.pdf" title="Live Nation Entertainment SEC Form 8-K (31 May 2024)" />
     <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-09-22 · notable · confirmed. Have I Been Pwned added a breach of LimeLeads covering 17,838,396 accounts on 22 September 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 1 August 2019.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-f5-big-ip-apm-heap-based-buffer-overflow</id>
-    <title type="text">Exploited F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability (CVE-2026-94127)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-f5-big-ip-apm-heap-based-buffer-overflow/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-94127" title="CISA KEV: CVE-2026-94127" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-94127" title="NVD: CVE-2026-94127" />
-    <category term="exploited-vulnerability" />
     <category term="severity:high" />
-    <summary type="text">2026-09-22 · high · confirmed. CISA added CVE-2026-94127 in F5 BIG-IP APM to its Known Exploited Vulnerabilities catalog on 22 September 2026, citing evidence of active exploitation.</summary>
+    <summary type="text">2024-05-31 · high · confirmed. Live Nation said on 31 May 2024 that on 20 May it had found unauthorised activity in a third-party cloud database holding mostly Ticketmaster data, after a criminal offered alleged user data for sale. It notified law enforcement and began notifying regulators and affected users.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-check-point-multiple-products-vulnerabilities-cve</id>
-    <title type="text">Exploited Check Point Multiple Products vulnerabilities (CVE-2026-85102, CVE-2026-93616)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-check-point-multiple-products-vulnerabilities-cve/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-85102" title="CISA KEV: CVE-2026-85102, CVE-2026-93616" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-85102" title="NVD: CVE-2026-85102" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-93616" title="NVD: CVE-2026-93616" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-09-22 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-85102, CVE-2026-93616) in Check Point Multiple Products to its Known Exploited Vulnerabilities catalog on 22 September 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-burger-king-russia-data-breach</id>
-    <title type="text">Burger King Russia data breach</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-burger-king-russia-data-breach/" type="text/html" />
-    <link rel="related" href="https://haveibeenpwned.com/Breach/BurgerKingRussia" title="Have I Been Pwned: Burger King Russia" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2023-09-caesars-entertainment-loyalty-database-theft</id>
+    <title type="text">Caesars Entertainment loyalty program database theft</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2023-09-caesars-entertainment-loyalty-database-theft/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm" title="Caesars Entertainment SEC Form 8-K (14 September 2023)" />
     <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-09-21 · notable · confirmed. Have I Been Pwned added a breach of Burger King Russia covering 3,155,792 accounts on 21 September 2026; exposed data included dates of birth, email addresses and genders. The breach dates from 25 August 2024.</summary>
+    <category term="severity:high" />
+    <summary type="text">2023-09-14 · high · confirmed. Caesars Entertainment told the SEC in September 2023 that a social-engineering attack on an outsourced IT support vendor let an intruder copy its loyalty program database, including driver's licence or Social Security numbers for many members. Its casinos and online gaming were not disrupted.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-linux-kernel-vulnerabilities-cve-2025-39682-cve</id>
-    <title type="text">Exploited Linux Kernel vulnerabilities (CVE-2025-39682, CVE-2025-39964, CVE-2026-53266)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-linux-kernel-vulnerabilities-cve-2025-39682-cve/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-39682" title="CISA KEV: CVE-2025-39682, CVE-2025-39964, CVE-2026-53266" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2025-39682" title="NVD: CVE-2025-39682" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2025-39964" title="NVD: CVE-2025-39964" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-53266" title="NVD: CVE-2026-53266" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2022-09-uber-internal-systems-breach</id>
+    <title type="text">Uber internal systems breach (Lapsus$)</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2022-09-uber-internal-systems-breach/" type="text/html" />
+    <link rel="related" href="https://www.uber.com/newsroom/security-update/" title="Uber newsroom: Security update (from 15 September 2022)" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm" title="Uber SEC Form 8-K, exhibit 99.1 (19 September 2022)" />
+    <category term="data-breach" />
+    <category term="severity:high" />
+    <summary type="text">2022-09-15 · high · confirmed. In September 2022 an attacker using a contractor's stolen password, after the contractor accepted a repeated two-factor prompt, reached Uber's internal tools, posted in company Slack and downloaded some internal messages. Uber linked the attacker to the Lapsus$ group and found no access to its public-facing production systems.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2022-03-ronin-network-bridge-theft</id>
+    <title type="text">Ronin network bridge theft (Lazarus Group)</title>
+    <published>2026-12-18T07:14:34Z</published>
+    <updated>2026-12-18T07:14:34Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2022-03-ronin-network-bridge-theft/" type="text/html" />
+    <link rel="related" href="https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea" title="FBI statement on attribution of malicious cyber activity posed by the DPRK (14 April 2022)" />
+    <link rel="related" href="https://home.treasury.gov/news/press-releases/jy1702" title="US Treasury: designation of a Tornado Cash co-founder (Ronin bridge proceeds)" />
+    <category term="financial-theft" />
+    <category term="severity:high" />
+    <summary type="text">2022-03-29 · high · confirmed. Attackers drained about US$620 million in cryptocurrency from the Ronin network bridge behind the Axie Infinity game, a theft reported on 29 March 2022. The FBI attributed it to North Korea's Lazarus Group; the US Treasury later traced part of the proceeds through the Tornado Cash mixer.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-barracuda-email-security-gateway-os-command</id>
+    <title type="text">Exploited Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-barracuda-email-security-gateway-os-command/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754" title="CISA KEV: CVE-2026-151754" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754" title="NVD: CVE-2026-151754" />
     <category term="exploited-vulnerability" />
     <category term="severity:high" />
-    <summary type="text">2026-09-18 · high · confirmed. CISA added 3 vulnerabilities (CVE-2025-39682, CVE-2025-39964, CVE-2026-53266) in Linux Kernel to its Known Exploited Vulnerabilities catalog on 18 September 2026, citing evidence of active exploitation.</summary>
+    <summary type="text">2026-12-17 · high · confirmed. CISA added CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 17 December 2026, citing evidence of active exploitation.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-cisco-identity-services-engine-incorrect-use-of</id>
-    <title type="text">Exploited Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability (CVE-2026-76460)</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-cisco-identity-services-engine-incorrect-use-of/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76460" title="CISA KEV: CVE-2026-76460" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-76460" title="NVD: CVE-2026-76460" />
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-vercel-next-js-improper-authorization</id>
+    <title type="text">Exploited Vercel Next.js Improper Authorization Vulnerability (CVE-2025-29927)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-vercel-next-js-improper-authorization/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-29927" title="CISA KEV: CVE-2025-29927" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927" title="NVD: CVE-2025-29927" />
     <category term="exploited-vulnerability" />
     <category term="severity:high" />
-    <summary type="text">2026-09-16 · high · confirmed. CISA added CVE-2026-76460 in Cisco Identity Services Engine to its Known Exploited Vulnerabilities catalog on 16 September 2026, citing evidence of active exploitation.</summary>
+    <summary type="text">2026-12-16 · high · confirmed. CISA added CVE-2025-29927 in Vercel Next.js to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
   </entry>
   <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-iranian-cyber-targeting-of-dissidents-activists-and</id>
-    <title type="text">Iranian cyber targeting of dissidents, activists and journalists</title>
-    <published>2026-12-17T16:55:09Z</published>
-    <updated>2026-12-17T16:55:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-iranian-cyber-targeting-of-dissidents-activists-and/" type="text/html" />
-    <link rel="related" href="https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists" title="Iranian cyber targeting of dissidents, activists and journalists" />
-    <category term="espionage" />
-    <category term="severity:notable" />
-    <summary type="text">2026-09-15 · notable · confirmed. NCSC-UK published an advisory on 15 September 2026 about a state-linked intrusion campaign: “Iranian cyber targeting of dissidents, activists and journalists”. The advisory attributes the activity to Iran-linked actors.</summary>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-jetbrains-teamcity-authorization-bypass-through</id>
+    <title type="text">Exploited JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-jetbrains-teamcity-authorization-bypass-through/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136858" title="CISA KEV: CVE-2026-136858" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858" title="NVD: CVE-2026-136858" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-12-10 · high · confirmed. CISA added CVE-2026-136858 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 10 December 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-drupal-core-improper-check-for-unusual-or</id>
+    <title type="text">Exploited Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-drupal-core-improper-check-for-unusual-or/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136716" title="CISA KEV: CVE-2026-136716" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-136716" title="NVD: CVE-2026-136716" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-11-27 · high · confirmed. CISA added CVE-2026-136716 in Drupal Core to its Known Exploited Vulnerabilities catalog on 27 November 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-hewlett-packard-enterprise-hpe-juniper-session</id>
+    <title type="text">Exploited Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command... (CVE-2026-103406)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-hewlett-packard-enterprise-hpe-juniper-session/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-103406" title="CISA KEV: CVE-2026-103406" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-103406" title="NVD: CVE-2026-103406" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-11-25 · high · confirmed. CISA added CVE-2026-103406 in Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router to its Known Exploited Vulnerabilities catalog on 25 November 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-drupal-core-remote-code-execution-vulnerability</id>
+    <title type="text">Exploited Drupal Core Remote Code Execution Vulnerability (CVE-2026-132165)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-drupal-core-remote-code-execution-vulnerability/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-132165" title="CISA KEV: CVE-2026-132165" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-132165" title="NVD: CVE-2026-132165" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-11-24 · high · confirmed. CISA added CVE-2026-132165 in Drupal Core to its Known Exploited Vulnerabilities catalog on 24 November 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-synology-diskstation-manager-dsm-improper-encoding</id>
+    <title type="text">Exploited Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-synology-diskstation-manager-dsm-improper-encoding/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-10441" title="CISA KEV: CVE-2024-10441" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2024-10441" title="NVD: CVE-2024-10441" />
+    <category term="exploited-vulnerability" />
+    <category term="ransomware" />
+    <category term="severity:high" />
+    <summary type="text">2026-11-18 · high · confirmed. CISA added CVE-2024-10441 in Synology DiskStation Manager (DSM) to its Known Exploited Vulnerabilities catalog on 18 November 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-barracuda-networks-email-security-gateway-esg</id>
+    <title type="text">Exploited Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel... (CVE-2026-116606)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-barracuda-networks-email-security-gateway-esg/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-116606" title="CISA KEV: CVE-2026-116606" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-116606" title="NVD: CVE-2026-116606" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-11-10 · high · confirmed. CISA added CVE-2026-116606 in Barracuda Networks Barracuda Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 10 November 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-exploited-php-group-php-vulnerabilities-cve-2026-109618-cve</id>
+    <title type="text">Exploited PHP Group PHP vulnerabilities (CVE-2026-109618, CVE-2026-109619)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-exploited-php-group-php-vulnerabilities-cve-2026-109618-cve/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-109618" title="CISA KEV: CVE-2026-109618, CVE-2026-109619" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-109618" title="NVD: CVE-2026-109618" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-109619" title="NVD: CVE-2026-109619" />
+    <link rel="related" href="https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php" title="Critical security issue affecting PHP" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-10-26 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-109618, CVE-2026-109619) in PHP Group PHP to its Known Exploited Vulnerabilities catalog on 26 October 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-exploited-beyondtrust-remote-support-authentication-bypass</id>
+    <title type="text">Exploited BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability (CVE-2026-102764)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-exploited-beyondtrust-remote-support-authentication-bypass/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-102764" title="CISA KEV: CVE-2026-102764" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-102764" title="NVD: CVE-2026-102764" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-10-16 · high · confirmed. CISA added CVE-2026-102764 in BeyondTrust Remote Support to its Known Exploited Vulnerabilities catalog on 16 October 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-exploited-atlassian-multiple-products-files-or-directories</id>
+    <title type="text">Exploited Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability (CVE-2026-21589)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-exploited-atlassian-multiple-products-files-or-directories/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-21589" title="CISA KEV: CVE-2026-21589" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-21589" title="NVD: CVE-2026-21589" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-10-15 · high · confirmed. CISA added CVE-2026-21589 in Atlassian Multiple Products to its Known Exploited Vulnerabilities catalog on 15 October 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-cisco-secure-email-gateway-sql-injection</id>
+    <title type="text">Exploited Cisco Secure Email Gateway SQL Injection Vulnerability (CVE-2026-76461)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-cisco-secure-email-gateway-sql-injection/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76461" title="CISA KEV: CVE-2026-76461" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-76461" title="NVD: CVE-2026-76461" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-09-14 · high · confirmed. CISA added CVE-2026-76461 in Cisco Secure Email Gateway to its Known Exploited Vulnerabilities catalog on 14 September 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-mikrotik-routeros-vulnerabilities-cve-2026-67277</id>
+    <title type="text">Exploited MikroTik RouterOS vulnerabilities (CVE-2026-67277, CVE-2026-86060)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-mikrotik-routeros-vulnerabilities-cve-2026-67277/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-67277" title="CISA KEV: CVE-2026-67277, CVE-2026-86060" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-67277" title="NVD: CVE-2026-67277" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-86060" title="NVD: CVE-2026-86060" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-09-10 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-67277, CVE-2026-86060) in MikroTik RouterOS to its Known Exploited Vulnerabilities catalog on 10 September 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-n-able-n-central-static-code-injection</id>
+    <title type="text">Exploited N-able N-central Static Code Injection Vulnerability (CVE-2026-86218)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-n-able-n-central-static-code-injection/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-86218" title="CISA KEV: CVE-2026-86218" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-86218" title="NVD: CVE-2026-86218" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-09-08 · high · confirmed. CISA added CVE-2026-86218 in N-able N-central to its Known Exploited Vulnerabilities catalog on 8 September 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-jfrog-artifactory-improper-authentication</id>
+    <title type="text">Exploited JFrog Artifactory Improper Authentication Vulnerability (CVE-2026-82329)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-jfrog-artifactory-improper-authentication/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-82329" title="CISA KEV: CVE-2026-82329" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-82329" title="NVD: CVE-2026-82329" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-09-02 · high · confirmed. CISA added CVE-2026-82329 in JFrog Artifactory to its Known Exploited Vulnerabilities catalog on 2 September 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-08-exploited-papercut-ng-mf-vulnerabilities-cve-2026-81578-cve</id>
+    <title type="text">Exploited PaperCut NG/MF vulnerabilities (CVE-2026-81578, CVE-2026-82078)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-08-exploited-papercut-ng-mf-vulnerabilities-cve-2026-81578-cve/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-81578" title="CISA KEV: CVE-2026-81578, CVE-2026-82078" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-81578" title="NVD: CVE-2026-81578" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-82078" title="NVD: CVE-2026-82078" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-08-31 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-81578, CVE-2026-82078) in PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 31 August 2026, citing evidence of active exploitation.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-08-exploited-jetbrains-teamcity-deserialization-of-untrusted</id>
+    <title type="text">Exploited JetBrains TeamCity Deserialization of Untrusted Data Vulnerability (CVE-2026-63077)</title>
+    <published>2026-12-18T07:02:09Z</published>
+    <updated>2026-12-18T07:02:09Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-08-exploited-jetbrains-teamcity-deserialization-of-untrusted/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-63077" title="CISA KEV: CVE-2026-63077" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-63077" title="NVD: CVE-2026-63077" />
+    <category term="exploited-vulnerability" />
+    <category term="ransomware" />
+    <category term="severity:high" />
+    <summary type="text">2026-08-05 · high · confirmed. CISA added CVE-2026-63077 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 5 August 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
   </entry>
 </feed>

@@ -28,6 +28,7 @@ export type Incident = {
   cve_metrics?: CveMetric[];
   mitre_attack?: string[];
   records_affected: number | null;
+  funds_stolen_usd?: number | null;
   impact_summary: string;
   severity: "critical" | "high" | "notable";
   severity_override_reason?: string | null;
@@ -94,6 +95,8 @@ export const CRITERIA: Record<string, string> = {
   C6: "Nation-state activity attributed by a government or major vendor",
   C7: "Material incident disclosed to a regulator",
   C8: "Landmark historical incident",
+  C9: "Theft of US$100 million or more, confirmed by an official source",
+  C10: "Confirmed compromise of a national government body or a multi-government public service",
 };
 
 export const TIER_LABEL: Record<number, string> = {
@@ -118,4 +121,16 @@ export const isWebUrl = (u: string) => {
   } catch {
     return false;
   }
+};
+
+// Days from first activity to public disclosure, only where both dates are known to the day.
+export function disclosureGap(inc: Pick<Incident, "date_occurred" | "date_disclosed" | "date_precision">): number | null {
+  if (inc.date_precision !== "day" || inc.date_occurred?.length !== 10) return null;
+  const days = Math.round((Date.parse(inc.date_disclosed) - Date.parse(inc.date_occurred)) / 86_400_000);
+  return days >= 0 ? days : null;
+}
+const gaps = incidents.map(disclosureGap).filter((g): g is number => g !== null).sort((a, b) => a - b);
+export const gapStats = {
+  count: gaps.length,
+  median: gaps.length ? Math.round(gaps.length % 2 ? gaps[(gaps.length - 1) / 2] : (gaps[gaps.length / 2 - 1] + gaps[gaps.length / 2]) / 2) : 0,
 };

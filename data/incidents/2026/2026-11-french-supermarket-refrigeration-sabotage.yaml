@@ -1,0 +1,39 @@
+id: 2026-11-french-supermarket-refrigeration-sabotage
+title: Sabotage of refrigeration controls at about 700 French retail sites
+date_disclosed: '2026-11-10'
+date_occurred: '2026-10-11'
+date_precision: day
+victims:
+- name: French supermarkets and food retailers
+  sector: retail
+  country_iso2: FR
+incident_types:
+- other
+threat_actors:
+- name: Shahid Kaveh
+  aliases: []
+  attribution_source_url: https://us.diplomatie.gouv.fr/en/declaration-attribution-iran-cyber-attacks-against-france
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  On the night of 11 to 12 October 2026, attackers changed settings on refrigeration controllers at about
+  700 French retail sites, spoiling stock and causing at least 15 fires. France attributed the attack
+  to Shahid Kaveh, an offensive cyber unit of Iran's Revolutionary Guard Corps.
+severity: notable
+status: confirmed
+criteria_met:
+- C6
+sources:
+- name: 'France: Declaration on the attribution of cyber attacks against France to Iran'
+  url: https://us.diplomatie.gouv.fr/en/declaration-attribution-iran-cyber-attacks-against-france
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T12:00:00Z'
+- name: 'CERT-FR: CERTFR-2026-CTI-009 report on Iranian offensive cyber activity'
+  url: https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

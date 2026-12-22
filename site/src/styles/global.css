@@ -284,6 +284,13 @@ code,
   .nav a.nav-home {
     display: none;
   }
+  .nav {
+    gap: 0;
+  }
+  .nav a {
+    padding-inline: 0.3rem;
+    font-size: 0.8rem;
+  }
 }
 
 /* ---------- Footer ---------- */
@@ -494,6 +501,75 @@ code,
   max-width: 44rem;
 }
 
+/* ---------- Ledger strip (home) ---------- */
+
+.strip {
+  margin: 0 auto 3.5rem;
+}
+.strip-svg {
+  display: block;
+  width: 100%;
+  height: 96px;
+  overflow: visible;
+}
+.strip-axis {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.strip-tick {
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+.strip-tick.t-critical {
+  stroke: var(--crit-fg);
+}
+.strip-tick.t-high {
+  stroke: var(--high-fg);
+}
+.strip-tick.t-notable {
+  stroke: var(--text-2);
+  opacity: 0.7;
+}
+.strip-years {
+  position: relative;
+  height: 1.2rem;
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+.strip-years span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.strip-years span:first-child {
+  transform: none;
+}
+.strip-years span:last-child {
+  transform: translateX(-100%);
+}
+.strip-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 1.5rem;
+  margin-top: 0.9rem;
+  font-size: 0.85rem;
+  color: var(--text-2);
+  text-align: center;
+}
+.strip-key {
+  font-weight: 700;
+  margin-right: 0.3rem;
+  color: var(--text);
+}
+@media (forced-colors: active) {
+  .strip-tick,
+  .strip-axis {
+    stroke: CanvasText;
+  }
+}
+
 /* ---------- Key figures ---------- */
 
 .figures {
@@ -523,6 +599,152 @@ code,
   font-size: 0.875rem;
 }
 
+/* ---------- Story (home) ---------- */
+
+.story {
+  margin: 0 auto 5rem;
+}
+.story-head {
+  text-align: center;
+  max-width: 40rem;
+  margin: 0 auto 2.5rem;
+}
+.story-head h2 {
+  font-size: clamp(2rem, 3.5vw + 0.6rem, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.story-head .lede {
+  color: var(--text-2);
+  font-size: clamp(1.05rem, 0.6vw + 0.9rem, 1.25rem);
+}
+.story-body {
+  display: grid;
+  gap: 2rem;
+}
+.story-stage {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 2;
+  background: var(--bg);
+  padding: 1rem 0 1.25rem;
+  border-bottom: 1px solid var(--line-soft);
+}
+.story-year {
+  font-size: clamp(3rem, 9vw, 7.5rem);
+  font-weight: 750;
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.story-scale {
+  font-size: clamp(1rem, 1.2vw + 0.7rem, 1.5rem);
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0.4rem 0 1.25rem;
+  min-height: 1.5em;
+}
+.story-axis {
+  position: relative;
+  height: 2.2rem;
+  border-top: 2px solid var(--line-soft);
+}
+.story-decade {
+  position: absolute;
+  top: 0.55rem;
+  transform: translateX(-50%);
+  font-size: 0.75rem;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+.story-end {
+  transform: translateX(-100%);
+  font-weight: 600;
+  color: var(--text);
+}
+.story-mark,
+.story-dot {
+  position: absolute;
+  top: -1px;
+  border-radius: 50%;
+  translate: -50% -50%;
+}
+.story-mark {
+  width: 8px;
+  height: 8px;
+  background: var(--line);
+}
+.story-mark.is-active {
+  background: var(--accent);
+}
+.story-dot {
+  width: 18px;
+  height: 18px;
+  background: var(--accent);
+  box-shadow:
+    0 0 0 4px var(--bg),
+    0 0 0 9px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+.story-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.story-step {
+  min-height: 55vh;
+  display: grid;
+  align-content: center;
+  padding: 2rem 0;
+}
+.story-step h3 {
+  font-size: clamp(1.4rem, 1.5vw + 1rem, 2rem);
+  letter-spacing: -0.025em;
+}
+.story-step h3 a {
+  color: var(--text);
+}
+.story-step > p:last-child {
+  color: var(--text-2);
+  font-size: 1.05rem;
+  max-width: 36rem;
+}
+.story-date {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+/* the step being read is bright; the others wait (only once the script is choosing) */
+html.story-live .story-step {
+  opacity: 0.32;
+  transition: opacity 0.5s var(--ease);
+}
+html.story-live .story-step.is-active {
+  opacity: 1;
+}
+@media (min-width: 860px) {
+  .story-body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4rem;
+    align-items: start;
+  }
+  .story-stage {
+    top: calc(var(--header-h) + 18vh);
+    border-bottom: 0;
+    background: transparent;
+    padding: 0;
+  }
+  .story-step {
+    min-height: 70vh;
+  }
+}
+@media (forced-colors: active) {
+  .story-dot,
+  .story-mark.is-active {
+    background: Highlight;
+  }
+}
+
 /* ---------- Timeline ---------- */
 
 .year-jump {
@@ -536,7 +758,8 @@ code,
 }
 .year-jump ol {
   display: flex;
-  gap: 0.25rem;
+  justify-content: space-between; /* spreads the years out while they fit; starts from the left once they scroll */
+  gap: 0;
   list-style: none;
   margin: 0 auto;
   padding: 0.4rem 0;
@@ -548,11 +771,21 @@ code,
   display: inline-flex;
   align-items: center;
   min-height: 36px;
-  padding: 0 0.7rem;
+  padding: 0 0.4rem;
   border-radius: 999px;
   font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
   color: var(--text);
+}
+/* when the years scroll, the edge with more beyond it fades out (classes set by motion.js) */
+.year-jump ol.more-right {
+  mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+}
+.year-jump ol.more-left {
+  mask-image: linear-gradient(to left, #000 calc(100% - 3rem), transparent);
+}
+.year-jump ol.more-left.more-right {
+  mask-image: linear-gradient(to right, transparent, #000 3rem, #000 calc(100% - 3rem), transparent);
 }
 .year-jump a:hover {
   background: var(--line-soft);
@@ -1135,9 +1368,41 @@ th.num {
   inset: -6px 0;
 }
 .hbar-value {
+  white-space: nowrap;
   font-size: 0.85rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
+}
+.map-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.map-land path {
+  fill: var(--bg-alt);
+  stroke: var(--line);
+  stroke-width: 0.5;
+}
+.map-dot {
+  fill: color-mix(in srgb, var(--series-1) 72%, transparent);
+  stroke: var(--card);
+  stroke-width: 1.5;
+  cursor: default;
+}
+.map-dot:hover,
+.map-dot:focus-visible {
+  fill: var(--series-1);
+  outline: none;
+  stroke: var(--text);
+}
+@media (forced-colors: active) {
+  .map-land path {
+    fill: Canvas;
+    stroke: CanvasText;
+  }
+  .map-dot {
+    fill: Highlight;
+  }
 }
 .chart-table {
   margin-top: 1.25rem;
@@ -1267,4 +1532,106 @@ mark {
   color: inherit;
   border-radius: 3px;
   padding: 0 0.1em;
+}
+
+/* ---------- Incident response guide ---------- */
+
+.guide-layout {
+  display: grid;
+  gap: 2.5rem;
+}
+.guide-layout > * {
+  min-width: 0; /* let wide tables scroll inside the column instead of widening the page */
+}
+@media (min-width: 960px) {
+  .guide-layout {
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    align-items: start;
+  }
+  .guide-nav {
+    position: sticky;
+    top: 5.5rem;
+  }
+}
+.guide-nav {
+  font-size: 0.9rem;
+  border-left: 1px solid var(--line-soft);
+  padding-left: 1.25rem;
+}
+.guide-nav h2 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-2);
+  margin: 0 0 0.5rem;
+}
+.guide-nav section + section {
+  margin-top: 1.5rem;
+}
+.guide-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.guide-nav li {
+  margin: 0;
+}
+.guide-nav a {
+  display: block;
+  padding: 0.35rem 0;
+  color: var(--text);
+}
+.guide-toc a {
+  color: var(--text-2);
+  border-left: 2px solid transparent;
+  margin-left: calc(-1.25rem - 1px);
+  padding-left: calc(1.25rem - 1px);
+  transition:
+    color 0.25s var(--ease),
+    border-color 0.25s var(--ease);
+}
+.guide-toc a[aria-current="location"] {
+  color: var(--text);
+  font-weight: 600;
+  border-left-color: var(--accent);
+}
+.guide-nav a[aria-current="page"] {
+  font-weight: 600;
+  color: var(--accent);
+}
+.guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-top: 1rem;
+}
+.guide-body h3 {
+  margin-top: 2.25rem;
+}
+.guide-body {
+  overflow-wrap: anywhere; /* long source URLs must wrap on phones */
+}
+.guide-body table {
+  overflow-wrap: normal;
+}
+.guide-body li > input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+.guide-body ul:has(> li > input[type="checkbox"]) {
+  list-style: none;
+  padding-left: 0.25rem;
+}
+.guide-source {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line-soft);
+}
+td.center,
+th.center {
+  text-align: center;
+}
+.playbook-links {
+  margin: 0;
+  padding-left: 1.25rem;
 }

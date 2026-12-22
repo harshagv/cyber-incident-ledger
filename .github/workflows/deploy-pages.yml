@@ -10,6 +10,7 @@ on:
       - "feed.xml"
       - "CNAME"
       - "docs/INCLUSION_CRITERIA.md"
+      - "docs/incident-response/**"
       - ".github/workflows/deploy-pages.yml"
   # Commits pushed with GITHUB_TOKEN do not trigger "push" workflows, so "Update incidents"
   # calls this workflow after it pushes a data commit. Only main is ever checked out.

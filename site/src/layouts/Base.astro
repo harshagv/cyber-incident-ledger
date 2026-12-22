@@ -2,6 +2,7 @@
 import "@fontsource-variable/inter";
 import "../styles/global.css";
 import "../styles/sizes.css";
+import "../styles/motion.css";
 import Icon from "../components/Icon.astro";
 import { meta } from "../lib/data";
 
@@ -32,6 +33,7 @@ const nav = [
   { href: "/", label: "Timeline" },
   { href: "/explore/", label: "Explore" },
   { href: "/stats/", label: "Stats" },
+  { href: "/response/", label: "Respond" },
   { href: "/about/", label: "About" },
 ];
 const path = Astro.url.pathname;
@@ -58,6 +60,9 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <script is:inline src="/theme.js"></script>
+    <script is:inline src="/page-transitions.js"></script>
+    <!-- hold the first paint until <main> is fully parsed, so a page transition can find its heading -->
+    <link rel="expect" href="#main-end" blocking="render" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -75,6 +80,7 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
     </header>
     <main id="main" tabindex="-1">
       <slot />
+      <span id="main-end" hidden></span>
     </main>
     <footer class="site-footer">
       <div class="wrap">
@@ -91,6 +97,7 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
             <h2>Project</h2>
             <ul>
               <li><a href="/about/">Methodology and criteria</a></li>
+              <li><a href="/about/#disclaimer">Disclaimer</a></li>
               <li><a href={repo}>Source on GitHub</a></li>
               <li><a href={`${repo}/blob/main/README.md#correcting-an-entry`}>Correct an entry</a></li>
             </ul>
@@ -104,6 +111,10 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
           </section>
         </div>
         <p class="footer-note">
+          Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being listed is
+          not a finding of fault. <a href="/about/#disclaimer">Read the disclaimer</a>.
+        </p>
+        <p class="footer-note">
           Linked sources keep their own rights; this site stores only headlines, short summaries in its own
           words and links. No trackers, no analytics, no cookies. Data updated {updatedText}.
         </p>
@@ -111,6 +122,7 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
     </footer>
     <script>
       import "../scripts/theme-toggle.js";
+      import "../scripts/motion.js";
     </script>
   </body>
 </html>

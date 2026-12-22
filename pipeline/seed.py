@@ -28,6 +28,7 @@ CURATED = (
     "threat_actors",
     "cves",
     "records_affected",
+    "funds_stolen_usd",
     "impact_summary",
     "severity_override_reason",
 )

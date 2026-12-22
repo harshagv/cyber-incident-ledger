@@ -1,0 +1,12 @@
+# What an editor found when checking a lead from data/review_list.json against official sources.
+# Add rows with: python -m pipeline.review decide <id> added|rejected|waiting --reason "..."
+# This file is public: say what was checked, and do not speculate about the organisation.
+# The latest row for an id applies. See docs/ARCHITECTURE.md#review-list.
+decisions:
+- id: aldi-australia
+  organisation: Aldi Australia
+  decision: waiting
+  checked_on: 2026-12-22
+  considered:
+  - C7
+  reason: The company confirmed an incident to the media on 19 December. No filing, notice on its own site or stated data loss was found.

@@ -8,19 +8,21 @@ An incident qualifies if it meets **at least one** criterion. Every entry record
 
 | # | Criterion | Evidence the pipeline needs |
 |---|-----------|-----------------------------|
-| **C1** | A confirmed or credibly reported data breach affecting **≥ 1,000,000** people or records. | A number in a regulator filing, breach dataset (for example Have I Been Pwned), victim statement or government notice. News figures count only for `alleged` entries. `records_affected` must be ≥ 1,000,000. |
-| **C2** | A vulnerability in the **CISA Known Exploited Vulnerabilities (KEV)** catalog that is **CVSS ≥ 9.0** **and** affects a **widely deployed product**. | KEV listing plus NVD CVSS (highest of v4.0 / v3.1 / v3.0, primary score preferred). "Widely deployed" means the vendor and product appear in [`pipeline/widely_deployed.yaml`](../pipeline/widely_deployed.yaml), a reviewed list changed only by pull request. At least one CVE must be listed. A KEV entry that misses C2 can still qualify through another criterion, most often a government advisory about its exploitation (C3) or a named nation-state actor (C6). *Both conditions are required, not either: "either" would admit about half of all KEV additions (310 of 619 in the 24 months to December 2026 matched the product list alone) and swamp the ledger.* |
+| **C1** | A data breach affecting **≥ 1,000,000** people or records. | A number in a regulator filing, breach dataset (for example Have I Been Pwned), victim statement or government notice. News figures never count. `records_affected` must be ≥ 1,000,000. |
+| **C2** | A vulnerability in the **CISA Known Exploited Vulnerabilities (KEV)** catalog that is **CVSS ≥ 9.0** **and** affects a **widely deployed product**. | KEV listing plus NVD CVSS (highest of v4.0 / v3.1 / v3.0, primary score preferred). "Widely deployed" means the vendor and product appear in [`pipeline/widely_deployed.yaml`](../pipeline/widely_deployed.yaml), a reviewed list changed only by pull request. At least one CVE must be listed. A KEV entry that misses C2 can still qualify through another criterion, most often a government advisory about its exploitation (C3) or a named nation-state actor (C6). *Both conditions are required, not either: "either" would admit about half of all KEV additions (382 of 621 in the 24 months to December 2026 matched the product list alone) and swamp the ledger.* |
 | **C3** | A government advisory from **CISA, ACSC (cyber.gov.au), NCSC-UK, CERT-EU, ENISA or JPCERT** about an active campaign or compromise. | The advisory itself as a Tier 1 source. Routine patch bulletins and generic guidance do not count; the advisory must describe exploitation in the wild, an active campaign, or a named compromise. |
 | **C4** | A **supply-chain compromise**: poisoned package, build-system breach, compromised vendor update, or compromised managed service provider used to reach downstream victims. | `incident_types` must include `supply-chain`. Typosquatted packages with no evidence of real downstream installs do not count. |
 | **C5** | A **ransomware, wiper or destructive attack** that causes a **public outage** at critical infrastructure, healthcare, government or a large enterprise. | A public statement, regulator filing or government notice describing service disruption. "Large enterprise" means listed on a major exchange, or ≥ 1,000 staff, or a household-name brand. |
-| **C6** | A **nation-state espionage campaign** publicly attributed by a **government** or a **major vendor's threat-intelligence team**. | At least one entry in `threat_actors` with an `attribution_source_url`. Major vendors are those with a published, named threat-intelligence function (for example Microsoft, Google/Mandiant, CrowdStrike, Palo Alto Unit 42, Cisco Talos, ESET, Kaspersky, Recorded Future, Symantec, Secureworks, Proofpoint). |
+| **C6** | A **nation-state cyber operation** (espionage, sabotage or theft) publicly attributed by a **government** or a **major vendor's threat-intelligence team**. | At least one entry in `threat_actors` with an `attribution_source_url`. Major vendors are those with a published, named threat-intelligence function (for example Microsoft, Google/Mandiant, CrowdStrike, Palo Alto Unit 42, Cisco Talos, ESET, Kaspersky, Recorded Future, Symantec, Secureworks, Proofpoint). |
 | **C7** | A **material cybersecurity incident disclosed to a regulator**, for example an SEC Form 8-K **Item 1.05** filing, or a breach notification under Australia's **OAIC Notifiable Data Breaches** scheme that the entity has made public. | The filing or public notice as a Tier 2 source. (OAIC publishes aggregate statistics only, so Australian C7 entries come from the entity's own public notice or market announcement.) |
 | **C8** | A **landmark historical incident**, hand-curated in `data/seed/landmarks.yaml`. | Real, checked source URLs. Facts that cannot be sourced are left out, not guessed. |
+| **C9** | A **theft of funds or crypto-assets worth at least US$100 million**. | The amount in `funds_stolen_usd` (US dollars at the time of the theft), stated or confirmed by the victim, a regulator or a government agency (a Tier 1 or Tier 2 source that is not news). `incident_types` must include `financial-theft`. A news estimate alone does not count. |
+| **C10** | A **confirmed compromise of a national government body**, or an attack that **disrupts a public service run by several government bodies** (for example benefits systems in many states). | A victim with sector `government` and an official statement from a government body (a Tier 1 or Tier 2 source on a government domain). Claimed by an editor, never derived from news; reports that an agency has not confirmed stay out. |
 
 ### What is excluded
 
 - Incidents that meet no criterion, however newsworthy.
-- Claims that rest only on a ransomware leak-site post. These may be recorded as `alleged` only if another criterion is independently met (for example a public outage reported by the victim, which is C5).
+- Incidents known only from news reports, however many outlets carry them, or only from a leak-site post. An entry needs at least one official source: a government statement, regulator filing, court record, the victim's or vendor's own notice, published research or a curated breach dataset. Enforced by `pipeline/validate.py`.
 - Anything that would require linking to leaked data, leak-site pages, paste sites or dumps.
 - Names of private individuals, whether victims, employees or suspects. Victims are organisations only. Threat actors are recorded by group or campaign name, or by a name used in a government indictment or sanctions notice.
 - Paywalled content. We link to it only if a free public summary exists, and we never summarise from behind the wall.
@@ -33,7 +35,7 @@ Every entry has exactly one status.
 | Status | Meaning | Rule |
 |--------|---------|------|
 | `confirmed` | Established by an authoritative source. | At least one Tier 1 or Tier 2 source that is not a leak-site tracker. A victim's own public statement is a Tier 2 source. Enforced by the schema. |
-| `alleged` | Reported but not yet confirmed. | Only Tier 3 (news) sources, or only leak-site-tracker claims, or an unverified breach-dataset entry. Every ransomware.live claim enters as `alleged`. |
+| `alleged` | Reported but not yet confirmed. | An unverified breach-dataset record that no stronger source supports yet. News or a leak-site claim alone is not enough for an entry. |
 | `disputed` | Credible sources disagree, or the named victim has publicly denied it. | Set by an editor, with the denial or conflicting source added to `sources`. The pipeline never moves an entry into or out of `disputed` on its own. |
 
 **Upgrades.** When a merge brings in a stronger source, the pipeline upgrades `alleged → confirmed` and logs it in `data/merge_log.jsonl`. It never downgrades automatically.
@@ -46,7 +48,7 @@ Each source attached to an entry has a `tier` and a `kind`.
 |------|--------|------------------------|
 | **1** | Government agencies, national CERTs, official vulnerability data. | `government-advisory`, `vulnerability-database` |
 | **2** | Regulator filings, court records, the victim's or vendor's own statements, major-vendor threat research, curated breach datasets, academic analyses. | `regulatory-filing`, `court-record`, `victim-statement`, `vendor-advisory`, `vendor-research`, `breach-dataset`, `academic`, `leak-site-tracker` |
-| **3** | Reputable news and commentary. Used for discovery and corroboration, never as the only source of a `confirmed` entry. | `news` |
+| **3** | Reputable news and commentary. Used to find incidents and as extra reading on an entry. Never the only source, and never the source of a figure, a date or a criterion. | `news` |
 
 `archive` marks a Wayback Machine copy of a source that has gone offline; it takes the tier of the original.
 
@@ -68,6 +70,7 @@ Severity is computed by a deterministic scoring function (`pipeline/scoring.py`)
 | **Destructive outage** at a C5 target | +3 |
 | Includes a **wiper** | +1 |
 | **Nation-state attribution**: high / medium confidence | +2 / +1 |
+| **Funds stolen** (`funds_stolen_usd`) ≥ US$1,000,000,000 / ≥ US$100,000,000 | +3 / +2 |
 | Any victim in a **critical sector**: government, defense, healthcare, energy, water, telecommunications, transportation, finance | +1 |
 | **Breadth**: ≥ 10 named victims, or victim sector `multiple` | +1 |
 | **Two or more distinct government agencies** among the sources | +1 |
@@ -108,7 +111,21 @@ The first two and the last rows are real landmark entries, scored from the data 
 
 ## 6. Duplicates
 
-Two records are treated as the same incident when their normalised victim names match (fuzzy match), they share an incident type, and their disclosure dates are within ±7 days. Titles are also fuzzy-matched as a second signal. When records merge, their sources are combined, the earliest disclosure date is kept, the status is upgraded if a stronger source has arrived, and the merge is logged in `data/merge_log.jsonl`. See [ARCHITECTURE.md](ARCHITECTURE.md) for the exact thresholds.
+Two records are treated as the same incident when their normalised victim names match (fuzzy match), they share an incident type, and their disclosure dates are within ±7 days. A news report can also join an entry for the same victim for up to 30 days after its disclosure, because coverage of a large incident runs for weeks; the run report lists every report that joined after the first 7 days, so an editor can check it is not a second incident. Titles are also fuzzy-matched as a second signal. When records merge, their sources are combined, the earliest disclosure date is kept, the status is upgraded if a stronger source has arrived, and the merge is logged in `data/merge_log.jsonl`. See [ARCHITECTURE.md](ARCHITECTURE.md) for the exact thresholds.
+
+### Leads from the news
+
+A news report about an incident that may meet a criterion goes on `data/review_list.json`. An editor then:
+
+1. looks for the filing, the organisation's own notice, or the government statement;
+2. takes every fact from that source, above all the number affected, and never from the news;
+3. adds the entry, or records in `data/review_decisions.yaml` that the lead was rejected or has no official source yet, with the date and reason.
+
+Outlets that repeat the same company statement or the same attacker's claim count as one origin, not several. The number of separate origins only decides which leads to check first. Being on the list asserts nothing about the organisation.
+
+### Other trackers
+
+Lists kept by other trackers are used only by hand, about once a month, to see what the ledger missed. For anything missing, find the official source and work from that; if there is none, leave it out. Trackers are listed in `config/tracker_sites.yaml`, and validation refuses an entry that links to one.
 
 ## 7. Corrections
 

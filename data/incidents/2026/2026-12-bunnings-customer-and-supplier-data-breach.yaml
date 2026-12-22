@@ -1,0 +1,30 @@
+id: 2026-12-bunnings-customer-and-supplier-data-breach
+title: Bunnings customer and supplier data breach
+date_disclosed: '2026-12-10'
+date_occurred: null
+date_precision: day
+victims:
+- name: Bunnings
+  sector: retail
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 70000
+impact_summary: >-
+  Bunnings found on 9 December 2026 that attackers had used a system vulnerability to reach records of
+  about 70,000 customers and suppliers through its Australian and New Zealand websites and apps. It later
+  found a second breach and reported both to regulators in each country.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'Bunnings: Cyber security incident'
+  url: https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-18T12:00:00Z'
+first_seen: '2026-12-18T12:00:00Z'
+last_updated: '2026-12-18T12:00:00Z'

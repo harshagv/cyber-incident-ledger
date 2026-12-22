@@ -24,6 +24,7 @@ STATUS_LABEL = {"confirmed": "confirmed", "alleged": "alleged", "disputed": "dis
 _MD_INLINE = re.compile(r"([\\`*_\[\]|~!@])")
 # Characters that only matter at the start of a line (lists, headings, quotes, rules).
 _MD_LINE_START = re.compile(r"^(\s*)(\d*)([-+#>=.)])")
+DISCLAIMER_URL = "https://github.com/harshagv/cyber-incident-ledger#disclaimer"
 
 
 def escape_md(text: str) -> str:
@@ -165,6 +166,9 @@ def header(incidents: list[dict], last_run: datetime, criteria_link: str) -> str
             "A curated, sourced list of major cybersecurity incidents, from the Morris Worm to the",
             "present. This file is generated from `data/incidents/` and is never edited by hand.",
             f"Entries meet at least one of the [inclusion criteria]({criteria_link}).",
+            "",
+            "Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being",
+            f"listed is not a finding of fault. See the [disclaimer]({DISCLAIMER_URL}).",
             "",
             f"**{len(incidents)} incidents** · last updated {utc} ({syd})",
             "",

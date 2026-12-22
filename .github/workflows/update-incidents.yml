@@ -2,12 +2,12 @@ name: Update incidents
 
 on:
   schedule:
-    # daily at 19:23 UTC (early morning in Sydney); the gate below lets a run through every ~3 days
+    # daily at 19:23 UTC (early morning in Sydney); the gate below lets a run through every ~2 days
     - cron: "23 19 * * *"
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even if the last run was less than 70 hours ago"
+        description: "Run even if the last run was less than 46 hours ago"
         type: boolean
         default: false
 
@@ -26,6 +26,7 @@ jobs:
       contents: write # commit the updated dataset; nothing else
     outputs:
       pushed: ${{ steps.commit.outputs.pushed }}
+      ran: ${{ steps.gate.outputs.run }}
     steps:
       - name: Harden runner
         uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
@@ -47,7 +48,7 @@ jobs:
             requirements.txt
             requirements-llm.txt
 
-      - name: Gate (70 hours since the last run)
+      - name: Gate (46 hours since the last run)
         id: gate
         env:
           FORCE: ${{ inputs.force }}
@@ -112,3 +113,59 @@ jobs:
       pages: write
       id-token: write
     uses: ./.github/workflows/deploy-pages.yml # zizmor: ignore[self-repository] -- "./" is the documented form actionlint checks
+
+  alert:
+    name: Report official sources that keep failing
+    needs: update
+    if: needs.update.outputs.ran == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write # open, update or close the "sources failing" issue
+    steps:
+      - name: Harden runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main # the update job has just pushed the new source health
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Find failing sources
+        id: health
+        run: python -m pipeline.health_alert --body source-alert.md
+
+      - name: Find the open issue
+        id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          number=$(gh issue list --repo "$REPO" --label source-failing --state open --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the issue
+        if: steps.health.outputs.failing != '0'
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
+        with:
+          title: "Official sources failing"
+          content-filepath: ./source-alert.md
+          issue-number: ${{ steps.existing.outputs.number }}
+          labels: source-failing
+
+      - name: Close the issue once every source works
+        if: steps.health.outputs.failing == '0' && steps.existing.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ steps.existing.outputs.number }}
+        run: gh issue close "$NUMBER" --repo "$REPO" --comment "Every official source worked in the latest run, or has failed fewer than three times in a row."

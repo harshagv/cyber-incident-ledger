@@ -1,6 +1,6 @@
 """ransomware.live leak-site claims -> corroboration only, always alleged.
 
-DISABLED in sources.yaml until its terms allow this use. A leak-site claim on
+DISABLED in config/sources.yaml until its terms allow this use. A leak-site claim on
 its own meets no criterion, so these candidates can only attach to an entry
 that already exists (for example a C5 outage the victim announced). We never
 store or link the claim URL on the leak site itself.

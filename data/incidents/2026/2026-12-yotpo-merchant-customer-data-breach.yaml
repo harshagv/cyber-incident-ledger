@@ -1,0 +1,40 @@
+id: 2026-12-yotpo-merchant-customer-data-breach
+title: Yotpo breach exposes shopper data from many online stores
+date_disclosed: '2026-12-10'
+date_occurred: null
+date_precision: day
+victims:
+- name: Yotpo
+  sector: technology
+  country_iso2: null
+- name: IKEA Australia
+  sector: retail
+  country_iso2: AU
+incident_types:
+- supply-chain
+- data-breach
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Yotpo, which runs reviews and loyalty tools for online stores, told merchants on 10 December 2026 that
+  intruders had claimed access to its data, then confirmed it. Shopper names, contact details and order
+  information from some stores were taken. IKEA Australia is among the affected retailers.
+severity: notable
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: 'Yotpo: Notice of Security Incident'
+  url: https://www.yotpo.com/blog/notice-of-security-incident/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-22T11:40:48Z'
+- name: 'IKEA Australia: Yotpo data security incident (21 December 2026)'
+  url: >-
+    https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-22T11:40:48Z'
+first_seen: '2026-12-22T11:40:48Z'
+last_updated: '2026-12-22T11:40:48Z'

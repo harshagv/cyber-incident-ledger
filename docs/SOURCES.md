@@ -1,6 +1,6 @@
 # Sources
 
-<!-- Generated from sources.yaml by `python -m tools.sources_doc`. Edit sources.yaml, not this file. -->
+<!-- Generated from config/sources.yaml by `python -m tools.sources_doc`. Do not edit by hand. -->
 
 Every entry in the ledger cites at least one of these sources. The collectors follow the same rules
 for all of them:
@@ -47,28 +47,30 @@ the run carries on without it. Live results of every run are in `data/source_hea
 | Maine Attorney General data breach notifications<br>`https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/list.html` | creates entries | C1, C7 | 1 per 10 s | nothing | disabled: 403 Forbidden to non-browser clients on 2026-12-17. Not bypassed. Re-enable if the site allows automated access. | [terms](https://www.maine.gov/portal/policies/) |
 | OAIC Notifiable Data Breaches reports (Australia)<br>`https://www.oaic.gov.au/privacy/notifiable-data-breaches/notifiable-data-breaches-publications` | adds sources, can confirm status | C7 | 1 per 10 s | nothing | disabled: Behind a Cloudflare browser challenge (403) on 2026-12-17, which we do not bypass. The reports are aggregate statistics that do not name entities, so they cannot create entries on their own. | [terms](https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/copyright) |
 | VERIS Community Database (VCDB)<br>`https://github.com/vz-risk/VCDB` | adds sources, can confirm status | C1 | 30 per 60 s | nothing | enabled | [terms](https://github.com/vz-risk/VCDB) |
-| ransomware.live API (leak-site claims)<br>`https://api.ransomware.live/v2/recentvictims` | review queue or alleged entries only | C5 | 1 per 60 s | nothing | disabled: Free API v2 is labelled 'personal use only, not intended for corporate or business use'. The PRO API needs a key and its Terms & Conditions are not yet reviewed, and republishing its data under CC BY 4.0 may conflict with its 'all rights reserved' notice. Off until the terms are confirmed. | [terms](https://www.ransomware.live/) |
+| ransomware.live API (leak-site claims)<br>`https://api.ransomware.live/v2/recentvictims` | leads for the review list; never creates entries | C5 | 1 per 60 s | nothing | disabled: Free API v2 is labelled 'personal use only, not intended for corporate or business use'. The PRO API needs a key and its Terms & Conditions are not yet reviewed, and republishing its data under CC BY 4.0 may conflict with its 'all rights reserved' notice. Off until the terms are confirmed. | [terms](https://www.ransomware.live/) |
 
 ## Tier 3: news (discovery only)
 
 | Source | Role | Criteria | Rate limit | Needs | Status | Terms |
 |---|---|---|---|---|---|---|
-| BleepingComputer<br>`https://www.bleepingcomputer.com/feed/` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://www.bleepingcomputer.com/terms-of-use/) |
-| The Record (Recorded Future News)<br>`https://therecord.media/feed` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://therecord.media/) |
-| SecurityWeek<br>`https://www.securityweek.com/feed/` | review queue or alleged entries only | none | 1 per 10 s | nothing | disabled: RSS feed is behind a Cloudflare browser challenge (403) on 2026-12-17, which we do not bypass. | [terms](https://www.securityweek.com/terms-of-use/) |
-| KrebsOnSecurity<br>`https://krebsonsecurity.com/feed/` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://krebsonsecurity.com/about/) |
-| The Hacker News<br>`https://feeds.feedburner.com/TheHackersNews` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://thehackernews.com/) |
-| Dark Reading<br>`https://www.darkreading.com/rss.xml` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://www.darkreading.com/) |
-| DataBreaches.net<br>`https://databreaches.net/feed/` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://databreaches.net/about/) |
-| SANS Internet Storm Center diaries<br>`https://isc.sans.edu/rssfeed_full.xml` | review queue or alleged entries only | none | 1 per 10 s | nothing | enabled | [terms](https://isc.sans.edu/about.html) |
+| BleepingComputer<br>`https://www.bleepingcomputer.com/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.bleepingcomputer.com/terms-of-use/) |
+| The Record (Recorded Future News)<br>`https://therecord.media/feed` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://therecord.media/) |
+| SecurityWeek<br>`https://www.securityweek.com/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | disabled: RSS feed is behind a Cloudflare browser challenge (403) on 2026-12-17, which we do not bypass. | [terms](https://www.securityweek.com/terms-of-use/) |
+| KrebsOnSecurity<br>`https://krebsonsecurity.com/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://krebsonsecurity.com/about/) |
+| The Hacker News<br>`https://feeds.feedburner.com/TheHackersNews` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://thehackernews.com/) |
+| Dark Reading<br>`https://www.darkreading.com/rss.xml` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.darkreading.com/) |
+| DataBreaches.net<br>`https://databreaches.net/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://databreaches.net/about/) |
+| SANS Internet Storm Center diaries<br>`https://isc.sans.edu/rssfeed_full.xml` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://isc.sans.edu/about.html) |
+| iTnews<br>`https://www.itnews.com.au/RSS/rss.ashx` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.nextmedia.com.au/terms-conditions/) |
+| Australian Cyber Security Magazine<br>`https://australiancybersecuritymagazine.com.au/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://mysecuritymarketplace.com/terms-conditions/) |
 
 
 ## Adding a source
 
 1. Read the source's terms of use and robots.txt. If automated access or reuse of headlines and
    links is not allowed, stop here.
-2. Add an entry to `sources.yaml` with its tier, role, rate limit and `terms_url`. A news source is
-   always tier 3 with role `discovery`: news alone never confirms an incident.
+2. Add an entry to `config/sources.yaml` with its tier, role, rate limit and `terms_url`. A news source is
+   always tier 3 with role `discovery`: news supplies leads, never entries or facts.
 3. Write a collector in `collectors/` (subclass `Collector`; see `collectors/base.py`) that turns
    the response into candidates without copying article text.
 4. Record a fixture with `python -m tools.record_fixtures <name>` and add tests in
