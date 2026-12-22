@@ -8,7 +8,7 @@ from datetime import UTC, datetime
 import yaml
 
 from collectors.base import safe_url
-from pipeline import seed, validate
+from pipeline import seed, store, validate
 
 LATER = datetime(2026, 12, 18, 12, 0, tzinfo=UTC)
 
@@ -82,3 +82,30 @@ def test_seed_edits_win_over_stored_values():
 def test_seed_cves_are_passed_to_epss():
     cves = seed.seed_cves()
     assert "CVE-2021-44228" in cves and "CVE-2024-3094" in cves
+
+
+def test_a_source_can_carry_its_own_checked_date():
+    entry = {
+        "id": "2016-10-x",
+        "title": "X",
+        "sources": [
+            {"name": "old", "url": "https://a.example/1", "tier": 1, "kind": "government-advisory"},
+            {
+                "name": "new",
+                "url": "https://a.example/2",
+                "tier": 1,
+                "kind": "government-advisory",
+                "checked_at": "2026-12-22T00:00:00Z",
+            },
+        ],
+    }
+    now = datetime(2026, 12, 23, tzinfo=UTC)
+    got = seed.build(entry, "2026-12-18T00:00:00Z", None, now, None)["sources"]
+    assert [s["retrieved_at"] for s in got] == ["2026-12-18T00:00:00Z", "2026-12-22T00:00:00Z"]
+    assert all("checked_at" not in s for s in got)
+
+
+def test_the_stored_entries_match_the_seed():
+    """A landmark edited by hand, not through the seed, would be overwritten on the next run."""
+    created, updated = seed.apply(store.load_all(), datetime(2026, 12, 23, tzinfo=UTC))
+    assert (created, updated) == ([], [])

@@ -2,7 +2,8 @@
 #
 # Rules for this file:
 # - Every source URL was opened and the facts used here were found in its text on
-#   `checked_at`. Facts no reachable source confirmed are left out (null), not guessed.
+#   `checked_at`. A source added later gives its own `checked_at`. Facts no reachable source
+#   confirmed are left out (null), not guessed.
 # - date_disclosed is the earliest public date a checked source supports. When only the
 #   month or year is supported, it is the first of the month or year and date_precision
 #   says so.
@@ -350,8 +351,8 @@ incidents:
       provider Dyn, making many popular websites unreachable for parts of the day. It showed
       how insecure consumer devices could be turned against core internet services.
     sources:
-      - { name: "US DHS: Statement by Secretary Johnson on the Dyn attack", url: "https://www.dhs.gov/archive/news/2016/10/24/statement-secretary-johnson-recent-cyber-incident", tier: 1, kind: government-advisory }
-      - { name: "US DOJ: Individual pleads guilty to the 2016 Internet-of-Things cyberattack", url: "https://www.justice.gov/archives/opa/pr/individual-pleads-guilty-participating-internet-things-cyberattack-2016", tier: 1, kind: government-advisory }
+      - { name: "US DHS: Statement by Secretary Johnson on the Dyn attack", url: "https://www.dhs.gov/archive/news/2016/10/24/statement-secretary-johnson-recent-cyber-incident", tier: 1, kind: government-advisory, checked_at: "2026-12-22T17:29:38Z" }
+      - { name: "US DOJ: Individual pleads guilty to the 2016 Internet-of-Things cyberattack", url: "https://www.justice.gov/archives/opa/pr/individual-pleads-guilty-participating-internet-things-cyberattack-2016", tier: 1, kind: government-advisory, checked_at: "2026-12-22T17:29:38Z" }
 
   - id: 2017-04-shadow-brokers-exploit-release
     title: "Shadow Brokers release Windows exploits including EternalBlue"

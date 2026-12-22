@@ -66,7 +66,11 @@ def build(entry: dict, checked_at: str, existing: dict | None, now: datetime, ep
     if metrics:
         inc["cve_metrics"] = metrics
 
-    sources = [dict(s, retrieved_at=checked_at) for s in entry["sources"]]
+    # a source added after the file's last full check carries its own checked_at
+    sources = [
+        {**{k: v for k, v in s.items() if k != "checked_at"}, "retrieved_at": s.get("checked_at", checked_at)}
+        for s in entry["sources"]
+    ]
     seen = {s["url"] for s in sources}
     for s in (existing or {}).get("sources", []):
         if s["url"] not in seen:
