@@ -21,7 +21,7 @@ cve_metrics:
   cvss_version: '3.1'
   kev: false
   epss: 0.909
-  epss_percentile: 0.9981
+  epss_percentile: 0.99811
 records_affected: null
 impact_summary: >-
   A backdoor hidden in xz Utils releases 5.6.0 and 5.6.1 targeted SSH servers on some Linux distributions.
@@ -57,4 +57,4 @@ sources:
   kind: vulnerability-database
   retrieved_at: '2026-12-18T00:00:00Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-20T22:36:25Z'
+last_updated: '2026-12-24T23:39:05Z'

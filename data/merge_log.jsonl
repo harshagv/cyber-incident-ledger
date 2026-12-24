@@ -419,3 +419,14 @@
 {"action": "merge", "fields": ["sources"], "id": "2026-12-australia-post-customer-and-staff-data-breach", "reason": "same victim (100)", "source": "aus_cyber_security_magazine", "source_url": "https://australiancybersecuritymagazine.com.au/australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web/", "ts": "2026-12-22T23:54:00Z"}
 {"action": "merge", "fields": ["sources"], "id": "2026-12-woolworths-group-cyber-incidents", "reason": "same victim (100)", "source": "aus_cyber_security_magazine", "source_url": "https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/", "ts": "2026-12-22T23:54:00Z"}
 {"action": "merge", "fields": ["sources"], "id": "2026-12-woolworths-group-cyber-incidents", "reason": "same victim (100), follow-up 14 days later", "source": "databreaches_net", "source_url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/", "ts": "2026-12-22T23:54:00Z"}
+{"action": "seed-refresh", "id": "2001-01-code-red-worm-iis", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2003-01-sql-slammer-sapphire-worm", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2010-07-stuxnet", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2017-04-shadow-brokers-exploit-release", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2017-05-wannacry-ransomware", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2017-06-notpetya-destructive-malware", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2021-03-proxylogon-exchange-hafnium", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2023-06-moveit-transfer-cl0p-mass-exploitation", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2024-03-xz-utils-backdoor", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
+{"action": "create", "criteria": ["C4"], "id": "2026-08-arrayref-0-3-10-includes-a-malicious-build-time-dependency", "source": "github_advisories", "source_url": "https://github.com/advisories/GHSA-jvc2-9prg-ffvc", "ts": "2026-12-24T23:39:05Z"}
+{"action": "create", "criteria": ["C1"], "id": "2026-12-stanley-black-decker-data-breach", "source": "hibp", "source_url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker", "ts": "2026-12-24T23:39:05Z"}

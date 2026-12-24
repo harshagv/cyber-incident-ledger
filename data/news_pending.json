@@ -5,6 +5,526 @@
       "source": "bleepingcomputer",
       "tier": 3,
       "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source_title": "BleepingComputer: Singapore healthcare data breach impacts 1.1 million people",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "date_disclosed": "2026-12-24",
+      "summary": "BleepingComputer reported on 24 December 2026 a data breach at an unnamed organisation said to affect about 1,100,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 1100000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": 1100000,
+        "outage": false,
+        "sectors": [
+          "healthcare"
+        ],
+        "nation_state": null,
+        "headline": "Singapore healthcare data breach impacts 1.1 million people"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source_title": "BleepingComputer: KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "title": "KFC Japan data breach",
+      "date_disclosed": "2026-12-24",
+      "summary": "BleepingComputer reported on 24 December 2026 a data breach at KFC Japan said to affect about 17,450,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "KFC Japan",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 17450000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": 17450000,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "source_title": "BleepingComputer: MongoDB warns of critical flaw enabling admin password resets",
+      "title": "MongoDB cyberattack",
+      "date_disclosed": "2026-12-24",
+      "summary": "BleepingComputer reported on 24 December 2026 a security incident involving MongoDB. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "MongoDB",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "MongoDB warns of critical flaw enabling admin password resets"
+      }
+    },
+    {
+      "source": "the_record",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "source_title": "The Record (Recorded Future News): SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "title": "SpaceX cyberattack",
+      "date_disclosed": "2026-12-24",
+      "summary": "The Record (Recorded Future News) reported on 24 December 2026 a security incident involving SpaceX. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "SpaceX",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "signals": {
+        "outlet": "The Record (Recorded Future News)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source_title": "The Hacker News: Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "date_disclosed": "2026-12-24",
+      "summary": "The Hacker News reported on 24 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source_title": "The Hacker News: Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "date_disclosed": "2026-12-24",
+      "summary": "The Hacker News reported on 24 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+      "source_title": "DataBreaches.net: Singapore Health Group Investigates Cyberattack",
+      "title": "Singapore Health Group cyberattack",
+      "date_disclosed": "2026-12-24",
+      "summary": "DataBreaches.net reported on 24 December 2026 a data breach at Singapore Health Group said to affect about 1,100,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Singapore Health Group",
+          "sector": "healthcare",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": 1100000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": 1100000,
+        "outage": false,
+        "sectors": [
+          "healthcare",
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "Singapore Health Group Investigates Cyberattack"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source_title": "BleepingComputer: Financial services giant Voya discloses data breach affecting advisors",
+      "title": "Voya data breach",
+      "date_disclosed": "2026-12-23",
+      "summary": "BleepingComputer reported on 23 December 2026 a data breach at Voya. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Voya",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "Financial services giant Voya discloses data breach affecting advisors"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "source_title": "BleepingComputer: ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "title": "ServiceNow cyberattack",
+      "date_disclosed": "2026-12-23",
+      "summary": "BleepingComputer reported on 23 December 2026 a security incident involving ServiceNow. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "ServiceNow",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "source_title": "BleepingComputer: InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "title": "InfraTrust cyberattack",
+      "date_disclosed": "2026-12-23",
+      "summary": "BleepingComputer reported on 23 December 2026 a security incident involving InfraTrust. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "InfraTrust",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "InfraTrust warns of exploited network device flaws, AI-powered attacks"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "source_title": "BleepingComputer: Casio says Yotpo breach exposed 1.35 million customer records",
+      "title": "Casio data breach",
+      "date_disclosed": "2026-12-23",
+      "summary": "BleepingComputer reported on 23 December 2026 a data breach at Casio said to affect about 1,350,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Casio",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 1350000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": 1350000,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Casio says Yotpo breach exposed 1.35 million customer records"
+      }
+    },
+    {
+      "source": "the_record",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "source_title": "The Record (Recorded Future News): City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "title": "City of Omaha ransomware attack",
+      "date_disclosed": "2026-12-23",
+      "summary": "The Record (Recorded Future News) reported on 23 December 2026 a ransomware attack on City of Omaha. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "City of Omaha",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "ransomware"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "signals": {
+        "outlet": "The Record (Recorded Future News)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "City of Omaha confirms ransomware attack as states declare cyber emergencies"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "source_title": "The Hacker News: Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "title": "Redis data breach",
+      "date_disclosed": "2026-12-23",
+      "summary": "The Hacker News reported on 23 December 2026 a data breach at Redis. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Redis",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "source_title": "The Hacker News: Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "date_disclosed": "2026-12-23",
+      "summary": "The Hacker News reported on 23 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "supply-chain",
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source_title": "The Hacker News: Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "date_disclosed": "2026-12-23",
+      "summary": "The Hacker News reported on 23 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [
+        "CVE-2026-155101"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
+      "source_title": "DataBreaches.net: Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+      "title": "Sompo Japan data breach",
+      "date_disclosed": "2026-12-23",
+      "summary": "DataBreaches.net reported on 23 December 2026 a data breach at Sompo Japan said to affect about 27,600,000 people or records. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Sompo Japan",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": 27600000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": 27600000,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "Sompo Japan warns of potential data breach affecting 27.6 million customer records"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
       "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "source_title": "BleepingComputer: USPS confirms cyberattack after 'The Cabal' claims data theft",
       "title": "USPS ransomware attack",
@@ -1637,39 +2157,6 @@
         ],
         "nation_state": null,
         "headline": "NAB hit by cyberattack as Australian banks face heightened cyber threats"
-      }
-    },
-    {
-      "source": "dark_reading",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-      "source_title": "Dark Reading: Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-      "title": "Fortra cyberattack",
-      "date_disclosed": "2026-12-09",
-      "summary": "Dark Reading reported on 9 December 2026 a cyberattack that disrupted services at Fortra. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Fortra",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "other"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-      "signals": {
-        "outlet": "Dark Reading",
-        "records_claimed": null,
-        "outage": true,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack"
       }
     }
   ]

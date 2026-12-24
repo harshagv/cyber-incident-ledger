@@ -7,23 +7,23 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**371 incidents** · last updated 2026-12-22 23:54 UTC (2026-12-23 10:54 AEDT)
+**373 incidents** · last updated 2026-12-24 23:39 UTC (2026-12-25 10:39 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
 | Severity | Entries |
 |---|---:|
 | critical | 7 |
-| high | 207 |
-| notable | 157 |
+| high | 208 |
+| notable | 158 |
 
 | Type | Entries |
 |---|---:|
 | exploited-vulnerability | 168 |
-| data-breach | 140 |
+| data-breach | 141 |
 | ransomware | 39 |
-| malware | 33 |
-| supply-chain | 28 |
+| malware | 34 |
+| supply-chain | 29 |
 | espionage | 17 |
 | other | 17 |
 | financial-theft | 5 |
@@ -55,17 +55,20 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 | 2023 | 5 |
 | 2024 | 10 |
 | 2025 | 117 |
-| 2026 | 208 |
+| 2026 | 210 |
 
 </details>
 
 ## Latest additions
 
-1 incident(s) added in the most recent run, newest first.
+2 incident(s) added in the most recent run, newest first.
 
-- **2026-04-23** · **International cyber agencies share fresh advice to defend against China-linked covert networks** · `espionage` · severity: **notable** · confirmed\
-  NCSC-UK published an advisory on 23 April 2026 about a state-linked intrusion campaign: “International cyber agencies share fresh advice to defend against China-linked covert networks”. The advisory attributes the activity to China-linked actors.\
-  Sources: [1](https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks "International cyber agencies share fresh advice to defend against China-linked covert networks")
+- **2026-12-23** · **Stanley Black &amp; Decker data breach** · `data-breach` · severity: **notable** · confirmed · 4,571,203 records\
+  Have I Been Pwned added a breach of Stanley Black &amp; Decker covering 4,571,203 accounts on 23 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 17 December 2026.\
+  Sources: [1](https://haveibeenpwned.com/Breach/StanleyBlackAndDecker "Have I Been Pwned: Stanley Black & Decker")
+- **2026-08-21** · **arrayref 0.3.10 includes a malicious build-time dependency** · `supply-chain` `malware` · severity: **high** · confirmed · CVE-2026-77651\
+  GitHub's advisory database recorded malicious code inserted into arrayref on rust (CVE-2026-77651), published 21 August 2026. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
+  Sources: [1](https://github.com/advisories/GHSA-jvc2-9prg-ffvc "GHSA-jvc2-9prg-ffvc: arrayref 0.3.10 includes a malicious build-time dependency")
 
 ## Contents (oldest first)
 
@@ -90,7 +93,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - [2023](#2023) (5): [March](#march-2023), [June](#june-2023), [September](#september-2023)
 - [2024](#2024) (10): [February](#february-2024), [March](#march-2024), [May](#may-2024), [June](#june-2024), [July](#july-2024), [August](#august-2024), [December](#december-2024)
 - [2025](#2025) (117): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
-- [2026](#2026) (208): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
+- [2026](#2026) (210): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
 
 ## 1988
 
@@ -1137,6 +1140,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-08-19** · **Oz Hair and Beauty data breach** · `data-breach` · severity: **notable** · confirmed · 1,988,331 records\
   Have I Been Pwned added a breach of Oz Hair and Beauty covering 1,988,331 accounts on 19 August 2026; exposed data included email addresses, geographic locations and names. The breach dates from 15 August 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/OzHairAndBeauty "Have I Been Pwned: Oz Hair and Beauty")
+- **2026-08-21** · **arrayref 0.3.10 includes a malicious build-time dependency** · `supply-chain` `malware` · severity: **high** · confirmed · CVE-2026-77651\
+  GitHub's advisory database recorded malicious code inserted into arrayref on rust (CVE-2026-77651), published 21 August 2026. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
+  Sources: [1](https://github.com/advisories/GHSA-jvc2-9prg-ffvc "GHSA-jvc2-9prg-ffvc: arrayref 0.3.10 includes a malicious build-time dependency")
 - **2026-08-24** · **Exploited Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability (CVE-2026-21962)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-21962\
   CISA added CVE-2026-21962 in Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in to its Known Exploited Vulnerabilities catalog on 24 August 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-21962 "CISA KEV: CVE-2026-21962") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-21962 "NVD: CVE-2026-21962")
@@ -1440,3 +1446,6 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-12-22** · **nib Group policyholder data breach** · `data-breach` · severity: **notable** · confirmed · 60,000 records\
   Health insurer nib told the ASX on 22 December 2026 that intruders had accessed an internal document storage system holding 2020 and 2021 details of about 60,000 policyholders. A separate incident at a technology supplier involved fewer than 50 GU Health policyholders. Both were contained.\
   Sources: [1](https://www.nib.com.au/docs/cyber-update-2026 "nib Group ASX announcement: Cyber Update 22 December 2026") [2](https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240 "iTnews report 22 December 2026") [3](https://australiancybersecuritymagazine.com.au/nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks/ "Australian Cyber Security Magazine: nib hit by cyber breach as Burke warns of accelerating attacks")
+- **2026-12-23** · **Stanley Black &amp; Decker data breach** · `data-breach` · severity: **notable** · confirmed · 4,571,203 records\
+  Have I Been Pwned added a breach of Stanley Black &amp; Decker covering 4,571,203 accounts on 23 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 17 December 2026.\
+  Sources: [1](https://haveibeenpwned.com/Breach/StanleyBlackAndDecker "Have I Been Pwned: Stanley Black & Decker")

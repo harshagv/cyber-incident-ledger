@@ -1,7 +1,7 @@
 {
  "title": "Cyber Incident Ledger",
- "generated_at": "2026-12-22T23:54:00Z",
- "count": 371,
+ "generated_at": "2026-12-24T23:39:05Z",
+ "count": 373,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
  "schema": "https://github.com/harshagv/cyber-incident-ledger/blob/main/schema/incident.schema.json",
@@ -116,7 +116,7 @@
      "cvss_version": "2.0",
      "kev": false,
      "epss": 0.96731,
-     "epss_percentile": 0.99885
+     "epss_percentile": 0.99886
     }
    ],
    "records_affected": null,
@@ -150,7 +150,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2003-01-sql-slammer-sapphire-worm",
@@ -186,7 +186,7 @@
      "cvss_version": "2.0",
      "kev": false,
      "epss": 0.9258,
-     "epss_percentile": 0.99831
+     "epss_percentile": 0.99832
     }
    ],
    "records_affected": null,
@@ -220,7 +220,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2007-01-tjx-payment-card-intrusion",
@@ -427,7 +427,7 @@
      "kev_date_added": "2022-09-15",
      "kev_ransomware_use": "Unknown",
      "epss": 0.89623,
-     "epss_percentile": 0.99793
+     "epss_percentile": 0.99794
     }
    ],
    "records_affected": null,
@@ -462,7 +462,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-20T22:36:25Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2011-03-rsa-securid-breach",
@@ -913,7 +913,7 @@
      "kev_date_added": "2022-02-10",
      "kev_ransomware_use": "Known",
      "epss": 0.9923,
-     "epss_percentile": 0.99937
+     "epss_percentile": 0.99938
     }
    ],
    "records_affected": null,
@@ -940,7 +940,7 @@
     }
    ],
    "first_seen": "2026-12-17T17:49:23Z",
-   "last_updated": "2026-12-17T21:33:51Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2017-05-wannacry-ransomware",
@@ -990,7 +990,7 @@
      "kev_date_added": "2022-02-10",
      "kev_ransomware_use": "Known",
      "epss": 0.9923,
-     "epss_percentile": 0.99937
+     "epss_percentile": 0.99938
     }
    ],
    "records_affected": null,
@@ -1027,7 +1027,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2017-06-notpetya-destructive-malware",
@@ -1076,7 +1076,7 @@
      "kev_date_added": "2022-02-10",
      "kev_ransomware_use": "Known",
      "epss": 0.9923,
-     "epss_percentile": 0.99937
+     "epss_percentile": 0.99938
     }
    ],
    "records_affected": null,
@@ -1113,7 +1113,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2017-09-equifax-data-breach",
@@ -1419,7 +1419,7 @@
      "kev_date_added": "2021-11-03",
      "kev_ransomware_use": "Known",
      "epss": 0.9342,
-     "epss_percentile": 0.9984
+     "epss_percentile": 0.99841
     },
     {
      "id": "CVE-2021-27065",
@@ -1466,7 +1466,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-22T23:54:00Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2021-05-colonial-pipeline-ransomware",
@@ -2002,7 +2002,7 @@
      "kev_date_added": "2023-06-02",
      "kev_ransomware_use": "Known",
      "epss": 0.99934,
-     "epss_percentile": 0.99972
+     "epss_percentile": 0.99971
     }
    ],
    "records_affected": null,
@@ -2031,7 +2031,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-20T22:36:25Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2023-09-mgm-resorts-cyberattack",
@@ -2198,7 +2198,7 @@
      "cvss_version": "3.1",
      "kev": false,
      "epss": 0.909,
-     "epss_percentile": 0.9981
+     "epss_percentile": 0.99811
     }
    ],
    "records_affected": null,
@@ -2241,7 +2241,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-20T22:36:25Z"
+   "last_updated": "2026-12-24T23:39:05Z"
   },
   {
    "id": "2024-05-ticketmaster-customer-data-theft",
@@ -14682,6 +14682,59 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-08-arrayref-0-3-10-includes-a-malicious-build-time-dependency",
+   "title": "arrayref 0.3.10 includes a malicious build-time dependency",
+   "date_disclosed": "2026-08-21",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "affected_products": [
+    {
+     "vendor": "rust",
+     "product": "arrayref"
+    },
+    {
+     "vendor": "crates.io",
+     "product": "arrayref"
+    }
+   ],
+   "incident_types": [
+    "supply-chain",
+    "malware"
+   ],
+   "threat_actors": [],
+   "cves": [
+    "CVE-2026-77651"
+   ],
+   "cve_metrics": [
+    {
+     "id": "CVE-2026-77651",
+     "cvss": 9.8,
+     "cvss_version": "3.1",
+     "epss": 0.00453,
+     "epss_percentile": 0.40946
+    }
+   ],
+   "records_affected": null,
+   "impact_summary": "GitHub's advisory database recorded malicious code inserted into arrayref on rust (CVE-2026-77651), published 21 August 2026. Anyone who installed the affected versions should treat the host and its credentials as compromised.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C4"
+   ],
+   "sources": [
+    {
+     "name": "GHSA-jvc2-9prg-ffvc: arrayref 0.3.10 includes a malicious build-time dependency",
+     "url": "https://github.com/advisories/GHSA-jvc2-9prg-ffvc",
+     "tier": 1,
+     "kind": "vulnerability-database",
+     "retrieved_at": "2026-12-24T23:39:05Z"
+    }
+   ],
+   "first_seen": "2026-12-24T23:39:05Z",
+   "last_updated": "2026-12-24T23:39:05Z"
+  },
+  {
    "id": "2026-08-exploited-oracle-http-server-and-oracle-weblogic-server",
    "title": "Exploited Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability (CVE-2026-21962)",
    "date_disclosed": "2026-08-24",
@@ -19835,6 +19888,43 @@
    ],
    "first_seen": "2026-12-22T11:40:48Z",
    "last_updated": "2026-12-22T23:54:00Z"
+  },
+  {
+   "id": "2026-12-stanley-black-decker-data-breach",
+   "title": "Stanley Black & Decker data breach",
+   "date_disclosed": "2026-12-23",
+   "date_occurred": "2026-12-17",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Stanley Black & Decker",
+     "sector": "other",
+     "country_iso2": null
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 4571203,
+   "impact_summary": "Have I Been Pwned added a breach of Stanley Black & Decker covering 4,571,203 accounts on 23 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 17 December 2026.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1"
+   ],
+   "sources": [
+    {
+     "name": "Have I Been Pwned: Stanley Black & Decker",
+     "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-24T23:39:05Z"
+    }
+   ],
+   "first_seen": "2026-12-24T23:39:05Z",
+   "last_updated": "2026-12-24T23:39:05Z"
   }
  ]
 }

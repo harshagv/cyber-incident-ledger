@@ -1,0 +1,40 @@
+id: 2026-08-arrayref-0-3-10-includes-a-malicious-build-time-dependency
+title: arrayref 0.3.10 includes a malicious build-time dependency
+date_disclosed: '2026-08-21'
+date_occurred: null
+date_precision: day
+victims: []
+affected_products:
+- vendor: rust
+  product: arrayref
+- vendor: crates.io
+  product: arrayref
+incident_types:
+- supply-chain
+- malware
+threat_actors: []
+cves:
+- CVE-2026-77651
+cve_metrics:
+- id: CVE-2026-77651
+  cvss: 9.8
+  cvss_version: '3.1'
+  epss: 0.00453
+  epss_percentile: 0.40946
+records_affected: null
+impact_summary: >-
+  GitHub's advisory database recorded malicious code inserted into arrayref on rust (CVE-2026-77651),
+  published 21 August 2026. Anyone who installed the affected versions should treat the host and its credentials
+  as compromised.
+severity: high
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: 'GHSA-jvc2-9prg-ffvc: arrayref 0.3.10 includes a malicious build-time dependency'
+  url: https://github.com/advisories/GHSA-jvc2-9prg-ffvc
+  tier: 1
+  kind: vulnerability-database
+  retrieved_at: '2026-12-24T23:39:05Z'
+first_seen: '2026-12-24T23:39:05Z'
+last_updated: '2026-12-24T23:39:05Z'

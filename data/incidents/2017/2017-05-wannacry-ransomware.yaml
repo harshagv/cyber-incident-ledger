@@ -32,7 +32,7 @@ cve_metrics:
   kev_date_added: '2022-02-10'
   kev_ransomware_use: Known
   epss: 0.9923
-  epss_percentile: 0.99937
+  epss_percentile: 0.99938
 records_affected: null
 impact_summary: >-
   Self-spreading ransomware using a Windows SMB exploit fixed by MS17-010 encrypted computers in about
@@ -64,4 +64,4 @@ sources:
   kind: government-advisory
   retrieved_at: '2026-12-18T00:00:00Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-24T23:39:05Z'

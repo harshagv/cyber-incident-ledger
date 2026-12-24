@@ -22,7 +22,7 @@ cve_metrics:
   cvss_version: '2.0'
   kev: false
   epss: 0.9258
-  epss_percentile: 0.99831
+  epss_percentile: 0.99832
 records_affected: null
 impact_summary: >-
   A single-packet worm hit SQL Server's resolution service and infected about 75,000 hosts, most within
@@ -48,4 +48,4 @@ sources:
   kind: vulnerability-database
   retrieved_at: '2026-12-18T00:00:00Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-24T23:39:05Z'

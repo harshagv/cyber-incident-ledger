@@ -22,7 +22,7 @@ cve_metrics:
   cvss_version: '2.0'
   kev: false
   epss: 0.96731
-  epss_percentile: 0.99885
+  epss_percentile: 0.99886
 records_affected: null
 impact_summary: >-
   A worm exploiting a buffer overflow in the IIS indexing service spread among unpatched web servers,
@@ -49,4 +49,4 @@ sources:
   kind: vulnerability-database
   retrieved_at: '2026-12-18T00:00:00Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-24T23:39:05Z'

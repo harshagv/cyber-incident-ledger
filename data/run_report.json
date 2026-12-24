@@ -1,33 +1,24 @@
 {
-  "generated_at": "2026-12-22T23:54:00Z",
-  "lookback_since": "2024-12-22",
-  "commit_message": "data: +1 new, 6 updated (sources ok 23/25)",
+  "generated_at": "2026-12-24T23:39:05Z",
+  "lookback_since": "2024-12-24",
+  "commit_message": "data: +2 new, 9 updated (sources ok 22/25)",
   "created": [
-    "2026-04-international-cyber-agencies-share-fresh-advice-to-defend"
+    "2026-08-arrayref-0-3-10-includes-a-malicious-build-time-dependency",
+    "2026-12-stanley-black-decker-data-breach"
   ],
   "updated": [
-    "2008-01-conficker-worm",
+    "2001-01-code-red-worm-iis",
+    "2003-01-sql-slammer-sapphire-worm",
+    "2010-07-stuxnet",
+    "2017-04-shadow-brokers-exploit-release",
+    "2017-05-wannacry-ransomware",
+    "2017-06-notpetya-destructive-malware",
     "2021-03-proxylogon-exchange-hafnium",
-    "2026-12-australia-post-customer-and-staff-data-breach",
-    "2026-12-department-of-home-affairs-online-services-incident",
-    "2026-12-nib-group-policyholder-data-breach",
-    "2026-12-woolworths-group-cyber-incidents"
+    "2023-06-moveit-transfer-cl0p-mass-exploitation",
+    "2024-03-xz-utils-backdoor"
   ],
   "renamed": {},
-  "updated_fields": {
-    "2026-12-australia-post-customer-and-staff-data-breach": [
-      "sources"
-    ],
-    "2026-12-department-of-home-affairs-online-services-incident": [
-      "sources"
-    ],
-    "2026-12-nib-group-policyholder-data-breach": [
-      "sources"
-    ],
-    "2026-12-woolworths-group-cyber-incidents": [
-      "sources"
-    ]
-  },
+  "updated_fields": {},
   "per_source": {
     "aus_cyber_security_magazine": {
       "candidates": 8,
@@ -35,9 +26,9 @@
       "unmatched": 4
     },
     "bleepingcomputer": {
-      "candidates": 17,
+      "candidates": 24,
       "excluded": 1,
-      "unmatched": 16
+      "unmatched": 23
     },
     "cert_eu": {
       "candidates": 8,
@@ -45,9 +36,9 @@
       "excluded": 3
     },
     "cisa_kev": {
-      "candidates": 529,
+      "candidates": 530,
       "merged": 154,
-      "excluded": 375
+      "excluded": 376
     },
     "dark_reading": {
       "candidates": 8,
@@ -55,29 +46,29 @@
       "merged": 1
     },
     "databreaches_net": {
-      "candidates": 8,
-      "unmatched": 7,
-      "merged": 1
+      "candidates": 9,
+      "unmatched": 9
     },
     "enisa": {
       "candidates": 4,
       "excluded": 4
     },
     "github_advisories": {
-      "candidates": 24,
-      "merged": 24
+      "candidates": 25,
+      "merged": 24,
+      "created": 1
     },
     "hhs_ocr": {
       "candidates": 32,
       "merged": 32
     },
     "hibp": {
-      "candidates": 67,
-      "merged": 67
+      "candidates": 68,
+      "merged": 67,
+      "created": 1
     },
     "itnews": {
-      "candidates": 4,
-      "merged": 2,
+      "candidates": 2,
       "unmatched": 2
     },
     "jpcert": {
@@ -91,8 +82,7 @@
     },
     "ncsc_uk": {
       "candidates": 9,
-      "created": 1,
-      "merged": 8
+      "merged": 9
     },
     "sec_edgar": {
       "candidates": 11,
@@ -100,17 +90,16 @@
     },
     "seed": {
       "created": 0,
-      "updated": 2
+      "updated": 9
     },
     "the_hacker_news": {
-      "candidates": 16,
+      "candidates": 20,
       "excluded": 1,
-      "unmatched": 14,
-      "merged": 1
+      "unmatched": 19
     },
     "the_record": {
-      "candidates": 2,
-      "unmatched": 2
+      "candidates": 4,
+      "unmatched": 4
     },
     "vcdb": {
       "candidates": 95,
@@ -119,18 +108,11 @@
     }
   },
   "excluded_reasons": {
-    "meets no inclusion criterion": 375,
+    "meets no inclusion criterion": 376,
     "corroborating item with no matching entry": 82
   },
   "excluded_examples_capped_at": 300,
   "excluded": [
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Acclaim Systems USAHERDS Use of Hard-Coded Credentials Vulnerability (CVE-2021-44207)",
-      "date": "2024-12-23",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2021-44207"
-    },
     {
       "source": "cisa_kev",
       "title": "Exploited Palo Alto Networks PAN-OS Malicious DNS Packet Vulnerability (CVE-2024-3393)",
@@ -2223,27 +2205,33 @@
       "date": "2026-10-02",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-102489"
-    }
-  ],
-  "late_follow_ups": [
+    },
     {
-      "entry": "2026-12-woolworths-group-cyber-incidents",
-      "reason": "same victim (100), follow-up 14 days later",
-      "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/"
+      "source": "cisa_kev",
+      "title": "Exploited Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability (CVE-2026-88779)",
+      "date": "2026-10-04",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-88779"
     }
   ],
+  "late_follow_ups": [],
   "validation_errors": {},
   "news_pending": {
-    "carried_in": 19,
-    "kept": 52
+    "carried_in": 35,
+    "kept": 67
   },
   "review_list": [
     "yazio",
     "amp-bank",
+    "kfc-japan",
+    "report-58f4d349",
+    "casio",
+    "sompo-japan",
     "sompo",
     "kmart",
     "nsw-police",
     "attorney-general-s-department",
+    "singapore-health",
     "hmrc",
     "konami",
     "report-dac13080",

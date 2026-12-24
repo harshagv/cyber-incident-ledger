@@ -1,6 +1,6 @@
 {
   "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
-  "generated_at": "2026-12-22T23:54:00Z",
+  "generated_at": "2026-12-24T23:39:05Z",
   "kept_days": 60,
   "items": [
     {
@@ -16,18 +16,18 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": 26500000,
           "outlet": "BleepingComputer",
           "date": "2026-12-21",
-          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-          "origin": "not stated",
-          "records_claimed": 26500000
+          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
         },
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": 26500000,
           "outlet": "DataBreaches.net",
           "date": "2026-12-22",
-          "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
-          "origin": "the organisation's own statement",
-          "records_claimed": 26500000
+          "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/"
         }
       ],
       "separate_origins": 2,
@@ -46,21 +46,113 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": null,
           "outlet": "iTnews",
           "date": "2026-12-18",
-          "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200",
-          "origin": "not stated",
-          "records_claimed": null
+          "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200"
         },
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
           "outlet": "Australian Cyber Security Magazine",
           "date": "2026-12-18",
-          "url": "https://australiancybersecuritymagazine.com.au/amp-bank-confirms-cyber-breach-exposing-personal-data-of-nearly-5000-individuals/",
-          "origin": "the organisation's own statement",
-          "records_claimed": null
+          "url": "https://australiancybersecuritymagazine.com.au/amp-bank-confirms-cyber-breach-exposing-personal-data-of-nearly-5000-individuals/"
         }
       ],
       "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "kfc-japan",
+      "organisation": "KFC Japan",
+      "first_reported": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-24",
+          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+          "origin": "the organisation's own statement",
+          "records_claimed": 17450000
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "report-58f4d349",
+      "organisation": "Organisation not recognised (see the report)",
+      "first_reported": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-24",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+          "origin": "the organisation's own statement",
+          "records_claimed": 1100000
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "casio",
+      "organisation": "Casio",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-23",
+          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+          "origin": "the organisation's own statement",
+          "records_claimed": 1350000
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "sompo-japan",
+      "organisation": "Sompo Japan",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-23",
+          "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
+          "origin": "the organisation's own statement",
+          "records_claimed": 27600000
+        }
+      ],
+      "separate_origins": 1,
       "figures_differ": false
     },
     {
@@ -76,11 +168,11 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": 27600000,
           "outlet": "BleepingComputer",
           "date": "2026-12-22",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-          "origin": "the organisation's own statement",
-          "records_claimed": 27600000
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
         }
       ],
       "separate_origins": 1,
@@ -99,11 +191,11 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
           "outlet": "iTnews",
           "date": "2026-12-20",
-          "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
-          "origin": "the organisation's own statement",
-          "records_claimed": null
+          "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219"
         }
       ],
       "separate_origins": 1,
@@ -122,11 +214,11 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
           "outlet": "Australian Cyber Security Magazine",
           "date": "2026-12-16",
-          "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/",
-          "origin": "the organisation's own statement",
-          "records_claimed": null
+          "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/"
         }
       ],
       "separate_origins": 1,
@@ -145,11 +237,34 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
           "outlet": "Australian Cyber Security Magazine",
           "date": "2026-12-11",
-          "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/",
-          "origin": "the organisation's own statement",
-          "records_claimed": null
+          "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/"
+        }
+      ],
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "singapore-health",
+      "organisation": "Singapore Health Group",
+      "first_reported": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-24",
+          "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+          "origin": "not stated",
+          "records_claimed": 1100000
         }
       ],
       "separate_origins": 1,
@@ -168,11 +283,11 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": null,
           "outlet": "DataBreaches.net",
           "date": "2026-12-22",
-          "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
-          "origin": "not stated",
-          "records_claimed": null
+          "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/"
         }
       ],
       "separate_origins": 1,
@@ -191,11 +306,11 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": 2240000,
           "outlet": "BleepingComputer",
           "date": "2026-12-19",
-          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-          "origin": "not stated",
-          "records_claimed": 2240000
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
         }
       ],
       "separate_origins": 1,
@@ -214,11 +329,11 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": 8500000,
           "outlet": "The Record (Recorded Future News)",
           "date": "2026-12-18",
-          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-          "origin": "not stated",
-          "records_claimed": 8500000
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
         }
       ],
       "separate_origins": 1,
@@ -237,11 +352,11 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": 2450000,
           "outlet": "BleepingComputer",
           "date": "2026-12-18",
-          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-          "origin": "not stated",
-          "records_claimed": 2450000
+          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
         }
       ],
       "separate_origins": 1,
@@ -260,11 +375,11 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": null,
           "outlet": "Australian Cyber Security Magazine",
           "date": "2026-12-10",
-          "url": "https://australiancybersecuritymagazine.com.au/nab-hit-by-cyberattack-as-australian-banks-face-heightened-cyber-threats/",
-          "origin": "not stated",
-          "records_claimed": null
+          "url": "https://australiancybersecuritymagazine.com.au/nab-hit-by-cyberattack-as-australian-banks-face-heightened-cyber-threats/"
         }
       ],
       "separate_origins": 1,
@@ -283,11 +398,11 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": 153000000,
           "outlet": "KrebsOnSecurity",
           "date": "2026-12-02",
-          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-          "origin": "not stated",
-          "records_claimed": 153000000
+          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
         }
       ],
       "separate_origins": 1,
@@ -306,11 +421,11 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
           "outlet": "iTnews",
           "date": "2026-12-20",
-          "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219",
-          "origin": "the organisation's own statement",
-          "records_claimed": null
+          "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219"
         }
       ],
       "separate_origins": 1,
