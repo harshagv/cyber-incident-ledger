@@ -80,15 +80,16 @@ sites or dumps; paywalled content; vulnerabilities with no evidence of exploitat
 ### How it updates
 
 1. A scheduled workflow ([`update-incidents.yml`](.github/workflows/update-incidents.yml)) wakes
-   daily, but runs only if at least 46 hours have passed since the last run (`data/.last_run`), so
-   in practice every two days. A manual run with `force: true` skips the wait.
+   daily, but runs only if at least 36 hours have passed since the last run (`data/.last_run`), so
+   in practice every two days. A manual run with `force: true` skips the wait. Each run's summary
+   page says whether it updated the ledger or skipped.
 2. Collectors fetch each enabled source politely: a descriptive User-Agent, published rate limits,
    timeouts and response-size caps. Fetched content is untrusted, parsed strictly and validated.
 3. Candidates are enriched (CVSS, EPSS, OSV aliases, ATT&CK groups), deduplicated against existing
    entries, checked against the criteria, scored and validated against the schema. If every Tier 1
    source fails or any entry is invalid, nothing is written.
 4. The bot commits the changes as `data: +N new, M updated (sources ok X/Y)`. Every run commits,
-   because the run marker changes, which is what keeps the 46-hour gate honest.
+   because the run marker changes, which is what keeps the 36-hour gate honest.
 5. When it pushed a commit, the same workflow calls
    [`deploy-pages.yml`](.github/workflows/deploy-pages.yml), which rebuilds the site. (Pushes made
    by the workflow's own token do not trigger other workflows, so the call is explicit.)

@@ -4,7 +4,8 @@
 
 The workflow is scheduled daily; this gate lets a run through only when the last successful
 run (data/.last_run) is at least MIN_HOURS old, or when forced. It prints the reason and,
-inside GitHub Actions, writes run=true|false to $GITHUB_OUTPUT.
+inside GitHub Actions, writes run=true|false to $GITHUB_OUTPUT. A skipped run also says so on
+its summary page ($GITHUB_STEP_SUMMARY), because GitHub marks it as a success either way.
 """
 
 from __future__ import annotations
@@ -14,12 +15,15 @@ import os
 import re
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 # standard library only: the workflow runs this before installing dependencies
 DATA = Path(__file__).resolve().parents[1] / "data"
 
-# every second daily trigger (48 h), with 2 h of slack for a scheduled start that runs late
-MIN_HOURS = 46
+# Lets through every second daily trigger. GitHub starts scheduled runs hours late, by an amount
+# that changes from day to day, so the limit sits midway between one day (24 h) and two (48 h):
+# start times can drift by up to 12 h either way without an update being skipped or doubled.
+MIN_HOURS = 36
 _STAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 
 
@@ -49,6 +53,22 @@ def decide(
     return False, f"last run {hours:.1f} h ago, under the {min_hours} h gate; skipping"
 
 
+def skipped_summary(previous: datetime, min_hours: int = MIN_HOURS) -> str:
+    due = previous + timedelta(hours=min_hours)
+    sydney = ZoneInfo("Australia/Sydney")
+
+    def both(moment: datetime) -> str:
+        return f"{moment.astimezone(sydney):%d %b %Y, %H:%M %Z} ({moment:%d %b, %H:%M} UTC)"
+
+    return (
+        "### Skipped: no update was due\n\n"
+        f"- Last update: {both(previous)}\n"
+        f"- Next update: the first daily run that starts after {both(due)}\n\n"
+        "To update now, start the workflow by hand with **force** ticked. "
+        "Re-running this run does not force it.\n"
+    )
+
+
 def truthy(value: str | None) -> bool:
     return (value or "").strip().lower() in {"1", "true", "yes"}
 
@@ -59,12 +79,17 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--data", type=Path, default=DATA)
     args = ap.parse_args(argv)
     force = args.force or truthy(os.environ.get("FORCE"))
-    run, reason = decide(last_run(args.data / ".last_run"), datetime.now(UTC), force)
+    previous = last_run(args.data / ".last_run")
+    run, reason = decide(previous, datetime.now(UTC), force)
     print(f"gate: {'run' if run else 'skip'} ({reason})")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as fh:
             fh.write(f"run={'true' if run else 'false'}\n")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary and previous and not run:
+        with open(summary, "a", encoding="utf-8") as fh:
+            fh.write(skipped_summary(previous))
     return 0
 
 

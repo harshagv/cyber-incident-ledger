@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even if the last run was less than 46 hours ago"
+        description: "Run even if the last run was less than 36 hours ago"
         type: boolean
         default: false
 
@@ -48,7 +48,7 @@ jobs:
             requirements.txt
             requirements-llm.txt
 
-      - name: Gate (46 hours since the last run)
+      - name: Gate (36 hours since the last run)
         id: gate
         env:
           FORCE: ${{ inputs.force }}
@@ -87,6 +87,7 @@ jobs:
           if [ -d ledger ] || git ls-files --error-unmatch ledger >/dev/null 2>&1; then git add -A ledger; fi
           if git diff --cached --quiet; then
             echo "Nothing changed; no commit."
+            echo "### Ran: nothing had changed" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           # the message comes from our own run report, written to a file: never interpolated into the shell
@@ -98,6 +99,7 @@ jobs:
           for _ in 1 2 3; do
             if git push origin HEAD:main; then
               echo "pushed=true" >> "$GITHUB_OUTPUT"
+              { echo "### Updated"; echo; cat "$RUNNER_TEMP/message"; } >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
             git pull --rebase --quiet origin main
