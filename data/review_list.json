@@ -1,6 +1,6 @@
 {
   "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
-  "generated_at": "2026-12-24T23:39:05Z",
+  "generated_at": "2026-12-26T22:53:26Z",
   "kept_days": 60,
   "items": [
     {
@@ -76,11 +76,11 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": 17450000,
           "outlet": "BleepingComputer",
           "date": "2026-12-24",
-          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-          "origin": "the organisation's own statement",
-          "records_claimed": 17450000
+          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
         }
       ],
       "separate_origins": 1,
@@ -99,11 +99,11 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": 1100000,
           "outlet": "BleepingComputer",
           "date": "2026-12-24",
-          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-          "origin": "the organisation's own statement",
-          "records_claimed": 1100000
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
         }
       ],
       "separate_origins": 1,
@@ -122,11 +122,11 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": 1350000,
           "outlet": "BleepingComputer",
           "date": "2026-12-23",
-          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-          "origin": "the organisation's own statement",
-          "records_claimed": 1350000
+          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
         }
       ],
       "separate_origins": 1,
@@ -145,11 +145,11 @@
       ],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": 27600000,
           "outlet": "DataBreaches.net",
           "date": "2026-12-23",
-          "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
-          "origin": "the organisation's own statement",
-          "records_claimed": 27600000
+          "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
         }
       ],
       "separate_origins": 1,
@@ -260,11 +260,11 @@
       ],
       "reports": [
         {
+          "origin": "not stated",
+          "records_claimed": 1100000,
           "outlet": "DataBreaches.net",
           "date": "2026-12-24",
-          "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
-          "origin": "not stated",
-          "records_claimed": 1100000
+          "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/"
         }
       ],
       "separate_origins": 1,

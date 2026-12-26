@@ -430,3 +430,12 @@
 {"action": "seed-refresh", "id": "2024-03-xz-utils-backdoor", "origin": "seed", "ts": "2026-12-24T23:39:05Z"}
 {"action": "create", "criteria": ["C4"], "id": "2026-08-arrayref-0-3-10-includes-a-malicious-build-time-dependency", "source": "github_advisories", "source_url": "https://github.com/advisories/GHSA-jvc2-9prg-ffvc", "ts": "2026-12-24T23:39:05Z"}
 {"action": "create", "criteria": ["C1"], "id": "2026-12-stanley-black-decker-data-breach", "source": "hibp", "source_url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker", "ts": "2026-12-24T23:39:05Z"}
+{"action": "seed-refresh", "id": "2001-01-code-red-worm-iis", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}
+{"action": "seed-refresh", "id": "2003-01-sql-slammer-sapphire-worm", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}
+{"action": "seed-refresh", "id": "2008-01-conficker-worm", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}
+{"action": "seed-refresh", "id": "2010-07-stuxnet", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}
+{"action": "seed-refresh", "id": "2017-04-shadow-brokers-exploit-release", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}
+{"action": "seed-refresh", "id": "2017-05-wannacry-ransomware", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}
+{"action": "seed-refresh", "id": "2017-06-notpetya-destructive-malware", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}
+{"action": "seed-refresh", "id": "2023-06-moveit-transfer-cl0p-mass-exploitation", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}
+{"action": "seed-refresh", "id": "2024-03-xz-utils-backdoor", "origin": "seed", "ts": "2026-12-26T22:53:26Z"}

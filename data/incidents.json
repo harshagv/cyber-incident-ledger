@@ -1,6 +1,6 @@
 {
  "title": "Cyber Incident Ledger",
- "generated_at": "2026-12-24T23:39:05Z",
+ "generated_at": "2026-12-26T22:53:26Z",
  "count": 373,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
@@ -116,7 +116,7 @@
      "cvss_version": "2.0",
      "kev": false,
      "epss": 0.96731,
-     "epss_percentile": 0.99886
+     "epss_percentile": 0.99885
     }
    ],
    "records_affected": null,
@@ -150,7 +150,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-24T23:39:05Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2003-01-sql-slammer-sapphire-worm",
@@ -186,7 +186,7 @@
      "cvss_version": "2.0",
      "kev": false,
      "epss": 0.9258,
-     "epss_percentile": 0.99832
+     "epss_percentile": 0.9983
     }
    ],
    "records_affected": null,
@@ -220,7 +220,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-24T23:39:05Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2007-01-tjx-payment-card-intrusion",
@@ -297,7 +297,7 @@
      "kev_date_added": "2026-05-20",
      "kev_ransomware_use": "Unknown",
      "epss": 0.98751,
-     "epss_percentile": 0.99926
+     "epss_percentile": 0.99925
     }
    ],
    "records_affected": null,
@@ -340,7 +340,7 @@
     }
    ],
    "first_seen": "2026-12-17T17:49:23Z",
-   "last_updated": "2026-12-22T23:54:00Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2010-01-operation-aurora-google",
@@ -427,7 +427,7 @@
      "kev_date_added": "2022-09-15",
      "kev_ransomware_use": "Unknown",
      "epss": 0.89623,
-     "epss_percentile": 0.99794
+     "epss_percentile": 0.99793
     }
    ],
    "records_affected": null,
@@ -462,7 +462,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-24T23:39:05Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2011-03-rsa-securid-breach",
@@ -912,8 +912,8 @@
      "kev": true,
      "kev_date_added": "2022-02-10",
      "kev_ransomware_use": "Known",
-     "epss": 0.9923,
-     "epss_percentile": 0.99938
+     "epss": 0.99311,
+     "epss_percentile": 0.99939
     }
    ],
    "records_affected": null,
@@ -940,7 +940,7 @@
     }
    ],
    "first_seen": "2026-12-17T17:49:23Z",
-   "last_updated": "2026-12-24T23:39:05Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2017-05-wannacry-ransomware",
@@ -989,8 +989,8 @@
      "kev": true,
      "kev_date_added": "2022-02-10",
      "kev_ransomware_use": "Known",
-     "epss": 0.9923,
-     "epss_percentile": 0.99938
+     "epss": 0.99311,
+     "epss_percentile": 0.99939
     }
    ],
    "records_affected": null,
@@ -1027,7 +1027,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-24T23:39:05Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2017-06-notpetya-destructive-malware",
@@ -1075,8 +1075,8 @@
      "kev": true,
      "kev_date_added": "2022-02-10",
      "kev_ransomware_use": "Known",
-     "epss": 0.9923,
-     "epss_percentile": 0.99938
+     "epss": 0.99311,
+     "epss_percentile": 0.99939
     }
    ],
    "records_affected": null,
@@ -1113,7 +1113,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-24T23:39:05Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2017-09-equifax-data-breach",
@@ -2002,7 +2002,7 @@
      "kev_date_added": "2023-06-02",
      "kev_ransomware_use": "Known",
      "epss": 0.99934,
-     "epss_percentile": 0.99971
+     "epss_percentile": 0.99972
     }
    ],
    "records_affected": null,
@@ -2031,7 +2031,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-24T23:39:05Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2023-09-mgm-resorts-cyberattack",
@@ -2198,7 +2198,7 @@
      "cvss_version": "3.1",
      "kev": false,
      "epss": 0.909,
-     "epss_percentile": 0.99811
+     "epss_percentile": 0.99809
     }
    ],
    "records_affected": null,
@@ -2241,7 +2241,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-24T23:39:05Z"
+   "last_updated": "2026-12-26T22:53:26Z"
   },
   {
    "id": "2024-05-ticketmaster-customer-data-theft",

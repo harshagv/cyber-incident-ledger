@@ -5,6 +5,136 @@
       "source": "bleepingcomputer",
       "tier": 3,
       "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source_title": "BleepingComputer: Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "title": "Orlando Health cyberattack",
+      "date_disclosed": "2026-12-26",
+      "summary": "BleepingComputer reported on 26 December 2026 a cyberattack that disrupted services at Orlando Health. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Orlando Health",
+          "sector": "healthcare",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [
+          "healthcare"
+        ],
+        "nation_state": null,
+        "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source_title": "BleepingComputer: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "title": "Coinbase cyberattack",
+      "date_disclosed": "2026-12-26",
+      "summary": "BleepingComputer reported on 26 December 2026 a security incident involving Coinbase. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Coinbase",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+      "source_title": "DataBreaches.net: Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+      "title": "Blackboard cyberattack",
+      "date_disclosed": "2026-12-26",
+      "summary": "DataBreaches.net reported on 26 December 2026 a cyberattack that disrupted services at Blackboard. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Blackboard",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source_title": "The Hacker News: iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "date_disclosed": "2026-12-25",
+      "summary": "The Hacker News reported on 25 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "source_title": "BleepingComputer: Singapore healthcare data breach impacts 1.1 million people",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -2029,134 +2159,6 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
-      }
-    },
-    {
-      "source": "aus_cyber_security_magazine",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/",
-      "source_title": "Australian Cyber Security Magazine: Attorney-General’s Department Confirms Cyber Breach of Family Dispute Resolution Register",
-      "title": "Attorney-General's Department data breach",
-      "date_disclosed": "2026-12-11",
-      "summary": "Australian Cyber Security Magazine reported on 11 December 2026 a data breach at Attorney-General's Department. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Attorney-General's Department",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/",
-      "signals": {
-        "outlet": "Australian Cyber Security Magazine",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Attorney-General’s Department Confirms Cyber Breach of Family Dispute Resolution Register"
-      }
-    },
-    {
-      "source": "dark_reading",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-      "source_title": "Dark Reading: Emperador Ransomware Attack Spills From One Company to Another",
-      "title": "Emperador ransomware attack",
-      "date_disclosed": "2026-12-10",
-      "summary": "Dark Reading reported on 10 December 2026 a ransomware attack on Emperador. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Emperador",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "ransomware"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-      "signals": {
-        "outlet": "Dark Reading",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Emperador Ransomware Attack Spills From One Company to Another"
-      }
-    },
-    {
-      "source": "dark_reading",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-      "source_title": "Dark Reading: Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-      "date_disclosed": "2026-12-10",
-      "summary": "Dark Reading reported on 10 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "supply-chain"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-      "signals": {
-        "outlet": "Dark Reading",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Sharing Isn't Caring: Break One System, Chill a Whole Industry"
-      }
-    },
-    {
-      "source": "aus_cyber_security_magazine",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://australiancybersecuritymagazine.com.au/nab-hit-by-cyberattack-as-australian-banks-face-heightened-cyber-threats/",
-      "source_title": "Australian Cyber Security Magazine: NAB hit by cyberattack as Australian banks face heightened cyber threats",
-      "title": "NAB cyberattack",
-      "date_disclosed": "2026-12-10",
-      "summary": "Australian Cyber Security Magazine reported on 10 December 2026 a security incident involving NAB. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "NAB",
-          "sector": "finance",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "ddos"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://australiancybersecuritymagazine.com.au/nab-hit-by-cyberattack-as-australian-banks-face-heightened-cyber-threats/",
-      "signals": {
-        "outlet": "Australian Cyber Security Magazine",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [
-          "finance"
-        ],
-        "nation_state": null,
-        "headline": "NAB hit by cyberattack as Australian banks face heightened cyber threats"
       }
     }
   ]

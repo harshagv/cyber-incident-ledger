@@ -7,7 +7,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**373 incidents** · last updated 2026-12-24 23:39 UTC (2026-12-25 10:39 AEDT)
+**373 incidents** · last updated 2026-12-26 22:53 UTC (2026-12-27 09:53 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
@@ -61,14 +61,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 
 ## Latest additions
 
-2 incident(s) added in the most recent run, newest first.
-
-- **2026-12-23** · **Stanley Black &amp; Decker data breach** · `data-breach` · severity: **notable** · confirmed · 4,571,203 records\
-  Have I Been Pwned added a breach of Stanley Black &amp; Decker covering 4,571,203 accounts on 23 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 17 December 2026.\
-  Sources: [1](https://haveibeenpwned.com/Breach/StanleyBlackAndDecker "Have I Been Pwned: Stanley Black & Decker")
-- **2026-08-21** · **arrayref 0.3.10 includes a malicious build-time dependency** · `supply-chain` `malware` · severity: **high** · confirmed · CVE-2026-77651\
-  GitHub's advisory database recorded malicious code inserted into arrayref on rust (CVE-2026-77651), published 21 August 2026. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
-  Sources: [1](https://github.com/advisories/GHSA-jvc2-9prg-ffvc "GHSA-jvc2-9prg-ffvc: arrayref 0.3.10 includes a malicious build-time dependency")
+No new incidents in the most recent run.
 
 ## Contents (oldest first)
 

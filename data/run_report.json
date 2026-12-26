@@ -1,19 +1,16 @@
 {
-  "generated_at": "2026-12-24T23:39:05Z",
-  "lookback_since": "2024-12-24",
-  "commit_message": "data: +2 new, 9 updated (sources ok 22/25)",
-  "created": [
-    "2026-08-arrayref-0-3-10-includes-a-malicious-build-time-dependency",
-    "2026-12-stanley-black-decker-data-breach"
-  ],
+  "generated_at": "2026-12-26T22:53:26Z",
+  "lookback_since": "2024-12-26",
+  "commit_message": "data: +0 new, 9 updated (sources ok 23/25)",
+  "created": [],
   "updated": [
     "2001-01-code-red-worm-iis",
     "2003-01-sql-slammer-sapphire-worm",
+    "2008-01-conficker-worm",
     "2010-07-stuxnet",
     "2017-04-shadow-brokers-exploit-release",
     "2017-05-wannacry-ransomware",
     "2017-06-notpetya-destructive-malware",
-    "2021-03-proxylogon-exchange-hafnium",
     "2023-06-moveit-transfer-cl0p-mass-exploitation",
     "2024-03-xz-utils-backdoor"
   ],
@@ -26,9 +23,9 @@
       "unmatched": 4
     },
     "bleepingcomputer": {
-      "candidates": 24,
+      "candidates": 26,
       "excluded": 1,
-      "unmatched": 23
+      "unmatched": 25
     },
     "cert_eu": {
       "candidates": 8,
@@ -46,8 +43,8 @@
       "merged": 1
     },
     "databreaches_net": {
-      "candidates": 9,
-      "unmatched": 9
+      "candidates": 10,
+      "unmatched": 10
     },
     "enisa": {
       "candidates": 4,
@@ -55,8 +52,7 @@
     },
     "github_advisories": {
       "candidates": 25,
-      "merged": 24,
-      "created": 1
+      "merged": 25
     },
     "hhs_ocr": {
       "candidates": 32,
@@ -64,11 +60,11 @@
     },
     "hibp": {
       "candidates": 68,
-      "merged": 67,
-      "created": 1
+      "merged": 68
     },
     "itnews": {
-      "candidates": 2,
+      "candidates": 4,
+      "merged": 2,
       "unmatched": 2
     },
     "jpcert": {
@@ -93,9 +89,9 @@
       "updated": 9
     },
     "the_hacker_news": {
-      "candidates": 20,
+      "candidates": 21,
       "excluded": 1,
-      "unmatched": 19
+      "unmatched": 20
     },
     "the_record": {
       "candidates": 4,
@@ -2217,7 +2213,7 @@
   "late_follow_ups": [],
   "validation_errors": {},
   "news_pending": {
-    "carried_in": 35,
+    "carried_in": 39,
     "kept": 67
   },
   "review_list": [
