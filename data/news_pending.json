@@ -5,6 +5,274 @@
       "source": "bleepingcomputer",
       "tier": 3,
       "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source_title": "BleepingComputer: Japan suspends some online services after My Number Portal breach",
+      "title": "My Number Portal data breach",
+      "date_disclosed": "2026-12-28",
+      "summary": "BleepingComputer reported on 28 December 2026 a data breach at My Number Portal. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "My Number Portal",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "Japan suspends some online services after My Number Portal breach"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source_title": "BleepingComputer: Blackboard confirms security breach behind global LMS outage",
+      "title": "Blackboard data breach",
+      "date_disclosed": "2026-12-28",
+      "summary": "BleepingComputer reported on 28 December 2026 a data breach at Blackboard. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Blackboard",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Blackboard confirms security breach behind global LMS outage"
+      }
+    },
+    {
+      "source": "the_record",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "source_title": "The Record (Recorded Future News): Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "title": "Hamburg cyberattack",
+      "date_disclosed": "2026-12-28",
+      "summary": "The Record (Recorded Future News) reported on 28 December 2026 a security incident involving Hamburg. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Hamburg",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "signals": {
+        "outlet": "The Record (Recorded Future News)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
+      }
+    },
+    {
+      "source": "the_record",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "source_title": "The Record (Recorded Future News): Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "title": "Coinbase cyberattack",
+      "date_disclosed": "2026-12-28",
+      "summary": "The Record (Recorded Future News) reported on 28 December 2026 a security incident involving Coinbase. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Coinbase",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "signals": {
+        "outlet": "The Record (Recorded Future News)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day"
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source_title": "The Hacker News: Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "date_disclosed": "2026-12-28",
+      "summary": "The Hacker News reported on 28 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [
+        "CVE-2026-160591"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source_title": "BleepingComputer: Vodafone data breach exposes banking details of some UK customers",
+      "title": "Vodafone data breach",
+      "date_disclosed": "2026-12-27",
+      "summary": "BleepingComputer reported on 27 December 2026 a data breach at Vodafone. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Vodafone",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "Vodafone data breach exposes banking details of some UK customers"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source_title": "BleepingComputer: Rogers warns of data breach impacting internet and TV customers",
+      "title": "Rogers data breach",
+      "date_disclosed": "2026-12-27",
+      "summary": "BleepingComputer reported on 27 December 2026 a data breach at Rogers. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Rogers",
+          "sector": "telecommunications",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "telecommunications"
+        ],
+        "nation_state": null,
+        "headline": "Rogers warns of data breach impacting internet and TV customers"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
+      "source_title": "DataBreaches.net: Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "title": "Orlando Health cyberattack",
+      "date_disclosed": "2026-12-27",
+      "summary": "DataBreaches.net reported on 27 December 2026 a cyberattack that disrupted services at Orlando Health. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Orlando Health",
+          "sector": "healthcare",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [
+          "healthcare"
+        ],
+        "nation_state": null,
+        "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "source_title": "BleepingComputer: Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "title": "Orlando Health cyberattack",
@@ -1485,35 +1753,6 @@
       "source": "the_hacker_news",
       "tier": 3,
       "kind": "news",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "source_title": "The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "date_disclosed": "2026-12-18",
-      "summary": "The Hacker News reported on 18 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "exploited-vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-152654"
-      ],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "signals": {
-        "outlet": "The Hacker News",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
-      }
-    },
-    {
-      "source": "the_hacker_news",
-      "tier": 3,
-      "kind": "news",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
       "source_title": "The Hacker News: Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
       "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
@@ -2103,62 +2342,6 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
-      }
-    },
-    {
-      "source": "dark_reading",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-      "source_title": "Dark Reading: Shai-Hulud Returns, This Time Targeting AI Agents",
-      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-      "date_disclosed": "2026-12-14",
-      "summary": "Dark Reading reported on 14 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "supply-chain"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-      "signals": {
-        "outlet": "Dark Reading",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Shai-Hulud Returns, This Time Targeting AI Agents"
-      }
-    },
-    {
-      "source": "the_hacker_news",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "source_title": "The Hacker News: Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "date_disclosed": "2026-12-14",
-      "summary": "The Hacker News reported on 14 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "exploited-vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-140097"
-      ],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "signals": {
-        "outlet": "The Hacker News",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
       }
     }
   ]

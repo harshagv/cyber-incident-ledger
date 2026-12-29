@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T22:53:26Z",
+  "generated_at": "2026-12-29T02:32:01Z",
   "summary": {
-    "failed": 2,
-    "ok": 23,
+    "failed": 3,
+    "ok": 22,
     "disabled": 4
   },
   "sources": [
@@ -14,8 +14,8 @@
       "candidates": 0,
       "items_seen": 0,
       "bytes_fetched": 0,
-      "duration_seconds": 134.26,
-      "consecutive_failures": 7,
+      "duration_seconds": 134.64,
+      "consecutive_failures": 8,
       "last_ok": null
     },
     {
@@ -26,9 +26,9 @@
       "candidates": 8,
       "items_seen": 20,
       "bytes_fetched": 17792,
-      "duration_seconds": 10.71,
+      "duration_seconds": 10.87,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "cisa_advisories",
@@ -38,8 +38,8 @@
       "candidates": 0,
       "items_seen": 0,
       "bytes_fetched": 0,
-      "duration_seconds": 0.13,
-      "consecutive_failures": 4,
+      "duration_seconds": 0.19,
+      "consecutive_failures": 5,
       "last_ok": "2026-12-18T07:14:34Z"
     },
     {
@@ -47,12 +47,12 @@
       "tier": 1,
       "status": "ok",
       "error": null,
-      "candidates": 530,
-      "items_seen": 1867,
-      "bytes_fetched": 2012516,
-      "duration_seconds": 0.25,
+      "candidates": 533,
+      "items_seen": 1870,
+      "bytes_fetched": 2018071,
+      "duration_seconds": 0.35,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "enisa",
@@ -62,9 +62,9 @@
       "candidates": 4,
       "items_seen": 2734,
       "bytes_fetched": 504325,
-      "duration_seconds": 0.75,
+      "duration_seconds": 0.39,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "epss",
@@ -72,11 +72,11 @@
       "status": "ok",
       "error": null,
       "candidates": 0,
-      "items_seen": 669,
-      "bytes_fetched": 62968,
-      "duration_seconds": 6.32,
+      "items_seen": 672,
+      "bytes_fetched": 63250,
+      "duration_seconds": 6.23,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "github_advisories",
@@ -85,10 +85,10 @@
       "error": null,
       "candidates": 25,
       "items_seen": 50,
-      "bytes_fetched": 217085,
-      "duration_seconds": 1.46,
+      "bytes_fetched": 217086,
+      "duration_seconds": 1.23,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "jpcert",
@@ -98,9 +98,9 @@
       "candidates": 2,
       "items_seen": 6,
       "bytes_fetched": 3303,
-      "duration_seconds": 0.48,
+      "duration_seconds": 0.41,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "mitre_attack",
@@ -110,9 +110,9 @@
       "candidates": 0,
       "items_seen": 2,
       "bytes_fetched": 55674127,
-      "duration_seconds": 3.41,
+      "duration_seconds": 0.67,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "ncsc_uk",
@@ -122,9 +122,9 @@
       "candidates": 9,
       "items_seen": 40,
       "bytes_fetched": 22680,
-      "duration_seconds": 10.17,
+      "duration_seconds": 10.18,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "nvd",
@@ -132,11 +132,11 @@
       "status": "ok",
       "error": null,
       "candidates": 0,
-      "items_seen": 621,
-      "bytes_fetched": 6038783,
-      "duration_seconds": 39.75,
+      "items_seen": 630,
+      "bytes_fetched": 6090906,
+      "duration_seconds": 32.28,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "osv",
@@ -146,21 +146,21 @@
       "candidates": 0,
       "items_seen": 25,
       "bytes_fetched": 149811,
-      "duration_seconds": 4.72,
+      "duration_seconds": 4.7,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "hhs_ocr",
       "tier": 2,
       "status": "ok",
       "error": null,
-      "candidates": 32,
-      "items_seen": 690,
-      "bytes_fetched": 222208,
-      "duration_seconds": 21.29,
+      "candidates": 31,
+      "items_seen": 679,
+      "bytes_fetched": 220796,
+      "duration_seconds": 22.02,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "hibp",
@@ -168,11 +168,11 @@
       "status": "ok",
       "error": null,
       "candidates": 68,
-      "items_seen": 1065,
-      "bytes_fetched": 1151135,
-      "duration_seconds": 0.21,
+      "items_seen": 1067,
+      "bytes_fetched": 1154047,
+      "duration_seconds": 0.61,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "maine_ag",
@@ -211,10 +211,10 @@
       "error": null,
       "candidates": 11,
       "items_seen": 11,
-      "bytes_fetched": 8038,
-      "duration_seconds": 0.35,
+      "bytes_fetched": 8039,
+      "duration_seconds": 3.52,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "vcdb",
@@ -224,9 +224,9 @@
       "candidates": 95,
       "items_seen": 11158,
       "bytes_fetched": 5625721,
-      "duration_seconds": 7.5,
+      "duration_seconds": 0.65,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "aus_cyber_security_magazine",
@@ -236,9 +236,9 @@
       "candidates": 8,
       "items_seen": 20,
       "bytes_fetched": 29901,
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.77,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "bleepingcomputer",
@@ -247,22 +247,22 @@
       "error": null,
       "candidates": 8,
       "items_seen": 15,
-      "bytes_fetched": 12920,
-      "duration_seconds": 0.18,
+      "bytes_fetched": 12817,
+      "duration_seconds": 0.09,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "dark_reading",
       "tier": 3,
       "status": "ok",
       "error": null,
-      "candidates": 8,
+      "candidates": 6,
       "items_seen": 50,
-      "bytes_fetched": 76772,
-      "duration_seconds": 0.44,
+      "bytes_fetched": 76649,
+      "duration_seconds": 0.4,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "databreaches_net",
@@ -271,21 +271,21 @@
       "error": null,
       "candidates": 2,
       "items_seen": 10,
-      "bytes_fetched": 14132,
-      "duration_seconds": 0.11,
+      "bytes_fetched": 14406,
+      "duration_seconds": 0.14,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "itnews",
       "tier": 3,
-      "status": "ok",
-      "error": null,
-      "candidates": 4,
-      "items_seen": 20,
-      "bytes_fetched": 10367,
-      "duration_seconds": 1.1,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "error": "SourceError: ConnectTimeout talking to www.itnews.com.au",
+      "candidates": 0,
+      "items_seen": 0,
+      "bytes_fetched": 0,
+      "duration_seconds": 74.09,
+      "consecutive_failures": 1,
       "last_ok": "2026-12-26T22:53:26Z"
     },
     {
@@ -295,10 +295,10 @@
       "error": null,
       "candidates": 2,
       "items_seen": 10,
-      "bytes_fetched": 138895,
-      "duration_seconds": 0.1,
+      "bytes_fetched": 138920,
+      "duration_seconds": 0.16,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "sans_isc",
@@ -307,10 +307,10 @@
       "error": null,
       "candidates": 0,
       "items_seen": 10,
-      "bytes_fetched": 81886,
-      "duration_seconds": 0.28,
+      "bytes_fetched": 45418,
+      "duration_seconds": 0.33,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "securityweek",
@@ -329,10 +329,10 @@
       "error": null,
       "candidates": 10,
       "items_seen": 50,
-      "bytes_fetched": 59736,
-      "duration_seconds": 0.27,
+      "bytes_fetched": 59752,
+      "duration_seconds": 0.24,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     },
     {
       "source": "the_record",
@@ -341,10 +341,10 @@
       "error": null,
       "candidates": 2,
       "items_seen": 5,
-      "bytes_fetched": 5473,
-      "duration_seconds": 0.14,
+      "bytes_fetched": 5045,
+      "duration_seconds": 0.38,
       "consecutive_failures": 0,
-      "last_ok": "2026-12-26T22:53:26Z"
+      "last_ok": "2026-12-29T02:32:01Z"
     }
   ]
 }

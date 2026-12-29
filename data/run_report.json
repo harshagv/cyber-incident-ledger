@@ -1,18 +1,15 @@
 {
-  "generated_at": "2026-12-26T22:53:26Z",
-  "lookback_since": "2024-12-26",
-  "commit_message": "data: +0 new, 9 updated (sources ok 23/25)",
-  "created": [],
+  "generated_at": "2026-12-29T02:32:01Z",
+  "lookback_since": "2024-12-28",
+  "commit_message": "data: +1 new, 4 updated (sources ok 22/25)",
+  "created": [
+    "2026-12-exploited-sonicwall-sma1000-appliances-authentication-bypass"
+  ],
   "updated": [
     "2001-01-code-red-worm-iis",
     "2003-01-sql-slammer-sapphire-worm",
     "2008-01-conficker-worm",
-    "2010-07-stuxnet",
-    "2017-04-shadow-brokers-exploit-release",
-    "2017-05-wannacry-ransomware",
-    "2017-06-notpetya-destructive-malware",
-    "2023-06-moveit-transfer-cl0p-mass-exploitation",
-    "2024-03-xz-utils-backdoor"
+    "2021-03-proxylogon-exchange-hafnium"
   ],
   "renamed": {},
   "updated_fields": {},
@@ -23,9 +20,9 @@
       "unmatched": 4
     },
     "bleepingcomputer": {
-      "candidates": 26,
+      "candidates": 30,
       "excluded": 1,
-      "unmatched": 25
+      "unmatched": 29
     },
     "cert_eu": {
       "candidates": 8,
@@ -33,18 +30,18 @@
       "excluded": 3
     },
     "cisa_kev": {
-      "candidates": 530,
+      "candidates": 533,
       "merged": 154,
-      "excluded": 376
+      "created": 1,
+      "excluded": 378
     },
     "dark_reading": {
-      "candidates": 8,
-      "unmatched": 7,
-      "merged": 1
+      "candidates": 6,
+      "unmatched": 6
     },
     "databreaches_net": {
-      "candidates": 10,
-      "unmatched": 10
+      "candidates": 11,
+      "unmatched": 11
     },
     "enisa": {
       "candidates": 4,
@@ -55,16 +52,15 @@
       "merged": 25
     },
     "hhs_ocr": {
-      "candidates": 32,
-      "merged": 32
+      "candidates": 31,
+      "merged": 31
     },
     "hibp": {
       "candidates": 68,
       "merged": 68
     },
     "itnews": {
-      "candidates": 4,
-      "merged": 2,
+      "candidates": 2,
       "unmatched": 2
     },
     "jpcert": {
@@ -86,16 +82,17 @@
     },
     "seed": {
       "created": 0,
-      "updated": 9
+      "updated": 4
     },
     "the_hacker_news": {
       "candidates": 21,
       "excluded": 1,
-      "unmatched": 20
+      "unmatched": 19,
+      "merged": 1
     },
     "the_record": {
-      "candidates": 4,
-      "unmatched": 4
+      "candidates": 6,
+      "unmatched": 6
     },
     "vcdb": {
       "candidates": 95,
@@ -104,7 +101,7 @@
     }
   },
   "excluded_reasons": {
-    "meets no inclusion criterion": 376,
+    "meets no inclusion criterion": 378,
     "corroborating item with no matching entry": 82
   },
   "excluded_examples_capped_at": 300,
@@ -2213,8 +2210,8 @@
   "late_follow_ups": [],
   "validation_errors": {},
   "news_pending": {
-    "carried_in": 39,
-    "kept": 67
+    "carried_in": 48,
+    "kept": 72
   },
   "review_list": [
     "yazio",

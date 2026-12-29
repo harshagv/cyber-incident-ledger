@@ -7,19 +7,19 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**373 incidents** · last updated 2026-12-26 22:53 UTC (2026-12-27 09:53 AEDT)
+**374 incidents** · last updated 2026-12-29 02:32 UTC (2026-12-29 13:32 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
 | Severity | Entries |
 |---|---:|
 | critical | 7 |
-| high | 208 |
+| high | 209 |
 | notable | 158 |
 
 | Type | Entries |
 |---|---:|
-| exploited-vulnerability | 168 |
+| exploited-vulnerability | 169 |
 | data-breach | 141 |
 | ransomware | 39 |
 | malware | 34 |
@@ -55,13 +55,17 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 | 2023 | 5 |
 | 2024 | 10 |
 | 2025 | 117 |
-| 2026 | 210 |
+| 2026 | 211 |
 
 </details>
 
 ## Latest additions
 
-No new incidents in the most recent run.
+1 incident(s) added in the most recent run, newest first.
+
+- **2026-12-28** · **Exploited SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-152654\
+  CISA added CVE-2026-152654 in SonicWall SMA1000 Appliances to its Known Exploited Vulnerabilities catalog on 28 December 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152654 "CISA KEV: CVE-2026-152654") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-152654 "NVD: CVE-2026-152654") [3](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html "The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability")
 
 ## Contents (oldest first)
 
@@ -86,7 +90,7 @@ No new incidents in the most recent run.
 - [2023](#2023) (5): [March](#march-2023), [June](#june-2023), [September](#september-2023)
 - [2024](#2024) (10): [February](#february-2024), [March](#march-2024), [May](#may-2024), [June](#june-2024), [July](#july-2024), [August](#august-2024), [December](#december-2024)
 - [2025](#2025) (117): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
-- [2026](#2026) (210): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
+- [2026](#2026) (211): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
 
 ## 1988
 
@@ -1442,3 +1446,6 @@ No new incidents in the most recent run.
 - **2026-12-23** · **Stanley Black &amp; Decker data breach** · `data-breach` · severity: **notable** · confirmed · 4,571,203 records\
   Have I Been Pwned added a breach of Stanley Black &amp; Decker covering 4,571,203 accounts on 23 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 17 December 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/StanleyBlackAndDecker "Have I Been Pwned: Stanley Black & Decker")
+- **2026-12-28** · **Exploited SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-152654\
+  CISA added CVE-2026-152654 in SonicWall SMA1000 Appliances to its Known Exploited Vulnerabilities catalog on 28 December 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152654 "CISA KEV: CVE-2026-152654") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-152654 "NVD: CVE-2026-152654") [3](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html "The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability")

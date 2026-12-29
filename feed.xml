@@ -3,13 +3,26 @@
   <id>https://cyber-incident-ledger.harshagv.me/feed.xml</id>
   <title>Cyber Incident Ledger: new additions</title>
   <subtitle>Major cybersecurity incidents, each with sources. Data licensed CC BY 4.0.</subtitle>
-  <updated>2026-12-26T22:53:26Z</updated>
+  <updated>2026-12-29T02:32:01Z</updated>
   <link rel="self" href="https://cyber-incident-ledger.harshagv.me/feed.xml" type="application/atom+xml" />
   <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/" type="text/html" />
   <rights>Dataset CC BY 4.0. Linked sources keep their own rights.</rights>
   <author>
     <name>Cyber Incident Ledger</name>
   </author>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-sonicwall-sma1000-appliances-authentication-bypass</id>
+    <title type="text">Exploited SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)</title>
+    <published>2026-12-29T02:32:01Z</published>
+    <updated>2026-12-29T02:32:01Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-sonicwall-sma1000-appliances-authentication-bypass/" type="text/html" />
+    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152654" title="CISA KEV: CVE-2026-152654" />
+    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-152654" title="NVD: CVE-2026-152654" />
+    <link rel="related" href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html" title="The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability" />
+    <category term="exploited-vulnerability" />
+    <category term="severity:high" />
+    <summary type="text">2026-12-28 · high · confirmed. CISA added CVE-2026-152654 in SonicWall SMA1000 Appliances to its Known Exploited Vulnerabilities catalog on 28 December 2026, citing evidence of active exploitation.</summary>
+  </entry>
   <entry>
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-stanley-black-decker-data-breach</id>
     <title type="text">Stanley Black &amp; Decker data breach</title>
@@ -603,17 +616,5 @@
     <category term="exploited-vulnerability" />
     <category term="severity:high" />
     <summary type="text">2026-09-10 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-67277, CVE-2026-86060) in MikroTik RouterOS to its Known Exploited Vulnerabilities catalog on 10 September 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-n-able-n-central-static-code-injection</id>
-    <title type="text">Exploited N-able N-central Static Code Injection Vulnerability (CVE-2026-86218)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-n-able-n-central-static-code-injection/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-86218" title="CISA KEV: CVE-2026-86218" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-86218" title="NVD: CVE-2026-86218" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-09-08 · high · confirmed. CISA added CVE-2026-86218 in N-able N-central to its Known Exploited Vulnerabilities catalog on 8 September 2026, citing evidence of active exploitation.</summary>
   </entry>
 </feed>
