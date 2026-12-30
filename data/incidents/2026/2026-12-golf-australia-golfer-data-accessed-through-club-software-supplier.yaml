@@ -1,0 +1,30 @@
+id: 2026-12-golf-australia-golfer-data-accessed-through-club-software-supplier
+title: Golf Australia golfer data accessed through club software supplier
+date_disclosed: '2026-12-22'
+date_occurred: null
+date_precision: day
+victims:
+- name: Golf Australia
+  sector: non-profit
+  country_iso2: AU
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 4405
+impact_summary: >-
+  Attackers used the connection credentials of club software supplier MiClub to read details of 4,405
+  golfers at 38 clubs in the GA CONNECT handicap system. Golf Australia cut all third-party connections on
+  18 December 2026 and said it was notifying Australia's privacy regulator.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: Golf Australia incident updates (22 to 26 December 2026)
+  url: https://golf.com.au/ga-connect-update-3rd-party-club-software
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-30T06:11:00Z'
+first_seen: '2026-12-30T06:11:00Z'
+last_updated: '2026-12-30T06:11:00Z'

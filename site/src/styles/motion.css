@@ -297,7 +297,7 @@
     transform: translateY(28px) scale(0.985);
   }
 
-  /* key figures: cards lift in one after another while their numbers count up */
+  /* key figures: cards lift in one after another while their numbers roll into place */
   html.motion-live .figures .figure {
     transition:
       opacity 0.7s var(--ease-out),

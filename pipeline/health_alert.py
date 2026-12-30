@@ -1,9 +1,10 @@
-"""Say which official sources keep failing, so a blind spot does not go unnoticed.
+"""Say which sources keep failing, so a blind spot does not go unnoticed.
 
     python -m pipeline.health_alert --body alert.md
 
-Reads data/source_health.json. A Tier 1 or Tier 2 source that has failed or been skipped in
-FAILING_RUNS runs in a row is reported. News feeds are not: they supply leads, not evidence.
+Reads data/source_health.json. A source that has failed or been skipped in FAILING_RUNS runs in a
+row is reported, official sources first. News feeds count too: an incident that only a news feed
+would have pointed to is missed without any other sign.
 Writes the issue text to --body and, inside GitHub Actions, failing=<count> to $GITHUB_OUTPUT.
 """
 
@@ -17,18 +18,16 @@ from pathlib import Path
 
 # standard library only: the workflow runs this without installing dependencies
 DATA = Path(__file__).resolve().parents[1] / "data"
-FAILING_RUNS = 3  # about six days at one run every two days
+FAILING_RUNS = 3  # three days at one run a day
 
 
 def failing(health: dict) -> list[dict]:
     rows = [
         r
         for r in health.get("sources", [])
-        if r["tier"] <= 2
-        and r["status"] in {"failed", "skipped"}
-        and r.get("consecutive_failures", 0) >= FAILING_RUNS
+        if r["status"] in {"failed", "skipped"} and r.get("consecutive_failures", 0) >= FAILING_RUNS
     ]
-    return sorted(rows, key=lambda r: (-r["consecutive_failures"], r["source"]))
+    return sorted(rows, key=lambda r: (r["tier"] > 2, -r["consecutive_failures"], r["source"]))
 
 
 def _code(text) -> str:
@@ -38,8 +37,8 @@ def _code(text) -> str:
 
 def body(rows: list[dict]) -> str:
     lines = [
-        "These official sources have failed in several runs in a row. Incidents that only they",
-        "report are missing from the ledger until they work again.",
+        "These sources have failed in several runs in a row. Incidents that only they report are",
+        "missing from the ledger, or from its review list (tier 3, news), until they work again.",
         "",
         "| Source | Tier | Failed runs in a row | Last worked | Reason |",
         "|---|---|---:|---|---|",
@@ -67,7 +66,7 @@ def main(argv: list[str] | None = None) -> int:
     rows = failing(json.loads((args.data / "source_health.json").read_text(encoding="utf-8")))
     args.body.write_text(body(rows), encoding="utf-8")
     names = ", ".join(r["source"] for r in rows) or "none"
-    print(f"official sources failing {FAILING_RUNS}+ runs in a row: {names}")
+    print(f"sources failing {FAILING_RUNS}+ runs in a row: {names}")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as fh:

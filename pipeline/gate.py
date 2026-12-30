@@ -2,8 +2,9 @@
 
     python -m pipeline.gate [--force]
 
-The workflow is scheduled daily; this gate lets a run through only when the last successful
-run (data/.last_run) is at least MIN_HOURS old, or when forced. It prints the reason and,
+The workflow is scheduled once a day; this gate lets a run through only when the last successful
+run (data/.last_run) is at least MIN_HOURS old, or when forced. It stops a second run soon after
+one that was started late or by hand, and never the next day's. It prints the reason and,
 inside GitHub Actions, writes run=true|false to $GITHUB_OUTPUT. A skipped run also says so on
 its summary page ($GITHUB_STEP_SUMMARY), because GitHub marks it as a success either way.
 """
@@ -20,10 +21,11 @@ from zoneinfo import ZoneInfo
 # standard library only: the workflow runs this before installing dependencies
 DATA = Path(__file__).resolve().parents[1] / "data"
 
-# Lets through every second daily trigger. GitHub starts scheduled runs hours late, by an amount
-# that changes from day to day, so the limit sits midway between one day (24 h) and two (48 h):
-# start times can drift by up to 12 h either way without an update being skipped or doubled.
-MIN_HOURS = 36
+# Lets every daily trigger through. GitHub starts scheduled runs late, by an amount that changes
+# from day to day, so two runs can begin much less than 24 hours apart: a run that is five hours
+# late is followed by one that is on time. With a limit of 12 hours, a start can be up to 12 hours
+# late before the next day's run is lost.
+MIN_HOURS = 12
 _STAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 
 
@@ -63,7 +65,7 @@ def skipped_summary(previous: datetime, min_hours: int = MIN_HOURS) -> str:
     return (
         "### Skipped: no update was due\n\n"
         f"- Last update: {both(previous)}\n"
-        f"- Next update: the first daily run that starts after {both(due)}\n\n"
+        f"- Next update: the daily run that starts after {both(due)}\n\n"
         "To update now, start the workflow by hand with **force** ticked. "
         "Re-running this run does not force it.\n"
     )

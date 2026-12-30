@@ -16,7 +16,7 @@ const repo = "https://github.com/harshagv/cyber-incident-ledger";
     <div class="prose">
       <h2>How it works</h2>
       <p>
-        A scheduled job, run about every two days, reads official feeds (CISA's Known Exploited Vulnerabilities catalog, national CERT and
+        A scheduled job, run every day just before midnight in Sydney, reads official feeds (CISA's Known Exploited Vulnerabilities catalog, national CERT and
         cyber-security agency advisories, regulator breach notices, SEC filings and vulnerability databases),
         keeps what meets the criteria below, merges duplicates and publishes the result here, in{" "}
         <a href="/INCIDENTS.md">INCIDENTS.md</a> and in <a href="/incidents.json">incidents.json</a>.

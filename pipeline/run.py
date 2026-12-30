@@ -4,11 +4,13 @@
     python -m pipeline.run --backfill           # also walk CISA's sitemap for older advisories
     python -m pipeline.run --lookback-months 6 --only cisa_kev,nvd,epss --dry-run
 
-News never creates an entry and never supplies a fact. A report about an incident that may
-qualify goes to data/review_list.json, where an editor looks for the official source (see
-pipeline/review.py). Feeds hold only their newest items, so an unmatched report is also kept in
-data/news_pending.json (link and derived facts, never article text) for NEWS_MEMORY_DAYS, and is
-attached if an official source creates the entry in that time.
+News never creates an entry and never supplies a fact. A report about an incident at a named
+organisation goes to data/review_list.json, where an editor looks for the official source (see
+pipeline/review.py). A report that goes no further is logged with the reason in
+data/rejected_leads.json (pipeline/rejections.py), and every run is measured in
+data/run_history.json (pipeline/metrics.py). Feeds hold only their newest items, so an unmatched
+report is also kept in data/news_pending.json (link and derived facts, never article text) for
+NEWS_MEMORY_DAYS, and is attached if an official source creates the entry in that time.
 
 Exit status:
     0  success (data written unless --dry-run)
@@ -21,6 +23,7 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
+import time
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
@@ -28,9 +31,22 @@ from pathlib import Path
 
 from collectors.base import Candidate
 from collectors.runner import RunOutput, load_registry, run_collectors
-from collectors.signals import victims_from_headline
+from collectors.signals import INCIDENT, victims_from_headline
 
-from . import criteria, enrich, llm_summary, review, scoring, seed, store, validate
+from . import (
+    criteria,
+    enrich,
+    gate,
+    llm_summary,
+    metrics,
+    rejections,
+    review,
+    scoring,
+    seed,
+    store,
+    triage,
+    validate,
+)
 from .dedupe import Index, MergeLog, merge
 from .normalise import Record, iso, make_id, to_record
 
@@ -41,7 +57,21 @@ MAX_EXCLUDED_EXAMPLES = 300
 NEWS_MEMORY_DAYS = 14
 NEWS_PENDING = "news_pending.json"
 MAX_NEWS_PENDING = 500
-PENDING_SIGNALS = ("outlet", "records_claimed", "outage", "sectors", "nation_state", "headline")
+PENDING_SIGNALS = (
+    "outlet",
+    "records_claimed",
+    "outage",
+    "sectors",
+    "nation_state",
+    "headline",
+    "incident",
+    "origin",
+    "disclosed",
+    "region",
+    "how",
+    "country",
+    "official_url",
+)
 
 
 def months_before(now: datetime, months: int) -> date:
@@ -58,6 +88,7 @@ class Outcome:
     updated: list[str] = field(default_factory=list)
     renamed: dict[str, str] = field(default_factory=dict)
     excluded: list[dict] = field(default_factory=list)
+    rejected: list[dict] = field(default_factory=list)
     late_follow_ups: list[dict] = field(default_factory=list)
     per_source: dict[str, Counter] = field(default_factory=lambda: defaultdict(Counter))
     errors: dict[str, list[str]] = field(default_factory=dict)
@@ -68,6 +99,16 @@ class Outcome:
 def _exclude(out: Outcome, rec: Record, reason: str) -> None:
     out.per_source[rec.origin]["excluded"] += 1
     out.excluded_reasons[reason] += 1
+    out.rejected.append(
+        {
+            "source": rec.origin,
+            "url": rec.incident["sources"][0]["url"] if rec.incident["sources"] else None,
+            "date": rec.incident["date_disclosed"],
+            "headline": rec.incident["title"],
+            "stage": "criteria",
+            "reason": reason,
+        }
+    )
     if len(out.excluded) < MAX_EXCLUDED_EXAMPLES:
         out.excluded.append(
             {
@@ -178,6 +219,9 @@ def process(
     #    creates an entry, however many outlets carry it: see pipeline/review.py.
     for rec in by_role["discovery"]:
         hit = index.match(rec, follow_up=True)
+        if hit and rec.signals.get("lead_only"):  # found by searching: never a source of an entry
+            out.per_source[rec.origin]["duplicates"] += 1
+            continue
         if hit:
             if "follow-up" in hit[1]:  # an editor should rule out a second, separate incident
                 out.late_follow_ups.append(
@@ -285,6 +329,7 @@ def load_pending(path: Path, now: datetime, skip_urls: set[str]) -> list[Candida
                 continue
             signals = dict(row.get("signals") or {})
             signals["match_text"] = signals.get("headline") or row["title"]
+            signals.setdefault("incident", bool(INCIDENT.search(signals["match_text"])))
             # name detection may have improved since the report was held
             victims = list(row.get("victims") or []) or [
                 {"name": n, "sector": "other", "country_iso2": None}
@@ -320,7 +365,7 @@ def held_news(cands: list[Candidate], records: list[Record], now: datetime) -> d
     keep = [
         pending_snapshot(c)
         for c, r in zip(cands, records, strict=True)
-        if r.held and c.kind == "news" and c.date_disclosed >= oldest
+        if r.held and c.kind == "news" and c.date_disclosed >= oldest and not c.signals.get("lead_only")
     ]
     keep = list({row["url"]: row for row in keep}.values())
     keep.sort(key=lambda row: (row["date_disclosed"], row["url"]), reverse=True)
@@ -403,8 +448,15 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 
+    started = time.monotonic()
     now = datetime.now(UTC).replace(microsecond=0)
     since = months_before(now, args.lookback_months)
+
+    def earlier(name: str) -> dict | None:
+        path = args.data / name
+        return store.read_json(path) if path.exists() else None
+
+    previous_health = earlier("source_health.json")
     incidents_dir = args.data / "incidents"
     existing = store.load_all(incidents_dir)
     known_urls = {s["url"] for inc in existing.values() for s in inc["sources"]}
@@ -413,7 +465,13 @@ def main(argv: list[str] | None = None) -> int:
         since=since,
         now=now,
         only=set(args.only.split(",")) if args.only else None,
-        context={"backfill": args.backfill, "known_urls": known_urls, "extra_cves": seed.seed_cves()},
+        context={
+            "backfill": args.backfill,
+            "known_urls": known_urls,
+            "extra_cves": seed.seed_cves(),
+            "last_ok": metrics.last_worked(previous_health),
+            "tracker_sites": validate.tracker_sites(),
+        },
     )
     if tier1_all_failed(run):
         print("every Tier 1 source failed; nothing written", file=sys.stderr)
@@ -422,6 +480,12 @@ def main(argv: list[str] | None = None) -> int:
     merge_log = MergeLog(args.data / "merge_log.jsonl", now)
     seed_created, seed_updated = seed.apply(existing, now, run.enrichment("epss"), merge_log=merge_log)
     fresh = run.candidates
+    rejected = [row for r in run.results.values() for row in r.rejected]
+    second_look = None
+    if triage.enabled():
+        outlets = {c.name: c.title for c in load_registry()[1]}
+        found, second_look = triage.rescue(rejected, outlets)
+        fresh += found
     carried = load_pending(args.data / NEWS_PENDING, now, known_urls | {c.url for c in fresh})
     cands = fresh + carried
     records = build_records(run, now, set(existing), cands)
@@ -433,15 +497,40 @@ def main(argv: list[str] | None = None) -> int:
         llm = rewrite_summaries(records, entries, out, now, llm_summary.Summariser())
     rep = report(out, run, now, since)
     rep["news_pending"] = {"carried_in": len(carried), "kept": len(pending["items"])}
-    review_path = args.data / review.REVIEW_LIST
+    listed_before = earlier(review.REVIEW_LIST)
     listed = review.update(
-        store.read_json(review_path) if review_path.exists() else None,
+        listed_before,
         cands,
         entries,
         now,
         review.load_decisions(args.data / review.DECISIONS),
+        dropped=rejected,
     )
     rep["review_list"] = [i["id"] for i in listed["items"]]
+    old_leads = {i["id"] for i in (listed_before or {}).get("items", [])}
+    rep["new_leads"] = [i for i in rep["review_list"] if i not in old_leads]
+    in_use = {r["url"] for i in listed["items"] for r in i["reports"]}
+    in_use |= {s["url"] for inc in entries.values() for s in inc["sources"]}
+    log_before = earlier(rejections.REJECTED)
+    turned_away = rejections.update(log_before, rejected + out.rejected, now, in_use)
+    logged_before = {r["url"] for r in (log_before or {}).get("items", [])}
+    history = earlier(metrics.HISTORY)
+    rep["metrics"] = metrics.build(
+        run,
+        now=now,
+        duration=time.monotonic() - started,
+        previous_run=gate.last_run(args.data / ".last_run"),
+        history=history,
+        created=len(out.created),
+        updated=len(out.updated),
+        attached=sum(c["merged"] for c in out.per_source.values()),
+        duplicates=sum(c["duplicates"] for c in out.per_source.values()),
+        leads_listed=len(rep["review_list"]),
+        new_leads=len(rep["new_leads"]),
+        rejected=[r for r in turned_away["items"] if r["url"] not in logged_before],
+        triage=second_look,
+        partial_selection=bool(args.only),
+    )
     if llm:
         rep["llm_summary"] = llm
 
@@ -456,6 +545,7 @@ def main(argv: list[str] | None = None) -> int:
         print(rep["commit_message"], "(dry run, nothing written)")
         print(f"excluded: {rep['excluded_reasons']}")
         print(f"for editors to check: {', '.join(rep['review_list']) or 'nothing'}")
+        print(metrics.summary(rep["metrics"]))
         for src, counts in rep["per_source"].items():
             print(f"  {src:18} {dict(counts)}")
         enriched = {n: r.items_seen for n, r in run.results.items() if r.enrichment is not None}
@@ -469,14 +559,17 @@ def main(argv: list[str] | None = None) -> int:
     for eid in set(out.created) | set(out.updated):
         store.write(entries[eid], incidents_dir)
     merge_log.flush()
-    health_path = args.data / "source_health.json"
-    previous = store.read_json(health_path) if health_path.exists() else None
-    store.write_json(health_path, health(run, now, previous, partial=bool(args.only)))
+    store.write_json(
+        args.data / "source_health.json", health(run, now, previous_health, partial=bool(args.only))
+    )
+    store.write_json(args.data / metrics.HISTORY, metrics.append(history, rep["metrics"]))
+    store.write_json(args.data / rejections.REJECTED, turned_away)
     store.write_json(args.data / "run_report.json", rep)
     store.write_json(args.data / NEWS_PENDING, pending)
-    store.write_json(review_path, listed)
+    store.write_json(args.data / review.REVIEW_LIST, listed)
     (args.data / ".last_run").write_text(iso(now) + "\n")
     print(rep["commit_message"])
+    metrics.publish(rep["metrics"])
     root = args.data.parent
     if not args.no_render and (root / store.LEDGER_CONFIG).exists():
         from . import render

@@ -104,7 +104,11 @@ def render(registry: dict) -> str:
                 f"| {name} | {role} | {crit} | {rate} | {needs} | {status} | [terms]({s['terms_url']}) |"
             )
         out.append("")
-    out.append(ADDING)
+    if registry.get("not_used"):
+        out += ["## Read and not used", "", "| Source | Why |", "|---|---|"]
+        out += [f"| {cell(s['name'])} | {cell(s['why'])} |" for s in registry["not_used"]]
+        out.append("")
+    out.append(ADDING.lstrip("\n"))
     return "\n".join(out).rstrip() + "\n"
 
 

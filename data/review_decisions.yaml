@@ -10,3 +10,62 @@ decisions:
   considered:
   - C7
   reason: The company confirmed an incident to the media on 19 December. No filing, notice on its own site or stated data loss was found.
+- id: synnex-australia
+  organisation: Synnex Australia
+  decision: added
+  checked_on: 2026-12-30
+  considered: []
+  reason: The company's own notice says a sign-in used to administer partners' Microsoft services was
+    misused to reach customer tenants, which fits C4. Found by hand; no source carried it.
+  official_url: https://www.synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security/
+  entry: 2026-12-synnex-australia-access-to-partners-microsoft-tenants
+- id: golf-australia
+  organisation: Golf Australia
+  decision: added
+  checked_on: 2026-12-30
+  considered: []
+  reason: The organisation's own notice gives the number affected and says it is notifying the privacy
+    regulator, which fits C7. Found by hand; no source carried it.
+  official_url: https://golf.com.au/ga-connect-update-3rd-party-club-software
+  entry: 2026-12-golf-australia-golfer-data-accessed-through-club-software-supplier
+- id: hellofresh
+  organisation: HelloFresh
+  decision: waiting
+  checked_on: 2026-12-30
+  considered: []
+  reason: A company press release of 24 December confirms unauthorised access. It gives no number affected
+    and mentions no regulator, so no criterion is met yet.
+  official_url: https://www.hellofreshgroup.com/en/newsroom/press-releases/
+- id: nsw-police
+  organisation: NSW Police
+  decision: waiting
+  checked_on: 2026-12-30
+  considered:
+  - C7
+  reason: The force confirmed to the media on 16 December that a third-party provider was involved and
+    took online services offline. No notice on an official site was found, and C10 covers national bodies
+    only.
+- id: phoenix-contact
+  organisation: Phoenix Contact
+  decision: waiting
+  checked_on: 2026-12-30
+  considered: []
+  reason: A notice on the company's site confirms an attack, data theft and a precautionary network shutdown.
+    It describes preparations for ransomware, not its use, and gives no number affected, so neither C1
+    nor C5 is met yet.
+  official_url: https://www.phoenixcontact.com/
+- id: fnac-espana
+  organisation: Fnac España
+  decision: waiting
+  checked_on: 2026-12-30
+  considered: []
+  reason: Customers were emailed and the press reports that the Spanish data protection agency was notified.
+    No public notice from the company was found to cite for C7.
+- id: university-of-queensland
+  organisation: University of Queensland
+  decision: waiting
+  checked_on: 2026-12-30
+  considered: []
+  reason: The university's own page confirms that 14,861 records were taken through one staff account.
+    It mentions no regulator, so no criterion is met yet.
+  official_url: https://about.uq.edu.au/safety-and-security/incident-response

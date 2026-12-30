@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 from datetime import date
 
@@ -58,6 +59,7 @@ PAYLOADS = {
     },
     "oaic_ndb": lambda: (FIX / "oaic_ndb/page.html").read_bytes(),
     "vcdb": lambda: (FIX / "vcdb/vcdb.json.zip").read_bytes(),
+    "gdelt": lambda: json.loads((FIX / "gdelt/articles.json").read_bytes())["articles"],
     "ransomware_live": lambda: (FIX / "ransomware_live/recentvictims.json").read_bytes(),
 }
 for _name, _cfg in CONFIGS.items():

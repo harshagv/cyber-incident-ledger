@@ -1,0 +1,237 @@
+# The incidents the ledger missed in December 2026, kept as permanent regression cases.
+#
+# Used by tests/test_missed_incidents.py. Every group must stay here: the test names them all.
+# Headlines are worded for the test in the shape such reports have, with example addresses, so no
+# outlet's text is stored. `carried` says whether any source the ledger can read held a report when
+# this was checked on 30 December 2026. Where it is false, the case proves that a report would be
+# recognised, not that one will arrive. `certainty` is confirmed, likely or unresolved, as in
+# docs/MISSED_INCIDENTS.md, which gives the evidence for each cause.
+
+cases:
+  - id: google
+    group: Google (Gemini AI models)
+    official_url: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
+    carried: true
+    cause: { certainty: confirmed, kind: skipped-run }
+    reports:
+      - source: bleepingcomputer
+        headline: Google confirms hackers stole AI model code in breach
+        summary: The company disclosed the theft in a filing with the SEC. An employee credential was used.
+        published: "Tue, 29 Dec 2026 15:10:00 -0500"
+    expect:
+      { organisation: Google, country: null, day: 2026-12-29, how: [credential attack, data theft], check: [C7],
+        verification: "confirmed by the organisation, according to a report" }
+
+  - id: synnex
+    group: Synnex Australia
+    official_url: https://www.synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security/
+    carried: false
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: gdelt
+        headline: Synnex Australia credential attack exposes partners' Microsoft 365 tenants
+        published: "2026-12-29T03:00:00Z"
+      - source: itnews
+        headline: Synnex Australia confirms unauthorised access to partner environments
+        summary: A technician login was used to reach customer tenants of the distributor's partners.
+        published: "Tue, 29 Dec 2026 16:00:00 +1100"
+    expect:
+      { organisation: Synnex Australia, country: AU, day: 2026-12-29, how: [credential attack, unauthorised access],
+        check: [C7], verification: "confirmed by the organisation, according to a report" }
+
+  - id: golf-australia
+    group: Golf Australia (CONNECT)
+    official_url: https://golf.com.au/ga-connect-update-3rd-party-club-software
+    carried: false
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: aus_cyber_security_magazine
+        headline: Golf Australia notifies members after third-party software breach
+        summary: The connection used by a club software supplier was misused. The privacy commissioner is being told.
+        published: "Tue, 22 Dec 2026 05:00:00 +0000"
+      - source: gdelt
+        headline: Thousands of golfers caught in Golf Australia data breach
+        published: "2026-12-23T01:00:00Z"
+    expect:
+      { organisation: Golf Australia, country: AU, day: 2026-12-23, how: [third party], check: [C7],
+        verification: "confirmed by the organisation, according to a report" }
+
+  - id: hellofresh
+    group: HelloFresh Australia
+    official_url: https://www.hellofreshgroup.com/en/newsroom/press-releases/
+    carried: true
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: gdelt
+        headline: HelloFresh reports hackers used AI to access customer data across its brands
+        published: "2026-12-24T09:00:00Z"
+      - source: gdelt
+        headline: HelloFresh confirms hack days after leak claims
+        published: "2026-12-26T09:00:00Z"
+    expect:
+      { organisation: HelloFresh, country: null, day: 2026-12-26, how: [], check: [],
+        verification: "confirmed by the organisation, according to a report" }
+
+  - id: nsw-police
+    group: NSW Police Force
+    official_url: null
+    carried: true
+    cause: { certainty: confirmed, kind: found-not-checked }
+    reports:
+      - source: aus_cyber_security_magazine
+        headline: NSW Police takes online services offline following suspected third-party data breach
+        published: "Wed, 16 Dec 2026 04:00:00 +0000"
+    expect:
+      { organisation: NSW Police, country: AU, day: 2026-12-16, how: [precautionary shutdown, third party], check: [C7],
+        verification: reported }
+
+  - id: phoenix-contact
+    group: Phoenix Contact (Germany)
+    official_url: https://www.phoenixcontact.com/
+    carried: false
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: heise_security
+        headline: "Cyberangriff auf Phoenix Contact: Netzwerk vorsorglich abgeschaltet"
+        summary: Der deutsche Hersteller meldet, dass Daten entwendet wurden.
+        published: "2026-12-28T15:00:00.000Z"
+      - source: security_affairs
+        headline: German manufacturer Phoenix Contact shuts down IT systems after cyberattack, data stolen
+        published: "Mon, 28 Dec 2026 18:00:00 +0000"
+    expect:
+      { organisation: Phoenix Contact, country: DE, day: 2026-12-28, how: [data theft, precautionary shutdown],
+        check: [], verification: "confirmed by the organisation, according to a report" }
+
+  - id: fnac-espana
+    group: Omnia Agents and Fnac España (Spain)
+    official_url: null
+    carried: true
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: escudo_digital
+        headline: Fnac España alerta de una brecha de seguridad con datos de sus clientes
+        published: "Mon, 28 Dec 2026 18:30:00 +0100"
+      - source: next_ink
+        headline: "Fnac Espagne victime d’une fuite de données"
+        published: "Tue, 29 Dec 2026 09:00:00 +0100"
+        separate_lead: true # the French name of the same shop: an editor joins the two
+    expect:
+      { organisation: Fnac España, country: ES, day: 2026-12-28, how: [], check: [],
+        verification: "confirmed by the organisation, according to a report" }
+
+  - id: omnia-agents
+    group: Omnia Agents and Fnac España (Spain)
+    official_url: null
+    carried: false
+    unresolved: one line on a third-party tracker and no other trace, so the incident itself is unverified
+    cause: { certainty: unresolved, kind: unverified }
+    reports:
+      - source: gdelt
+        headline: Omnia Agents sufre una filtración de datos en España
+        published: "2026-12-29T10:00:00Z"
+    expect:
+      { organisation: Omnia Agents, country: ES, day: 2026-12-29, how: [], check: [], verification: reported }
+
+  - id: bandhan-bank
+    group: Indian banking sector
+    official_url: null
+    carried: true
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: gdelt
+        headline: Bandhan Bank detects cyber security incident, takes necessary steps
+        published: "2026-12-28T06:00:00Z"
+      - source: gdelt
+        headline: Bandhan Bank reports cybersecurity incident to stock exchanges, says operations unaffected
+        published: "2026-12-28T07:00:00Z"
+    expect:
+      { organisation: Bandhan Bank, country: IN, day: 2026-12-28, how: [], check: [C7],
+        verification: "confirmed by the organisation, according to a report" }
+
+  - id: axis-bank
+    group: Indian banking sector
+    official_url: null
+    carried: true
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: gdelt
+        headline: Axis Bank reports cyber incident amid spate of attacks on Indian lenders
+        published: "2026-12-27T14:00:00Z"
+    expect:
+      { organisation: Axis Bank, country: IN, day: 2026-12-27, how: [], check: [], verification: reported }
+
+  - id: kotak-mahindra-bank
+    group: Indian banking sector
+    official_url: null
+    carried: true
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: gdelt
+        headline: Kotak Mahindra Bank pauses banking services after cyber incident
+        published: "2026-12-14T11:00:00Z"
+    expect:
+      { organisation: Kotak Mahindra Bank, country: IN, day: 2026-12-14, how: [precautionary shutdown], check: [],
+        verification: reported }
+
+  - id: punjab-and-sind-bank
+    group: Indian banking sector
+    official_url: null
+    carried: true
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: gdelt
+        headline: Punjab & Sind Bank detects attempted cyber security incident
+        published: "2026-12-22T11:00:00Z"
+    expect:
+      { organisation: Punjab & Sind Bank, country: IN, day: 2026-12-22, how: [], check: [],
+        verification: "confirmed by the organisation, according to a report" }
+
+  - id: indian-bank
+    group: Indian banking sector
+    official_url: null
+    carried: true
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: gdelt
+        headline: Indian Bank suspends net banking after malicious traffic
+        published: "2026-12-21T08:00:00Z"
+    expect:
+      { organisation: Indian Bank, country: IN, day: 2026-12-21, how: [precautionary shutdown], check: [],
+        verification: reported }
+
+  - id: hdfc-bank
+    group: Indian banking sector
+    official_url: null
+    carried: true
+    unresolved: only a technical fault was reported on 28 December, no cyber incident
+    cause: { certainty: confirmed, kind: not-an-incident }
+    reports:
+      - source: gdelt
+        headline: HDFC Bank merchant app, soundbox services hit by technical glitch
+        published: "2026-12-28T08:30:00Z"
+    expect: null
+
+  - id: university-of-queensland
+    group: University of Queensland
+    official_url: https://about.uq.edu.au/safety-and-security/incident-response
+    carried: false
+    cause: { certainty: likely, kind: no-source }
+    reports:
+      - source: aus_cyber_security_magazine
+        headline: University of Queensland staff account used to steal 14,861 records in social engineering attack
+        published: "Thu, 24 Dec 2026 03:00:00 +0000"
+    expect:
+      { organisation: University of Queensland, country: AU, day: 2026-12-24, how: [data theft, social engineering],
+        check: [C7], verification: reported }
+
+# Reports that earlier versions read and dropped without a word. None may vanish again: each must
+# become a lead or a row in the rejection log.
+once_dropped_silently:
+  - { source: bleepingcomputer, headline: Example Foods hit by cyberattack, lead: Example Foods }
+  - { source: databreaches_net, headline: "HK: Matilda hospital hit by data breach, investigation under way", lead: Matilda hospital }
+  - { source: databreaches_net, headline: "SG: About 494,000 Singapore Pools users' data compromised in cybersecurity incident", lead: Singapore Pools }
+  - { source: the_hacker_news, headline: Intruder Breached Example AI's Cloud Sandboxes, lead: Example AI }
+  - { source: security_nl, headline: "Voorbeeld Hotels getroffen door datalek: gegevens gasten gestolen", lead: Voorbeeld Hotels }
+  - { source: security_next, headline: 通販システムで個人情報が流出 - サンプル商事, lead: サンプル商事 }
+  - { source: the_record, headline: State declares an emergency after series of cyber intrusions, lead: null }
+  - { source: heise_security, headline: Cyberattacke auf Dienstleister enthüllt Kontakte zweier Parteien, lead: null }

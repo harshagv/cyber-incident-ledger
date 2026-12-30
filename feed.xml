@@ -11,6 +11,29 @@
     <name>Cyber Incident Ledger</name>
   </author>
   <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-synnex-australia-access-to-partners-microsoft-tenants</id>
+    <title type="text">Synnex Australia access to partners' Microsoft tenants</title>
+    <published>2026-12-30T06:11:00Z</published>
+    <updated>2026-12-30T06:11:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-synnex-australia-access-to-partners-microsoft-tenants/" type="text/html" />
+    <link rel="related" href="https://www.synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security/" title="Synnex Australia security update (29 December 2026)" />
+    <link rel="related" href="https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability" title="Huntress support article on the Synnex incident" />
+    <category term="supply-chain" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-27 · notable · confirmed. An unauthorised party used a sign-in that the distributor uses to administer its partners' Microsoft services, and reached some customer tenants. Security firm Huntress saw it obtain Azure tokens in at least 426 tenants. Synnex removed its delegated access for all partners.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-golf-australia-golfer-data-accessed-through-club-software-supplier</id>
+    <title type="text">Golf Australia golfer data accessed through club software supplier</title>
+    <published>2026-12-30T06:11:00Z</published>
+    <updated>2026-12-30T06:11:00Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-golf-australia-golfer-data-accessed-through-club-software-supplier/" type="text/html" />
+    <link rel="related" href="https://golf.com.au/ga-connect-update-3rd-party-club-software" title="Golf Australia incident updates (22 to 26 December 2026)" />
+    <category term="data-breach" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-22 · notable · confirmed. Attackers used the connection credentials of club software supplier MiClub to read details of 4,405 golfers at 38 clubs in the GA CONNECT handicap system. Golf Australia cut all third-party connections on 18 December 2026 and said it was notifying Australia's privacy regulator.</summary>
+  </entry>
+  <entry>
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-sonicwall-sma1000-appliances-authentication-bypass</id>
     <title type="text">Exploited SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)</title>
     <published>2026-12-29T02:32:01Z</published>
@@ -591,30 +614,5 @@
     <category term="exploited-vulnerability" />
     <category term="severity:high" />
     <summary type="text">2026-10-15 · high · confirmed. CISA added CVE-2026-21589 in Atlassian Multiple Products to its Known Exploited Vulnerabilities catalog on 15 October 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-cisco-secure-email-gateway-sql-injection</id>
-    <title type="text">Exploited Cisco Secure Email Gateway SQL Injection Vulnerability (CVE-2026-76461)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-cisco-secure-email-gateway-sql-injection/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-76461" title="CISA KEV: CVE-2026-76461" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-76461" title="NVD: CVE-2026-76461" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-09-14 · high · confirmed. CISA added CVE-2026-76461 in Cisco Secure Email Gateway to its Known Exploited Vulnerabilities catalog on 14 September 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-exploited-mikrotik-routeros-vulnerabilities-cve-2026-67277</id>
-    <title type="text">Exploited MikroTik RouterOS vulnerabilities (CVE-2026-67277, CVE-2026-86060)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-exploited-mikrotik-routeros-vulnerabilities-cve-2026-67277/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-67277" title="CISA KEV: CVE-2026-67277, CVE-2026-86060" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-67277" title="NVD: CVE-2026-67277" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-86060" title="NVD: CVE-2026-86060" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-09-10 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-67277, CVE-2026-86060) in MikroTik RouterOS to its Known Exploited Vulnerabilities catalog on 10 September 2026, citing evidence of active exploitation.</summary>
   </entry>
 </feed>

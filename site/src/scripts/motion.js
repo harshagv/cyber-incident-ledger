@@ -30,40 +30,67 @@ if (motion && io && !CSS.supports("animation-timeline: view()")) {
   onFirstSight([...document.querySelectorAll(".reveal")], (el) => el.classList.add("is-visible"), 0.1);
 }
 
-// ---------- Key figures: count up from zero ----------
-
 const easeOutExpo = (t) => (t >= 1 ? 1 : 1 - 2 ** (-10 * t));
 
-function countUp(el) {
+// ---------- Key figures: digits roll into place like an odometer ----------
+
+const ROLL_EASE = "cubic-bezier(0.16, 1, 0.3, 1)";
+
+function rollDigits(el, order) {
   const text = el.textContent.trim();
   if (!/^\d[\d,]*$/.test(text)) return;
-  const target = Number(text.replace(/,/g, ""));
-  const grouped = text.includes(",");
-  const format = (n) => (grouped ? n.toLocaleString("en-GB") : String(n));
-  // screen readers get the final number at once; the moving one is hidden from them
+  // screen readers get the final number at once; the rolling one is hidden from them
   const spoken = document.createElement("span");
   spoken.className = "visually-hidden";
   spoken.textContent = text;
   const shown = document.createElement("span");
+  shown.className = "odometer";
   shown.setAttribute("aria-hidden", "true");
-  shown.textContent = format(0);
+
+  const rolls = [];
+  let place = 0; // from the left: each digit further right turns once more, as on a real odometer
+  for (const char of text) {
+    const cell = document.createElement("span");
+    if (char === ",") {
+      cell.textContent = char;
+      shown.append(cell);
+      continue;
+    }
+    cell.className = "odometer-digit";
+    const reel = document.createElement("span");
+    reel.className = "odometer-reel";
+    const last = Number(char) + 10 * Math.min(place, 3);
+    for (let n = 0; n <= last; n += 1) {
+      const digit = document.createElement("span");
+      digit.textContent = String(n % 10);
+      reel.append(digit);
+    }
+    cell.append(reel);
+    shown.append(cell);
+    if (last > 0) rolls.push({ reel, last, place });
+    place += 1;
+  }
   el.replaceChildren(spoken, shown);
 
-  const duration = Math.min(1800, 700 + target * 2);
-  const start = performance.now();
-  const step = (now) => {
-    const t = Math.min(1, (now - start) / duration);
-    shown.textContent = format(Math.round(target * easeOutExpo(t)));
-    if (t < 1) requestAnimationFrame(step);
+  const done = rolls.map(({ reel, last, place: at }) =>
+    // the reel is as tall as its digits, so a share of its height lands exactly on the last one
+    reel.animate(
+      [{ transform: "translateY(0)" }, { transform: `translateY(${(-100 * last) / (last + 1)}%)` }],
+      { duration: 1300 + at * 260, delay: order * 90, easing: ROLL_EASE, fill: "both" },
+    ).finished,
+  );
+  // back to plain text, so that the number can be selected, copied and printed
+  const settle = () => {
+    el.textContent = text;
   };
-  requestAnimationFrame(step);
+  Promise.all(done).then(settle, settle);
 }
 
 const figureGroups = [...document.querySelectorAll(".figures")];
 if (motion) {
   onFirstSight(figureGroups, (group) => {
     group.classList.add("is-visible");
-    group.querySelectorAll(".figure-num").forEach(countUp);
+    group.querySelectorAll(".figure-num").forEach(rollDigits);
   });
 } else {
   figureGroups.forEach((g) => g.classList.add("is-visible"));

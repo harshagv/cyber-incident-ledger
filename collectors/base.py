@@ -22,6 +22,7 @@ import re
 import threading
 import time
 import unicodedata
+from collections import Counter
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime
@@ -78,6 +79,8 @@ class SourceConfig:
     general_news: bool = False  # covers more than security: keep only items about an incident
     store_headline: bool = True  # False: keep the link and derived facts, never the headline
     region: str | None = None  # country whose official disclosures we cannot read automatically
+    max_pages: int = 1  # older feed pages to read when the first does not reach the last run
+    page_param: str = "paged"  # query parameter that selects an older page
     raw: dict = field(default_factory=dict, compare=False, repr=False)
 
     @classmethod
@@ -109,6 +112,8 @@ class SourceConfig:
             general_news=bool(merged.get("general_news", False)),
             store_headline=bool(merged.get("store_headline", True)),
             region=merged.get("region"),
+            max_pages=int(merged.get("max_pages", 1)),
+            page_param=str(merged.get("page_param", "paged")),
             raw=entry,
         )
 
@@ -165,6 +170,12 @@ class CollectorResult:
     duration_seconds: float = 0.0
     bytes_fetched: int = 0
     items_seen: int = 0
+    requests: int = 0
+    retries: int = 0
+    oldest_item: datetime | None = None  # publication time of the oldest item the source still offered
+    rejected: list[dict] = field(default_factory=list)  # reports not taken further, with the reason
+    skipped: Counter = field(default_factory=Counter)  # items that were never candidates, by reason
+    warnings: list[str] = field(default_factory=list)  # the source worked, but not completely
 
     def health(self) -> dict:
         return {
@@ -176,6 +187,9 @@ class CollectorResult:
             "items_seen": self.items_seen,
             "bytes_fetched": self.bytes_fetched,
             "duration_seconds": round(self.duration_seconds, 2),
+            "requests": self.requests,
+            "retries": self.retries,
+            "warnings": self.warnings,
         }
 
 
@@ -223,6 +237,8 @@ class Fetcher:
             max_redirects=5,
         )
         self.bytes_fetched = 0
+        self.requests = 0
+        self.retries = 0
         self._sleep = sleep
 
     def close(self) -> None:
@@ -241,6 +257,8 @@ class Fetcher:
         last_exc: Exception | None = None
         for attempt in range(self.config.retries + 1):
             self.limiter.wait()
+            self.requests += 1
+            self.retries += attempt > 0
             try:
                 with self.client.stream(method, url, **kwargs) as resp:
                     if resp.status_code in RETRY_STATUS and attempt < self.config.retries:
@@ -464,6 +482,11 @@ class Collector:
         self.since = since
         self.now = now or utcnow()
         self.env = env or {}
+        self.context: dict = {}
+        self.oldest_item: datetime | None = None
+        self.rejected: list[dict] = []
+        self.skipped: Counter = Counter()
+        self.warnings: list[str] = []
 
     # -- fetch -------------------------------------------------------------
     def fetcher(self, **headers) -> Fetcher:
@@ -493,8 +516,11 @@ class Collector:
             return result
         try:
             with self.fetcher(**self.extra_headers()) as fetcher:
-                payload = self.fetch(fetcher)
-                result.bytes_fetched = fetcher.bytes_fetched
+                try:
+                    payload = self.fetch(fetcher)
+                finally:  # a source that fails still reports what it tried
+                    result.bytes_fetched = fetcher.bytes_fetched
+                    result.requests, result.retries = fetcher.requests, fetcher.retries
             parsed = self.parse(payload)
             if self.enrichment:
                 result.enrichment = parsed
@@ -507,8 +533,35 @@ class Collector:
         except Exception as exc:  # one source failing must not stop the run
             log.warning("%s failed: %s", self.config.name, exc)
             result.status, result.error = "failed", f"{type(exc).__name__}: {exc}"[:300]
+        result.oldest_item, result.rejected = self.oldest_item, self.rejected
+        result.skipped, result.warnings = self.skipped, self.warnings
         result.duration_seconds = time.monotonic() - started
         return result
+
+    def reject(self, url, when, headline: str, reason: str, *, log: bool, outlet: str = "") -> None:
+        """Note an item that goes no further. `log` keeps the item itself, not only a count.
+
+        The headline stays in memory for later checks. pipeline/rejections.py decides whether it
+        may be written.
+        """
+        self.skipped[reason] += 1
+        if log and url:
+            self.rejected.append(
+                {
+                    "source": self.config.name,
+                    "outlet": outlet or self.config.title,
+                    "url": url,
+                    "date": when.isoformat() if when else None,
+                    "headline": headline,
+                    "may_store_headline": self.config.store_headline,
+                    "stage": "extraction",
+                    "reason": reason,
+                }
+            )
+
+    def last_ok(self) -> datetime | None:
+        """When this source last worked, so a collector can read everything published since."""
+        return (self.context.get("last_ok") or {}).get(self.config.name)
 
     def extra_headers(self) -> dict:
         return {}

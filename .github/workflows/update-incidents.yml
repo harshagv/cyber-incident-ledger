@@ -2,12 +2,14 @@ name: Update incidents
 
 on:
   schedule:
-    # daily at 19:23 UTC (early morning in Sydney); the gate below lets a run through every ~2 days
-    - cron: "23 19 * * *"
+    # every day at 11:59 PM in Sydney, in summer and winter time. GitHub often starts scheduled
+    # runs late and can drop one under load; the next run reads back to the last one that worked.
+    - cron: "59 23 * * *"
+      timezone: "Australia/Sydney"
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even if the last run was less than 36 hours ago"
+        description: "Run even if the last run was less than 12 hours ago"
         type: boolean
         default: false
 
@@ -21,7 +23,7 @@ jobs:
   update:
     name: Collect, validate and commit
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     permissions:
       contents: write # commit the updated dataset; nothing else
     outputs:
@@ -48,7 +50,7 @@ jobs:
             requirements.txt
             requirements-llm.txt
 
-      - name: Gate (36 hours since the last run)
+      - name: Gate (12 hours since the last run)
         id: gate
         env:
           FORCE: ${{ inputs.force }}
@@ -58,10 +60,11 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         env:
           ENABLE_LLM_SUMMARY: ${{ vars.ENABLE_LLM_SUMMARY || 'false' }}
-        # the Anthropic SDK is installed only when the optional LLM summary is switched on
+          ENABLE_AI_TRIAGE: ${{ vars.ENABLE_AI_TRIAGE || 'false' }}
+        # the Anthropic SDK is installed only when one of the optional AI steps is switched on
         run: |
           lock=requirements.txt
-          if [ "$ENABLE_LLM_SUMMARY" = "true" ]; then lock=requirements-llm.txt; fi
+          if [ "$ENABLE_LLM_SUMMARY" = "true" ] || [ "$ENABLE_AI_TRIAGE" = "true" ]; then lock=requirements-llm.txt; fi
           python -m pip install --require-hashes --no-deps -r "$lock"
 
       - name: Collect and render
@@ -71,8 +74,10 @@ jobs:
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           ENABLE_LLM_SUMMARY: ${{ vars.ENABLE_LLM_SUMMARY || 'false' }}
+          ENABLE_AI_TRIAGE: ${{ vars.ENABLE_AI_TRIAGE || 'false' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        # exits non-zero, writing nothing, if every Tier 1 source fails or an entry is invalid
+        # exits non-zero, writing nothing, if every Tier 1 source fails or an entry is invalid;
+        # smaller gaps show as warnings and in the table on this run's page
         run: python -m pipeline.run
 
       - name: Validate the whole dataset
@@ -117,14 +122,14 @@ jobs:
     uses: ./.github/workflows/deploy-pages.yml # zizmor: ignore[self-repository] -- "./" is the documented form actionlint checks
 
   alert:
-    name: Report official sources that keep failing
+    name: Report failing sources and leads to check
     needs: update
     if: needs.update.outputs.ran == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
       contents: read
-      issues: write # open, update or close the "sources failing" issue
+      issues: write # open, update or close the two issues below
     steps:
       - name: Harden runner
         uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
@@ -159,7 +164,7 @@ jobs:
         if: steps.health.outputs.failing != '0'
         uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
-          title: "Official sources failing"
+          title: "Sources failing"
           content-filepath: ./source-alert.md
           issue-number: ${{ steps.existing.outputs.number }}
           labels: source-failing
@@ -170,4 +175,34 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           NUMBER: ${{ steps.existing.outputs.number }}
-        run: gh issue close "$NUMBER" --repo "$REPO" --comment "Every official source worked in the latest run, or has failed fewer than three times in a row."
+        run: gh issue close "$NUMBER" --repo "$REPO" --comment "Every source worked in the latest run, or has failed fewer than three times in a row."
+
+      - name: List the leads that are ready to check
+        id: leads
+        run: python -m pipeline.lead_alert --body leads.md
+
+      - name: Find the open issue about leads
+        id: leads_issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          number=$(gh issue list --repo "$REPO" --label leads-to-check --state open --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the issue about leads
+        if: steps.leads.outputs.ready != '0'
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
+        with:
+          title: "Leads to check"
+          content-filepath: ./leads.md
+          issue-number: ${{ steps.leads_issue.outputs.number }}
+          labels: leads-to-check
+
+      - name: Close the issue once every lead is checked
+        if: steps.leads.outputs.ready == '0' && steps.leads_issue.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ steps.leads_issue.outputs.number }}
+        run: gh issue close "$NUMBER" --repo "$REPO" --comment "Every lead with something to check has a decision."

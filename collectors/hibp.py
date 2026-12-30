@@ -42,7 +42,6 @@ class SourceCollector(Collector):
         if not isinstance(breaches, list) or (breaches and "PwnCount" not in breaches[0]):
             raise FormatMismatch("HIBP: expected a list of breaches")
         self.items_seen = len(breaches)
-        self.skipped = {}
         out = []
         for b in breaches:
             added = parse_date(b.get("AddedDate"))
@@ -51,7 +50,7 @@ class SourceCollector(Collector):
                 continue
             flags = [f for f in SKIP_FLAGS if b.get(f)]
             if flags:
-                self.skipped[clean_text(b.get("Name"), 60)] = flags
+                self.skipped["flagged by Have I Been Pwned: " + ", ".join(f[2:].lower() for f in flags)] += 1
                 continue
             name = clean_text(b.get("Name"), 80)
             # HIBP disambiguates repeat breaches as "Name (2026)"; the year is not part of the name

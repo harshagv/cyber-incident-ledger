@@ -115,7 +115,7 @@ Two records are treated as the same incident when their normalised victim names 
 
 ### Leads from the news
 
-A news report about an incident that may meet a criterion goes on `data/review_list.json`. An editor then:
+Every news report about an incident at a named organisation goes on `data/review_list.json`, whether or not it hints at a criterion. Reports that are turned away are logged with the reason in `data/rejected_leads.json`. An editor then:
 
 1. looks for the filing, the organisation's own notice, or the government statement;
 2. takes every fact from that source, above all the number affected, and never from the news;

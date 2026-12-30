@@ -8,3 +8,4 @@ trackers:
   - { host: hackmageddon.com, name: Hackmageddon timelines }
   - { host: ransomlook.io, name: RansomLook }
   - { host: ransomfeed.it, name: Ransomfeed }
+  - { host: brechas.es, name: Brechas.es }

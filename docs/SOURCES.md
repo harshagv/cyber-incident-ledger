@@ -63,7 +63,35 @@ the run carries on without it. Live results of every run are in `data/source_hea
 | SANS Internet Storm Center diaries<br>`https://isc.sans.edu/rssfeed_full.xml` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://isc.sans.edu/about.html) |
 | iTnews<br>`https://www.itnews.com.au/RSS/rss.ashx` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.nextmedia.com.au/terms-conditions/) |
 | Australian Cyber Security Magazine<br>`https://australiancybersecuritymagazine.com.au/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://mysecuritymarketplace.com/terms-conditions/) |
+| Help Net Security<br>`https://www.helpnetsecurity.com/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.helpnetsecurity.com/about-us/) |
+| Security Affairs<br>`https://securityaffairs.com/feed` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://securityaffairs.com/extended-cookie-policy) |
+| CyberScoop<br>`https://cyberscoop.com/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://cyberscoop.com/about/) |
+| heise Security (German)<br>`https://www.heise.de/security/feed.xml` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.heise.de/news-extern/news.html) |
+| Security.NL (Dutch)<br>`https://www.security.nl/rss/headlines.xml` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.security.nl/about) |
+| Next (French)<br>`https://next.ink/feed/free` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://next.ink/mentions-legales-et-contact/) |
+| ZATAZ (French)<br>`https://www.zataz.com/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.zataz.com/mentions-legales/) |
+| Escudo Digital (Spanish)<br>`https://www.escudodigital.com/rss/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.escudodigital.com/aviso-legal) |
+| Security NEXT (Japanese)<br>`https://www.security-next.com/feed` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.security-next.com/copyright) |
+| Convergência Digital (Portuguese)<br>`https://convergenciadigital.com.br/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://convergenciadigital.com.br/politica-de-privacidade-2/) |
+| GDELT news search<br>`https://api.gdeltproject.org/api/v2/doc/doc` | leads for the review list; never creates entries | none | 1 per 8 s | nothing | enabled | [terms](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) |
 
+## Read and not used
+
+| Source | Why |
+|---|---|
+| The Guardian | terms do not allow automated collection |
+| The Straits Times and CNA | terms do not allow automated collection |
+| Infosecurity Magazine | terms forbid robots that index continuously |
+| The Register | terms do not allow automated collection |
+| TechCrunch | terms do not allow robots |
+| Business Standard, GlobeNewswire, CSO Online and ARN | terms or robots.txt do not allow it |
+| SecurityBrief (TechDay) | terms forbid automated collection and datasets |
+| Le Monde Informatique | terms allow personal use only |
+| BitLife Media | terms forbid any reuse |
+| ETCISO | terms on automated requests are doubtful |
+| ASX announcements | terms forbid automated access; needs a check by hand |
+| NSE and BSE announcements (India) | no feed answered our client; needs a check by hand |
+| Cyber Daily | its feed had not been updated for 13 days |
 
 ## Adding a source
 

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from dataclasses import replace
+
 from conftest import CONFIGS, make
 from test_collectors import ENRICHERS, PAYLOADS
 
@@ -19,13 +21,13 @@ def offline_run(skip: set[str] = frozenset(), news_extra: bytes | None = None) -
             run.results[name] = CollectorResult(name, cfg.tier, "disabled", error=cfg.disabled_reason)
             continue
         c = make(name)
-        parsed = c.parse(payload)
-        res = CollectorResult(name, cfg.tier, "ok")
-        if name in ENRICHERS:
-            res.enrichment = parsed
-        else:
-            res.candidates = parsed
-        run.results[name] = res
+        assert c.enrichment == (name in ENRICHERS)
+        # everything but the download runs as it does in a real run, counters included
+        c.config = replace(cfg, enabled=True)  # parsers of disabled sources are tested too
+        c.fetch = lambda fetcher, payload=payload: payload
+        c.extra_headers = dict
+        run.results[name] = res = c.collect(c.context)
+        assert res.status == "ok", f"{name}: {res.error}"
     if news_extra is not None:
         for outlet in ("bleepingcomputer", "the_record"):
             run.results[outlet].candidates += make(outlet).parse(news_extra)

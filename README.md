@@ -23,6 +23,8 @@ sources that support it. The data is open (CC BY 4.0) and updates itself from of
 | `data/run_report.json`, `data/source_health.json` | What the last run found, and the state of each source. |
 | `data/news_pending.json` | News reports that match no entry yet, held for up to 14 days in case an official source creates one (link and derived facts only, never article text). |
 | `data/review_list.json` | Leads from the news for an editor to check against an official source. Unverified, not findings ([how it works](docs/ARCHITECTURE.md#review-list)). |
+| `data/rejected_leads.json` | Every report about an incident that did not become a lead in the last 14 days, and why. |
+| `data/run_history.json` | What each of the last 90 runs read, found, turned away and could not reach. |
 | `data/review_decisions.yaml` | What an editor found for each lead: added, rejected or waiting, with the date and reason. |
 | `config/sources.yaml` | Every source: tier, terms of use, rate limit, and whether it is enabled. Described in [docs/SOURCES.md](docs/SOURCES.md). |
 | `config/tracker_sites.yaml` | Third-party incident trackers, which validation refuses as sources. |
@@ -79,18 +81,22 @@ sites or dumps; paywalled content; vulnerabilities with no evidence of exploitat
 
 ### How it updates
 
-1. A scheduled workflow ([`update-incidents.yml`](.github/workflows/update-incidents.yml)) wakes
-   daily, but runs only if at least 36 hours have passed since the last run (`data/.last_run`), so
-   in practice every two days. A manual run with `force: true` skips the wait. Each run's summary
-   page says whether it updated the ledger or skipped.
+1. A scheduled workflow ([`update-incidents.yml`](.github/workflows/update-incidents.yml)) runs
+   every day at 11:59 PM Sydney time. GitHub may start it late, so each run reads feeds back to the
+   last one that worked. It skips only if the last run (`data/.last_run`) was less than 12 hours
+   ago; a manual run with `force: true` ignores that.
 2. Collectors fetch each enabled source politely: a descriptive User-Agent, published rate limits,
    timeouts and response-size caps. Fetched content is untrusted, parsed strictly and validated.
 3. Candidates are enriched (CVSS, EPSS, OSV aliases, ATT&CK groups), deduplicated against existing
    entries, checked against the criteria, scored and validated against the schema. If every Tier 1
    source fails or any entry is invalid, nothing is written.
-4. The bot commits the changes as `data: +N new, M updated (sources ok X/Y)`. Every run commits,
-   because the run marker changes, which is what keeps the 36-hour gate honest.
-5. When it pushed a commit, the same workflow calls
+4. Finding an incident and proving it are separate steps. News reports, and a worldwide news search,
+   only supply leads. Each one is listed for an editor or logged with the reason it was turned away.
+   A finished run is not taken as proof that discovery worked: its summary page and
+   `data/run_history.json` show what was read, what failed and whether the counts look low.
+5. The bot commits the changes as `data: +N new, M updated (sources ok X/Y)`. Every run commits,
+   because the run marker changes.
+6. When it pushed a commit, the same workflow calls
    [`deploy-pages.yml`](.github/workflows/deploy-pages.yml), which rebuilds the site. (Pushes made
    by the workflow's own token do not trigger other workflows, so the call is explicit.)
 

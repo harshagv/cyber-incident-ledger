@@ -41,7 +41,7 @@ def entry(name, days_ago):
     }
 
 
-def test_lists_likely_disclosures_with_the_criterion_to_check():
+def test_lists_every_named_organisation_with_the_criterion_to_check():
     cands = [
         report("Example Grocer", disclosed=True),
         report("Department of Examples", url="https://news.example.org/2"),
@@ -49,7 +49,8 @@ def test_lists_likely_disclosures_with_the_criterion_to_check():
         report("Local Mart", url="https://news.example.org/4", region="AU"),
     ]
     items = {i["organisation"]: i for i in review.update(None, cands, {}, NOW)["items"]}
-    assert set(items) == {"Example Grocer", "Department of Examples", "Local Mart"}
+    assert set(items) == {"Example Grocer", "Department of Examples", "Plain Retail", "Local Mart"}
+    assert items["Plain Retail"]["check"] == []  # finding an incident and judging it are separate
     assert items["Example Grocer"]["check"] == ["C7"]
     assert items["Department of Examples"]["check"] == ["C10"]
     assert items["Local Mart"]["check"] == ["C7"]

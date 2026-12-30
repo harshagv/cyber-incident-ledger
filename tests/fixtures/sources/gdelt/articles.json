@@ -1,0 +1,64 @@
+{
+ "articles": [
+  {
+   "url": "https://news.example.org/bank",
+   "url_mobile": "",
+   "title": "Example Bank detects cyber security incident , says services unaffected",
+   "seendate": "20261216T081500Z",
+   "socialimage": "",
+   "domain": "news.example.org",
+   "language": "English",
+   "sourcecountry": "India"
+  },
+  {
+   "url": "https://other.example.net/bank-copy",
+   "url_mobile": "",
+   "title": "Example Bank detects cyber security incident, says services unaffected",
+   "seendate": "20261216T083000Z",
+   "socialimage": "",
+   "domain": "other.example.net",
+   "language": "English",
+   "sourcecountry": "India"
+  },
+  {
+   "url": "https://noticias.example.com/brecha",
+   "url_mobile": "",
+   "title": "Ejemplo Moda Espa\u00f1a sufre una filtraci\u00f3n de datos",
+   "seendate": "20261216T060000Z",
+   "socialimage": "",
+   "domain": "noticias.example.com",
+   "language": "Spanish",
+   "sourcecountry": "Spain"
+  },
+  {
+   "url": "https://news.example.org/survey",
+   "url_mobile": "",
+   "title": "Small firms fear a data breach , survey finds",
+   "seendate": "20261216T050000Z",
+   "socialimage": "",
+   "domain": "news.example.org",
+   "language": "English",
+   "sourcecountry": "Australia"
+  },
+  {
+   "url": "https://news.example.org/football",
+   "url_mobile": "",
+   "title": "Late goal settles cup final",
+   "seendate": "20261216T040000Z",
+   "socialimage": "",
+   "domain": "news.example.org",
+   "language": "English",
+   "sourcecountry": "Australia"
+  },
+  {
+   "url": "https://www.ransomlook.io/x",
+   "url_mobile": "",
+   "title": "Example Foods ransomware attack",
+   "seendate": "20261216T030000Z",
+   "socialimage": "",
+   "domain": "ransomlook.io",
+   "language": "English",
+   "sourcecountry": "France"
+  }
+ ]
+}

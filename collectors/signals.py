@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import re
 
+from . import languages
+
 NATIONS = {
     "China": r"\b(PRC|China|Chinese|China[- ]nexus|People's Republic of China)\b",
     "Russia": r"\b(Russia|Russian|GRU|SVR|FSB)\b",
@@ -60,6 +62,14 @@ OUTAGE = re.compile(
     re.I,
 )
 BREACH = re.compile(r"\b(data breach|breach|leak(ed)?|exposed|stolen data|data theft|hack(ed)?)\b", re.I)
+
+_BREACH_OTHER = re.compile(
+    r"\b(brechas? de|filtraci[oó]n de|fuga de|robo de|vazamento de|fuites? de|vols? de|violation de|"
+    r"violazione de|furto di) (seguridad|datos|dados|donn[eé]es|dati)|\bdaten(leck|panne|diebstahl)|"
+    r"\bdatalek|情報.{0,8}(流出|漏)|유출|(資料|個資|数据|信息)(外洩|泄露|泄漏)",
+    re.I,
+)
+_RANSOM_OTHER = re.compile(r"ran[cç]ongiciel|ランサムウェア|랜섬웨어|勒索(軟體|軟件|病毒|软件)", re.I)
 
 CRITICAL_SECTOR_WORDS = {
     "healthcare": r"\b(hospitals?|health(care)?|NHS|clinics?|medical|patients?|pharmac\w+)\b",
@@ -155,7 +165,7 @@ def records_estimate(text: str) -> int | None:
 
 def incident_types(text: str, *, nation: str | None = None) -> list[str]:
     types: list[str] = []
-    if RANSOMWARE.search(text):
+    if RANSOMWARE.search(text) or _RANSOM_OTHER.search(text):
         types.append("ransomware")
     if WIPER.search(text):
         types.append("wiper")
@@ -167,7 +177,7 @@ def incident_types(text: str, *, nation: str | None = None) -> list[str]:
         types.append("exploited-vulnerability")
     if nation and "ransomware" not in types:
         types.append("espionage")
-    if BREACH.search(text) and "ransomware" not in types:
+    if (BREACH.search(text) or _BREACH_OTHER.search(text)) and "ransomware" not in types:
         types.append("data-breach")
     if not types and re.search(r"\bmalware|backdoor|botnet|trojan\b", text, re.I):
         types.append("malware")
@@ -175,16 +185,81 @@ def incident_types(text: str, *, nation: str | None = None) -> list[str]:
 
 
 # A report about an incident at an organisation, as opposed to other technology news.
-INCIDENT = re.compile(
-    r"\b(cyber[- ]?(attack|incident|breach|security incident)s?|"
-    r"(data|security|privacy) (breach|incident|leak)(es|s)?|"
-    r"breach(ed|es)?|hack(ed|s)?|ransomware|(data|records?|information) (theft|stolen)|"
-    r"stolen (\w+ ){0,3}(data|records?|details|credentials)|unauthori[sz]ed access)\b",
+_INCIDENT_EN = re.compile(
+    r"\b(cyber[- ]?(security[- ])?(attack|incident|breach|intrusion|event|raid)(s|ed)?|"
+    r"(data|security|privacy|network|systems?|IT) (breach|incident|leak|intrusion|compromise)(es|s)?|"
+    r"breach(ed|es|ing)?|hack(ed|s|ers?|ing)?|ransomware|"
+    r"(data|records?|information|code) (theft|stolen|exfiltrat\w+|exposed)|exfiltrat(ed|ion)|"
+    r"(stolen|stole|steals?|leaked) (\w+ ){0,3}(data|records?|details|credentials|files|documents|code)|"
+    r"unauthori[sz]ed (\w+ )?(access|activity|transactions?|party|third party)|"
+    r"credentials? (stuffing|attack|theft|compromise)|(compromised|stolen|hijacked) (\w+ )?"
+    r"(credentials?|accounts?|logins?|passwords?)|accounts? (takeover|compromised|hijack\w*)|"
+    r"social[- ]engineering|(phishing|vishing|supply[- ]chain|DDoS|malware) (attack|incident|breach)s?|"
+    r"(malicious|suspicious) (activity|traffic|access)|(under|by) attack|(crypto|cyber|bank) (theft|heist)|"
+    r"exploit (after|drains?|that drained))\b",
     re.I,
 )
+
+
+class _Incident:
+    """English wording, or the same in one of the languages in languages.py."""
+
+    @staticmethod
+    def search(text: str):
+        return _INCIDENT_EN.search(text) or languages.INCIDENT.search(text)
+
+
+INCIDENT = _Incident()
+
+# How it happened, as far as the report says. These describe a lead for the editor; they are
+# not incident types and never reach an entry.
+HOW = {
+    "credential attack": re.compile(
+        r"\bcredentials?\b|\baccount takeover|\b(stolen|compromised) (\w+ )?(login|password|account|"
+        r"session)s?|"
+        r"\blogin was used\b",
+        re.I,
+    ),
+    "social engineering": re.compile(
+        r"\bsocial[- ]engineering|\b(phish|vish|smish)ing\b|\bimpersonat\w+|\bfake (IT|help ?desk|support)\b|"
+        r"\bingenier[ií]a social\b",
+        re.I,
+    ),
+    "third party": re.compile(
+        r"\bthird[- ]party\b|\b(supplier|vendor|contractor|distributor|subcontractor|MSP)s?\b|"
+        r"\b(service|software|website|cloud|technology|IT|hosting) (provider|partner|company)s?\b|"
+        r"\bsupply[- ]chain\b|\b(proveedor|prestataire|sous-traitant|fornitore|Dienstleister|"
+        r"leverancier)\b|委託先",
+        re.I,
+    ),
+    "precautionary shutdown": re.compile(
+        r"\bprecaution\w*|\b(shut(s|ting)?|shutdown|took|take[sn]?|taking|pull(s|ed)?|paus(es|ed|ing)|"
+        r"suspend(s|ed)?|"
+        r"disconnect(s|ed)?)\b.{0,60}\b(systems?|networks?|services?|portals?|platforms?|offline|banking)\b|"
+        r"\bvorsorglich\b|\bpreventiv\w+|\bpar pr[eé]caution\b|停止",
+        re.I,
+    ),
+    "unauthorised access": re.compile(
+        r"\bunauthori[sz]ed\b|\bintru(sion|der)s?\b|\bgain(s|ed|ing)? access\b|\bbroke into\b|"
+        r"\bno autorizado|\bnon autoris|\bunbefugt|不正アクセス",
+        re.I,
+    ),
+    "data theft": re.compile(
+        r"\b(stole|steals?|stolen|theft|exfiltrat\w+|copied|extracted|siphon\w+)\b|"
+        r"\b(robo|vol|furto|diebstahl|entwendet|gestohlen|roubo)\b|流出|窃取",
+        re.I,
+    ),
+}
+
+
+def how_it_happened(text: str) -> list[str]:
+    return [k for k, rx in HOW.items() if rx.search(text)]
+
+
 # Wording that suggests an official disclosure exists for an editor to find.
 DISCLOSED = re.compile(
-    r"\b(ASX|(stock|securities) exchange|(told|informed) (investors|shareholders|the market)|"
+    r"\b(ASX|(stock|securities) exchanges?|SEBI|SEC (filing|disclosure)|(filing|filed) (with|to) the SEC|"
+    r"(told|informed) (investors|shareholders|the market)|"
     r"(market|regulatory|exchange) (announcement|filing|disclosure)|8-K|"
     r"OAIC|(information|privacy) commissioner|data protection (authority|commission)|"
     r"(notified|informed|reported (it |the \w+ )?to) (the )?(\w+ )?(regulators?|authorities))\b",
@@ -199,10 +274,13 @@ DISCLOSED = re.compile(
 STATEMENT, ATTACKER, NOT_STATED = "the organisation's own statement", "an attacker's claim", "not stated"
 _STATEMENT = re.compile(
     r"\b(in an? (\w+ )?(statement|filing|notice|announcement|blog post|disclosure|notification|letter)|"
-    r"(told|informed|notified|notifying|warned|emailed) (the )?(\w+ )?"
-    r"(ASX|market|investors|shareholders|regulators?|customers|patients|users|staff|employees)|"
+    r"(told|tells|informed|informs|notified|notifying|notifies|warned|warns|emailed|emails) (the )?(\w+ )?"
+    r"(ASX|market|investors|shareholders|regulators?|customers|clients|members|partners|patients|users|"
+    r"staff|employees)|"
     r"(filing|filed|disclosed|reported) (with|to) (the )?\w+|"
-    r"confirm(s|ed)?|disclose[sd]?|acknowledge[sd]?|admit(s|ted)?)\b",
+    r"confirm(s|ed)?|disclose[sd]?|acknowledge[sd]?|admit(s|ted)?|detect(s|ed)|"
+    r"confirma|reconoce|alerta de|comunica|admite|confirme|reconna[iî]t|annonce|best[aä]tigt|meldet|"
+    r"conferma|ammette|bevestigt|meldt)\b",
     re.I,
 )
 _ATTACKER = re.compile(
@@ -258,25 +336,55 @@ def origin_of(text: str, outlet: str) -> str:
 
 # --------------------------------------------------------------------------- victims
 
+# "HK: Matilda hospital hit by ..." and "ciberseguridad | Un ciberataque ..." start with a label
+_LABEL = re.compile(
+    r"^(?:[A-Z]{2,3}: |[\w ]{3,20} \| |(?:Exclusive|EXCLUSIVE|Update|UPDATE|Breaking|BREAKING): )"
+)
+
+# "German manufacturer Example Contact shuts down ...": what it is, then its name
+_WHAT_IT_IS = re.compile(
+    r"^(?:[A-Z][\w\-]*\s+)?(?:[a-z\-]+\s+){0,3}(?:manufacturer|maker|\w+maker|retailer|supplier|"
+    r"distributor|insurer|"
+    r"lender|bank|airline|giant|firm|company|group|operator|provider|chain|developer|brand|startup|platform|"
+    r"vendor|utility|telco)\s+(?=[A-Z])"
+)
+
 # Headline shapes such as "Acme Corp confirms data breach" or
 # "Ransomware attack disrupts Example Health". Only organisation-looking names are
 # accepted: we require an organisation word or a multi-word capitalised name, and
 # reject anything that looks like a person's honorific or a generic subject.
 _LEAD = re.compile(
-    r"(?:^|(?<=\s))(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|and|&|de|du|the)){0,6}?)"
+    r"(?:^|(?<=\s))(?P<org>(?:[A-Z]|\d[A-Z])[\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|for|and|&|de|du|the|"
+    r"hospital|university|clinic|bank|schools?|college|airport|hotels?)){0,6}?)"
     r"(?:'s)?(?:\s+(?:department|ministry|agency|council|group))?(?:\s+\"[^\"]{1,60}\")?"
-    r"\s+(?:says|said|confirms?|discloses?|reveals?|notifies|notifying|warns|"
-    r"hit by|hit with|suffers|struck by|investigating|investigates|reports?|admits|"
+    r"\s+(?:says|said|confirms?|discloses?|reveals?|notifies|notifying|warns|detects?|detected|"
+    r"breached|hacked|compromised|(?:was |is )?targeted (?:by|in)|pauses|suspends|faces|"
+    r"hit by|hit with|suffers|struck by|investigating|investigates|reports?|reported|admits|security breach|"
     r"probes|acknowledges|launches (?:an )?investigation|takes? (?=.{0,60}\boffline\b)|"
-    r"data breach|breach|cyberattack|cyber attack|cyber breach|cyber incident|ransomware attack|"
+    r"data breach|breach|cyberattack|(?:credential|phishing|supply[- ]chain) attack|cyber attack|"
+    r"cyber breach|cyber incident|ransomware attack|"
     r"attack|hack|outage|"
     # headlines in title case; only phrases that are about an incident on their own
-    r"Confirms|Discloses|Suffers|Notifies|Investigates|Investigating|Probes|Hit [Bb]y|"
+    r"Confirms|Discloses|Suffers|Notifies|Investigates|Investigating|Probes|Hit [Bb]y|Detects|"
+    r"Reports|Says|Reveals|Breached|Hacked|Faces|(?:Breach|Hack)(?= (?:Expose|Leak|Affect|Impact|Hit|"
+    r"Compromise|Illustrate))|"
     r"Data Breach|Cyber Breach|Cyber Incident|Cyber Attack|Cyberattack|Ransomware Attack)\b"
 )
 _AFTER = re.compile(
-    r"\b(?:attack on|breach at|breach of|attack at|hits|hit|disrupts|cripples|targets|"
-    r"knocks|shuts down)\s+(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|and|&|the)){0,5})"
+    r"\b(?i:attack on|breach at|breach of|attack at|hack of|hack at|incident at|hits|hit|disrupts|"
+    r"disrupts access to|cripples|targets|knocks|"
+    r"shuts down)\s+(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|and|&|the)){0,5})"
+)
+# "Hackers breach partner environments at Dicker Data", "golfers caught in Golf Australia data breach"
+_HACKERS_HIT = re.compile(
+    r"\b(?:[Hh]ackers?|[Aa]ttackers?|[Ii]ntruders?|[Cc]ybercriminals|[Tt]hieves|[Rr]ansomware (?:gang|"
+    r"group))\b.{0,80}?"
+    r"\b(?i:breach(?:ed)?|hack(?:ed)?|compromised?|targeted|attacked|at|from|into|"
+    r"made off with)\s+(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|&)){0,5})"
+)
+_IN_BREACH = re.compile(
+    r"\bin\s+(?:the\s+)?(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|&)){0,4})\s+"
+    r"(?:data breach|breach|hack|cyber ?attack|cyber incident|ransomware attack)\b"
 )
 # "nib hit by cyber breach": a headline that starts in lower case starts with a brand name
 _LOWER_BRAND = re.compile(
@@ -285,26 +393,39 @@ _LOWER_BRAND = re.compile(
 )
 # "AMP Bank home loan customers caught in data breach", "Stolen Woolworths data left on server"
 _PEOPLE_OF = re.compile(
-    r"^(?P<org>[A-Z][\w&.'\-]*(?:\s+[A-Z][\w&.'\-]*){0,4})(?:\s+[a-z][\w\-]*){0,3}\s+"
-    r"(?:customers|members|clients|patients|policyholders|staff|employees|passengers|students)\s+"
-    r"(?:caught(?: up)? in|exposed in|affected by|hit by)\b"
+    r"^(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:of\s+)?[A-Z][\w&.'\-]*){0,4})(?:\s+[a-z][\w\-]*){0,3}\s+"
+    r"(?:customers|members|clients|patients|policyholders|staff|employees|passengers|students|technician)\s+"
+    r"(?:caught(?: up)? in|exposed in|affected by|hit by|(?:account|login)s? (?:was |were )?(?:used to|"
+    r"compromised|hijacked))\b"
 )
 # "Ivanti shuts down cloud services after cyberattack": the subject took its own systems down
 _OWN_SHUTDOWN = re.compile(
-    r"^(?P<org>[A-Z][\w&.'\-]*(?:\s+[A-Z][\w&.'\-]*){0,4})\s+(?:shuts down|suspends|takes)\s.*"
-    r"\b(?:after|following|over|amid)\b.*\b(?:attack|cyberattack|breach|hack|incident)\b"
+    r"^(?P<org>[A-Z][\w&.'\-]*(?:\s+[A-Z][\w&.'\-]*){0,4})\s+"
+    r"(?:shuts(?: down)?|shut down|suspends|pauses|takes|took|disconnects)\s.*"
+    r"\b(?:after|following|over|amid)\b.*\b(?:attack|cyberattack|breach|hack|incident|theft|activity)\b"
 )
 _STOLEN = re.compile(
     r"\b[Ss]tolen\s+(?P<org>[A-Z][\w&.'\-]*(?:\s+[A-Z][\w&.'\-]*){0,3})\s+(?:data|records|customer|files)\b"
 )
+# "About 494,000 Singapore Pools users' data compromised in cybersecurity incident"
+_THEIR_DATA = re.compile(
+    r"(?:^|\s)(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|&)){0,4})\s+"
+    r"(?:users|customers|patients|members|clients|students|staff)'?\s+(?:\w+\s+)?(?:data|details|records|"
+    r"information)\s+"
+    r"(?:\w+\s+){0,2}(?:compromised|exposed|stolen|leaked|accessed)\b"
+)
 # A plural verb means the subject is a list: "Kmart and Aldi Australia disclose cyberattacks"
 _PLURAL = re.compile(
     r"^(?P<orgs>[A-Z][\w&.'\-]*(?:(?:,|\s+and|\s+&)?\s+[A-Z][\w&.'\-]*){1,8})\s+"
-    r"(?:confirm|disclose|reveal|investigate|suffer|say)\s"
+    r"(?:confirm|disclose|reveal|investigate|suffer|say|face|report|detect|among|Face|Among|Confirm|"
+    r"Disclose)\s"
 )
 # Place words that mark a two-word name as an organisation's local arm ("Aldi Australia",
 # "Australia Post"). Words that are also given names (Jordan, Georgia, India) are left out.
-_PLACE_IN_NAME = re.compile(r"\b(Australia|Zealand|NZ|ANZ|UK|USA|Singapore|Canada|Malaysia|Japan|Europe)\b")
+_PLACE_IN_NAME = re.compile(
+    r"\b(Australia|Zealand|NZ|ANZ|UK|USA|Singapore|Canada|Malaysia|Japan|Europe|Espa[nñ]a|Italia|Deutschland|"
+    r"M[eé]xico|Brasil|Nederland|Queensland|NSW)\b"
+)
 # Last words that are not surnames, so "Quest Diagnostics" is not taken for a person
 _COMPANY_ENDING = re.compile(
     r"\s(Diagnostics|Laboratories|Labs|Foods|Stores|Retail|Entertainment|Airways|Logistics|"
@@ -316,7 +437,31 @@ _ORG_WORDS = re.compile(
     r"University|College|Council|City|County|Airlines?|Airport|Insurance|Energy|Telecom|"
     r"Systems|Technologies|Software|Networks|Services|Financial|Motors|Pharma|Medical|"
     r"Police|Affairs|Treasury|Commission|Ministry|Department|Agency|Government|Authority|"
-    r"Company|Co|AG|SE|SA|GmbH|NV|BV)\b"
+    r"Company|Co|AG|SE|SA|GmbH|NV|BV|Banco|Banque|Universidad|Universit[eéàä]t?|Universidade|H[oô]pital|"
+    r"Bureau|Institute|Foundation|School|Schools|Clinic|Hotels?|LTD|Ayuntamiento|Mairie|Ministerio|"
+    r"Minist[eè]re|Klinikum|Stadt|Gemeente|Comune|Regione)\b"
+)
+# Subjects that report on incidents elsewhere: "Huntress says ..." is not about Huntress.
+_REPORTERS = re.compile(
+    r"^(CISA|FBI|NCSC|ACSC|ASD|NSA|BSI|ANSSI|ENISA|Europol|Interpol|INCIBE|CERT-\w+|Huntress|Mandiant|"
+    r"Kaspersky|ESET|"
+    r"Sophos|Proofpoint|Trend Micro|Palo Alto Networks|Unit 42|CrowdStrike|Cisco Talos|Check Point|Rapid7|"
+    r"Arctic Wolf|Wiz|Cloudflare|Symantec|SentinelOne|Zscaler|Recorded Future|Group-IB|Malwarebytes|"
+    r"Bitdefender|"
+    r"Microsoft|Google|Fortinet|Reuters|Bloomberg)\b"
+)
+_SPEAKS = re.compile(r"^\s*(warns|reports|reveals|says|said|detects|detected)\b", re.I)
+_OWN = re.compile(
+    r"\b(its|own|customers?|breached)\b|"
+    r"\b(hackers?|attackers?) (stole|copied|accessed) (the )?(code|source|data|customer)|"
+    r"^\s*(reports|detects|detected|reveals|says) (an? )?(\w+ )?(cyber|security|data|breach|incident|"
+    r"intrusion)",
+    re.I,
+)
+# Criminal groups lead headlines too: they are never the victim
+_GANGS = re.compile(
+    r"^(ShinyHunters|Scattered|LockBit|Akira|Qilin|Cl0p|Clop|Lazarus|RansomHub|Medusa|Play|BlackCat|ALPHV|"
+    r"DragonForce|Everest|INC Ransom|Safepay|Interlock|Rhysida|Black Basta)\b"
 )
 _GENERIC = re.compile(
     r"^(The|A|An|New|Hackers?|Ransomware|Cyber|Data|Security|Researchers?|Experts?|Police|"
@@ -325,40 +470,156 @@ _GENERIC = re.compile(
 )
 # "AI-driven cyberattack", "US Government Agencies hit by ..."
 _NOT_A_NAME = re.compile(
-    r"(-(channel|driven|based|enabled|powered|linked|backed|fuel+ed)|\b(Agencies|Companies|Firms|Banks))$",
+    r"(-(channel|driven|based|enabled|powered|linked|backed|fuel+ed|assisted|aided|related)|\b(Agencies|"
+    r"Companies|Firms|Banks))$",
     re.I,
 )
+# Title-case headlines run the name into the sentence: "Example University Takes Systems Offline"
+_NAME_ENDS_AT = re.compile(
+    r"(?:^|\s+)(?:Takes?|Taken|Taking|Took|Hits?|Behind|Stolen|Stole|Exposed|Exposes?|Settles?|Settlement|"
+    r"Records?|Following|After|Amid|Over|Fears|Website|Websites|Suspected|Alleged|Permit|Sector|Lawmaker|"
+    r"Monthly|"
+    r"Most|Offline|Data(?= Stolen)|Customers?|Users?|Shuts?|Suspends?|Pauses?|Investigation|From|In|"
+    r"Through|Via|With|Reportedly)(?=\s|$).*$"
+)
+_NOT_ACRONYMS = {
+    "US",
+    "UK",
+    "EU",
+    "UN",
+    "AI",
+    "IT",
+    "PC",
+    "TV",
+    "ID",
+    "NY",
+    "LA",
+    "DC",
+    "HK",
+    "SG",
+    "NZ",
+    "A",
+    "I",
+}
+_INITIALS = re.compile(r"^(?:[A-Z]\.\s*)+$")
 _HONORIFIC = re.compile(r"\b(Mr|Mrs|Ms|Dr|Sir|CEO|Founder|Senator|Rep)\b")
 
 
-def _acceptable(org: str) -> str | None:
+# "First Last" is how people's names look, so a two-word name needs more than capitals. It passes
+# when it does not start with a given name and the headline describes something only an
+# organisation does. Anything else is kept as a report without a name.
+_GIVEN_NAMES = frozenset(
+    """
+    aaron abdul abdullah adam adrian ahmad ahmed aisha alan albert alejandro alex alexander alexandra
+    ali alice amanda amy ana anders andre andrea andreas andrew andy angela ann anna anne anthony
+    antonio arjun arthur ashley barbara ben benjamin bernard beth bill bob brad brandon brian bruce carl
+    carla carlos carol caroline catherine charles charlie charlotte chen chloe chris christian christina
+    christine christopher claire claudia craig daniel daniela david deborah dennis diana diego dmitry
+    donald donna doug douglas dylan ed eduardo edward elena elizabeth ella emily emma eric erik ethan
+    eva evan fatima felix fernando francesca francisco frank gabriel gary george giovanni grace graham
+    grant greg gregory hannah hans harry hassan heather helen henry hiroshi hugo ian ibrahim igor
+    isabella ivan jack jacob james jamie jan jane jason javier jay jean jeff jeffrey jennifer jeremy
+    jessica jim joan joe joel john jon jonathan jordan jorge jose joseph joshua juan judith julia julian
+    julie justin karen karl kate katherine kathleen keith kelly ken kenneth kevin kim kumar kyle larry
+    laura lauren lee leon liam lily linda lisa liu lucas lucy luis luke maria marco marcus margaret
+    mario mark martha martin mary matt matthew megan mehmet melissa michael michelle miguel mike mohamed
+    mohammad mohammed muhammad nancy natalie nathan neil nicholas nick nicole nina noah oliver olivia
+    omar oscar pablo pamela patricia patrick paul paula pedro peter phil philip pierre priya rachel
+    rahul raj ralph ramesh raymond rebecca richard rick robert roberto robin roger ron rosa rose roy
+    ruth ryan sam samantha samuel sandra sanjay sara sarah satoshi scott sean sergey shah sharon simon
+    sofia sophie stefan stephanie stephen steve steven stuart sue suresh susan suzanne takashi tanya
+    taylor ted teresa terry thomas tim timothy tina todd tom tony tracy tyler ursula vanessa victor
+    victoria vikram vincent vladimir walter wang wayne wei wendy will william xi yan yuki yusuf zhang
+    zoe
+    """.split()  # noqa: SIM905 - a list of 200 strings is harder to read
+)
+_ORG_ONLY = re.compile(
+    r"\b(shut(s|ting)?( down)?|takes|took|suspends|pauses|disconnects)\b.{0,40}\b(systems?|networks?|"
+    r"services?|offline|"
+    r"operations|production|banking)\b|\bdiscloses?\b|\bnotif(ies|ying)\b|"
+    r"\b(company|manufacturer|maker|retailer|bank|lender|insurer|firm|provider|distributor|operator|vendor|"
+    r"airline|hospital|university|agency|chain|brand|giant|supplier|customers)\b|"
+    # the same in other languages, and data leaks, which people do not have
+    r"\b(empresa|clientes|proveedor|entreprise|clients|Unternehmen|Kunden|Netzwerk|Konzern|azienda|clienti|"
+    r"bedrijf|"
+    r"klanten)\b|\b(cyber-?(attaque|angriff|attacke|aanval|attacco)|ciber-?ataque)|\b(filtraci[oó]n|brecha|"
+    r"fuga|fuite|vols?|vazamento|violazione) de \w+|\bdaten(leck|panne)|"
+    r"\bdatalek",
+    re.I,
+)
+# "<name> data breach exposes ...", "<name> suffers cyberattack": said of organisations, not people
+_HAPPENS_TO_ORG = re.compile(
+    r"^\s*((suffers|hit by|hit with|struck by)\s+)?(an?\s+)?((data|cyber|security|credential|phishing|"
+    r"supply[- ]chain)\s+(breach|"
+    r"incident|attack)|cyber-?attack|ransomware)\b",
+    re.I,
+)
+
+
+def _may_be_a_person(org: str, context: str, rest: str) -> bool:
+    """`rest` is the headline after the name; `context` the whole headline and feed summary."""
+    if org.split()[0].lower().strip(".'") in _GIVEN_NAMES:
+        return True
+    # accounts are hacked, networks are breached: "Hackers breach partner systems at Example Data"
+    if re.search(rf"\b(?i:breach(?:ed)?)\s+(?:\w+\s+){{0,4}}{re.escape(org)}", context):
+        return False
+    return len(org.split()) == 2 and not (_HAPPENS_TO_ORG.match(rest) or _ORG_ONLY.search(context))
+
+
+def _acceptable(org: str, context: str = "", rest: str = "") -> str | None:
     """The organisation name, tidied, or None if it does not look like one."""
     org = org.strip(" -–—:,'")  # noqa: RUF001 - dashes are intended
-    org = re.sub(r"\s+(After|Amid|Following|In|From|Over)$", "", org)  # title-case joining words
-    if _NOT_A_NAME.search(org):
+    org = _NAME_ENDS_AT.sub("", org)
+    org = re.sub(r"'s?(\s+(AI|Cloud|Vibe|Website|Systems))?$", "", org)
+    org = re.sub(r"'s\s+\w+\s+(Sandboxes|Servers|Accounts|Systems)$", "", org)
+    # "Example Testing Environment", "Example-Sandboxes": the organisation, not its system
+    org = re.sub(
+        r"(?:\s+(Testing|Test|Staging|Cloud|Development))?[\s-](Environments?|Sandbox(es)?)$", "", org
+    )
+    org = re.sub(r"^.*\bGiant\s+(?=[A-Z])", "", org)  # "Gaming Giant Example"
+    org = re.sub(r"(\s+(of|for|and|the|de|du|&))+$", "", org)
+    org = languages.DESCRIPTOR.sub("", org)
+    if _NOT_A_NAME.search(org) or _GANGS.match(org) or _INITIALS.match(org):
         return None
     # "Australia's Department of Home Affairs" names the department
     m = re.match(r"^(?P<place>[A-Z]\w+)'s\s+(?P<rest>.+)$", org)
     if m and m["place"].lower() in _COUNTRIES and _ORG_WORDS.search(m["rest"]):
         org = m["rest"]
-    has_org_word = bool(_ORG_WORDS.search(org))
-    if len(org) < 3 or _HONORIFIC.search(org) or (_GENERIC.match(org) and not has_org_word):
+    has_org_word = bool(_ORG_WORDS.search(org) or _ORG_WORDS.search(org.title()))
+    if len(org) < 3 and (not (org.isupper() and org.isalpha()) or org in _NOT_ACRONYMS):
+        return None
+    if _HONORIFIC.search(org) or (_GENERIC.match(org) and not has_org_word):
         return None
     if org.lower() in _COUNTRIES or org.lower() in _COMMON_WORDS:
         return None
-    # A single capitalised word is taken as a brand unless it is a common word. A two-word
-    # name needs an organisation word or a place ("Aldi Australia"), because "First Last" is
-    # how people's names look; a compass point plus a place is a region, not an organisation.
-    local_arm = _PLACE_IN_NAME.search(org) and not _REGIONS.match(org)
-    company = has_org_word or local_arm or _COMPANY_ENDING.search(org)
-    if len(org.split()) == 2 and not company:
+    # A single capitalised word is taken as a brand unless it is a common word. A longer name
+    # needs an organisation word or a place ("Aldi Australia"), or wording that fits only an
+    # organisation, because "First Last" is how people's names look. A compass point plus a
+    # place is a region, not an organisation.
+    if has_org_word or _COMPANY_ENDING.search(org):
+        return org
+    if _REGIONS.match(org):
         return None
-    return org
+    if _PLACE_IN_NAME.search(org) or len(org.split()) == 1:
+        return org
+    return None if _may_be_a_person(org, context, rest) else org
 
 
-def victims_from_headline(headline: str) -> list[str]:
-    """Organisations a headline names as victims, in order. Never a private individual."""
-    text = headline.strip().rstrip(".")
+def organisation_name(name: str, headline: str) -> str | None:
+    """`name`, tidied, if it can be an organisation's. For names a model picked from a headline.
+
+    The model has judged that it is an organisation, so capitals alone do not rule it out; a
+    name that starts with a person's given name is still refused.
+    """
+    return _acceptable(name, f"{headline} (company)")
+
+
+def victims_from_headline(headline: str, body: str = "") -> list[str]:
+    """Organisations a headline names as victims, in order. Never a private individual.
+
+    `body` (the feed's summary) only helps to tell an organisation from a person.
+    """
+    text = _LABEL.sub("", headline.strip().rstrip("."))
     text = text.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
     m = _PLURAL.search(text)
     # "&" is left alone: it is usually part of one name ("Marks & Spencer")
@@ -366,19 +627,108 @@ def victims_from_headline(headline: str) -> list[str]:
     known = [o for o in map(_acceptable, names) if o]
     if known or len(names) > 1:  # keep the names we recognise; never join them into one
         return known
+    context = f"{text}. {body[:600]}"
+    text = _WHAT_IT_IS.sub("", text)
+    if languages.is_incident(text):
+        found = (_acceptable(n, context) for n in languages.names(text))
+        known = [n for n in found if n][:1]
+        if known or not _INCIDENT_EN.search(text):
+            return known
     m = _LOWER_BRAND.search(text)
     if m:
         return [m["org"]]
-    for rx in (_PEOPLE_OF, _STOLEN, _OWN_SHUTDOWN, _LEAD, _AFTER):
-        m = rx.search(text)
-        org = _acceptable(m["org"]) if m else None
-        if org:
+    shapes = [_THEIR_DATA, _PEOPLE_OF, _STOLEN, _OWN_SHUTDOWN, _LEAD, _IN_BREACH, _HACKERS_HIT, _AFTER]
+    if re.match(r"(Hackers?|Attackers?|Intruders?|Cybercriminals|Thieves)\b", text):
+        shapes.insert(0, _HACKERS_HIT)
+    for rx in shapes:
+        for m in rx.finditer(text):
+            rest = text[m.end("org") :]
+            org = _acceptable(m["org"], context, rest)
+            if not org:
+                continue
+            if _REPORTERS.match(org) and _SPEAKS.match(rest) and not _OWN.search(rest):
+                continue
             return [org]
     return []
 
 
+NO_NAME = "no organisation recognised in the headline"
+
+
 def victim_from_headline(headline: str) -> str | None:
     return next(iter(victims_from_headline(headline)), None)
+
+
+# Country words found in organisation names and headlines. Only a hint for the editor: a lead's
+# country never reaches an entry.
+_COUNTRY_WORDS = {
+    "AU": r"Australian?|NSW|Queensland|Victorian|Tasmania\w*|Sydney|Melbourne|Brisbane|Perth|Adelaide",
+    "NZ": r"New Zealand|NZ|Auckland",
+    "GB": r"UK|British|Britain|England|Scottish|Scotland|Wales|Welsh|London",
+    "US": r"US|U\.S\.|American|United States|Texas|Florida|California|Wyoming|Maryland|Rhode Island",
+    "CA": r"Canad(?:a|ian)|Ontario|Quebec|Toronto|B\. ?C\.",
+    "IE": r"Ireland|Irish|Dublin",
+    "IN": r"Indian?|Maharashtra|Punjab|Mumbai|Delhi|Kotak|Bandhan|RBI|SEBI|NSE|BSE|₹",
+    "PK": r"Pakistani?",
+    "SG": r"Singapore\w*",
+    "MY": r"Malaysian?|Penang",
+    "ID": r"Indonesian?",
+    "TH": r"Thai(?:land)?",
+    "VN": r"Vietnam\w*|Việt Nam",
+    "PH": r"Philippines?|Filipino",
+    "HK": r"Hong Kong|HK",
+    "TW": r"Taiwan\w*|台灣",
+    "CN": r"Chin(?:a|ese)",
+    "JP": r"Japan(?:ese)?|JPN|Tokyo|日本",
+    "KR": r"(?:South )?Korean?|Seoul|국내",
+    "DE": r"German(?:y)?|Deutsch\w*|Berlin",
+    "AT": r"Austrian?|Österreich\w*|Wien\w*",
+    "CH": r"Swiss|Switzerland|Schweiz\w*",
+    "FR": r"French|France|Français\w*|Bercy",
+    "ES": r"Spanish|Spain|España|Española?s?|Madrid|Barcelona",
+    "PT": r"Portug\w+",
+    "IT": r"Ital(?:y|ian|ia|iana)",
+    "NL": r"Dutch|Netherlands|Nederland\w*",
+    "BE": r"Belgi(?:um|an|ë|que)",
+    "PL": r"Pol(?:ish|and|ska)",
+    "SE": r"Swed(?:en|ish)",
+    "NO": r"Norw(?:ay|egian)",
+    "DK": r"Danish|Denmark|Copenhagen",
+    "FI": r"Fin(?:land|nish)",
+    "UA": r"Ukrain\w+",
+    "RU": r"Russian?",
+    "IL": r"Israeli?",
+    "AE": r"UAE|Dubai|Abu Dhabi",
+    "SA": r"Saudi",
+    "TR": r"Turk(?:ey|ish)|Türkiye",
+    "ZA": r"South African?",
+    "NG": r"Nigerian?",
+    "KE": r"Kenyan?",
+    "BR": r"Bra[sz]il\w*",
+    "MX": r"Mexic\w+|México",
+    "AR": r"Argentin\w+",
+    "CL": r"Chilean?",
+    "CO": r"Colombian?",
+}
+_COUNTRY_RX = {k: re.compile(rf"(?<!\w)(?:{v})(?!\w)") for k, v in _COUNTRY_WORDS.items()}
+
+
+def country_of(name: str, headline: str = "") -> str | None:
+    """The country the organisation's name points to, else the headline.
+
+    None when neither says, or one points to several. The outlet's own country is no guide: an
+    Australian outlet reports on Google too.
+    """
+    for text in (name, headline):
+        found = [k for k, rx in _COUNTRY_RX.items() if rx.search(text)]
+        if found:
+            return found[0] if len(found) == 1 else None
+    return None
+
+
+def may_name_a_person(headline: str) -> bool:
+    """True when a headline seems to name someone, so that it is not written to a public file."""
+    return any(m[1].lower() in _GIVEN_NAMES for m in re.finditer(r"\b([A-Z][a-z]+)\s+[A-Z][a-z]+", headline))
 
 
 _COMMON_WORDS = {
@@ -398,6 +748,42 @@ _COMMON_WORDS = {
     "suspected",
     "alleged",
     "former",
+    "organizations",
+    "organisations",
+    "bewertungsdienst",
+    "healthcare",
+    "energy",
+    "export",
+    "children",
+    "bank",
+    "dienstleister",
+    "kryptobörse",
+    "south korean",
+    "north korean",
+    "intruder",
+    "intruders",
+    "attackers",
+    "customers",
+    "users",
+    "website",
+    "websites",
+    "banks",
+    "sandboxes",
+    "christmas",
+    "australian",
+    "american",
+    "british",
+    "canadian",
+    "chinese",
+    "french",
+    "german",
+    "indian",
+    "iranian",
+    "italian",
+    "japanese",
+    "korean",
+    "russian",
+    "spanish",
     "hacker",
     "hackers",
     "europe",

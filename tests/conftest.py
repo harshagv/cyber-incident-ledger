@@ -39,6 +39,13 @@ class NetworkBlocked(RuntimeError):
 
 
 @pytest.fixture(autouse=True)
+def not_on_github(monkeypatch):
+    """Runs started by a test must not write to CI's own summary page or call a model."""
+    for name in ("GITHUB_ACTIONS", "GITHUB_STEP_SUMMARY", "ENABLE_AI_TRIAGE", "ENABLE_LLM_SUMMARY"):
+        monkeypatch.delenv(name, raising=False)
+
+
+@pytest.fixture(autouse=True)
 def no_network(monkeypatch):
     """The suite runs offline against fixtures: any real connection or DNS lookup fails loudly."""
 

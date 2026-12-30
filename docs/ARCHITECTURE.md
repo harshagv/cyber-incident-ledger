@@ -5,7 +5,7 @@ flowchart LR
   subgraph S[Sources: config/sources.yaml]
     T1[Tier 1<br/>CISA KEV, NVD, GitHub Advisories, OSV, EPSS,<br/>CISA / ACSC / NCSC-UK / CERT-EU / ENISA / JPCERT,<br/>MITRE ATT&CK]
     T2[Tier 2<br/>HIBP, SEC EDGAR, HHS OCR, VCDB,<br/>Maine AG*, OAIC*, ransomware.live*]
-    T3[Tier 3<br/>news RSS]
+    T3[Tier 3, leads only<br/>news RSS and Atom, GDELT search]
   end
   S --> C[collectors/<br/>fetch → format check → parse]
   C --> E[pipeline/enrich.py<br/>CVSS · EPSS · OSV aliases · ATT&CK actors]
@@ -15,6 +15,10 @@ flowchart LR
   K --> V[pipeline/validate.py<br/>JSON Schema + cross-field rules]
   V -->|ok| W[data/incidents/YYYY/*.yaml<br/>source_health.json · run_report.json]
   V -->|errors| X[abort: nothing written]
+  C -->|news| L[pipeline/review.py<br/>leads for an editor · verification level]
+  C -->|turned away| J[pipeline/rejections.py<br/>reason for every report not listed]
+  L --> J
+  C --> M[pipeline/metrics.py<br/>counts · warnings · run history]
   W --> R[render: INCIDENTS.md · incidents.json · feed.xml]
   R --> G[commit as github-actions bot]
   G --> P[deploy-pages: Astro + Pagefind → GitHub Pages]
@@ -38,13 +42,25 @@ Candidates carry a **role**:
 |------|----------------------|---------|
 | `primary` | yes, if it meets a criterion | KEV, GitHub Advisories, government feeds (active campaigns), HIBP, SEC, HHS |
 | `corroboration` | no; adds a source to a matching entry | VCDB, ENISA, government items that only mention CVEs, ransomware.live |
-| `discovery` | never; adds a link to a matching entry, or becomes a lead on the [review list](#review-list) | news RSS |
+| `discovery` | never; adds a link to a matching entry, or becomes a lead on the [review list](#review-list) | news feeds |
+| `discovery`, lead only | never; becomes a lead and is not kept as a source | GDELT search, the optional AI second look |
 
 Article text and feed descriptions are read in memory for signals (CVE ids, record counts, outage words, nation-state wording) and then discarded. Summaries are generated from templates.
 
+### Discovery
+
+Finding an incident and proving it are separate steps. Discovery is broad and asserts nothing; verification is strict and unchanged.
+
+1. **Collect.** News feeds in several languages, plus three searches of [GDELT](https://www.gdeltproject.org/), which indexes news worldwide. A feed holds only its newest items, so a collector reads older pages (`max_pages`) until it reaches the source's last successful run, and warns when it cannot. GDELT often refuses requests, so it is an extra and never a dependency.
+2. **Extract.** `collectors/signals.py` and `collectors/languages.py` decide whether a report is about an incident and which organisation it names, with wording for about 18 languages. They also note how it happened (third party, stolen credentials, social engineering, precautionary shutdown), a country, and any link to the organisation's or a regulator's own page. People are never named.
+3. **List or log.** Every report about an incident at a named organisation goes on the review list, including those that suggest no criterion. Everything else goes to `data/rejected_leads.json` with the stage and reason: no organisation recognised, rejected by an editor, expired, and so on. Reports that are not about an incident are only counted.
+4. **Second look (optional, off by default).** See [below](#optional-ai-second-look).
+
+`python -m pipeline.rejections` prints the log. Rows are kept for 14 days. A headline is kept only where the outlet's terms allow it and it does not seem to name a person.
+
 ### Review list
 
-News never creates an entry. `pipeline/review.py` keeps `data/review_list.json`: leads from the news for an editor to check against an official source. A report is listed when it describes an incident and at least one of these holds:
+News never creates an entry. `pipeline/review.py` keeps `data/review_list.json`: leads from the news for an editor to check against an official source. Every report about an incident at a named organisation is listed. `check` names the criteria that the report hints at, and is empty when it hints at none:
 
 | Reason | Criterion to check |
 |--------|--------------------|
@@ -57,13 +73,15 @@ News never creates an entry. `pipeline/review.py` keeps `data/review_list.json`:
 
 **Origins.** `origin_of()` in `collectors/signals.py` reads the headline and feed summary for what a report relies on: the organisation's own statement, an attacker's claim, another outlet's reporting, or not stated. Reports with the same basis count as one origin, so `separate_origins` is an upper limit. It only sets the order: unchecked leads first, then those where the organisation has spoken, then by origins and date. `figures_differ` marks leads where outlets give different numbers.
 
-**Decisions.** `python -m pipeline.review` prints the list, and `python -m pipeline.review decide <id> <decision> --reason "..."` records what an editor found in `data/review_decisions.yaml`:
+**Verification.** Each lead carries one of four levels, which order the list and never remove a lead: an official page is linked; confirmed by the organisation, according to a report; reported; or claimed by an attacker only. After each run the workflow's `alert` job (`pipeline/lead_alert.py`) keeps one GitHub issue, labelled `leads-to-check`, with the unchecked leads that have something to check: an official page, a statement by the organisation, or two separate origins.
+
+**Decisions.** `python -m pipeline.review` prints the list, and `python -m pipeline.review decide <id> <decision> --reason "..."` records what an editor found in `data/review_decisions.yaml`. Add `--organisation "Name"` to record a lead found by hand that no source carried:
 
 | Decision | Effect |
 |----------|--------|
 | `added` | Needs the entry and an official source that the entry cites. The lead leaves the list. |
 | `rejected` | The lead leaves the list. It returns if a later report suggests a criterion that was not considered, or is dated more than 30 days after the check. |
-| `waiting` | Checked, no official source yet. The lead stays, below the unchecked ones. |
+| `waiting` | Checked, but there is nothing official yet, or nothing official that meets a criterion. The lead stays, below the unchecked ones. |
 
 A lead also leaves when an entry for the organisation exists, or 60 days after its last report. The file holds links and derived facts only.
 
@@ -112,9 +130,16 @@ Primary records are processed by tier, then oldest first. A primary record that 
 - every Tier 1 source that ran has failed (exit 2), or
 - any created or updated entry fails validation (exit 3).
 
-## Failing sources
+## Failing sources and thin runs
 
-A source that stops working leaves a blind spot without breaking the run. `data/source_health.json` counts how many runs in a row each source has failed or been skipped. After each run, the workflow's `alert` job (`pipeline/health_alert.py`) opens or updates one GitHub issue, labelled `source-failing`, when a Tier 1 or Tier 2 source reaches three in a row (about six days), and closes it when they all recover.
+A source that stops working leaves a blind spot without breaking the run. `data/source_health.json` counts how many runs in a row each source has failed or been skipped. After each run, the workflow's `alert` job (`pipeline/health_alert.py`) opens or updates one GitHub issue, labelled `source-failing`, when any source reaches three in a row (three days), and closes it when they all recover.
+
+A green run does not prove that discovery worked, so `pipeline/metrics.py` marks each one `complete` or `partial` and writes warnings and a table to the run's page on GitHub. It warns when:
+
+- a source failed or was skipped, a feed does not reach back to the last run, or a search was cut short;
+- a source, all news together or the number of incident reports is below 40% of the median of the last ten runs (needs at least three earlier runs);
+- more than 30 hours passed since the last run;
+- the optional AI second look failed.
 
 ## Outputs of a run
 
@@ -123,10 +148,12 @@ A source that stops working leaves a blind spot without breaking the run. `data/
 | `data/incidents/YYYY/<id>.yaml` | one file per incident |
 | `data/merge_log.jsonl` | append-only log of creates, merges, upgrades, renames |
 | `data/source_health.json` | per-source status, error, item counts, bytes and timing, plus how many runs in a row each has failed and when it last worked |
-| `data/run_report.json` | created and updated ids, per-source counts, exclusions with reasons, news that joined an entry late, the leads to check, and the commit message |
+| `data/run_report.json` | created and updated ids, per-source counts, exclusions with reasons, news that joined an entry late, the leads to check, the run's metrics, and the commit message |
 | `data/news_pending.json` | news reports that match no entry yet, kept for 14 days so they can attach if an official source creates one; link and derived facts only |
 | `data/review_list.json` | leads an editor should check against an official source (see [Review list](#review-list)) |
-| `data/.last_run` | UTC timestamp of the last successful run (read by the 2-day gate) |
+| `data/rejected_leads.json` | reports about an incident that did not become a lead, with the reason, kept for 14 days |
+| `data/run_history.json` | metrics of the last 90 runs: sources read, failed and incomplete, items, candidates, rejections by reason, duplicates, new entries, requests, retries, duration and warnings |
+| `data/.last_run` | UTC timestamp of the last successful run (read by the 12-hour gate, which stops a second run on the same day) |
 
 After a successful run, `pipeline/render.py` regenerates the published files from the dataset. It runs automatically at the end of `python -m pipeline.run` (skip it with `--no-render`) and can be run alone with `python -m pipeline.render`. Settings live in `config/ledger.yaml`.
 
@@ -155,6 +182,18 @@ Off by default. With the repository variable `ENABLE_LLM_SUMMARY=true` and the s
   words with the advisory. The entry must still validate afterwards.
 - On any failure the deterministic template summary stays. At most 25 calls are made per run,
   and `run_report.json` records the outcome counts under `llm_summary`.
+
+## Optional AI second look
+
+Off by default. With the repository variable `ENABLE_AI_TRIAGE=true` and the secret `ANTHROPIC_API_KEY`, `pipeline/triage.py` shows a model the headlines that were turned away because no organisation was recognised, at most 240 a run in four calls. It can only add leads:
+
+- headlines are passed as delimited data, with no tools, and the answer must match a JSON schema;
+- a name counts only if it appears word for word in that headline and passes the same checks as any other name, including the one for people;
+- the result is a lead like any other, never an entry or a source, and a failed call changes nothing except a warning.
+
+## Regression cases
+
+`tests/fixtures/missed_incidents.yaml` holds the incidents that the ledger missed in December 2026, and reports it once dropped without a trace. `tests/test_missed_incidents.py` runs them through the real collectors and fails if one stops being found. [MISSED_INCIDENTS.md](MISSED_INCIDENTS.md) explains each miss. When another incident is missed, add a case there with its cause.
 
 ## Website
 

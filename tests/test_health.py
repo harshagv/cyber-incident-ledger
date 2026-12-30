@@ -46,7 +46,7 @@ def row(name, tier, status, n, error="boom"):
     }
 
 
-def test_only_official_sources_failing_three_times_are_reported():
+def test_sources_failing_three_times_are_reported_official_ones_first():
     rows = [
         row("acsc", 1, "failed", 4),
         row("sec_edgar", 2, "skipped", 3),
@@ -55,7 +55,11 @@ def test_only_official_sources_failing_three_times_are_reported():
         row("hibp", 2, "ok", 0),
         {"source": "off", "tier": 1, "status": "disabled"},
     ]
-    assert [r["source"] for r in health_alert.failing({"sources": rows})] == ["acsc", "sec_edgar"]
+    assert [r["source"] for r in health_alert.failing({"sources": rows})] == [
+        "acsc",
+        "sec_edgar",
+        "itnews",
+    ]
 
 
 def test_alert_writes_the_issue_and_the_count(tmp_path, monkeypatch):

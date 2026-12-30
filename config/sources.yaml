@@ -16,6 +16,10 @@
 #   key_env       name of the environment variable / GitHub secret, if any
 #   enabled       false turns the source off; disabled_reason says why
 #   terms_url     where the terms of use live
+#   general_news  true: covers more than security, so only reports of an incident are read
+#   store_headline  false: keep the link and derived facts, never the headline
+#   max_pages     older feed pages to read when the first does not reach the last run
+#   page_param    query parameter that selects an older page (default: paged)
 #   probe         result of the last manual endpoint check (the pipeline writes
 #                 live results to data/source_health.json on every run)
 #
@@ -395,6 +399,7 @@ sources:
     parser: collectors.news_rss
     role: discovery
     criteria: []
+    max_pages: 4
     rate_limit: { requests: 1, per_seconds: 10 }
     needs_key: false
     enabled: true
@@ -440,6 +445,7 @@ sources:
     parser: collectors.news_rss
     role: discovery
     criteria: []
+    max_pages: 4
     rate_limit: { requests: 1, per_seconds: 10 }
     needs_key: false
     enabled: true
@@ -491,6 +497,7 @@ sources:
     parser: collectors.news_rss
     role: discovery
     criteria: []
+    max_pages: 4
     region: AU
     general_news: true
     rate_limit: { requests: 1, per_seconds: 10 }
@@ -498,3 +505,220 @@ sources:
     enabled: true
     terms_url: https://mysecuritymarketplace.com/terms-conditions/  # the terms its site links to; they do not restrict feeds
     probe: { date: 2026-12-22, result: "200 application/rss+xml; robots.txt allows it" }
+
+  # Security outlets added on 30 December 2026, after a review of incidents the ledger missed, for
+  # wider and non-English coverage. Where an outlet publishes no terms of use, or reserves reuse,
+  # only the link and derived facts are kept.
+  - name: help_net_security
+    title: Help Net Security
+    tier: 3
+    url: https://www.helpnetsecurity.com/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    max_pages: 4
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.helpnetsecurity.com/about-us/  # no terms of use published: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: security_affairs
+    title: Security Affairs
+    tier: 3
+    url: https://securityaffairs.com/feed
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    max_pages: 4
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://securityaffairs.com/extended-cookie-policy  # no terms of use published: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: cyberscoop
+    title: CyberScoop
+    tier: 3
+    url: https://cyberscoop.com/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    max_pages: 4
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://cyberscoop.com/about/  # no terms of use published: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: heise_security
+    title: heise Security (German)
+    tier: 3
+    url: https://www.heise.de/security/feed.xml
+    type: rss
+    format: atom
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.heise.de/news-extern/news.html  # lets other sites use its feed headlines with active links
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: security_nl
+    title: Security.NL (Dutch)
+    tier: 3
+    url: https://www.security.nl/rss/headlines.xml
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.security.nl/about  # no terms of use published: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: next_ink
+    title: Next (French)
+    tier: 3
+    url: https://next.ink/feed/free
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://next.ink/mentions-legales-et-contact/  # feed offered to readers: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: zataz
+    title: ZATAZ (French)
+    tier: 3
+    url: https://www.zataz.com/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    max_pages: 4
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.zataz.com/mentions-legales/  # no reproduction: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: escudo_digital
+    title: Escudo Digital (Spanish)
+    tier: 3
+    url: https://www.escudodigital.com/rss/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    max_pages: 4
+    page_param: page
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.escudodigital.com/aviso-legal  # no reproduction: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: security_next
+    title: Security NEXT (Japanese)
+    tier: 3
+    url: https://www.security-next.com/feed
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.security-next.com/copyright  # no reproduction: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  - name: convergencia_digital
+    title: Convergência Digital (Portuguese)
+    tier: 3
+    url: https://convergenciadigital.com.br/feed/
+    type: rss
+    format: rss
+    parser: collectors.news_rss
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    max_pages: 4
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://convergenciadigital.com.br/politica-de-privacidade-2/  # no reproduction: link and derived facts only
+    probe: { date: 2026-12-30, result: "200; robots.txt allows it" }
+
+  # The only source that is searched rather than read from start to finish. It finds local and
+  # regional reports in about 65 languages. Its results are leads only and never become a source of
+  # an entry. It often refuses requests, so the run never depends on it.
+  - name: gdelt
+    title: GDELT news search
+    tier: 3
+    url: https://api.gdeltproject.org/api/v2/doc/doc
+    type: json-api
+    format: json
+    parser: collectors.gdelt
+    role: discovery
+    criteria: []
+    general_news: true
+    store_headline: false
+    backoff_base_seconds: 15
+    rate_limit: { requests: 1, per_seconds: 8 }  # it asks for at most one every 5 seconds
+    needs_key: false
+    enabled: true
+    terms_url: https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/  # open API, credited to the GDELT Project
+    probe: { date: 2026-12-30, result: "200 application/json, after several 429 refusals" }
+
+# Outlets that were read and are not used, so that nobody has to check them again and the gaps
+# they leave are on record. Listed in docs/SOURCES.md.
+not_used:
+  - { name: "The Guardian", why: "terms do not allow automated collection" }
+  - { name: "The Straits Times and CNA", why: "terms do not allow automated collection" }
+  - { name: "Infosecurity Magazine", why: "terms forbid robots that index continuously" }
+  - { name: "The Register", why: "terms do not allow automated collection" }
+  - { name: "TechCrunch", why: "terms do not allow robots" }
+  - { name: "Business Standard, GlobeNewswire, CSO Online and ARN", why: "terms or robots.txt do not allow it" }
+  - { name: "SecurityBrief (TechDay)", why: "terms forbid automated collection and datasets" }
+  - { name: "Le Monde Informatique", why: "terms allow personal use only" }
+  - { name: "BitLife Media", why: "terms forbid any reuse" }
+  - { name: "ETCISO", why: "terms on automated requests are doubtful" }
+  - { name: "ASX announcements", why: "terms forbid automated access; needs a check by hand" }
+  - { name: "NSE and BSE announcements (India)", why: "no feed answered our client; needs a check by hand" }
+  - { name: "Cyber Daily", why: "its feed had not been updated for 13 days" }

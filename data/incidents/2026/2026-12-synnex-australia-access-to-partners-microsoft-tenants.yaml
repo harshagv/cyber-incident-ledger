@@ -1,0 +1,35 @@
+id: 2026-12-synnex-australia-access-to-partners-microsoft-tenants
+title: Synnex Australia access to partners' Microsoft tenants
+date_disclosed: '2026-12-27'
+date_occurred: '2026-12-27'
+date_precision: day
+victims:
+- name: Synnex Australia
+  sector: technology
+  country_iso2: AU
+incident_types:
+- supply-chain
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  An unauthorised party used a sign-in that the distributor uses to administer its partners' Microsoft
+  services, and reached some customer tenants. Security firm Huntress saw it obtain Azure tokens in at
+  least 426 tenants. Synnex removed its delegated access for all partners.
+severity: notable
+status: confirmed
+criteria_met:
+- C4
+sources:
+- name: Synnex Australia security update (29 December 2026)
+  url: https://www.synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security/
+  tier: 2
+  kind: victim-statement
+  retrieved_at: '2026-12-30T06:11:00Z'
+- name: Huntress support article on the Synnex incident
+  url: https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability
+  tier: 2
+  kind: vendor-research
+  retrieved_at: '2026-12-30T06:11:00Z'
+first_seen: '2026-12-30T06:11:00Z'
+last_updated: '2026-12-30T06:11:00Z'

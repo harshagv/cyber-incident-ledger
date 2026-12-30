@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by hand in the shape of the real Atom feed. Organisations are invented. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+<id>urn:uuid:00000000-0000-4000-8000-000000000001</id><title>heise security News</title><updated>2026-12-16T17:00:00.000Z</updated>
+<entry><title type="html"><![CDATA[Cyberangriff auf Beispiel Werke: Netzwerk vorsorglich abgeschaltet]]></title><id>urn:bid:1</id><link href="https://www.heise.de/news/Beispiel-Werke-1.html"/><updated>2026-12-16T17:00:00.000Z</updated><summary type="html"><![CDATA[Das Unternehmen hat seine Kunden informiert.]]></summary></entry>
+<entry><title type="html"><![CDATA[Neue Version der Bürosoftware erschienen]]></title><id>urn:bid:2</id><link href="https://www.heise.de/news/Buerosoftware-2.html"/><updated>2026-12-16T16:00:00.000Z</updated><summary type="html"><![CDATA[Die Version behebt Fehler.]]></summary></entry>
+</feed>

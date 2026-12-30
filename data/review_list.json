@@ -1,6 +1,6 @@
 {
   "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
-  "generated_at": "2026-12-29T02:32:01Z",
+  "generated_at": "2026-12-30T06:12:11Z",
   "kept_days": 60,
   "items": [
     {
@@ -8,12 +8,15 @@
       "organisation": "Yazio",
       "first_reported": "2026-12-21",
       "last_reported": "2026-12-22",
+      "country": null,
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -30,6 +33,7 @@
           "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 2,
       "figures_differ": false
     },
@@ -38,12 +42,15 @@
       "organisation": "AMP Bank",
       "first_reported": "2026-12-18",
       "last_reported": "2026-12-18",
+      "country": null,
       "check": [
         "C7"
       ],
       "reasons": [
         "no official source for AU can be read automatically"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -60,6 +67,7 @@
           "url": "https://australiancybersecuritymagazine.com.au/amp-bank-confirms-cyber-breach-exposing-personal-data-of-nearly-5000-individuals/"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 2,
       "figures_differ": false
     },
@@ -68,12 +76,15 @@
       "organisation": "KFC Japan",
       "first_reported": "2026-12-24",
       "last_reported": "2026-12-24",
+      "country": "JP",
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "the organisation's own statement",
@@ -83,6 +94,7 @@
           "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -91,12 +103,15 @@
       "organisation": "Organisation not recognised (see the report)",
       "first_reported": "2026-12-24",
       "last_reported": "2026-12-24",
+      "country": null,
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "the organisation's own statement",
@@ -106,6 +121,7 @@
           "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -114,12 +130,15 @@
       "organisation": "Casio",
       "first_reported": "2026-12-23",
       "last_reported": "2026-12-23",
+      "country": null,
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "the organisation's own statement",
@@ -129,6 +148,7 @@
           "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -137,12 +157,15 @@
       "organisation": "Sompo Japan",
       "first_reported": "2026-12-23",
       "last_reported": "2026-12-23",
+      "country": "JP",
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "the organisation's own statement",
@@ -152,6 +175,7 @@
           "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -160,12 +184,15 @@
       "organisation": "Sompo",
       "first_reported": "2026-12-22",
       "last_reported": "2026-12-22",
+      "country": null,
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "the organisation's own statement",
@@ -175,6 +202,7 @@
           "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -183,12 +211,15 @@
       "organisation": "Kmart",
       "first_reported": "2026-12-20",
       "last_reported": "2026-12-20",
+      "country": null,
       "check": [
         "C7"
       ],
       "reasons": [
         "no official source for AU can be read automatically"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "the organisation's own statement",
@@ -198,29 +229,7 @@
           "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219"
         }
       ],
-      "separate_origins": 1,
-      "figures_differ": false
-    },
-    {
-      "id": "nsw-police",
-      "organisation": "NSW Police",
-      "first_reported": "2026-12-16",
-      "last_reported": "2026-12-16",
-      "check": [
-        "C7"
-      ],
-      "reasons": [
-        "no official source for AU can be read automatically"
-      ],
-      "reports": [
-        {
-          "origin": "the organisation's own statement",
-          "records_claimed": null,
-          "outlet": "Australian Cyber Security Magazine",
-          "date": "2026-12-16",
-          "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/"
-        }
-      ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -229,12 +238,15 @@
       "organisation": "Attorney-General's Department",
       "first_reported": "2026-12-11",
       "last_reported": "2026-12-11",
+      "country": null,
       "check": [
         "C10"
       ],
       "reasons": [
         "the organisation looks like a government body"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "the organisation's own statement",
@@ -244,6 +256,7 @@
           "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -252,12 +265,15 @@
       "organisation": "Singapore Health Group",
       "first_reported": "2026-12-24",
       "last_reported": "2026-12-24",
+      "country": "SG",
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -267,6 +283,7 @@
           "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/"
         }
       ],
+      "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -275,12 +292,15 @@
       "organisation": "HMRC",
       "first_reported": "2026-12-22",
       "last_reported": "2026-12-22",
+      "country": null,
       "check": [
         "C7"
       ],
       "reasons": [
         "the report mentions a regulator or a market announcement"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -290,6 +310,7 @@
           "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/"
         }
       ],
+      "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -298,12 +319,15 @@
       "organisation": "Konami",
       "first_reported": "2026-12-19",
       "last_reported": "2026-12-19",
+      "country": null,
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -313,6 +337,7 @@
           "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
         }
       ],
+      "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -321,12 +346,15 @@
       "organisation": "Organisation not recognised (see the report)",
       "first_reported": "2026-12-18",
       "last_reported": "2026-12-18",
+      "country": null,
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -336,6 +364,7 @@
           "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
         }
       ],
+      "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -344,12 +373,15 @@
       "organisation": "Quest Diagnostics",
       "first_reported": "2026-12-18",
       "last_reported": "2026-12-18",
+      "country": null,
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -359,6 +391,7 @@
           "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
         }
       ],
+      "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -367,12 +400,15 @@
       "organisation": "NAB",
       "first_reported": "2026-12-10",
       "last_reported": "2026-12-10",
+      "country": null,
       "check": [
         "C7"
       ],
       "reasons": [
         "no official source for AU can be read automatically"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -382,6 +418,7 @@
           "url": "https://australiancybersecuritymagazine.com.au/nab-hit-by-cyberattack-as-australian-banks-face-heightened-cyber-threats/"
         }
       ],
+      "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -390,12 +427,15 @@
       "organisation": "Organisation not recognised (see the report)",
       "first_reported": "2026-12-02",
       "last_reported": "2026-12-02",
+      "country": null,
       "check": [
         "C1"
       ],
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "not stated",
@@ -405,6 +445,7 @@
           "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
         }
       ],
+      "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -413,12 +454,15 @@
       "organisation": "Aldi Australia",
       "first_reported": "2026-12-20",
       "last_reported": "2026-12-20",
+      "country": "AU",
       "check": [
         "C7"
       ],
       "reasons": [
         "no official source for AU can be read automatically"
       ],
+      "how": [],
+      "official_pages": [],
       "reports": [
         {
           "origin": "the organisation's own statement",
@@ -428,12 +472,45 @@
           "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219"
         }
       ],
+      "verification": "confirmed by the organisation, according to a report",
       "separate_origins": 1,
       "figures_differ": false,
       "last_check": {
         "decision": "waiting",
         "checked_on": "2026-12-22",
         "reason": "The company confirmed an incident to the media on 19 December. No filing, notice on its own site or stated data loss was found."
+      }
+    },
+    {
+      "id": "nsw-police",
+      "organisation": "NSW Police",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "country": "AU",
+      "check": [
+        "C7"
+      ],
+      "reasons": [
+        "no official source for AU can be read automatically"
+      ],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "outlet": "Australian Cyber Security Magazine",
+          "date": "2026-12-16",
+          "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/"
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false,
+      "last_check": {
+        "decision": "waiting",
+        "checked_on": "2026-12-30",
+        "reason": "The force confirmed to the media on 16 December that a third-party provider was involved and took online services offline. No notice on an official site was found, and C10 covers national bodies only."
       }
     }
   ]

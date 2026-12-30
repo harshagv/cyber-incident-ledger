@@ -4,12 +4,19 @@
     python -m pipeline.review decide amp-bank rejected --reason "..."
     python -m pipeline.review decide coles waiting --reason "..."
     python -m pipeline.review decide coles added --entry <entry id> --reason "..."
+    python -m pipeline.review decide example waiting --organisation "Example Ltd" --reason "..."
 
 News finds incidents; it never proves them, supplies their facts or creates an entry, however
-many outlets carry the story. A report about an incident that may meet a criterion goes to
-data/review_list.json. An editor looks for the filing, the organisation's own notice or the
+many outlets carry the story. Every report about an incident at a named organisation goes to
+data/review_list.json, whether or not it hints at a criterion: finding an incident and judging
+it are separate steps. An editor looks for the filing, the organisation's own notice or the
 government statement, and adds an entry from that. One report is enough to be listed, because
 being listed asserts nothing.
+
+`verification` says how far a lead has got: an official page is linked, the organisation has
+spoken, it is reported, or there is only an attacker's claim. It orders the list and never
+removes a lead. A lead found by hand that no source carried can be recorded with --organisation,
+so that the decision is kept and a later report does not start again from nothing.
 
 Outlets that repeat one statement, or one attacker's claim, count as one origin. The count only
 sets the order of the list.
@@ -19,7 +26,8 @@ Decisions are kept in data/review_decisions.yaml:
 * added     an entry now covers it, citing an official source;
 * rejected  it does not qualify. It comes back if a later report suggests a criterion that was
             not considered, or is dated more than FOLLOW_UP_DAYS after the check;
-* waiting   checked, no official source yet. It stays listed, below the unchecked leads.
+* waiting   checked, but nothing official yet, or nothing official that meets a criterion. It stays
+            listed, below the unchecked leads.
 
 An organisation also leaves the list when an entry for it exists, or LISTED_DAYS after its
 last report.
@@ -37,7 +45,7 @@ from pathlib import Path
 import yaml
 
 from collectors.base import Candidate, safe_url
-from collectors.signals import NOT_STATED, STATEMENT
+from collectors.signals import ATTACKER, NO_NAME, NOT_STATED, STATEMENT, country_of
 
 from . import criteria, store
 from .dedupe import FOLLOW_UP_DAYS, VICTIM_THRESHOLD, victim_similarity
@@ -47,8 +55,15 @@ REVIEW_LIST = "review_list.json"
 DECISIONS = "review_decisions.yaml"
 OUTCOMES = ("added", "rejected", "waiting")
 LISTED_DAYS = 60
-MAX_ITEMS = 200
+MAX_ITEMS = 600
 MAX_REPORTS = 5
+OFFICIAL, CONFIRMED, REPORTED, CLAIMED = (
+    "official page linked",
+    "confirmed by the organisation, according to a report",
+    "reported",
+    "attacker's claim only",
+)
+VERIFICATION = (OFFICIAL, CONFIRMED, REPORTED, CLAIMED)  # strongest first
 LARGE = 1_000_000
 UNNAMED = "Organisation not recognised (see the report)"
 DISCLAIMER = (
@@ -64,6 +79,11 @@ _GOVERNMENT = re.compile(
 
 def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:80]
+
+
+def lead_id(name: str) -> str:
+    """The id of an organisation's lead. A name with no Latin letters gets a stable code."""
+    return _slug(norm_name(name)) or _slug(name) or "org-" + hashlib.sha256(name.encode()).hexdigest()[:8]
 
 
 def _by_number(checks) -> list[str]:
@@ -88,6 +108,16 @@ def reasons(c: Candidate, name: str | None) -> tuple[list[str], list[str]]:
         elif s.get("region"):
             found.append(("C7", f"no official source for {s['region']} can be read automatically"))
     return [why for _, why in found], _by_number(check for check, _ in found)
+
+
+def verification(item: dict) -> str:
+    """How far a lead is verified, from what its reports say. Never proof: an editor decides."""
+    origins = {r.get("origin", NOT_STATED) for r in item["reports"]}
+    if item.get("official_pages"):
+        return OFFICIAL
+    if STATEMENT in origins:
+        return CONFIRMED
+    return CLAIMED if origins == {ATTACKER} else REPORTED
 
 
 def separate_origins(reports: list[dict]) -> int:
@@ -180,17 +210,13 @@ def _settled(d: dict | None, day: str, check: list[str]) -> bool:
 # --------------------------------------------------------------------------- the list
 
 
-def _add(items: dict[str, dict], c: Candidate, name: str | None) -> None:
+def _add(items: dict[str, dict], c: Candidate, name: str | None) -> bool:
+    """List a report. False when it names no organisation and gives no other reason to look."""
     why, check = reasons(c, name)
-    if not why:
-        return
+    if not name and not why:
+        return False
     day = c.date_disclosed.isoformat()
-    if name:
-        key = _slug(norm_name(name)) or _slug(name)
-    else:
-        key = "report-" + hashlib.sha256(c.url.encode()).hexdigest()[:8]
-    if not key:
-        return
+    key = lead_id(name) if name else "report-" + hashlib.sha256(c.url.encode()).hexdigest()[:8]
     item = items.setdefault(
         key,
         {
@@ -198,11 +224,20 @@ def _add(items: dict[str, dict], c: Candidate, name: str | None) -> None:
             "organisation": name or UNNAMED,
             "first_reported": day,
             "last_reported": day,
+            "country": None,
             "check": [],
             "reasons": [],
+            "how": [],
+            "official_pages": [],
             "reports": [],
         },
     )
+    country = next((v.get("country_iso2") for v in c.victims if v["name"] == name), None)
+    item["country"] = item["country"] or country or c.signals.get("country")
+    item["how"] = sorted({*item["how"], *(c.signals.get("how") or [])})
+    page = safe_url(c.signals.get("official_url"))
+    if page and page not in item["official_pages"]:
+        item["official_pages"] = [*item["official_pages"], page][:3]
     item["first_reported"] = min(item["first_reported"], day)
     item["last_reported"] = max(item["last_reported"], day)
     item["check"] = _by_number([*item["check"], *check])
@@ -217,6 +252,7 @@ def _add(items: dict[str, dict], c: Candidate, name: str | None) -> None:
                 "records_claimed": c.signals.get("records_claimed"),
             }
         )
+    return True
 
 
 def _carry(previous: dict | None) -> dict[str, dict]:
@@ -229,8 +265,11 @@ def _carry(previous: dict | None) -> dict[str, dict]:
                 "organisation": row["organisation"],
                 "first_reported": row["first_reported"],
                 "last_reported": row["last_reported"],
+                "country": row.get("country") or country_of(row["organisation"]),
                 "check": _by_number(row["check"]),
                 "reasons": list(row["reasons"]),
+                "how": list(row.get("how") or []),
+                "official_pages": [u for u in map(safe_url, row.get("official_pages") or []) if u],
                 "reports": [
                     {"origin": NOT_STATED, "records_claimed": None, **r} for r in row["reports"] if r["url"]
                 ],
@@ -246,29 +285,67 @@ def update(
     entries: dict[str, dict],
     now: datetime,
     decisions: dict[str, dict] | None = None,
+    dropped: list[dict] | None = None,
 ) -> dict:
-    """The new review list: what was listed, plus these reports, minus what is settled."""
+    """The new review list: what was listed, plus these reports, minus what is settled.
+
+    Leads that leave the list without an entry are added to `dropped`, with the reason.
+    """
     decisions = decisions or {}
+    dropped = [] if dropped is None else dropped
+
+    def drop(item: dict, reason: str) -> None:
+        dropped.extend(
+            {
+                "source": r["outlet"] or "unknown",
+                "url": r["url"],
+                "date": r["date"],
+                "organisation": None if item["organisation"] == UNNAMED else item["organisation"],
+                "stage": "review",
+                "reason": reason,
+            }
+            for r in item["reports"]
+        )
+
     items = _carry(previous)
     for c in reports:
-        s = c.signals
-        about_incident = s.get("incident") or (c.records_affected or 0) >= LARGE
-        if c.kind != "news" or c.role != "discovery" or not about_incident:
+        if c.kind != "news" or c.role != "discovery":
             continue
-        for name in [v["name"] for v in c.victims] or [None]:
-            _add(items, c, name)
+        about_incident = c.signals.get("incident") or (c.records_affected or 0) >= LARGE
+        names = [v["name"] for v in c.victims] or [None]
+        if about_incident and all([_add(items, c, name) for name in names]):
+            continue
+        dropped.append(
+            {
+                "source": c.source,
+                "url": c.url,
+                "date": c.date_disclosed.isoformat(),
+                "headline": c.signals.get("headline"),
+                "organisation": names[0],
+                "stage": "extraction",
+                "reason": NO_NAME if about_incident else "the headline describes no incident",
+            }
+        )
 
     oldest = (now - timedelta(days=LISTED_DAYS)).date().isoformat()
     known = {s["url"] for inc in entries.values() for s in inc.get("sources", [])}
     kept = []
     for i in items.values():
         d = decisions.get(i["id"])
-        if i["last_reported"] < oldest or _settled(d, i["last_reported"], i["check"]):
+        if i["last_reported"] < oldest:
+            drop(i, f"no official source found in {LISTED_DAYS} days")
+            continue
+        if _settled(d, i["last_reported"], i["check"]):
+            if d["decision"] == "rejected":
+                drop(i, "an editor turned it down (data/review_decisions.yaml)")
             continue
         if any(r["url"] in known for r in i["reports"]) and i["organisation"] == UNNAMED:
             continue
         if _covered(i["organisation"], date.fromisoformat(i["last_reported"]), entries):
             continue
+        if d and d.get("official_url") and d["official_url"] not in i["official_pages"]:
+            i["official_pages"] = [d["official_url"], *i["official_pages"]][:3]
+        i["verification"] = verification(i)
         i["separate_origins"] = separate_origins(i["reports"])
         i["figures_differ"] = _figures_differ(i["reports"])
         if d:  # waiting, or back on the list after a rejection
@@ -278,17 +355,20 @@ def update(
                 "reason": d["reason"],
             }
         kept.append(i)
-    # unchecked first, then those whose organisation has spoken, then by separate origins and date
+    # unchecked first, then the best verified, then a hint of a criterion, separate origins and date
     kept.sort(key=lambda i: i["organisation"].lower())
     kept.sort(
         key=lambda i: (
             i.get("last_check", {}).get("decision") != "waiting",
-            any(r["origin"] == STATEMENT for r in i["reports"]),
+            -VERIFICATION.index(i["verification"]),
+            bool(i["check"]),
             i["separate_origins"],
             i["last_reported"],
         ),
         reverse=True,
     )
+    for i in kept[MAX_ITEMS:]:
+        drop(i, f"the review list is full ({MAX_ITEMS} leads)")
     return {
         "disclaimer": DISCLAIMER,
         "generated_at": iso(now),
@@ -302,8 +382,12 @@ def update(
 
 def _show(listed: dict) -> None:
     for i in listed["items"]:
-        print(f"{i['id']}  {i['organisation']}: check {', '.join(i['check'])}")
-        print(f"    {'; '.join(i['reasons'])}")
+        where = f" ({i['country']})" if i.get("country") else ""
+        print(f"{i['id']}  {i['organisation']}{where}: {i['verification']}")
+        print(f"    check {', '.join(i['check']) or 'every criterion: the reports hint at none'}")
+        for detail in (i["reasons"], i["how"], i["official_pages"]):
+            if detail:
+                print(f"    {'; '.join(detail)}")
         print(f"    at most {i['separate_origins']} separate origin(s), last reported {i['last_reported']}")
         if i["figures_differ"]:
             print("    outlets give different figures: take the number from the official source")
@@ -324,6 +408,7 @@ def main(argv: list[str] | None = None) -> int:
     dec.add_argument("decision", choices=OUTCOMES)
     dec.add_argument("--reason", required=True, help="what was checked and found")
     dec.add_argument("--entry", help="id of the entry that covers it (added)")
+    dec.add_argument("--organisation", help="name of a lead found by hand, which no source carried")
     dec.add_argument("--official-url", help="official source; taken from the entry when it has one only")
     args = ap.parse_args(argv)
 
@@ -334,6 +419,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     item = next((i for i in listed["items"] if i["id"] == args.id), None)
+    if item is None and args.organisation:
+        if args.id != lead_id(args.organisation):
+            print(f"the id for this organisation is {lead_id(args.organisation)}", file=sys.stderr)
+            return 1
+        item = {"organisation": args.organisation, "check": []}
     if item is None:
         print(f"{args.id} is not on the review list", file=sys.stderr)
         return 1
