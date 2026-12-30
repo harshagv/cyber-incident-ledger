@@ -474,6 +474,12 @@ _NOT_A_NAME = re.compile(
     r"Companies|Firms|Banks))$",
     re.I,
 )
+# "Example Data Breach Investigation: Smith Jones LLP Probes Class Action Claims" is an advert, and
+# the law firm that placed it is not the victim. Law firms are breached too, so the verb decides.
+_LAW_FIRM = re.compile(r"\b(LLP|Law (Firm|Offices?|Group)|Attorneys( at Law)?)$", re.I)
+_SEEKS_CLIENTS = re.compile(r"^\W*(probes?|investigat\w+|announces|files|reminds|encourages|urges)\b", re.I)
+# "Cyberattack targets Hamburg hacker conference": the name is where the event is held
+_EVENT = re.compile(r"^\s+(?:[a-z][\w-]*\s+){0,2}(?:conference|congress|summit|festival)\b")
 # Title-case headlines run the name into the sentence: "Example University Takes Systems Offline"
 _NAME_ENDS_AT = re.compile(
     r"(?:^|\s+)(?:Takes?|Taken|Taking|Took|Hits?|Behind|Stolen|Stole|Exposed|Exposes?|Settles?|Settlement|"
@@ -566,6 +572,20 @@ def _may_be_a_person(org: str, context: str, rest: str) -> bool:
     return len(org.split()) == 2 and not (_HAPPENS_TO_ORG.match(rest) or _ORG_ONLY.search(context))
 
 
+def names_nobody(org: str) -> bool:
+    """True for words that are never an organisation: a country or a common noun, in any language.
+
+    Also applied to leads already on the review list, so that a rule added here clears old mistakes.
+    """
+    word = org.strip().lower()
+    return bool(
+        word in _COUNTRIES
+        or word in _COMMON_WORDS
+        or languages.NOT_A_NAME.match(word)
+        or _NOT_A_NAME.search(org)
+    )
+
+
 def _acceptable(org: str, context: str = "", rest: str = "") -> str | None:
     """The organisation name, tidied, or None if it does not look like one."""
     org = org.strip(" -–—:,'")  # noqa: RUF001 - dashes are intended
@@ -579,7 +599,9 @@ def _acceptable(org: str, context: str = "", rest: str = "") -> str | None:
     org = re.sub(r"^.*\bGiant\s+(?=[A-Z])", "", org)  # "Gaming Giant Example"
     org = re.sub(r"(\s+(of|for|and|the|de|du|&))+$", "", org)
     org = languages.DESCRIPTOR.sub("", org)
-    if _NOT_A_NAME.search(org) or _GANGS.match(org) or _INITIALS.match(org):
+    if names_nobody(org) or _GANGS.match(org) or _INITIALS.match(org) or _EVENT.match(rest):
+        return None
+    if _LAW_FIRM.search(org) and _SEEKS_CLIENTS.match(rest):
         return None
     # "Australia's Department of Home Affairs" names the department
     m = re.match(r"^(?P<place>[A-Z]\w+)'s\s+(?P<rest>.+)$", org)
@@ -590,7 +612,7 @@ def _acceptable(org: str, context: str = "", rest: str = "") -> str | None:
         return None
     if _HONORIFIC.search(org) or (_GENERIC.match(org) and not has_org_word):
         return None
-    if org.lower() in _COUNTRIES or org.lower() in _COMMON_WORDS:
+    if names_nobody(org):  # again: the steps above may have shortened it
         return None
     # A single capitalised word is taken as a brand unless it is a common word. A longer name
     # needs an organisation word or a place ("Aldi Australia"), or wording that fits only an

@@ -3,10 +3,11 @@
   "generated_at": "2026-12-30T20:03:34Z",
   "kept_days": 14,
   "reasons": {
-    "no organisation recognised in the headline": 172,
+    "no organisation recognised in the headline": 178,
     "meets no inclusion criterion": 28,
     "the headline describes no incident": 25,
-    "corroborating item with no matching entry": 3
+    "corroborating item with no matching entry": 3,
+    "an editor turned it down (data/review_decisions.yaml)": 2
   },
   "not_shown": 0,
   "items": [
@@ -131,6 +132,22 @@
       "url": "https://www.tagesspiegel.de/internationales/dpa-von-beispiellosem-ausmass-grosse-welle-von-cyberangriffen-trifft-frankreich-16470128.html"
     },
     {
+      "source": "tagesschau.de",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "Neue Welle",
+      "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html"
+    },
+    {
+      "source": "spiegel.de",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "Große Welle",
+      "url": "https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee"
+    },
+    {
       "source": "gdelt",
       "outlet": "sozcu.com.tr",
       "date": "2026-12-30",
@@ -145,6 +162,14 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://www.southcarolinapublicradio.org/news/2026-12-30/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+    },
+    {
+      "source": "sn.at",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "Beispiellose Welle",
+      "url": "https://www.sn.at/politik/weltpolitik/beispiellose-welle-von-cyberangriffen-trifft-frankreich-art-691840"
     },
     {
       "source": "security_nl",
@@ -209,6 +234,14 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://www.rosario3.com/tecnologia/google-revelo-que-un-hacker-robo-informacion-de-la-inteligencia-artificial-gemini-en-nochebuena-20261230-0028.html"
+    },
+    {
+      "source": "prnewswire.com",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "an editor turned it down (data/review_decisions.yaml)",
+      "organisation": "Edelson Lechtzin LLP",
+      "url": "https://www.prnewswire.com/news-releases/eztaxreturn-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-and-w-2-tax-information-of-2-6-million-people-are-exposed-302976494.html"
     },
     {
       "source": "gdelt",
@@ -695,6 +728,14 @@
       "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
     },
     {
+      "source": "biobiochile.cl",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "Navidad",
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/30/google-revela-que-sufrio-un-ciberataque-en-navidad-robaron-codigos-de-dos-de-sus-modelos-de-ia.shtml"
+    },
+    {
       "source": "gdelt",
       "outlet": "bankingnews.gr",
       "date": "2026-12-30",
@@ -799,6 +840,14 @@
       "url": "https://tribune.com.pk/story/2648116/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say"
     },
     {
+      "source": "tn.com.ar",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "Japón",
+      "url": "https://tn.com.ar/tecno/novedades/2026/12/30/un-ciberataque-en-japon-habria-expuesto-informacion-de-ciudadanos-y-obligo-a-desactivar-plataformas-del-gobierno/"
+    },
+    {
       "source": "the_record",
       "outlet": "The Record (Recorded Future News)",
       "date": "2026-12-30",
@@ -889,6 +938,14 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://ottawasun.com/news/google-codes-ai-models-swiped-cyberattack/"
+    },
+    {
+      "source": "orf.at",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "Welle",
+      "url": "https://orf.at/stories/3452423/"
     },
     {
       "source": "next_ink",
@@ -1328,6 +1385,14 @@
       "reason": "meets no inclusion criterion",
       "headline": "Exploited Six Apart Movable Type Code Injection Vulnerability (CVE-2026-139968)",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-139968"
+    },
+    {
+      "source": "The Record (Recorded Future News)",
+      "date": "2026-12-28",
+      "stage": "review",
+      "reason": "an editor turned it down (data/review_decisions.yaml)",
+      "organisation": "Hamburg",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
     },
     {
       "source": "the_hacker_news",

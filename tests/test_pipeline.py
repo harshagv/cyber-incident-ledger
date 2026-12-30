@@ -193,6 +193,60 @@ def test_same_victim_outside_window_does_not_match():
     assert idx.match(rec(new, window=400)) is not None  # e.g. an SEC amendment
 
 
+def filing(regulator: str, day: str, victim: str, eid: str) -> dict:
+    url = {
+        "HHS": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "SEC": f"https://www.sec.gov/Archives/edgar/data/1/{day.replace('-', '')}/8k.htm",
+    }[regulator]
+    source = {"name": f"{regulator} filing", "url": url, "tier": 2, "kind": "regulatory-filing"}
+    return base_incident(
+        id=eid,
+        title=f"{victim} discloses incident",
+        date_disclosed=day,
+        victims=[{"name": victim, "sector": "healthcare", "country_iso2": "US"}],
+        incident_types=["other"] if regulator == "SEC" else ["data-breach"],
+        sources=[{**source, "retrieved_at": "2026-11-20T00:00:00Z"}],
+    )
+
+
+@pytest.mark.parametrize("sec_first", [True, False])
+@pytest.mark.parametrize(
+    ("parent", "unit", "sec_day", "hhs_day"),
+    [  # the longest wait seen, and a parent and a unit with different names
+        ("Conduent Inc", "Conduent Business Services LLC", "2025-04-14", "2025-10-08"),
+        ("iRhythm Holdings, Inc.", "iRhythm Technologies, Inc.", "2026-06-15", "2026-10-03"),
+        ("AdaptHealth Corp.", "AdaptHealth, LLC", "2026-07-02", "2026-08-14"),
+    ],
+)
+def test_filings_with_two_regulators_are_one_incident(sec_first, parent, unit, sec_day, hhs_day):
+    pair = [filing("SEC", sec_day, parent, "sec"), filing("HHS", hhs_day, unit, "hhs")]
+    old, new = pair if sec_first else pair[::-1]
+    entries = {old["id"]: copy.deepcopy(old)}
+    hit = Index(entries).match(rec(copy.deepcopy(new)))
+    assert hit and hit[0] == old["id"]
+    merged = entries[old["id"]]
+    merge(merged, rec(copy.deepcopy(new)), NOW)
+    assert merged["date_disclosed"] == sec_day and len(merged["sources"]) == 2
+    assert len(merged["victims"]) == 1  # one company under two names
+    # the next run meets both filings again and still finds the one entry
+    for again in pair:
+        assert Index(entries).match(rec(copy.deepcopy(again)))
+        assert merge(merged, rec(copy.deepcopy(again)), NOW) == []
+
+
+@pytest.mark.parametrize(
+    ("victim", "hhs_day"),
+    [
+        ("Conduent Business Services LLC", "2025-12-20"),  # too long after to be the same incident
+        ("Conduent Business Services LLC", "2025-02-01"),  # reported before it
+        ("Another Health Services LLC", "2025-06-01"),  # another company
+    ],
+)
+def test_unrelated_filings_with_two_regulators_stay_apart(victim, hhs_day):
+    old = filing("SEC", "2025-04-14", "Conduent Inc", "sec")
+    assert Index({"sec": old}).match(rec(filing("HHS", hhs_day, victim, "hhs"))) is None
+
+
 NEWS_SOURCE = {
     "name": "Example News",
     "url": "https://news.example.org/n",

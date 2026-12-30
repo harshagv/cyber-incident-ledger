@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import date
+from datetime import UTC, date, datetime
 
 import pytest
-from conftest import CONFIGS, FIX, SINCE, make
+from conftest import CONFIGS, FIX, SINCE, make, sec_filings
 
 from collectors import signals as sig
 from collectors.base import Candidate, FormatMismatch
@@ -41,7 +41,7 @@ PAYLOADS = {
     "jpcert": lambda: _feeds("jpcert"),
     "mitre_attack": lambda: (FIX / "mitre_attack/bundle.json").read_bytes(),
     "hibp": lambda: (FIX / "hibp/breaches.json").read_bytes(),
-    "sec_edgar": lambda: [(FIX / "sec_edgar/search.json").read_bytes()],
+    "sec_edgar": lambda: [(FIX / "sec_edgar/search_8k.json").read_bytes()],
     "hhs_ocr": lambda: (FIX / "hhs_ocr/report.csv").read_bytes(),
     "maine_ag": lambda: {
         "rows": __import__("collectors.maine_ag", fromlist=["x"]).parse_list(
@@ -209,13 +209,37 @@ def test_hibp_filters_and_statuses():
     assert not flagged & {x.key.split(":", 1)[1] for x in out}
 
 
-def test_sec_parses_and_amendments_get_long_window():
-    _, out = parse("sec_edgar")
-    assert out
+YEAR_END = datetime(2026, 12, 31, 12, tzinfo=UTC)
+
+
+def test_sec_search_finds_original_filings_and_not_only_amended_ones():
+    # until 31 December 2026 the search asked for "8-K,8-K/A" and never saw an original filing
+    c, out = sec_filings(YEAR_END)
+    assert len(out) == 47 and sum(not x.signals["amended"] for x in out) == 36
+    assert c.warnings == []
+    names = {x.victims[0]["name"] for x in out}
+    assert {"Alphabet Inc. (Google)", "Coinbase Global, Inc.", "F5, Inc.", "AGCO Corp"} <= names
     for x in out:
         assert x.url.startswith("https://www.sec.gov/Archives/edgar/data/")
-        assert x.match_window_days == (400 if x.signals["amended"] else 7)
         assert x.victims[0]["name"] and not x.victims[0]["name"].isupper()
+        # some filers say that they have found no material impact, so the entry must not say so
+        assert "material" not in x.title and "a material" not in x.summary
+
+
+def test_sec_warns_when_only_amended_filings_come_back():
+    c, out = parse("sec_edgar", [(FIX / "sec_edgar/search.json").read_bytes()])
+    assert out and all(x.signals["amended"] for x in out)
+    assert c.warnings == ["the search returned amended filings only; the originals are missing"]
+
+
+def test_sec_filings_about_one_incident_reach_each_other():
+    _, out = sec_filings(YEAR_END)
+    reach = {(x.victims[0]["name"], x.date_disclosed.isoformat()): x.match_window_days for x in out}
+    assert reach["Alphabet Inc. (Google)", "2026-12-29"] == 7  # nothing else to join
+    assert reach["Wytec International Inc", "2025-08-29"] == 158  # amended five months later
+    assert reach["Data I/O Corp", "2025-09-10"] == 20  # an update, but not filed as amended
+    assert reach["Park Dental Partners, Inc.", "2026-10-13"] == 42
+    assert all(x.match_window_days == 400 for x in out if x.signals["amended"])
 
 
 def test_sec_skips_without_contact_user_agent():
@@ -230,6 +254,9 @@ def test_sec_company_name_cleanup():
     from collectors.sec_edgar import company_name
 
     assert company_name("BANK OF AMERICA CORP /DE/  (BAC)  (CIK 0000070858)") == "Bank of America Corp"
+    assert company_name("DATA I/O CORP  (DAIO)  (CIK 0000351998)") == "Data I/O Corp"
+    assert company_name("LEE ENTERPRISES, Inc  (LEE)  (CIK 0000058361)") == "Lee Enterprises, Inc"
+    assert company_name("Alphabet Inc.  (GOOG, GOOGL, GOOGM, GOOGN)  (CIK 0001652044)") == "Alphabet Inc."
 
 
 def test_hhs_keeps_only_million_plus():

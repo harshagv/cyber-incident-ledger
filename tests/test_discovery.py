@@ -12,6 +12,7 @@ from test_collectors import PAYLOADS
 from collectors import gdelt, languages
 from collectors import signals as sig
 from collectors.base import SourceError
+from collectors.news_rss import official_link
 
 NEWS = sorted(n for n, c in CONFIGS.items() if c.parser == "collectors.news_rss" and c.enabled)
 
@@ -315,3 +316,56 @@ def test_a_link_to_the_organisation_or_a_regulator_is_offered_as_a_starting_poin
     (c,) = make("the_record").parse(item.encode())
     assert c.signals["official_url"] == "https://www.examplefoods.com/notice"
     assert datetime(2026, 12, 16, tzinfo=UTC).date() == c.date_disclosed
+
+
+@pytest.mark.parametrize(
+    ("headline", "names"),
+    [
+        ("Beispiellose Welle von Cyberangriffen trifft Frankreich", []),
+        ("Neue Welle von Cyberangriffen in Frankreich", []),
+        ("Un ciberataque en Japón habría expuesto información de ciudadanos", []),
+        ("Google revela que sufrió un ciberataque en Navidad", ["Google"]),
+        ("Cyberattack targets Hamburg hacker conference", []),
+        ("Cyberattack hits Hamburg", ["Hamburg"]),
+        # an advert for clients names the law firm, which was not breached; this one was
+        (
+            "Example Tax Data Breach Investigation: Smith Jones LLP Probes Class Action Claims",
+            ["Example Tax"],
+        ),
+        ("Smith Jones LLP confirms data breach", ["Smith Jones LLP"]),
+        ("Golf Australia confirms data breach", ["Golf Australia"]),
+        ("Ciberataque al Gobierno de Chile", ["Gobierno de Chile"]),
+    ],
+)
+def test_common_words_and_adverts_are_not_taken_for_victims(headline, names):
+    assert sig.victims_from_headline(headline) == names
+
+
+@pytest.mark.parametrize(
+    ("name", "site", "about"),
+    [
+        ("Leaked.cx", "https://leaked.cx/", "Leaked.cx shut down after a breach."),
+        (
+            "Example.cx",
+            "https://example.cx/",
+            "Example.cx, a forum and marketplace for music, shut.",
+        ),
+        (
+            "Example.cx",
+            "https://example.cx/",
+            "Example.cx is the biggest closed forum for stolen cards.",
+        ),
+    ],
+)
+def test_a_site_that_trades_in_leaks_is_never_linked(name, site, about):
+    entry = {"summary": f'<p>{about} <a href="{site}">site</a></p>'}
+    assert official_link(entry, [name], "https://news.example.org/1") is None
+
+
+def test_an_ordinary_victims_site_is_still_linked_when_a_forum_sells_its_data():
+    entry = {
+        "summary": '<a href="https://www.examplegrocer.com/notice">Example Grocer</a>, a market leader, '
+        "said that its data was offered on a hacking forum."
+    }
+    link = official_link(entry, ["Example Grocer"], "https://news.example.org/1")
+    assert link == "https://www.examplegrocer.com/notice"

@@ -213,3 +213,32 @@ def test_listing_never_creates_an_entry():
     records = run.build_records(RunOutput(), NOW, set(), [a, b])
     entries, out = run.process({}, records, NOW, MergeLog(Path("/dev/null"), NOW))
     assert entries == {} and out.created == [] and all(r.held for r in records)
+
+
+def test_one_headline_in_many_does_not_set_the_country():
+    # "Google breach: what Indian users should know" once put Google in India
+    cands = [report("Example Search", url=f"https://news.example.org/{n}") for n in range(3)]
+    cands.append(report("Example Search", url="https://news.example.org/9", country="IN"))
+    assert review.update(None, cands, {}, NOW)["items"][0]["country"] is None
+    assert review.update(None, cands[2:], {}, NOW)["items"][0]["country"] == "IN"  # half of them
+    named = [report("Example Search Japan", country="IN")]
+    assert review.update(None, named, {}, NOW)["items"][0]["country"] == "JP"
+
+
+def test_a_name_that_a_newer_rule_refuses_leaves_the_list_and_is_logged():
+    listed = review.update(None, [report("Example Grocer")], {}, NOW)
+    row = listed["items"][0]
+    for n, wrong in enumerate(("Beispiellose Welle", "Navidad", "Japón")):
+        listed["items"].append({**row, "id": f"wrong-{n}", "organisation": wrong})
+    dropped = []
+    after = review.update(listed, [], {}, NOW, dropped=dropped)
+    assert [i["organisation"] for i in after["items"]] == ["Example Grocer"]
+    assert {d["reason"] for d in dropped} == {review.NO_NAME} and len(dropped) == 3
+
+
+def test_a_blocked_page_is_dropped_from_leads_already_listed():
+    listed = review.update(None, [report("Leaked.cx", official_url="https://leaked.cx/")], {}, NOW)
+    assert listed["items"][0]["official_pages"] == []
+    listed["items"][0]["official_pages"] = ["https://leaked.cx/"]  # as published on 30 December
+    after = review.update(listed, [], {}, NOW)["items"][0]
+    assert after["official_pages"] == [] and after["verification"] == "reported"

@@ -39,13 +39,14 @@ import argparse
 import hashlib
 import re
 import sys
+from collections import Counter
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 import yaml
 
 from collectors.base import Candidate, safe_url
-from collectors.signals import ATTACKER, NO_NAME, NOT_STATED, STATEMENT, country_of
+from collectors.signals import ATTACKER, NO_NAME, NOT_STATED, STATEMENT, country_of, names_nobody
 
 from . import criteria, store
 from .dedupe import FOLLOW_UP_DAYS, VICTIM_THRESHOLD, victim_similarity
@@ -232,8 +233,6 @@ def _add(items: dict[str, dict], c: Candidate, name: str | None) -> bool:
             "reports": [],
         },
     )
-    country = next((v.get("country_iso2") for v in c.victims if v["name"] == name), None)
-    item["country"] = item["country"] or country or c.signals.get("country")
     item["how"] = sorted({*item["how"], *(c.signals.get("how") or [])})
     page = safe_url(c.signals.get("official_url"))
     if page and page not in item["official_pages"]:
@@ -250,9 +249,26 @@ def _add(items: dict[str, dict], c: Candidate, name: str | None) -> bool:
                 "url": c.url,
                 "origin": c.signals.get("origin") or NOT_STATED,
                 "records_claimed": c.signals.get("records_claimed"),
+                "country": next((v.get("country_iso2") for v in c.victims if v["name"] == name), None)
+                or c.signals.get("country"),
             }
         )
     return True
+
+
+def _country(item: dict) -> str | None:
+    """The country in the organisation's name, else the one that half its reports or more point to.
+
+    One headline out of many proves little: "Google breach: what Indian users should know".
+    """
+    named = country_of(item["organisation"])
+    if named:
+        return named
+    said = Counter(r["country"] for r in item["reports"] if r.get("country")).most_common(2)
+    if not said or (len(said) == 2 and said[0][1] == said[1][1]):
+        return None
+    country, times = said[0]
+    return country if times * 2 >= len(item["reports"]) else None
 
 
 def _carry(previous: dict | None) -> dict[str, dict]:
@@ -271,7 +287,9 @@ def _carry(previous: dict | None) -> dict[str, dict]:
                 "how": list(row.get("how") or []),
                 "official_pages": [u for u in map(safe_url, row.get("official_pages") or []) if u],
                 "reports": [
-                    {"origin": NOT_STATED, "records_claimed": None, **r} for r in row["reports"] if r["url"]
+                    {"origin": NOT_STATED, "records_claimed": None, "country": row.get("country"), **r}
+                    for r in row["reports"]
+                    if r["url"]
                 ],
             }
         except (KeyError, TypeError, ValueError, AttributeError):
@@ -343,6 +361,10 @@ def update(
             continue
         if _covered(i["organisation"], date.fromisoformat(i["last_reported"]), entries):
             continue
+        if i["organisation"] != UNNAMED and names_nobody(i["organisation"]):  # listed by an older rule
+            drop(i, NO_NAME)
+            continue
+        i["country"] = _country(i)
         if d and d.get("official_url") and d["official_url"] not in i["official_pages"]:
             i["official_pages"] = [d["official_url"], *i["official_pages"]][:3]
         i["verification"] = verification(i)

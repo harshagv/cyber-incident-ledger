@@ -10,9 +10,11 @@ Two records describe the same incident when any of these holds:
    ratio >= 90, or an exact match of a name variant such as the brand in
    parentheses), they share an incident type (or one is typed "other"), and
    the disclosure dates are within +/-7 days (or the record's wider window,
-   used for SEC amendments and VCDB). A news report may follow the entry by up to
-   30 days, because coverage of a large incident runs for weeks.
-4. **Same title**: normalised titles match (token-sort ratio >= 90) within
+   used for a company's related SEC filings and for VCDB). A news report may follow
+   the entry by up to 30 days, because coverage of a large incident runs for weeks.
+4. **Two US regulators**: one is a filing with the SEC and the other the same
+   company's report to the health regulator (HHS), up to 200 days later.
+5. **Same title**: normalised titles match (token-sort ratio >= 90) within
    +/-7 days, and the victims do not contradict each other.
 
 Merging adds sources, keeps the earliest disclosure date, fills gaps, unions
@@ -41,8 +43,14 @@ CVE_WINDOW_DAYS = 30
 FOLLOW_UP_DAYS = 30
 MAX_SOURCES = 30
 MAX_NEWS_SOURCES = 5
+# A US company tells the SEC within days of judging an incident material, but the health regulator
+# only once it has counted the people affected: 43 to 177 days later in the five cases seen.
+HHS_AFTER_SEC_DAYS = 200
+HHS_PORTAL = "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
 # URLs shared by many entries identify nothing
-GENERIC_URLS = {"https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"}
+GENERIC_URLS = {HHS_PORTAL}
+# The parent files with the SEC and a unit with HHS: "Example Inc", "Example Business Services LLC"
+UNIT_WORDS = {"business", "services", "technologies", "technology", "solutions", "systems", "group", "health"}
 NEWS_SUFFIX = "Not yet confirmed by an authoritative source."
 
 
@@ -70,6 +78,39 @@ def victim_similarity(a: dict, b: dict) -> int:
 def types_compatible(a: dict, b: dict) -> bool:
     ta, tb = set(a.get("incident_types", [])), set(b.get("incident_types", []))
     return bool(ta & tb) or "other" in ta or "other" in tb
+
+
+def _filed_with(inc: dict) -> set[str]:
+    out = set()
+    for s in inc.get("sources", []):
+        if s["url"] == HHS_PORTAL:
+            out.add("HHS")
+        elif s["kind"] == "regulatory-filing" and s["url"].startswith("https://www.sec.gov/"):
+            out.add("SEC")
+    return out
+
+
+def _company(name: str) -> str:
+    words = norm_name(name).split()
+    while len(words) > 1 and words[-1] in UNIT_WORDS:
+        words.pop()
+    return " ".join(words)
+
+
+def two_regulators(old: dict, new: dict) -> bool:
+    """True when one record is a company's SEC filing and the other its later report to HHS."""
+    filed, by = _filed_with(old), _filed_with(new)
+    if by == {"HHS"} and "SEC" in filed:
+        sec, hhs = old, new
+    elif by == {"SEC"} and "HHS" in filed:
+        sec, hhs = new, old
+    else:
+        return False
+    gap = (_d(hhs["date_disclosed"]) - _d(sec["date_disclosed"])).days
+    if not -7 <= gap <= HHS_AFTER_SEC_DAYS:
+        return False
+    a, b = ({_company(v["name"]) for v in x.get("victims", [])} - {""} for x in (sec, hhs))
+    return bool(a & b)
 
 
 class Index:
@@ -124,6 +165,8 @@ class Index:
         for eid in sorted(candidates):
             old = self.entries[eid]
             gap = (_d(new["date_disclosed"]) - _d(old["date_disclosed"])).days
+            if two_regulators(old, new):
+                return eid, f"the company's filings with two regulators, {abs(gap)} days apart"
             limit = max(window, FOLLOW_UP_DAYS) if follow_up and gap > 0 else window
             if abs(gap) > limit or not types_compatible(old, new):
                 continue
@@ -157,6 +200,7 @@ def merge(existing: dict, rec: Record, now) -> list[str]:
     """Merge `rec` into `existing` in place. Returns the list of changed fields."""
     new = rec.incident
     before = copy.deepcopy(existing)
+    one_company = two_regulators(existing, new)  # under two names: list it once
     changed: list[str] = []
 
     # sources (news capped)
@@ -220,6 +264,8 @@ def merge(existing: dict, rec: Record, now) -> list[str]:
             ("affected_products", lambda p: (p["vendor"].lower(), p["product"].lower())),
             ("threat_actors", lambda a: a["name"].lower()),
         ):
+            if field == "victims" and one_company:
+                continue
             merged, did = _merge_list(existing.get(field, []), new.get(field, []), key)
             if did:
                 existing[field] = merged

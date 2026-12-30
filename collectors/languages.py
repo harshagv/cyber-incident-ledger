@@ -44,6 +44,29 @@ INCIDENT_WORDS = {
     "id": r"serangan siber|kebocoran data|peretasan|diretas",
     "vi": r"tấn công mạng|lộ dữ liệu|rò rỉ dữ liệu",
 }
+# Words that stand where a name would, and countries as other languages write them: "Neue Welle von
+# Cyberangriffen", "un ciberataque en Navidad", "un ciberataque en Japón".
+_COMMON = (
+    r"(?:angriffs)?wellen?|serien?|weihnachten|silvester|behörden?|unternehmen|firmen|kunden|"
+    r"navidad|nochevieja|gobiernos?|empresas?|clientes|oleada|vague|no[eë]l|entreprises?|clients|"
+    r"natale|capodanno|ondata|aziende|natal|onda|kerst(?:mis)?|golf|bedrijven|klanten"
+)
+_COUNTRIES = (
+    r"jap[oó]n|jap[aã]o|japon|giappone|francia|fran[cç]a|frankreich|frankrijk|espa[nñ]a|espanha|espagne|"
+    r"spanien|spagna|spanje|alemania|alemanha|allemagne|deutschland|germania|duitsland|italia|italie|"
+    r"italien|itali[eë]|reino unido|royaume-uni|regno unito|gro(?:ß|ss)britannien|estados unidos|"
+    r"[eé]tats-unis|stati uniti|vereinigte staaten|verenigde staten|m[eé]xico|mexiko|messico|brasil|"
+    r"brasile|brasilien|br[eé]sil|per[uú]|suiza|suisse|schweiz|svizzera|zwitserland|[oö]sterreich|"
+    r"autriche|b[eé]lgica|belgique|belgien|belgi[eë]|nederland|niederlande|pays-bas|pa[ií]ses bajos|"
+    r"polonia|pologne|polen|ucrania|ukraine|rusia|russie|russland|rusland|chine|cor[eé]e du sud|"
+    r"corea del sur|s[uü]dkorea|europa|t[uü]rkei|turqu[ií]a|turquie"
+)
+# "Gobierno de Chile" and "Welle AG" are names; "Welle", "Große Welle" and "Japón" are not
+NOT_A_NAME = re.compile(
+    rf"^(?:(?:neue|gro(?:ß|ss)e|beispiellose|massive|weitere|nueva|gran|nouvelle|grande|nuova|nova|nieuwe|"
+    rf"grote)\s+)?(?:{_COMMON}|{_COUNTRIES})$",
+    re.I,
+)
 # scripts where \b does not separate words
 INCIDENT_WORDS_NO_SPACES = {
     "ja": r"不正アクセス|サイバー攻撃|サイバー被害|ランサムウェア|情報漏(?:えい|洩|れ)|"
@@ -66,7 +89,7 @@ _NAME = rf"(?P<org>{_WORD}(?:\s+(?:{_WORD}|de|del|della|di|du|des|do|da|y|et|e|u
 _NAME_END = rf"(?P<org>{_WORD}(?:\s+(?:{_WORD}|de|del|della|di|du|des|do|da|van|&\s*{_WORD}))*)"
 
 _BEFORE = {
-    "es": r"(?:sufre|sufri[oó]|confirma|alerta|comunica|investiga|reconoce|admite|notifica|informa|avisa|"
+    "es": r"(?:sufre|sufri[oó]|revela|confirma|alerta|comunica|investiga|reconoce|admite|notifica|informa|avisa|"
     r"detecta|v[ií]ctima)",
     "pt": r"(?:sofre|sofreu|confirma|investiga|comunica|admite|detecta|[eé] (?:alvo|v[ií]tima)|foi alvo)",
     "fr": r"(?:victime|confirme|alerte|annonce|subit|reconna[iî]t|pirat[eé]e?s?|touch[eé]e?s?|vis[eé]e?s?|"

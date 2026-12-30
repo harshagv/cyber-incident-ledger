@@ -13,7 +13,7 @@ newest items, so what it carried days earlier cannot be replayed.
 
 | Incident | Cause | Certainty | Where it stands |
 |---|---|---|---|
-| Google (Gemini model code) | Alphabet's filing came out on 29 December, after that day's run. The next scheduled run, at 00:51 UTC on 30 December, was skipped by the 36-hour gate. | Confirmed | The SEC collector is expected to add it on the next run |
+| Google (Gemini model code) | Alphabet's filing came out on 29 December, after that day's run. The next scheduled run, at 00:51 UTC on 30 December, was skipped by the 36-hour gate. | Confirmed | The run of 30 December still missed it: see [the SEC search](#found-on-31-december-the-sec-search) |
 | Synnex Australia | No source the ledger reads carried it. The first public notice found, from Huntress on 27 December, came before the last run, so timing was not the cause. | Likely | Entry added from the company's notice (C4) |
 | Golf Australia | No source the ledger reads carried it. | Likely | Entry added from its own notice (C7) |
 | HelloFresh | Not carried by the nine news feeds then in use. The old code would also have dropped both test headlines. | Likely | Waiting: official notice, but no criterion met yet |
@@ -64,6 +64,31 @@ creates one.
 The first row uses headlines written for the tests, so it shows that known faults are fixed, not how
 well the ledger does on new ones. The next two count headlines, not separate
 incidents. All but the first include some mistakes, which an editor rejects.
+
+## Found on 31 December: the SEC search
+
+The first run with these changes linked Alphabet's filing from the news but did not create an entry.
+The cause was older than anything above. The collector asked the SEC's search for forms
+`8-K,8-K/A`, and for that the SEC returns **amended filings only**. It had returned the same 11
+amended filings on every run since the project began, and no original one.
+
+| Search, December 2024 to December 2026 | Filings under Item 1.05 | Of these, originals | Alphabet |
+|---|---:|---:|---|
+| `forms=8-K,8-K/A` (before) | 11 | 0 | missing |
+| `forms=8-K` (now) | 47 | 36 | found |
+
+The earlier test for Google did not catch this because its SEC answer was written by hand. The tests
+now use the answers the SEC really gave to both searches, and the collector warns when only amended
+filings come back.
+
+On a copy of the dataset the corrected search adds 23 entries and improves 11. The 36 originals are
+not 36 entries because several describe an incident already listed: an amended filing, a second
+filing by the same company, or its later report to the US health regulator. A second run changes
+nothing. Nine existing entries move to the month of the original filing, so their addresses change.
+
+The same run listed leads that were not organisations ("Navidad", "Große Welle"), put Google in India
+because of one headline, and linked to a forum that trades in leaked music. New rules cover each of
+these, and leads already on the list are now checked against new rules on every run.
 
 ## What can still be missed
 

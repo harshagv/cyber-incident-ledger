@@ -13,7 +13,7 @@ from xml.sax.saxutils import escape
 
 import pytest
 import yaml
-from conftest import CONFIGS, ROOT, make
+from conftest import CONFIGS, ROOT, make, sec_filings
 
 from collectors.runner import RunOutput
 from pipeline import criteria, rejections, review, run
@@ -86,22 +86,8 @@ def candidates(case_id: str):
 
 
 def sec_filing():
-    """The Form 8-K under Item 1.05 that Alphabet filed on 29 December, as EDGAR search returns it."""
-    hit = {
-        "_id": "0001652044-26-000091:goog-20261224.htm",
-        "_source": {
-            "ciks": ["0001652044"],
-            "display_names": ["Alphabet Inc.  (GOOGL, GOOG)  (CIK 0001652044)"],
-            "file_date": "2026-12-29",
-            "biz_states": ["CA"],
-            "sics": ["7370"],
-            "form": "8-K",
-            "adsh": "0001652044-26-000091",
-            "items": ["1.05"],
-        },
-    }
-    c = make("sec_edgar", since=date(2024, 12, 30), now=NOW)
-    return c.parse(json.dumps({"hits": {"total": {"value": 1}, "hits": [hit]}}).encode())
+    """The Form 8-K under Item 1.05 that Alphabet filed on 29 December, found by the real search."""
+    return [c for c in sec_filings(NOW)[1] if "Alphabet" in c.victims[0]["name"]]
 
 
 def put_through(cands, tmp_path, existing=None):
@@ -166,6 +152,9 @@ def test_the_google_filing_creates_an_entry_and_news_only_adds_links(tmp_path):
     assert entry["date_disclosed"] == "2026-12-29"
     assert criteria.has_official_source(entry)
     assert entry["sources"][0]["url"] == CASES["google"]["official_url"]
+    # the news says Google and the filing says Alphabet: the lead is settled by the entry
+    assert review.update(None, candidates("google"), {}, NOW)["items"]
+    assert review.update(None, candidates("google"), entries, NOW)["items"] == []
 
 
 def test_a_searched_report_is_a_duplicate_and_never_a_source(tmp_path):

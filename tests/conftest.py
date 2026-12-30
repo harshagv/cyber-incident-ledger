@@ -25,6 +25,26 @@ def make(
     return c
 
 
+class Edgar:
+    """The SEC's search as it answered on 31 December 2026, saved from the real service.
+
+    Asked for forms "8-K,8-K/A" it returns amended filings only; asked for "8-K" it returns both.
+    """
+
+    def __init__(self):
+        self.asked = []
+
+    def get(self, url, params=None):
+        self.asked.append(params)
+        saved = "search.json" if "8-K/A" in params["forms"] else "search_8k.json"
+        return type("Response", (), {"content": fixture_bytes("sec_edgar", saved)})
+
+
+def sec_filings(now: datetime) -> tuple:
+    c = make("sec_edgar", now=now, env={"SEC_USER_AGENT": "example-ledger security@example.org"})
+    return c, c.parse(c.fetch(Edgar()))
+
+
 def fixture_bytes(*parts: str) -> bytes:
     return FIX.joinpath(*parts).read_bytes()
 

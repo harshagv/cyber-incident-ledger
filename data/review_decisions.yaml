@@ -69,3 +69,18 @@ decisions:
   reason: The university's own page confirms that 14,861 records were taken through one staff account.
     It mentions no regulator, so no criterion is met yet.
   official_url: https://about.uq.edu.au/safety-and-security/incident-response
+- id: hamburg
+  organisation: Hamburg
+  decision: rejected
+  checked_on: 2026-12-30
+  considered: []
+  reason: Wrong name. The report is about a cyberattack on a hacker conference held in Hamburg, not on
+    the city.
+- id: edelson-lechtzin
+  organisation: Edelson Lechtzin LLP
+  decision: rejected
+  checked_on: 2026-12-30
+  considered:
+  - C1
+  reason: Wrong name. This is a law firm's advert for clients after a breach at another company, not a
+    breach of the firm.

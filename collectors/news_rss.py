@@ -97,12 +97,22 @@ _GOVERNMENT_HOST = re.compile(r"(^|\.)(gov|gob|gouv|govt|go|gc|mil)(\.[a-z]{2})?
 _ADVISORIES = re.compile(r"(^|\.)(cisa\.gov|nist\.gov)$")
 
 
+# "Example.cx, a forum and marketplace dedicated to unreleased music": breached or not, a site that
+# trades in leaked or stolen material is never linked
+_TRADES_IN_LEAKS = (
+    r"\W+(?:is |was )?(?:an?|the)\s(?:[\w-]+\s){0,6}?(?:forum|marketplace|"
+    r"darknet market|(?:leak|piracy|warez|carding|stresser|booter|doxing)\b)"
+)
+
+
 def official_link(entry, victims: list[str], own_url: str) -> str | None:
     """A link in the feed item to the organisation's own site, or to a government one.
 
     Only a pointer for the editor. It proves nothing until someone has read it.
     """
     html = " ".join([entry.get("summary") or "", *(c.get("value", "") for c in entry.get("content", []))])
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]*>", " ", html))
+    victims = [v for v in victims if not re.search(re.escape(v) + _TRADES_IN_LEAKS, text, re.I)]
     names = [n for n in (re.sub(r"[^a-z0-9]", "", v.lower()) for v in victims) if len(n) >= 3]
     for raw in _LINK.findall(html)[:200]:
         url = safe_url(raw)

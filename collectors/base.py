@@ -391,11 +391,12 @@ def is_http_url(url: Any) -> bool:
     return not re.search(r"[\s<>\"']", url)
 
 
-# Never link to leak sites, paste sites or onion services.
+# Never link to leak sites, forums that trade in stolen or leaked material, paste sites or onion services.
 BLOCKED_HOST_PATTERNS = (
     re.compile(r"\.onion$"),
     re.compile(r"(^|\.)(pastebin\.com|ghostbin\.\w+|paste\.ee|rentry\.co|controlc\.com)$"),
-    re.compile(r"(^|\.)(breachforums?\.\w+|raidforums\.com|exploit\.in|xss\.is|leakbase\.\w+)$"),
+    re.compile(r"(^|\.)(breachforums?\.\w+|raidforums\.com|exploit\.in|xss\.is)$"),
+    re.compile(r"(^|\.)(leak(s|ed|base|zone)?\.\w+|(cracked|nulled)\.(io|to|sh|ax))$"),
     re.compile(r"(^|\.)(t\.me|telegram\.me|mega\.nz|anonfiles\.com|gofile\.io)$"),
 )
 

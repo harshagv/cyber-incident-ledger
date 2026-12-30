@@ -29,7 +29,7 @@ from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
-from collectors.base import Candidate
+from collectors.base import Candidate, safe_url
 from collectors.runner import RunOutput, load_registry, run_collectors
 from collectors.signals import INCIDENT, victims_from_headline
 
@@ -329,6 +329,7 @@ def load_pending(path: Path, now: datetime, skip_urls: set[str]) -> list[Candida
                 continue
             signals = dict(row.get("signals") or {})
             signals["match_text"] = signals.get("headline") or row["title"]
+            signals["official_url"] = safe_url(signals.get("official_url"))  # the block list may have grown
             signals.setdefault("incident", bool(INCIDENT.search(signals["match_text"])))
             # name detection may have improved since the report was held
             victims = list(row.get("victims") or []) or [
