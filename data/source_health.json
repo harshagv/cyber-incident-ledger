@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-30T21:16:03Z",
+  "generated_at": "2026-12-30T21:51:20Z",
   "summary": {
-    "ok": 37,
+    "by-hand": 2,
+    "ok": 35,
     "disabled": 4
   },
   "sources": [
     {
       "source": "acsc",
       "tier": 1,
-      "status": "ok",
-      "error": null,
-      "candidates": 3,
-      "items_seen": 13,
+      "status": "by-hand",
+      "error": "The site drops every connection from a script, on any network, although its robots.txt allows the feeds. They open normally in a browser.",
+      "candidates": 0,
+      "items_seen": 0,
       "bytes_fetched": 0,
       "duration_seconds": 0.0,
       "requests": 0,
@@ -28,23 +29,23 @@
       "candidates": 8,
       "items_seen": 20,
       "bytes_fetched": 17792,
-      "duration_seconds": 10.5,
+      "duration_seconds": 10.58,
       "requests": 2,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "cisa_advisories",
       "tier": 1,
-      "status": "ok",
-      "error": null,
-      "candidates": 8,
-      "items_seen": 10,
-      "bytes_fetched": 1370400,
-      "duration_seconds": 0.34,
-      "requests": 1,
+      "status": "by-hand",
+      "error": "The site answers GitHub's servers with 403 Forbidden on every run and accepts the same request from other networks. The FBI list below covers most joint advisories in between.",
+      "candidates": 0,
+      "items_seen": 0,
+      "bytes_fetched": 0,
+      "duration_seconds": 0.0,
+      "requests": 0,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
@@ -58,12 +59,12 @@
       "candidates": 542,
       "items_seen": 1882,
       "bytes_fetched": 2039865,
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.21,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "enisa",
@@ -73,12 +74,12 @@
       "candidates": 4,
       "items_seen": 2734,
       "bytes_fetched": 504325,
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.22,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "epss",
@@ -88,12 +89,12 @@
       "candidates": 0,
       "items_seen": 684,
       "bytes_fetched": 64372,
-      "duration_seconds": 6.13,
+      "duration_seconds": 6.16,
       "requests": 7,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "fbi_ic3",
@@ -103,12 +104,12 @@
       "candidates": 32,
       "items_seen": 123,
       "bytes_fetched": 170413,
-      "duration_seconds": 20.68,
+      "duration_seconds": 20.24,
       "requests": 3,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T21:16:03Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "github_advisories",
@@ -118,12 +119,12 @@
       "candidates": 25,
       "items_seen": 50,
       "bytes_fetched": 217086,
-      "duration_seconds": 1.07,
+      "duration_seconds": 1.16,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "jpcert",
@@ -133,12 +134,12 @@
       "candidates": 2,
       "items_seen": 6,
       "bytes_fetched": 3303,
-      "duration_seconds": 0.81,
+      "duration_seconds": 0.74,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "mitre_attack",
@@ -148,12 +149,12 @@
       "candidates": 0,
       "items_seen": 2,
       "bytes_fetched": 55674127,
-      "duration_seconds": 0.75,
+      "duration_seconds": 0.58,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "ncsc_uk",
@@ -163,12 +164,12 @@
       "candidates": 9,
       "items_seen": 40,
       "bytes_fetched": 22635,
-      "duration_seconds": 10.12,
+      "duration_seconds": 10.11,
       "requests": 2,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "nvd",
@@ -177,13 +178,13 @@
       "error": null,
       "candidates": 0,
       "items_seen": 641,
-      "bytes_fetched": 6150041,
-      "duration_seconds": 31.07,
+      "bytes_fetched": 6150063,
+      "duration_seconds": 35.88,
       "requests": 9,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "osv",
@@ -193,12 +194,12 @@
       "candidates": 0,
       "items_seen": 25,
       "bytes_fetched": 149811,
-      "duration_seconds": 4.64,
+      "duration_seconds": 4.91,
       "requests": 25,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "hhs_ocr",
@@ -207,13 +208,13 @@
       "error": null,
       "candidates": 31,
       "items_seen": 679,
-      "bytes_fetched": 220795,
-      "duration_seconds": 21.35,
+      "bytes_fetched": 220796,
+      "duration_seconds": 21.56,
       "requests": 3,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "hibp",
@@ -223,12 +224,12 @@
       "candidates": 69,
       "items_seen": 1068,
       "bytes_fetched": 1155495,
-      "duration_seconds": 0.73,
+      "duration_seconds": 0.57,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "maine_ag",
@@ -276,13 +277,13 @@
       "error": null,
       "candidates": 47,
       "items_seen": 59,
-      "bytes_fetched": 37268,
-      "duration_seconds": 0.84,
-      "requests": 1,
-      "retries": 0,
+      "bytes_fetched": 37257,
+      "duration_seconds": 7.11,
+      "requests": 3,
+      "retries": 2,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "vcdb",
@@ -292,12 +293,12 @@
       "candidates": 95,
       "items_seen": 11158,
       "bytes_fetched": 5625721,
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.73,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "aus_cyber_security_magazine",
@@ -307,12 +308,12 @@
       "candidates": 8,
       "items_seen": 20,
       "bytes_fetched": 29901,
-      "duration_seconds": 1.0,
+      "duration_seconds": 0.71,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "bleepingcomputer",
@@ -322,12 +323,12 @@
       "candidates": 7,
       "items_seen": 15,
       "bytes_fetched": 12806,
-      "duration_seconds": 0.08,
+      "duration_seconds": 0.12,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "convergencia_digital",
@@ -337,12 +338,12 @@
       "candidates": 0,
       "items_seen": 10,
       "bytes_fetched": 36498,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.37,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "cyberscoop",
@@ -357,7 +358,7 @@
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "dark_reading",
@@ -367,12 +368,12 @@
       "candidates": 9,
       "items_seen": 50,
       "bytes_fetched": 76846,
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.64,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "databreaches_net",
@@ -382,12 +383,12 @@
       "candidates": 6,
       "items_seen": 10,
       "bytes_fetched": 15009,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.1,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "escudo_digital",
@@ -397,30 +398,30 @@
       "candidates": 4,
       "items_seen": 20,
       "bytes_fetched": 14880,
-      "duration_seconds": 0.14,
+      "duration_seconds": 0.56,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "gdelt",
       "tier": 3,
       "status": "ok",
       "error": null,
-      "candidates": 21,
-      "items_seen": 310,
-      "bytes_fetched": 150425,
-      "duration_seconds": 307.06,
-      "requests": 10,
-      "retries": 6,
+      "candidates": 20,
+      "items_seen": 312,
+      "bytes_fetched": 148450,
+      "duration_seconds": 390.95,
+      "requests": 11,
+      "retries": 8,
       "warnings": [
         "search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
-        "search 'incidents' failed: HTTP 429 from api.gdeltproject.org"
+        "search 'incidents' stopped early: nothing read before 30 Dec 18:00 UTC"
       ],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "heise_security",
@@ -430,12 +431,12 @@
       "candidates": 2,
       "items_seen": 20,
       "bytes_fetched": 23896,
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.39,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "help_net_security",
@@ -444,13 +445,13 @@
       "error": null,
       "candidates": 0,
       "items_seen": 10,
-      "bytes_fetched": 19096,
-      "duration_seconds": 0.08,
+      "bytes_fetched": 19108,
+      "duration_seconds": 0.09,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "itnews",
@@ -460,12 +461,12 @@
       "candidates": 5,
       "items_seen": 20,
       "bytes_fetched": 10198,
-      "duration_seconds": 0.84,
+      "duration_seconds": 0.92,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "krebsonsecurity",
@@ -475,12 +476,12 @@
       "candidates": 2,
       "items_seen": 10,
       "bytes_fetched": 146937,
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.17,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "next_ink",
@@ -490,12 +491,12 @@
       "candidates": 3,
       "items_seen": 50,
       "bytes_fetched": 344409,
-      "duration_seconds": 1.19,
+      "duration_seconds": 1.54,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "sans_isc",
@@ -505,12 +506,12 @@
       "candidates": 0,
       "items_seen": 10,
       "bytes_fetched": 51461,
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.2,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "security_affairs",
@@ -519,13 +520,13 @@
       "error": null,
       "candidates": 3,
       "items_seen": 10,
-      "bytes_fetched": 101177,
-      "duration_seconds": 0.64,
+      "bytes_fetched": 101176,
+      "duration_seconds": 0.69,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "security_next",
@@ -535,12 +536,12 @@
       "candidates": 7,
       "items_seen": 20,
       "bytes_fetched": 15370,
-      "duration_seconds": 0.78,
+      "duration_seconds": 0.69,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "security_nl",
@@ -550,12 +551,12 @@
       "candidates": 6,
       "items_seen": 50,
       "bytes_fetched": 32057,
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.53,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "securityweek",
@@ -578,12 +579,12 @@
       "candidates": 18,
       "items_seen": 50,
       "bytes_fetched": 59800,
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.38,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "the_record",
@@ -592,13 +593,13 @@
       "error": null,
       "candidates": 0,
       "items_seen": 5,
-      "bytes_fetched": 5275,
-      "duration_seconds": 0.08,
+      "bytes_fetched": 5200,
+      "duration_seconds": 0.39,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     },
     {
       "source": "zataz",
@@ -608,12 +609,12 @@
       "candidates": 1,
       "items_seen": 10,
       "bytes_fetched": 19626,
-      "duration_seconds": 0.54,
+      "duration_seconds": 0.57,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:49:47Z"
+      "last_ok": "2026-12-30T21:51:20Z"
     }
   ]
 }

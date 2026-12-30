@@ -3,7 +3,7 @@
   <id>https://cyber-incident-ledger.harshagv.me/feed.xml</id>
   <title>Cyber Incident Ledger: new additions</title>
   <subtitle>Major cybersecurity incidents, each with sources. Data licensed CC BY 4.0.</subtitle>
-  <updated>2026-12-30T20:49:47Z</updated>
+  <updated>2026-12-30T21:51:20Z</updated>
   <link rel="self" href="https://cyber-incident-ledger.harshagv.me/feed.xml" type="application/atom+xml" />
   <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/" type="text/html" />
   <rights>Dataset CC BY 4.0. Linked sources keep their own rights.</rights>
@@ -37,7 +37,7 @@
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-01-north-korean-kimsuky-actors-leverage-malicious-qr-codes-in</id>
     <title type="text">North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities</title>
     <published>2026-12-30T21:16:03Z</published>
-    <updated>2026-12-30T21:16:03Z</updated>
+    <updated>2026-12-30T21:51:20Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-01-north-korean-kimsuky-actors-leverage-malicious-qr-codes-in/" type="text/html" />
     <link rel="related" href="https://www.ic3.gov/CSA/2026/260108.pdf" title="North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities" />
     <category term="espionage" />

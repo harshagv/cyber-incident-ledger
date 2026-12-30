@@ -271,6 +271,85 @@
       "not_candidates_by_reason": {},
       "ai_second_look": null,
       "warnings": []
+    },
+    {
+      "at": "2026-12-30T21:51:20Z",
+      "status": "partial",
+      "only_some_sources": false,
+      "hours_since_last_run": 1.0,
+      "duration_seconds": 407.4,
+      "sources_ok": 35,
+      "sources_failed": [],
+      "sources_skipped": [],
+      "sources_incomplete": [
+        "gdelt"
+      ],
+      "requests": 91,
+      "retries": 10,
+      "items_read": 19883,
+      "items_by_source": {
+        "cert_eu": 20,
+        "cisa_kev": 1882,
+        "enisa": 2734,
+        "epss": 684,
+        "fbi_ic3": 123,
+        "github_advisories": 50,
+        "jpcert": 6,
+        "mitre_attack": 2,
+        "ncsc_uk": 40,
+        "nvd": 641,
+        "osv": 25,
+        "hhs_ocr": 679,
+        "hibp": 1068,
+        "sec_edgar": 59,
+        "vcdb": 11158,
+        "aus_cyber_security_magazine": 20,
+        "bleepingcomputer": 15,
+        "convergencia_digital": 10,
+        "cyberscoop": 10,
+        "dark_reading": 50,
+        "databreaches_net": 10,
+        "escudo_digital": 20,
+        "gdelt": 312,
+        "heise_security": 20,
+        "help_net_security": 10,
+        "itnews": 20,
+        "krebsonsecurity": 10,
+        "next_ink": 50,
+        "sans_isc": 10,
+        "security_affairs": 10,
+        "security_next": 20,
+        "security_nl": 50,
+        "the_hacker_news": 50,
+        "the_record": 5,
+        "zataz": 10
+      },
+      "news_reports_read": 712,
+      "news_candidates": 103,
+      "candidates": 967,
+      "attached_to_entries": 399,
+      "duplicates": 105,
+      "new_entries": 0,
+      "updated_entries": 1,
+      "new_leads": 5,
+      "leads_listed": 99,
+      "rejected": 25,
+      "rejected_by_reason": {
+        "no organisation recognised in the headline": 25
+      },
+      "not_candidates": 385,
+      "not_candidates_by_reason": {
+        "not about an incident": 370,
+        "flagged by Have I Been Pwned: sensitive": 6,
+        "flagged by Have I Been Pwned: stealerlog": 5,
+        "flagged by Have I Been Pwned: malware": 3,
+        "outside the date window": 1
+      },
+      "ai_second_look": null,
+      "warnings": [
+        "gdelt: search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
+        "gdelt: search 'incidents' stopped early: nothing read before 30 Dec 18:00 UTC"
+      ]
     }
   ]
 }

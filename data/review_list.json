@@ -1,6 +1,6 @@
 {
   "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
-  "generated_at": "2026-12-30T21:16:03Z",
+  "generated_at": "2026-12-30T21:51:20Z",
   "kept_days": 60,
   "items": [
     {
@@ -1330,6 +1330,30 @@
       "figures_differ": false
     },
     {
+      "id": "alberta",
+      "organisation": "Alberta",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "bnnbloomberg.ca",
+          "date": "2026-12-30",
+          "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/30/alberta-says-half-of-platforms-taken-offline-for-security-upgrades-are-running-again/",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
       "id": "citta-di-losanna",
       "organisation": "Città di Losanna",
       "first_reported": "2026-12-30",
@@ -1476,6 +1500,57 @@
       "figures_differ": false
     },
     {
+      "id": "fbi",
+      "organisation": "FBI",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "enca.com",
+          "date": "2026-12-30",
+          "url": "https://www.enca.com/news/google-and-fbi-investigate-cyberattack",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "finance-software",
+      "organisation": "Finance Software",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": "CN",
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft",
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "techtimes.com",
+          "date": "2026-12-30",
+          "url": "https://www.techtimes.com/articles/333164/20261230/china-police-warn-ai-assisted-hackers-broke-finance-software-stole-company-accounts.htm",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": "CN"
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
       "id": "hotel-adler",
       "organisation": "Hotel Adler",
       "first_reported": "2026-12-30",
@@ -1528,6 +1603,32 @@
       "figures_differ": false
     },
     {
+      "id": "jio-payments-bank",
+      "organisation": "Jio Payments Bank",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "third party"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "ibtimes.co.in",
+          "date": "2026-12-30",
+          "url": "https://www.ibtimes.co.in/jio-payments-bank-reports-cyber-incident-involving-third-party-vendor-system-909632",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
       "id": "landesvermessungsamt",
       "organisation": "Landesvermessungsamt",
       "first_reported": "2026-12-30",
@@ -1571,6 +1672,30 @@
           "outlet": "Security Affairs",
           "date": "2026-12-30",
           "url": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html"
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "magic-pass",
+      "organisation": "Magic Pass",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "watson.ch",
+          "date": "2026-12-30",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
         }
       ],
       "verification": "reported",

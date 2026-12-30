@@ -7,7 +7,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**405 incidents** · last updated 2026-12-30 20:49 UTC (2026-12-31 07:49 AEDT)
+**405 incidents** · last updated 2026-12-30 21:51 UTC (2026-12-31 08:51 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
@@ -61,17 +61,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 
 ## Latest additions
 
-3 incident(s) added in the most recent run, newest first.
-
-- **2026-08-26** · **China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems** · `espionage` · severity: **notable** · confirmed\
-  FBI published an advisory on 26 August 2026 about a state-linked intrusion campaign: “China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems”. The advisory attributes the activity to China-linked actors.\
-  Sources: [1](https://www.ic3.gov/CSA/2026/260826.pdf "China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems")
-- **2026-03-20** · **Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets** · `espionage` · severity: **notable** · confirmed\
-  FBI published an advisory on 20 March 2026 about a state-linked intrusion campaign: “Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets”. The advisory attributes the activity to Iran-linked actors.\
-  Sources: [1](https://www.ic3.gov/CSA/2026/260320.pdf "Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets") [2](https://www.ic3.gov/CSA/2026/260915.pdf "Update on Government of Iran Cyber Actors' Deployment of Telegram C2 to Push Malware to Identified Targets")
-- **2026-01-08** · **North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities** · `espionage` · severity: **notable** · confirmed\
-  FBI published an advisory on 8 January 2026 about a state-linked intrusion campaign: “North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities”. The advisory attributes the activity to North Korea-linked actors.\
-  Sources: [1](https://www.ic3.gov/CSA/2026/260108.pdf "North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities")
+No new incidents in the most recent run.
 
 ## Contents (oldest first)
 

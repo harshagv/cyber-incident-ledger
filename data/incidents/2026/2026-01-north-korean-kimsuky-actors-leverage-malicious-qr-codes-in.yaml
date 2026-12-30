@@ -12,6 +12,19 @@ threat_actors:
   aliases: []
   attribution_source_url: https://www.ic3.gov/CSA/2026/260108.pdf
   confidence: high
+- name: Kimsuky
+  aliases:
+  - Black Banshee
+  - Velvet Chollima
+  - Emerald Sleet
+  - THALLIUM
+  - APT43
+  - TA427
+  - Springtail
+  - Earth Kumiho
+  - PatheticSlug
+  attribution_source_url: https://www.ic3.gov/CSA/2026/260108.pdf
+  confidence: high
 cves: []
 records_affected: null
 impact_summary: >-
@@ -31,4 +44,4 @@ sources:
   kind: government-advisory
   retrieved_at: '2026-12-30T21:16:03Z'
 first_seen: '2026-12-30T21:16:03Z'
-last_updated: '2026-12-30T21:16:03Z'
+last_updated: '2026-12-30T21:51:20Z'
