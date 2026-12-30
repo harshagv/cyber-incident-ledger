@@ -1,8 +1,97 @@
 {
   "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
-  "generated_at": "2026-12-30T06:12:11Z",
+  "generated_at": "2026-12-30T20:03:34Z",
   "kept_days": 60,
   "items": [
+    {
+      "id": "google",
+      "organisation": "Google",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-30",
+      "country": "IN",
+      "check": [
+        "C7"
+      ],
+      "reasons": [
+        "no official source for AU can be read automatically",
+        "the report mentions a regulator or a market announcement"
+      ],
+      "how": [
+        "credential attack",
+        "data theft",
+        "unauthorised access"
+      ],
+      "official_pages": [
+        "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+      ],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-29",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        },
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-29",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        },
+        {
+          "outlet": "iTnews",
+          "date": "2026-12-29",
+          "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "CyberScoop",
+          "date": "2026-12-29",
+          "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "Security Affairs",
+          "date": "2026-12-29",
+          "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "official page linked",
+      "separate_origins": 3,
+      "figures_differ": false
+    },
+    {
+      "id": "leaked-cx",
+      "organisation": "Leaked.cx",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [
+        "https://leaked.cx/"
+      ],
+      "reports": [
+        {
+          "outlet": "Security Affairs",
+          "date": "2026-12-30",
+          "url": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "official page linked",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
     {
       "id": "yazio",
       "organisation": "Yazio",
@@ -49,7 +138,9 @@
       "reasons": [
         "no official source for AU can be read automatically"
       ],
-      "how": [],
+      "how": [
+        "third party"
+      ],
       "official_pages": [],
       "reports": [
         {
@@ -211,7 +302,7 @@
       "organisation": "Kmart",
       "first_reported": "2026-12-20",
       "last_reported": "2026-12-20",
-      "country": null,
+      "country": "AU",
       "check": [
         "C7"
       ],
@@ -245,7 +336,9 @@
       "reasons": [
         "the organisation looks like a government body"
       ],
-      "how": [],
+      "how": [
+        "unauthorised access"
+      ],
       "official_pages": [],
       "reports": [
         {
@@ -257,6 +350,366 @@
         }
       ],
       "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "apache-software-foundation",
+      "organisation": "Apache Software Foundation",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "credential attack",
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-30",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        },
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-30",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "fwc",
+      "organisation": "FWC",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "third party"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "fox10tv.com",
+          "date": "2026-12-30",
+          "url": "https://www.fox10tv.com/2026/12/29/fwc-confirms-security-breach-involving-vendor-that-compromised-customer-data/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "gobierno-de-chile",
+      "organisation": "Gobierno de Chile",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "madboxpc.com",
+          "date": "2026-12-30",
+          "url": "https://www.madboxpc.com/chile-ciberataque-claveunica-docdigital-firmagob-pisee/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "lausanne",
+      "organisation": "Lausanne",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "linformatique.org",
+          "date": "2026-12-30",
+          "url": "https://www.linformatique.org/lausanne-confirme-vol-donnees-personnelles-cyberattaque-wasp/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        },
+        {
+          "outlet": "watson.ch",
+          "date": "2026-12-30",
+          "url": "https://www.watson.ch/schweiz/digital/851931777-lausanne-bestaetigt-datendiebstahl-und-wird-erpresst",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "synlab",
+      "organisation": "SYNLAB",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-30",
+          "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "action-for-aids-singapore",
+      "organisation": "Action for AIDS Singapore",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": "SG",
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-29",
+          "url": "https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "halo",
+      "organisation": "Halo",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-29",
+          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "samsung",
+      "organisation": "Samsung",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": "KR",
+      "check": [],
+      "reasons": [],
+      "how": [
+        "third party"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security Affairs",
+          "date": "2026-12-29",
+          "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "singapore-pools",
+      "organisation": "Singapore Pools",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": "SG",
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-29",
+          "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "mistral-ai",
+      "organisation": "Mistral AI",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-28",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "adesso",
+      "organisation": "Adesso",
+      "first_reported": "2026-12-27",
+      "last_reported": "2026-12-27",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "heise Security (German)",
+          "date": "2026-12-27",
+          "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "nexi",
+      "organisation": "Nexi",
+      "first_reported": "2026-12-26",
+      "last_reported": "2026-12-26",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft",
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-26",
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "colombia-tax-agency",
+      "organisation": "Colombia Tax Agency",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": "CO",
+      "check": [
+        "C10"
+      ],
+      "reasons": [
+        "the organisation looks like a government body"
+      ],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "riotimesonline.com",
+          "date": "2026-12-30",
+          "url": "https://www.riotimesonline.com/colombia-dian-cyberattack-certificates-of-origin/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "edelson-lechtzin",
+      "organisation": "Edelson Lechtzin LLP",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "prnewswire.com",
+          "date": "2026-12-30",
+          "url": "https://www.prnewswire.com/news-releases/eztaxreturn-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-and-w-2-tax-information-of-2-6-million-people-are-exposed-302976494.html",
+          "origin": "not stated",
+          "records_claimed": 2600000
+        }
+      ],
+      "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
     },
@@ -396,11 +849,38 @@
       "figures_differ": false
     },
     {
+      "id": "us-justice-department",
+      "organisation": "US Justice Department",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-17",
+      "country": null,
+      "check": [
+        "C10"
+      ],
+      "reasons": [
+        "the organisation looks like a government body"
+      ],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-17",
+          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
       "id": "nab",
       "organisation": "NAB",
       "first_reported": "2026-12-10",
       "last_reported": "2026-12-10",
-      "country": null,
+      "country": "AU",
       "check": [
         "C7"
       ],
@@ -434,7 +914,9 @@
       "reasons": [
         "a report puts the number affected at one million or more"
       ],
-      "how": [],
+      "how": [
+        "third party"
+      ],
       "official_pages": [],
       "reports": [
         {
@@ -448,6 +930,1667 @@
       "verification": "reported",
       "separate_origins": 1,
       "figures_differ": false
+    },
+    {
+      "id": "citrix",
+      "organisation": "Citrix",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "credential attack",
+        "data theft",
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-29",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "CyberScoop",
+          "date": "2026-12-29",
+          "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-29",
+          "url": "https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen?channel=rss",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "Next (French)",
+          "date": "2026-12-29",
+          "url": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 4,
+      "figures_differ": false
+    },
+    {
+      "id": "orlando-health",
+      "organisation": "Orlando Health",
+      "first_reported": "2026-12-26",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "fox13news.com",
+          "date": "2026-12-30",
+          "url": "https://www.fox13news.com/news/orlando-health-cyberattack-mychart-patient-portals-set-return-thursday-amid-federal-lawsuit",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-27",
+          "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-26",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 3,
+      "figures_differ": false
+    },
+    {
+      "id": "usps",
+      "organisation": "USPS",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-22",
+          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "The Record (Recorded Future News)",
+          "date": "2026-12-22",
+          "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-22",
+          "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 3,
+      "figures_differ": false
+    },
+    {
+      "id": "bank-of-india",
+      "organisation": "Bank of India",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": "IN",
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "indiablooms.com",
+          "date": "2026-12-30",
+          "url": "https://www.indiablooms.com/finance/bank-of-india-hit-by-rs-522-crore-cyber-fraud-hackers-bypass-security-system/details",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "pudhari.news",
+          "date": "2026-12-30",
+          "url": "https://pudhari.news/national/bank-of-india-cyber-attack-5-22-crore-stolen-from-67-accounts-rg84",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "coinbase",
+      "organisation": "Coinbase",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-30",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "The Record (Recorded Future News)",
+          "date": "2026-12-28",
+          "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-26",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-21",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "fondazione-torino-musei",
+      "organisation": "Fondazione Torino Musei",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "ansa.it",
+          "date": "2026-12-30",
+          "url": "https://www.ansa.it/piemonte/notizie/2026/12/30/attacco-hacker-alla-fondazione-torino-musei-verifiche-sui-dati_dfb5a835-21ab-4a45-aede-f9ea2454f814.html",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "quotidianopiemontese.it",
+          "date": "2026-12-30",
+          "url": "https://www.quotidianopiemontese.it/2026/12/30/attacco-hacker-alla-fondazione-torino-musei-colpiti-i-sistemi-da-un-ransomware/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "mobiliar",
+      "organisation": "Mobiliar",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "srf.ch",
+          "date": "2026-12-30",
+          "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-datenleck-bei-mobiliar-betrifft-deutlich-mehr-kunden",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "watson.ch",
+          "date": "2026-12-30",
+          "url": "https://www.watson.ch/schweiz/digital/786504144-cyberangriff-auf-mobiliar-schlimmer-als-befuerchtet-700-000-kunden-betroffen",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "blackboard",
+      "organisation": "Blackboard",
+      "first_reported": "2026-12-26",
+      "last_reported": "2026-12-28",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-28",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-26",
+          "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "redis",
+      "organisation": "Redis",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-23",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-23",
+          "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-17",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "deloitte",
+      "organisation": "Deloitte",
+      "first_reported": "2026-12-18",
+      "last_reported": "2026-12-19",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-19",
+          "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+          "origin": "not stated",
+          "records_claimed": null
+        },
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-18",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "beispiellose-welle",
+      "organisation": "Beispiellose Welle",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "sn.at",
+          "date": "2026-12-30",
+          "url": "https://www.sn.at/politik/weltpolitik/beispiellose-welle-von-cyberangriffen-trifft-frankreich-art-691840",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "citta-di-losanna",
+      "organisation": "Città di Losanna",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "rsi.ch",
+          "date": "2026-12-30",
+          "url": "https://www.rsi.ch/info/svizzera/Attacco-hacker-alla-Citt%C3%A0-di-Losanna-sottratti-dati-personali--4351375.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "datasport",
+      "organisation": "Datasport",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Escudo Digital (Spanish)",
+          "date": "2026-12-30",
+          "url": "https://www.escudodigital.com/ciberseguridad/datasport-brecha-datos-deportistas.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "dgt",
+      "organisation": "DGT",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": "ES",
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Escudo Digital (Spanish)",
+          "date": "2026-12-30",
+          "url": "https://www.escudodigital.com/ciberseguridad/hacker-dgt-detenido.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "efteling",
+      "organisation": "Efteling",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-30",
+          "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "el-colegio-de-abogados-de-valencia",
+      "organisation": "El Colegio de Abogados de Valencia",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Escudo Digital (Spanish)",
+          "date": "2026-12-30",
+          "url": "https://www.escudodigital.com/ciberseguridad/ciberataque-colegio-abogados-valencia-antecedentes-penales.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "empower-federal-credit-union",
+      "organisation": "Empower Federal Credit Union",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "prnewswire.com",
+          "date": "2026-12-30",
+          "url": "https://www.prnewswire.com/news-releases/empower-federal-credit-union-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-and-financial-information-of-more-than-345-000-people-are-exposed-302976497.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "groe-welle",
+      "organisation": "Große Welle",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "spiegel.de",
+          "date": "2026-12-30",
+          "url": "https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "hotel-adler",
+      "organisation": "Hotel Adler",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "social engineering"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "stuttgarter-zeitung.de",
+          "date": "2026-12-30",
+          "url": "https://www.stuttgarter-zeitung.de/lokales/ludwigsburg/warnung-vor-phishing-mails-cyberangriff-auf-hotel-adler-in-asperg-79908170.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "japon",
+      "organisation": "Japón",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "tn.com.ar",
+          "date": "2026-12-30",
+          "url": "https://tn.com.ar/tecno/novedades/2026/12/30/un-ciberataque-en-japon-habria-expuesto-informacion-de-ciudadanos-y-obligo-a-desactivar-plataformas-del-gobierno/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "landesvermessungsamt",
+      "organisation": "Landesvermessungsamt",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "welt.de",
+          "date": "2026-12-30",
+          "url": "https://www.welt.de/regionales/sachsen-anhalt/article6b3548e5a11b8fcd3184f7f3/cyberangriff-auf-landesvermessungsamt.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "navidad",
+      "organisation": "Navidad",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "biobiochile.cl",
+          "date": "2026-12-30",
+          "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/30/google-revela-que-sufrio-un-ciberataque-en-navidad-robaron-codigos-de-dos-de-sus-modelos-de-ia.shtml",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "neue-welle",
+      "organisation": "Neue Welle",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "tagesschau.de",
+          "date": "2026-12-30",
+          "url": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "point32health",
+      "organisation": "Point32Health",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "prnewswire.com",
+          "date": "2026-12-30",
+          "url": "https://www.prnewswire.com/news-releases/point32health-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-medicare-plan-applicants-health-information-and-social-security-numbers-are-exposed-302976496.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "rs",
+      "organisation": "RS Group",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "bmmagazine.co.uk",
+          "date": "2026-12-30",
+          "url": "https://bmmagazine.co.uk/news/rs-group-cyber-incident-100m-revenue/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "twra",
+      "organisation": "TWRA",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "electric949.com",
+          "date": "2026-12-30",
+          "url": "https://www.electric949.com/twra-warns-license-holders-about-data-breach/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "welle",
+      "organisation": "Welle",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "orf.at",
+          "date": "2026-12-30",
+          "url": "https://orf.at/stories/3452423/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "ansible-galaxy",
+      "organisation": "Ansible Galaxy",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "credential attack",
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-29",
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "france-alumni",
+      "organisation": "France Alumni",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": "FR",
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "ZATAZ (French)",
+          "date": "2026-12-29",
+          "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "matilda-hospital",
+      "organisation": "Matilda hospital",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": "HK",
+      "check": [],
+      "reasons": [],
+      "how": [
+        "third party"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-29",
+          "url": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "red-hat",
+      "organisation": "Red Hat",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "precautionary shutdown"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-29",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "springer-nature",
+      "organisation": "Springer Nature",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Escudo Digital (Spanish)",
+          "date": "2026-12-29",
+          "url": "https://www.escudodigital.com/ciberseguridad/springer-nature-ciberataque-revistas-cientificas.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "visma-cash",
+      "organisation": "Visma Cash",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": "NL",
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-29",
+          "url": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "bastion-hotels",
+      "organisation": "Bastion Hotels",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-28",
+          "url": "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen?channel=rss",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "bercy",
+      "organisation": "Bercy",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": "FR",
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft",
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Next (French)",
+          "date": "2026-12-28",
+          "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "hamburg",
+      "organisation": "Hamburg",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Record (Recorded Future News)",
+          "date": "2026-12-28",
+          "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "mistral",
+      "organisation": "Mistral",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "heise Security (German)",
+          "date": "2026-12-28",
+          "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "my-number-portal",
+      "organisation": "My Number Portal",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-28",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "national-anti-corruption-bureau-of-ukraine",
+      "organisation": "National Anti-Corruption Bureau of Ukraine",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": "UA",
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-28",
+          "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "org-bf8a030f",
+      "organisation": "メニコン",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security NEXT (Japanese)",
+          "date": "2026-12-28",
+          "url": "https://www.security-next.com/194463",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "org-2a0b2b67",
+      "organisation": "三井不動産リアルティ",
+      "first_reported": "2026-12-28",
+      "last_reported": "2026-12-28",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security NEXT (Japanese)",
+          "date": "2026-12-28",
+          "url": "https://www.security-next.com/194344",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "rogers",
+      "organisation": "Rogers",
+      "first_reported": "2026-12-27",
+      "last_reported": "2026-12-27",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-27",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "vodafone",
+      "organisation": "Vodafone",
+      "first_reported": "2026-12-27",
+      "last_reported": "2026-12-27",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-27",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "b-league",
+      "organisation": "B.LEAGUE",
+      "first_reported": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft",
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security NEXT (Japanese)",
+          "date": "2026-12-25",
+          "url": "https://www.security-next.com/194719",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "org-42fd3edf",
+      "organisation": "アニメイト",
+      "first_reported": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security NEXT (Japanese)",
+          "date": "2026-12-25",
+          "url": "https://www.security-next.com/194060",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "org-ef1f5f7c",
+      "organisation": "ココス",
+      "first_reported": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security NEXT (Japanese)",
+          "date": "2026-12-25",
+          "url": "https://www.security-next.com/194597",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "org-6100245d",
+      "organisation": "サードウェーブ",
+      "first_reported": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security NEXT (Japanese)",
+          "date": "2026-12-25",
+          "url": "https://www.security-next.com/194653",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "org-734d18f5",
+      "organisation": "名鉄観光サービス",
+      "first_reported": "2026-12-25",
+      "last_reported": "2026-12-25",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security NEXT (Japanese)",
+          "date": "2026-12-25",
+          "url": "https://www.security-next.com/194269",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "moneygram",
+      "organisation": "MoneyGram",
+      "first_reported": "2026-12-24",
+      "last_reported": "2026-12-24",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "social engineering"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-24",
+          "url": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "city-of-omaha",
+      "organisation": "City of Omaha",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Record (Recorded Future News)",
+          "date": "2026-12-23",
+          "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "duke",
+      "organisation": "Duke",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Dark Reading",
+          "date": "2026-12-23",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "voya",
+      "organisation": "Voya",
+      "first_reported": "2026-12-23",
+      "last_reported": "2026-12-23",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-23",
+          "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "ivanti",
+      "organisation": "Ivanti",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-22",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "queensland-health",
+      "organisation": "Queensland Health",
+      "first_reported": "2026-12-22",
+      "last_reported": "2026-12-22",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-22",
+          "url": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "1password",
+      "organisation": "1Password",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Dark Reading",
+          "date": "2026-12-21",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "lastpass",
+      "organisation": "LastPass",
+      "first_reported": "2026-12-21",
+      "last_reported": "2026-12-21",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-21",
+          "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "evolve-bank",
+      "organisation": "Evolve Bank",
+      "first_reported": "2026-12-20",
+      "last_reported": "2026-12-20",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-20",
+          "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "abbott",
+      "organisation": "Abbott",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-17",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Dark Reading",
+          "date": "2026-12-17",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "booking-com",
+      "organisation": "Booking.com",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-17",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-17",
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "city-of-moraine",
+      "organisation": "City of Moraine",
+      "first_reported": "2026-12-17",
+      "last_reported": "2026-12-17",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-17",
+          "url": "https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "hostelworld",
+      "organisation": "Hostelworld",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-16",
+          "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "omega",
+      "organisation": "OMEGA",
+      "first_reported": "2026-12-16",
+      "last_reported": "2026-12-16",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-16",
+          "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "intellexa",
+      "organisation": "Intellexa",
+      "first_reported": "2026-12-15",
+      "last_reported": "2026-12-15",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Dark Reading",
+          "date": "2026-12-15",
+          "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "navient",
+      "organisation": "Navient",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [
+        "C1"
+      ],
+      "reasons": [
+        "a report puts the number affected at one million or more"
+      ],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-30",
+          "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
+          "origin": "an attacker's claim",
+          "records_claimed": 1100000
+        }
+      ],
+      "verification": "attacker's claim only",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "phoenix-contact",
+      "organisation": "Phoenix Contact",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [
+        "https://www.phoenixcontact.com/"
+      ],
+      "reports": [
+        {
+          "outlet": "come-on.de",
+          "date": "2026-12-30",
+          "url": "https://www.come-on.de/luedenscheid/cyberangriff-auf-phoenix-contact-produktion-steht-still-daten-entwendet-94659585.html",
+          "origin": "not stated",
+          "records_claimed": null
+        }
+      ],
+      "verification": "official page linked",
+      "separate_origins": 1,
+      "figures_differ": false,
+      "last_check": {
+        "decision": "waiting",
+        "checked_on": "2026-12-30",
+        "reason": "A notice on the company's site confirms an attack, data theft and a precautionary network shutdown. It describes preparations for ransomware, not its use, and gives no number affected, so neither C1 nor C5 is met yet."
+      }
     },
     {
       "id": "aldi-australia",
@@ -493,7 +2636,10 @@
       "reasons": [
         "no official source for AU can be read automatically"
       ],
-      "how": [],
+      "how": [
+        "precautionary shutdown",
+        "third party"
+      ],
       "official_pages": [],
       "reports": [
         {

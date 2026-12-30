@@ -1,0 +1,97 @@
+{
+  "kept_runs": 90,
+  "runs": [
+    {
+      "at": "2026-12-30T20:03:34Z",
+      "status": "partial",
+      "only_some_sources": false,
+      "hours_since_last_run": 41.5,
+      "duration_seconds": 421.8,
+      "sources_ok": 34,
+      "sources_failed": [
+        "acsc",
+        "cisa_advisories"
+      ],
+      "sources_skipped": [],
+      "sources_incomplete": [
+        "bleepingcomputer",
+        "gdelt",
+        "the_record"
+      ],
+      "requests": 92,
+      "retries": 11,
+      "items_read": 19900,
+      "items_by_source": {
+        "cert_eu": 20,
+        "cisa_kev": 1882,
+        "enisa": 2734,
+        "epss": 684,
+        "github_advisories": 50,
+        "jpcert": 6,
+        "mitre_attack": 2,
+        "ncsc_uk": 40,
+        "nvd": 641,
+        "osv": 25,
+        "hhs_ocr": 679,
+        "hibp": 1068,
+        "sec_edgar": 11,
+        "vcdb": 11158,
+        "aus_cyber_security_magazine": 20,
+        "bleepingcomputer": 15,
+        "convergencia_digital": 10,
+        "cyberscoop": 10,
+        "dark_reading": 50,
+        "databreaches_net": 10,
+        "escudo_digital": 20,
+        "gdelt": 500,
+        "heise_security": 20,
+        "help_net_security": 10,
+        "itnews": 20,
+        "krebsonsecurity": 10,
+        "next_ink": 50,
+        "sans_isc": 10,
+        "security_affairs": 10,
+        "security_next": 20,
+        "security_nl": 50,
+        "the_hacker_news": 50,
+        "the_record": 5,
+        "zataz": 10
+      },
+      "news_reports_read": 900,
+      "news_candidates": 122,
+      "candidates": 918,
+      "attached_to_entries": 335,
+      "duplicates": 206,
+      "new_entries": 2,
+      "updated_entries": 5,
+      "new_leads": 82,
+      "leads_listed": 100,
+      "rejected": 228,
+      "rejected_by_reason": {
+        "no organisation recognised in the headline": 172,
+        "meets no inclusion criterion": 28,
+        "the headline describes no incident": 25,
+        "corroborating item with no matching entry": 3
+      },
+      "not_candidates": 419,
+      "not_candidates_by_reason": {
+        "not about an incident": 404,
+        "flagged by Have I Been Pwned: sensitive": 6,
+        "flagged by Have I Been Pwned: stealerlog": 5,
+        "flagged by Have I Been Pwned: malware": 3,
+        "outside the date window": 1
+      },
+      "ai_second_look": null,
+      "warnings": [
+        "acsc failed: SourceError: ReadTimeout talking to www.cyber.gov.au",
+        "cisa_advisories failed: SourceError: HTTP 403 from www.cisa.gov",
+        "bleepingcomputer: the feed starts 7 h after the last successful run",
+        "gdelt: search 'suppliers and shutdowns' failed: HTTP 429 from api.gdeltproject.org",
+        "gdelt: search 'incidents' failed: HTTP 429 from api.gdeltproject.org",
+        "gdelt: search 'access and data theft' stopped early: nothing read before 30 Dec 11:00 UTC",
+        "the_record: the feed starts 19 h after the last successful run",
+        "the last run was 42 hours ago; one a day is expected"
+      ]
+    }
+  ]
+}

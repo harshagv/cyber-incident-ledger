@@ -2,6 +2,1732 @@
   "kept_days": 14,
   "items": [
     {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
+      "source_title": "Security.NL (Dutch) report (30 December 2026)",
+      "title": "Efteling data breach",
+      "date_disclosed": "2026-12-30",
+      "summary": "Security.NL (Dutch) reported on 30 December 2026 a data breach at Efteling. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Efteling",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "escudo_digital",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.escudodigital.com/ciberseguridad/hacker-dgt-detenido.html",
+      "source_title": "Escudo Digital (Spanish) report (30 December 2026)",
+      "title": "DGT cyberattack",
+      "date_disclosed": "2026-12-30",
+      "summary": "Escudo Digital (Spanish) reported on 30 December 2026 a security incident involving DGT. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "DGT",
+          "sector": "other",
+          "country_iso2": "ES"
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.escudodigital.com/ciberseguridad/hacker-dgt-detenido.html",
+      "signals": {
+        "outlet": "Escudo Digital (Spanish)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": "ES",
+        "official_url": null
+      }
+    },
+    {
+      "source": "escudo_digital",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.escudodigital.com/ciberseguridad/datasport-brecha-datos-deportistas.html",
+      "source_title": "Escudo Digital (Spanish) report (30 December 2026)",
+      "title": "Datasport data breach",
+      "date_disclosed": "2026-12-30",
+      "summary": "Escudo Digital (Spanish) reported on 30 December 2026 a data breach at Datasport. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Datasport",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.escudodigital.com/ciberseguridad/datasport-brecha-datos-deportistas.html",
+      "signals": {
+        "outlet": "Escudo Digital (Spanish)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "escudo_digital",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.escudodigital.com/ciberseguridad/ciberataque-colegio-abogados-valencia-antecedentes-penales.html",
+      "source_title": "Escudo Digital (Spanish) report (30 December 2026)",
+      "title": "El Colegio de Abogados de Valencia cyberattack",
+      "date_disclosed": "2026-12-30",
+      "summary": "Escudo Digital (Spanish) reported on 30 December 2026 a security incident involving El Colegio de Abogados de Valencia. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "El Colegio de Abogados de Valencia",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.escudodigital.com/ciberseguridad/ciberataque-colegio-abogados-valencia-antecedentes-penales.html",
+      "signals": {
+        "outlet": "Escudo Digital (Spanish)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source_title": "BleepingComputer: Coinbase says Christmas Day hack didn't affect customer funds",
+      "title": "Coinbase data breach",
+      "date_disclosed": "2026-12-30",
+      "summary": "BleepingComputer reported on 30 December 2026 a data breach at Coinbase. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Coinbase",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Coinbase says Christmas Day hack didn't affect customer funds",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "source_title": "BleepingComputer: Apache Software Foundation discloses breach, resets credentials",
+      "title": "Apache Software Foundation data breach",
+      "date_disclosed": "2026-12-30",
+      "summary": "BleepingComputer reported on 30 December 2026 a data breach at Apache Software Foundation. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Apache Software Foundation",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Apache Software Foundation discloses breach, resets credentials",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack",
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source_title": "The Hacker News: Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "date_disclosed": "2026-12-30",
+      "summary": "The Hacker News reported on 30 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-162355"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source_title": "The Hacker News: Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "date_disclosed": "2026-12-30",
+      "summary": "The Hacker News reported on 30 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-19490"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source_title": "The Hacker News: CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "date_disclosed": "2026-12-30",
+      "summary": "The Hacker News reported on 30 December 2026 a data breach at an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability",
+        "data-breach"
+      ],
+      "cves": [
+        "CVE-2020-15175"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source_title": "The Hacker News: Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "title": "Apache Software Foundation cyberattack",
+      "date_disclosed": "2026-12-30",
+      "summary": "The Hacker News reported on 30 December 2026 a security incident involving Apache Software Foundation. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Apache Software Foundation",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack",
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_affairs",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
+      "source_title": "Security Affairs report (30 December 2026)",
+      "title": "Leaked.cx data breach",
+      "date_disclosed": "2026-12-30",
+      "summary": "Security Affairs reported on 30 December 2026 a data breach at Leaked.cx. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Leaked.cx",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html",
+      "signals": {
+        "outlet": "Security Affairs",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": "https://leaked.cx/"
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+      "source_title": "DataBreaches.net: SYNLAB hacked: medical, banking data and Social Security numbers stolen",
+      "title": "SYNLAB data breach",
+      "date_disclosed": "2026-12-30",
+      "summary": "DataBreaches.net reported on 30 December 2026 a data breach at SYNLAB. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "SYNLAB",
+          "sector": "healthcare",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "healthcare"
+        ],
+        "nation_state": null,
+        "headline": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
+      "source_title": "DataBreaches.net: Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
+      "title": "Navient ransomware attack",
+      "date_disclosed": "2026-12-30",
+      "summary": "DataBreaches.net reported on 30 December 2026 a ransomware attack on Navient. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Navient",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "ransomware"
+      ],
+      "cves": [],
+      "records_affected": 1100000,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": 1100000,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
+        "incident": true,
+        "origin": "an attacker's claim",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "zataz",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+      "source_title": "ZATAZ (French) report (29 December 2026)",
+      "title": "France Alumni data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "ZATAZ (French) reported on 29 December 2026 a data breach at France Alumni. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "France Alumni",
+          "sector": "other",
+          "country_iso2": "FR"
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+      "signals": {
+        "outlet": "ZATAZ (French)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": "FR",
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss",
+      "source_title": "Security.NL (Dutch) report (29 December 2026)",
+      "title": "Visma Cash data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "Security.NL (Dutch) reported on 29 December 2026 a data breach at Visma Cash. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Visma Cash",
+          "sector": "other",
+          "country_iso2": "NL"
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": "NL",
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen?channel=rss",
+      "source_title": "Security.NL (Dutch) report (29 December 2026)",
+      "title": "Google data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "Security.NL (Dutch) reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Google",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen?channel=rss",
+      "source_title": "Security.NL (Dutch) report (29 December 2026)",
+      "title": "Citrix cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "Security.NL (Dutch) reported on 29 December 2026 a security incident involving Citrix. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Citrix",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "itnews",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+      "source_title": "iTnews report (29 December 2026)",
+      "title": "Google data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "iTnews reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Google",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+      "signals": {
+        "outlet": "iTnews",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": "AU",
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "escudo_digital",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.escudodigital.com/ciberseguridad/springer-nature-ciberataque-revistas-cientificas.html",
+      "source_title": "Escudo Digital (Spanish) report (29 December 2026)",
+      "title": "Springer Nature cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "Escudo Digital (Spanish) reported on 29 December 2026 a security incident involving Springer Nature. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Springer Nature",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.escudodigital.com/ciberseguridad/springer-nature-ciberataque-revistas-cientificas.html",
+      "signals": {
+        "outlet": "Escudo Digital (Spanish)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source_title": "BleepingComputer: Red Hat takes Ansible Galaxy offline following security breach",
+      "title": "Red Hat data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "BleepingComputer reported on 29 December 2026 a data breach at Red Hat. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Red Hat",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Red Hat takes Ansible Galaxy offline following security breach",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "precautionary shutdown"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source_title": "BleepingComputer: Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "date_disclosed": "2026-12-29",
+      "summary": "BleepingComputer reported on 29 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source_title": "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach",
+      "title": "Google data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "BleepingComputer reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Google",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source_title": "BleepingComputer: CISA confirms SonicWall auth bypass now exploited in attacks",
+      "title": "CISA cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "BleepingComputer reported on 29 December 2026 a security incident involving CISA. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "CISA",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "CISA confirms SonicWall auth bypass now exploited in attacks",
+        "incident": false,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source_title": "The Hacker News: New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "date_disclosed": "2026-12-29",
+      "summary": "The Hacker News reported on 29 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [
+        "CVE-2026-157642"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source_title": "The Hacker News: Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "title": "Halo cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "The Hacker News reported on 29 December 2026 a security incident involving Halo. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Halo",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source_title": "The Hacker News: Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "date_disclosed": "2026-12-29",
+      "summary": "The Hacker News reported on 29 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source_title": "The Hacker News: Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "title": "Ansible Galaxy cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "The Hacker News reported on 29 December 2026 a security incident involving Ansible Galaxy. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Ansible Galaxy",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack",
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source_title": "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "title": "Google data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "The Hacker News reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Google",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability",
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack",
+          "unauthorised access",
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source_title": "The Hacker News: Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "title": "Citrix data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "The Hacker News reported on 29 December 2026 a data breach at Citrix. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Citrix",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack",
+          "unauthorised access",
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_affairs",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+      "source_title": "Security Affairs report (29 December 2026)",
+      "title": "Google data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "Security Affairs reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Google",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+      "signals": {
+        "outlet": "Security Affairs",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access",
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_affairs",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+      "source_title": "Security Affairs report (29 December 2026)",
+      "title": "Samsung cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "Security Affairs reported on 29 December 2026 a security incident involving Samsung. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Samsung",
+          "sector": "government",
+          "country_iso2": "KR"
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+      "signals": {
+        "outlet": "Security Affairs",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "third party"
+        ],
+        "country": "KR",
+        "official_url": null
+      }
+    },
+    {
+      "source": "next_ink",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+      "source_title": "Next (French) report (29 December 2026)",
+      "title": "Google cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "Next (French) reported on 29 December 2026 a security incident involving Google. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Google",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+      "signals": {
+        "outlet": "Next (French)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "next_ink",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+      "source_title": "Next (French) report (29 December 2026)",
+      "title": "Citrix cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "Next (French) reported on 29 December 2026 a security incident involving Citrix. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Citrix",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/",
+      "signals": {
+        "outlet": "Next (French)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+      "source_title": "DataBreaches.net: SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+      "title": "Singapore Pools cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "DataBreaches.net reported on 29 December 2026 a security incident involving Singapore Pools. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Singapore Pools",
+          "sector": "other",
+          "country_iso2": "SG"
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": "SG",
+        "official_url": null
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+      "source_title": "DataBreaches.net: HK: Matilda hospital hit by data breach, investigation under way",
+      "title": "Matilda hospital data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "DataBreaches.net reported on 29 December 2026 a data breach at Matilda hospital. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Matilda hospital",
+          "sector": "healthcare",
+          "country_iso2": "HK"
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "healthcare"
+        ],
+        "nation_state": null,
+        "headline": "HK: Matilda hospital hit by data breach, investigation under way",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "third party"
+        ],
+        "country": "HK",
+        "official_url": null
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/",
+      "source_title": "DataBreaches.net: Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
+      "title": "Action for AIDS Singapore data breach",
+      "date_disclosed": "2026-12-29",
+      "summary": "DataBreaches.net reported on 29 December 2026 a data breach at Action for AIDS Singapore. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Action for AIDS Singapore",
+          "sector": "other",
+          "country_iso2": "SG"
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": "SG",
+        "official_url": null
+      }
+    },
+    {
+      "source": "cyberscoop",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "source_title": "CyberScoop report (29 December 2026)",
+      "title": "Google cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "CyberScoop reported on 29 December 2026 a security incident involving Google. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Google",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "signals": {
+        "outlet": "CyberScoop",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": true,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+      }
+    },
+    {
+      "source": "cyberscoop",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "source_title": "CyberScoop report (29 December 2026)",
+      "title": "Citrix cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "CyberScoop reported on 29 December 2026 a security incident involving Citrix. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Citrix",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "signals": {
+        "outlet": "CyberScoop",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen?channel=rss",
+      "source_title": "Security.NL (Dutch) report (28 December 2026)",
+      "title": "Bastion Hotels data breach",
+      "date_disclosed": "2026-12-28",
+      "summary": "Security.NL (Dutch) reported on 28 December 2026 a data breach at Bastion Hotels. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Bastion Hotels",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_next",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security-next.com/194463",
+      "source_title": "Security NEXT (Japanese) report (28 December 2026)",
+      "title": "メニコン cyberattack",
+      "date_disclosed": "2026-12-28",
+      "summary": "Security NEXT (Japanese) reported on 28 December 2026 a security incident involving メニコン. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "メニコン",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security-next.com/194463",
+      "signals": {
+        "outlet": "Security NEXT (Japanese)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_next",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security-next.com/194344",
+      "source_title": "Security NEXT (Japanese) report (28 December 2026)",
+      "title": "三井不動産リアルティ data breach",
+      "date_disclosed": "2026-12-28",
+      "summary": "Security NEXT (Japanese) reported on 28 December 2026 a data breach at 三井不動産リアルティ. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "三井不動産リアルティ",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security-next.com/194344",
+      "signals": {
+        "outlet": "Security NEXT (Japanese)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "heise_security",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html",
+      "source_title": "heise Security (German): Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
+      "title": "Mistral cyberattack",
+      "date_disclosed": "2026-12-28",
+      "summary": "heise Security (German) reported on 28 December 2026 a security incident involving Mistral. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Mistral",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html",
+      "signals": {
+        "outlet": "heise Security (German)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
       "source": "bleepingcomputer",
       "tier": 3,
       "kind": "news",
@@ -33,7 +1759,8 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "Japan suspends some online services after My Number Portal breach"
+        "headline": "Japan suspends some online services after My Number Portal breach",
+        "incident": true
       }
     },
     {
@@ -66,7 +1793,8 @@
         "outage": true,
         "sectors": [],
         "nation_state": null,
-        "headline": "Blackboard confirms security breach behind global LMS outage"
+        "headline": "Blackboard confirms security breach behind global LMS outage",
+        "incident": true
       }
     },
     {
@@ -99,7 +1827,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees"
+        "headline": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+        "incident": true
       }
     },
     {
@@ -132,7 +1861,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day"
+        "headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+        "incident": true
       }
     },
     {
@@ -161,7 +1891,179 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
+        "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source_title": "The Hacker News: Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "title": "Mistral AI cyberattack",
+      "date_disclosed": "2026-12-28",
+      "summary": "The Hacker News reported on 28 December 2026 a security incident involving Mistral AI. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Mistral AI",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "next_ink",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+      "source_title": "Next (French) report (28 December 2026)",
+      "title": "Bercy data breach",
+      "date_disclosed": "2026-12-28",
+      "summary": "Next (French) reported on 28 December 2026 a data breach at Bercy. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Bercy",
+          "sector": "other",
+          "country_iso2": "FR"
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
+      "signals": {
+        "outlet": "Next (French)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access",
+          "data theft"
+        ],
+        "country": "FR",
+        "official_url": null
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
+      "source_title": "DataBreaches.net: National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
+      "title": "National Anti-Corruption Bureau of Ukraine data breach",
+      "date_disclosed": "2026-12-28",
+      "summary": "DataBreaches.net reported on 28 December 2026 a data breach at National Anti-Corruption Bureau of Ukraine. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "National Anti-Corruption Bureau of Ukraine",
+          "sector": "other",
+          "country_iso2": "UA"
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": "UA",
+        "official_url": null
+      }
+    },
+    {
+      "source": "heise_security",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "source_title": "heise Security (German): Cyberangriff auf Adesso: Kundendaten betroffen",
+      "title": "Adesso cyberattack",
+      "date_disclosed": "2026-12-27",
+      "summary": "heise Security (German) reported on 27 December 2026 a security incident involving Adesso. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Adesso",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "signals": {
+        "outlet": "heise Security (German)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Cyberangriff auf Adesso: Kundendaten betroffen",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -196,7 +2098,8 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": "Vodafone data breach exposes banking details of some UK customers"
+        "headline": "Vodafone data breach exposes banking details of some UK customers",
+        "incident": true
       }
     },
     {
@@ -231,7 +2134,8 @@
           "telecommunications"
         ],
         "nation_state": null,
-        "headline": "Rogers warns of data breach impacting internet and TV customers"
+        "headline": "Rogers warns of data breach impacting internet and TV customers",
+        "incident": true
       }
     },
     {
@@ -266,7 +2170,8 @@
           "healthcare"
         ],
         "nation_state": null,
-        "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+        "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "incident": true
       }
     },
     {
@@ -301,7 +2206,8 @@
           "healthcare"
         ],
         "nation_state": null,
-        "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+        "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "incident": true
       }
     },
     {
@@ -334,7 +2240,53 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
+        "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "incident": true
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source_title": "The Hacker News: Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "title": "Nexi data breach",
+      "date_disclosed": "2026-12-26",
+      "summary": "The Hacker News reported on 26 December 2026 a data breach at Nexi. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Nexi",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access",
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -367,7 +2319,219 @@
         "outage": true,
         "sectors": [],
         "nation_state": null,
-        "headline": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities"
+        "headline": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+        "incident": true
+      }
+    },
+    {
+      "source": "security_next",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security-next.com/194719",
+      "source_title": "Security NEXT (Japanese) report (25 December 2026)",
+      "title": "B.LEAGUE data breach",
+      "date_disclosed": "2026-12-25",
+      "summary": "Security NEXT (Japanese) reported on 25 December 2026 a data breach at B.LEAGUE. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "B.LEAGUE",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security-next.com/194719",
+      "signals": {
+        "outlet": "Security NEXT (Japanese)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access",
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_next",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security-next.com/194653",
+      "source_title": "Security NEXT (Japanese) report (25 December 2026)",
+      "title": "サードウェーブ data breach",
+      "date_disclosed": "2026-12-25",
+      "summary": "Security NEXT (Japanese) reported on 25 December 2026 a data breach at サードウェーブ. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "サードウェーブ",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security-next.com/194653",
+      "signals": {
+        "outlet": "Security NEXT (Japanese)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_next",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security-next.com/194597",
+      "source_title": "Security NEXT (Japanese) report (25 December 2026)",
+      "title": "ココス data breach",
+      "date_disclosed": "2026-12-25",
+      "summary": "Security NEXT (Japanese) reported on 25 December 2026 a data breach at ココス. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "ココス",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security-next.com/194597",
+      "signals": {
+        "outlet": "Security NEXT (Japanese)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_next",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security-next.com/194269",
+      "source_title": "Security NEXT (Japanese) report (25 December 2026)",
+      "title": "名鉄観光サービス data breach",
+      "date_disclosed": "2026-12-25",
+      "summary": "Security NEXT (Japanese) reported on 25 December 2026 a data breach at 名鉄観光サービス. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "名鉄観光サービス",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security-next.com/194269",
+      "signals": {
+        "outlet": "Security NEXT (Japanese)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_next",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security-next.com/194060",
+      "source_title": "Security NEXT (Japanese) report (25 December 2026)",
+      "title": "アニメイト data breach",
+      "date_disclosed": "2026-12-25",
+      "summary": "Security NEXT (Japanese) reported on 25 December 2026 a data breach at アニメイト. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "アニメイト",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security-next.com/194060",
+      "signals": {
+        "outlet": "Security NEXT (Japanese)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -396,7 +2560,56 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
+        "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+      "source_title": "Security.NL (Dutch) report (24 December 2026)",
+      "title": "MoneyGram data breach",
+      "date_disclosed": "2026-12-24",
+      "summary": "Security.NL (Dutch) reported on 24 December 2026 a data breach at MoneyGram. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "MoneyGram",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "social engineering"
+        ],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -425,7 +2638,8 @@
           "healthcare"
         ],
         "nation_state": null,
-        "headline": "Singapore healthcare data breach impacts 1.1 million people"
+        "headline": "Singapore healthcare data breach impacts 1.1 million people",
+        "incident": true
       }
     },
     {
@@ -458,7 +2672,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers"
+        "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "incident": true
       }
     },
     {
@@ -491,7 +2706,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "MongoDB warns of critical flaw enabling admin password resets"
+        "headline": "MongoDB warns of critical flaw enabling admin password resets",
+        "incident": false
       }
     },
     {
@@ -526,7 +2742,8 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington"
+        "headline": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+        "incident": false
       }
     },
     {
@@ -557,7 +2774,14 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+        "headline": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -586,7 +2810,16 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+        "headline": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -622,7 +2855,48 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "Singapore Health Group Investigates Cyberattack"
+        "headline": "Singapore Health Group Investigates Cyberattack",
+        "incident": true
+      }
+    },
+    {
+      "source": "dark_reading",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "source_title": "Dark Reading: Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "title": "Duke cyberattack",
+      "date_disclosed": "2026-12-23",
+      "summary": "Dark Reading reported on 23 December 2026 a security incident involving Duke. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Duke",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "signals": {
+        "outlet": "Dark Reading",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -657,7 +2931,8 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": "Financial services giant Voya discloses data breach affecting advisors"
+        "headline": "Financial services giant Voya discloses data breach affecting advisors",
+        "incident": true
       }
     },
     {
@@ -690,7 +2965,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks"
+        "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "incident": false
       }
     },
     {
@@ -723,7 +2999,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "InfraTrust warns of exploited network device flaws, AI-powered attacks"
+        "headline": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+        "incident": false
       }
     },
     {
@@ -756,7 +3033,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Casio says Yotpo breach exposed 1.35 million customer records"
+        "headline": "Casio says Yotpo breach exposed 1.35 million customer records",
+        "incident": true
       }
     },
     {
@@ -791,7 +3069,8 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "City of Omaha confirms ransomware attack as states declare cyber emergencies"
+        "headline": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+        "incident": true
       }
     },
     {
@@ -824,7 +3103,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach"
+        "headline": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+        "incident": true
       }
     },
     {
@@ -852,7 +3132,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets"
+        "headline": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+        "incident": true
       }
     },
     {
@@ -881,7 +3162,48 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords"
+        "headline": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "incident": false
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source_title": "The Hacker News: Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "title": "Anthropic cyberattack",
+      "date_disclosed": "2026-12-23",
+      "summary": "The Hacker News reported on 23 December 2026 a security incident involving Anthropic. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Anthropic",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -916,7 +3238,8 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": "Sompo Japan warns of potential data breach affecting 27.6 million customer records"
+        "headline": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+        "incident": true
       }
     },
     {
@@ -952,7 +3275,8 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft"
+        "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+        "incident": true
       }
     },
     {
@@ -985,7 +3309,8 @@
         "outage": true,
         "sectors": [],
         "nation_state": null,
-        "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
+        "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+        "incident": true
       }
     },
     {
@@ -1020,7 +3345,8 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": "Insurance giant Sompo warns of breach exposing 27.6 million records"
+        "headline": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "incident": true
       }
     },
     {
@@ -1053,7 +3379,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "USPS says it contained cyberattack after finding suspicious activity on servers"
+        "headline": "USPS says it contained cyberattack after finding suspicious activity on servers",
+        "incident": true
       }
     },
     {
@@ -1082,7 +3409,8 @@
           "energy"
         ],
         "nation_state": null,
-        "headline": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials"
+        "headline": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+        "incident": true
       }
     },
     {
@@ -1111,7 +3439,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
+        "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "incident": false
       }
     },
     {
@@ -1144,7 +3473,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Yazio data breach exposes personal data of 26.5 million users"
+        "headline": "Yazio data breach exposes personal data of 26.5 million users",
+        "incident": true
       }
     },
     {
@@ -1180,7 +3510,8 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": "USPS confirms cyberattack after ‘The Cabal’ claims data theft"
+        "headline": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+        "incident": true
       }
     },
     {
@@ -1215,7 +3546,8 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage"
+        "headline": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+        "incident": true
       }
     },
     {
@@ -1251,7 +3583,48 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals"
+        "headline": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
+        "incident": true
+      }
+    },
+    {
+      "source": "dark_reading",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "source_title": "Dark Reading: 1Password Breach Illustrates the Dangers of Fake Interviews",
+      "title": "1Password data breach",
+      "date_disclosed": "2026-12-21",
+      "summary": "Dark Reading reported on 21 December 2026 a data breach at 1Password. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "1Password",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "signals": {
+        "outlet": "Dark Reading",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "1Password Breach Illustrates the Dangers of Fake Interviews",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -1284,7 +3657,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Yazio data breach exposes personal data of 26.5 million users"
+        "headline": "Yazio data breach exposes personal data of 26.5 million users",
+        "incident": true
       }
     },
     {
@@ -1317,7 +3691,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "LastPass warns of new phishing attacks targeting master passwords"
+        "headline": "LastPass warns of new phishing attacks targeting master passwords",
+        "incident": true
       }
     },
     {
@@ -1350,7 +3725,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Coinbase discloses vendor data breach exposing KYC verification info"
+        "headline": "Coinbase discloses vendor data breach exposing KYC verification info",
+        "incident": true
       }
     },
     {
@@ -1377,7 +3753,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
+        "headline": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "incident": false
       }
     },
     {
@@ -1393,12 +3770,12 @@
         {
           "name": "Kmart",
           "sector": "other",
-          "country_iso2": null
+          "country_iso2": "AU"
         },
         {
           "name": "Aldi Australia",
           "sector": "other",
-          "country_iso2": null
+          "country_iso2": "AU"
         }
       ],
       "incident_types": [
@@ -1415,7 +3792,14 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": ""
+        "headline": "",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": "AU",
+        "how": [],
+        "country": "AU",
+        "official_url": null
       }
     },
     {
@@ -1450,7 +3834,8 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach"
+        "headline": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+        "incident": true
       }
     },
     {
@@ -1483,7 +3868,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+        "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "incident": true
       }
     },
     {
@@ -1516,7 +3902,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Deloitte data breach exposed info of nearly 390,000 employees"
+        "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "incident": true
       }
     },
     {
@@ -1551,7 +3938,16 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": ""
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": "AU",
+        "how": [
+          "third party"
+        ],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -1580,7 +3976,14 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "Amid Increasing Attacks, Small Businesses Need More Government Support"
+        "headline": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -1613,7 +4016,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
+        "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "incident": false
       }
     },
     {
@@ -1646,7 +4050,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Side-channel attack could leak 1Password vault data to any site"
+        "headline": "Side-channel attack could leak 1Password vault data to any site",
+        "incident": false
       }
     },
     {
@@ -1681,7 +4086,8 @@
           "healthcare"
         ],
         "nation_state": null,
-        "headline": "Quest Diagnostics breach exposes health data of 2.45 million patients"
+        "headline": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "incident": true
       }
     },
     {
@@ -1714,7 +4120,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Deloitte data breach exposed info of nearly 390,000 employees"
+        "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "incident": true
       }
     },
     {
@@ -1746,7 +4153,8 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "British tax agency was hacked and never told 8.5 million people their data was stolen"
+        "headline": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+        "incident": true
       }
     },
     {
@@ -1775,7 +4183,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs"
+        "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "incident": true
       }
     },
     {
@@ -1804,7 +4213,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+        "headline": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+        "incident": false
       }
     },
     {
@@ -1833,7 +4243,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
+        "headline": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+        "incident": false
       }
     },
     {
@@ -1864,7 +4275,8 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
+        "headline": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+        "incident": false
       }
     },
     {
@@ -1899,7 +4311,16 @@
           "finance"
         ],
         "nation_state": null,
-        "headline": "AMP Bank confirms cyber breach exposing personal data of nearly 5,000 individuals"
+        "headline": "AMP Bank confirms cyber breach exposing personal data of nearly 5,000 individuals",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": "AU",
+        "how": [
+          "third party"
+        ],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -1934,7 +4355,14 @@
           "healthcare"
         ],
         "nation_state": null,
-        "headline": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall"
+        "headline": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -1968,7 +4396,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "US Justice Department confirms cyberattack amid AI hacking wave"
+        "headline": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "incident": true
       }
     },
     {
@@ -2001,7 +4430,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Redis suffers security breach exposing customer database backups"
+        "headline": "Redis suffers security breach exposing customer database backups",
+        "incident": true
       }
     },
     {
@@ -2034,7 +4464,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Booking.com warns of third-party breach exposing ID verification data"
+        "headline": "Booking.com warns of third-party breach exposing ID verification data",
+        "incident": true
       }
     },
     {
@@ -2061,7 +4492,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment"
+        "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+        "incident": false
       }
     },
     {
@@ -2096,7 +4528,92 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "OH: City of Moraine investigating claimed cyberattack"
+        "headline": "OH: City of Moraine investigating claimed cyberattack",
+        "incident": true
+      }
+    },
+    {
+      "source": "dark_reading",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "source_title": "Dark Reading: RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "title": "Israeli Security Ecosystem destructive attack",
+      "date_disclosed": "2026-12-16",
+      "summary": "Dark Reading reported on 16 December 2026 a destructive attack on Israeli Security Ecosystem. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Israeli Security Ecosystem",
+          "sector": "other",
+          "country_iso2": "IL"
+        }
+      ],
+      "incident_types": [
+        "wiper"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "signals": {
+        "outlet": "Dark Reading",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": "IL",
+        "official_url": null
+      }
+    },
+    {
+      "source": "dark_reading",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "source_title": "Dark Reading: 'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "title": "Israelis cyberattack",
+      "date_disclosed": "2026-12-16",
+      "summary": "Dark Reading reported on 16 December 2026 a security incident involving Israelis. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Israelis",
+          "sector": "government",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "signals": {
+        "outlet": "Dark Reading",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "social engineering"
+        ],
+        "country": null,
+        "official_url": null
       }
     },
     {
@@ -2130,7 +4647,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Luxury watchmaker OMEGA discloses data breach impacting customers"
+        "headline": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+        "incident": true
       }
     },
     {
@@ -2164,7 +4682,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "Hostelworld data breach exposes guest bookings, contact details"
+        "headline": "Hostelworld data breach exposes guest bookings, contact details",
+        "incident": true
       }
     },
     {
@@ -2193,7 +4712,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions"
+        "headline": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+        "incident": false
       }
     },
     {
@@ -2222,7 +4742,8 @@
         "outage": false,
         "sectors": [],
         "nation_state": null,
-        "headline": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
+        "headline": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+        "incident": false
       }
     },
     {
@@ -2238,7 +4759,7 @@
         {
           "name": "NSW Police",
           "sector": "government",
-          "country_iso2": null
+          "country_iso2": "AU"
         }
       ],
       "incident_types": [
@@ -2257,91 +4778,17 @@
           "government"
         ],
         "nation_state": null,
-        "headline": "NSW Police takes online services offline following suspected third-party data breach"
-      }
-    },
-    {
-      "source": "dark_reading",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "source_title": "Dark Reading: Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "date_disclosed": "2026-12-15",
-      "summary": "Dark Reading reported on 15 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "supply-chain"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "signals": {
-        "outlet": "Dark Reading",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain"
-      }
-    },
-    {
-      "source": "the_hacker_news",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "source_title": "The Hacker News: Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "date_disclosed": "2026-12-15",
-      "summary": "The Hacker News reported on 15 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "exploited-vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-141110"
-      ],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "signals": {
-        "outlet": "The Hacker News",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
-      }
-    },
-    {
-      "source": "the_hacker_news",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "source_title": "The Hacker News: Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "date_disclosed": "2026-12-15",
-      "summary": "The Hacker News reported on 15 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "supply-chain",
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "signals": {
-        "outlet": "The Hacker News",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
+        "headline": "NSW Police takes online services offline following suspected third-party data breach",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": "AU",
+        "how": [
+          "third party",
+          "precautionary shutdown"
+        ],
+        "country": "AU",
+        "official_url": null
       }
     }
   ]

@@ -445,3 +445,10 @@
 {"action": "seed-refresh", "id": "2021-03-proxylogon-exchange-hafnium", "origin": "seed", "ts": "2026-12-29T02:32:01Z"}
 {"action": "create", "criteria": ["C2"], "id": "2026-12-exploited-sonicwall-sma1000-appliances-authentication-bypass", "source": "cisa_kev", "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152654", "ts": "2026-12-29T02:32:01Z"}
 {"action": "merge", "fields": ["sources"], "id": "2026-12-exploited-sonicwall-sma1000-appliances-authentication-bypass", "reason": "shared CVE", "source": "the_hacker_news", "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html", "ts": "2026-12-29T02:32:01Z"}
+{"action": "seed-refresh", "id": "2001-01-code-red-worm-iis", "origin": "seed", "ts": "2026-12-30T20:03:34Z"}
+{"action": "seed-refresh", "id": "2003-01-sql-slammer-sapphire-worm", "origin": "seed", "ts": "2026-12-30T20:03:34Z"}
+{"action": "seed-refresh", "id": "2010-07-stuxnet", "origin": "seed", "ts": "2026-12-30T20:03:34Z"}
+{"action": "seed-refresh", "id": "2021-03-proxylogon-exchange-hafnium", "origin": "seed", "ts": "2026-12-30T20:03:34Z"}
+{"action": "seed-refresh", "id": "2023-06-moveit-transfer-cl0p-mass-exploitation", "origin": "seed", "ts": "2026-12-30T20:03:34Z"}
+{"action": "create", "criteria": ["C2"], "id": "2026-12-exploited-papercut-papercut-ng-mf-vulnerabilities-cve-2026", "source": "cisa_kev", "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160616", "ts": "2026-12-30T20:03:34Z"}
+{"action": "create", "criteria": ["C1"], "id": "2026-12-vail-resorts-data-breach", "source": "hibp", "source_url": "https://haveibeenpwned.com/Breach/Vail", "ts": "2026-12-30T20:03:34Z"}

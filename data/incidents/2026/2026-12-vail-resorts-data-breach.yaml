@@ -1,0 +1,30 @@
+id: 2026-12-vail-resorts-data-breach
+title: Vail Resorts data breach
+date_disclosed: '2026-12-30'
+date_occurred: '2026-12-01'
+date_precision: day
+victims:
+- name: Vail Resorts
+  sector: other
+  country_iso2: null
+incident_types:
+- data-breach
+threat_actors: []
+cves: []
+records_affected: 8945406
+impact_summary: >-
+  Have I Been Pwned added a breach of Vail Resorts covering 8,945,406 accounts on 30 December 2026; exposed
+  data included dates of birth, email addresses and family members' names. The breach dates from 1 December
+  2026.
+severity: notable
+status: confirmed
+criteria_met:
+- C1
+sources:
+- name: 'Have I Been Pwned: Vail Resorts'
+  url: https://haveibeenpwned.com/Breach/Vail
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-30T20:03:34Z'
+first_seen: '2026-12-30T20:03:34Z'
+last_updated: '2026-12-30T20:03:34Z'

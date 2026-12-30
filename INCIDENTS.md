@@ -7,20 +7,20 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**376 incidents** · last updated 2026-12-29 02:32 UTC (2026-12-29 13:32 AEDT)
+**378 incidents** · last updated 2026-12-30 20:03 UTC (2026-12-31 07:03 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
 | Severity | Entries |
 |---|---:|
 | critical | 7 |
-| high | 209 |
-| notable | 160 |
+| high | 210 |
+| notable | 161 |
 
 | Type | Entries |
 |---|---:|
-| exploited-vulnerability | 169 |
-| data-breach | 142 |
+| exploited-vulnerability | 170 |
+| data-breach | 143 |
 | ransomware | 39 |
 | malware | 34 |
 | supply-chain | 30 |
@@ -55,17 +55,20 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 | 2023 | 5 |
 | 2024 | 10 |
 | 2025 | 117 |
-| 2026 | 213 |
+| 2026 | 215 |
 
 </details>
 
 ## Latest additions
 
-1 incident(s) added in the most recent run, newest first.
+2 incident(s) added in the most recent run, newest first.
 
-- **2026-12-28** · **Exploited SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-152654\
-  CISA added CVE-2026-152654 in SonicWall SMA1000 Appliances to its Known Exploited Vulnerabilities catalog on 28 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152654 "CISA KEV: CVE-2026-152654") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-152654 "NVD: CVE-2026-152654") [3](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html "The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability")
+- **2026-12-30** · **Vail Resorts data breach** · `data-breach` · severity: **notable** · confirmed · 8,945,406 records\
+  Have I Been Pwned added a breach of Vail Resorts covering 8,945,406 accounts on 30 December 2026; exposed data included dates of birth, email addresses and family members' names. The breach dates from 1 December 2026.\
+  Sources: [1](https://haveibeenpwned.com/Breach/Vail "Have I Been Pwned: Vail Resorts")
+- **2026-12-30** · **Exploited PaperCut PaperCut NG/MF vulnerabilities (CVE-2026-160616, CVE-2026-94182)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-160616, CVE-2026-94182\
+  CISA added 2 vulnerabilities (CVE-2026-160616, CVE-2026-94182) in PaperCut PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 30 December 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160616 "CISA KEV: CVE-2026-160616, CVE-2026-94182") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-160616 "NVD: CVE-2026-160616") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-94182 "NVD: CVE-2026-94182")
 
 ## Contents (oldest first)
 
@@ -90,7 +93,7 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - [2023](#2023) (5): [March](#march-2023), [June](#june-2023), [September](#september-2023)
 - [2024](#2024) (10): [February](#february-2024), [March](#march-2024), [May](#may-2024), [June](#june-2024), [July](#july-2024), [August](#august-2024), [December](#december-2024)
 - [2025](#2025) (117): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
-- [2026](#2026) (213): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
+- [2026](#2026) (215): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
 
 ## 1988
 
@@ -1455,3 +1458,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-12-28** · **Exploited SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-152654\
   CISA added CVE-2026-152654 in SonicWall SMA1000 Appliances to its Known Exploited Vulnerabilities catalog on 28 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152654 "CISA KEV: CVE-2026-152654") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-152654 "NVD: CVE-2026-152654") [3](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html "The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability")
+- **2026-12-30** · **Exploited PaperCut PaperCut NG/MF vulnerabilities (CVE-2026-160616, CVE-2026-94182)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-160616, CVE-2026-94182\
+  CISA added 2 vulnerabilities (CVE-2026-160616, CVE-2026-94182) in PaperCut PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 30 December 2026, citing evidence of active exploitation.\
+  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160616 "CISA KEV: CVE-2026-160616, CVE-2026-94182") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-160616 "NVD: CVE-2026-160616") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-94182 "NVD: CVE-2026-94182")
+- **2026-12-30** · **Vail Resorts data breach** · `data-breach` · severity: **notable** · confirmed · 8,945,406 records\
+  Have I Been Pwned added a breach of Vail Resorts covering 8,945,406 accounts on 30 December 2026; exposed data included dates of birth, email addresses and family members' names. The breach dates from 1 December 2026.\
+  Sources: [1](https://haveibeenpwned.com/Breach/Vail "Have I Been Pwned: Vail Resorts")
