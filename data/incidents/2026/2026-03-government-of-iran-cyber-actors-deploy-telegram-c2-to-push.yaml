@@ -1,0 +1,38 @@
+id: 2026-03-government-of-iran-cyber-actors-deploy-telegram-c2-to-push
+title: Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets
+date_disclosed: '2026-03-20'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: Iran state-sponsored actors
+  aliases: []
+  attribution_source_url: https://www.ic3.gov/CSA/2026/260320.pdf
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  FBI published an advisory on 20 March 2026 about a state-linked intrusion campaign: “Government of Iran
+  Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets”. The advisory attributes the
+  activity to Iran-linked actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C6
+sources:
+- name: Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets
+  url: https://www.ic3.gov/CSA/2026/260320.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:16:03Z'
+- name: >-
+    Update on Government of Iran Cyber Actors' Deployment of Telegram C2 to Push Malware to Identified
+    Targets
+  url: https://www.ic3.gov/CSA/2026/260915.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:16:03Z'
+first_seen: '2026-12-30T21:16:03Z'
+last_updated: '2026-12-30T21:16:03Z'

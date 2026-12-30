@@ -26,6 +26,7 @@ from collections import Counter
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime
+from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit, urlunsplit
 
@@ -76,6 +77,7 @@ class SourceConfig:
     backoff_base_seconds: float = 2
     user_agent: str = DEFAULT_UA
     disabled_reason: str | None = None
+    by_hand: str | None = None  # why scheduled runs leave it alone; read when named with --only
     general_news: bool = False  # covers more than security: keep only items about an incident
     store_headline: bool = True  # False: keep the link and derived facts, never the headline
     region: str | None = None  # country whose official disclosures we cannot read automatically
@@ -109,6 +111,7 @@ class SourceConfig:
             backoff_base_seconds=float(merged.get("backoff_base_seconds", 2)),
             user_agent=merged.get("user_agent", DEFAULT_UA),
             disabled_reason=merged.get("disabled_reason"),
+            by_hand=merged.get("by_hand"),
             general_news=bool(merged.get("general_news", False)),
             store_headline=bool(merged.get("store_headline", True)),
             region=merged.get("region"),
@@ -163,7 +166,7 @@ class Candidate:
 class CollectorResult:
     source: str
     tier: int
-    status: str  # ok | failed | skipped | disabled
+    status: str  # ok | failed | skipped | disabled | by-hand
     candidates: list[Candidate] = field(default_factory=list)
     enrichment: Any = None
     error: str | None = None
@@ -502,6 +505,17 @@ class Collector:
             payloads.append(body)
         return payloads[0] if len(payloads) == 1 else payloads
 
+    def read_saved(self, paths: list[Path]) -> Any:
+        """The same payload as fetch(), from copies that a person saved from a browser."""
+        payloads = []
+        for path in paths:
+            if path.stat().st_size > self.config.max_response_bytes:
+                raise SourceError(f"{path.name} is larger than {self.config.max_response_bytes} bytes")
+            body = path.read_bytes()
+            check_format(body, self.config.format)
+            payloads.append(body)
+        return payloads[0] if len(payloads) == 1 else payloads
+
     # -- parse -------------------------------------------------------------
     def parse(self, payload: Any) -> list[Candidate] | Any:
         raise NotImplementedError
@@ -515,13 +529,19 @@ class Collector:
             result.status = "disabled"
             result.error = self.config.disabled_reason
             return result
+        if self.config.by_hand and self.config.name not in (self.context.get("named") or ()):
+            result.status, result.error = "by-hand", self.config.by_hand
+            return result
         try:
-            with self.fetcher(**self.extra_headers()) as fetcher:
-                try:
-                    payload = self.fetch(fetcher)
-                finally:  # a source that fails still reports what it tried
-                    result.bytes_fetched = fetcher.bytes_fetched
-                    result.requests, result.retries = fetcher.requests, fetcher.retries
+            if self.context.get("saved"):
+                payload = self.read_saved(self.context["saved"])
+            else:
+                with self.fetcher(**self.extra_headers()) as fetcher:
+                    try:
+                        payload = self.fetch(fetcher)
+                    finally:  # a source that fails still reports what it tried
+                        result.bytes_fetched = fetcher.bytes_fetched
+                        result.requests, result.retries = fetcher.requests, fetcher.retries
             parsed = self.parse(payload)
             if self.enrichment:
                 result.enrichment = parsed

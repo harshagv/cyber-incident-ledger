@@ -1,0 +1,26 @@
+id: 2026-12-australian-businesses-targeted-with-fake-it-support-calls
+title: Australian businesses targeted with fake IT support calls
+date_disclosed: '2026-12-10'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  ACSC published an advisory on 10 December 2026 about malicious cyber activity: “Australian businesses
+  targeted with fake IT support calls”.
+severity: notable
+status: confirmed
+criteria_met:
+- C3
+sources:
+- name: Australian businesses targeted with fake IT support calls
+  url: https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:15:59Z'
+first_seen: '2026-12-30T21:15:59Z'
+last_updated: '2026-12-30T21:15:59Z'

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Read in a browser on 31 December 2026, because the site refuses scripts. (c) Commonwealth of Australia 2026, CC BY 4.0. -->
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://www.cyber.gov.au/">
+  <channel>
+    <title>ASD's ACSC - Advisories RSS</title>
+    <link>https://www.cyber.gov.au/</link>
+    <language>en</language>
+    <item>
+      <title>Recent experiences of AI-enabled offensive security tools</title>
+      <link>https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools</link>
+      <description>Understand how AI-enabled offensive security tools are accelerating cyber intrusions and learn practical actions to strengthen your organisation's defences.</description>
+      <pubDate>Thu, 03 Dec 2026 11:58:48 +1100</pubDate>
+    </item>
+    <item>
+      <title>Chinese government-linked cyber threat actors combine automated and hands-on hacking tools to steal sensitive data</title>
+      <link>https://www.cyber.gov.au/advisory/chinese-government-linked-cyber-threat-actors-combine-automated-and-hands-on-hacking-tools-to-steal-sensitive-data</link>
+      <description>Learn how Chinese state-linked cyber actors steal sensitive data and discover practical steps to detect, prevent and respond to attacks.</description>
+      <pubDate>Fri, 09 Oct 2026 09:10:58 +1100</pubDate>
+    </item>
+    <item>
+      <title>Protect your organisations’ AI services</title>
+      <link>https://www.cyber.gov.au/advisory/protect-your-organisations-ai-services</link>
+      <description>Protect access to AI services by securing accounts, credentials and connected systems to reduce the risk of unauthorised use, disruption and data exposure.</description>
+      <pubDate>Fri, 25 Sep 2026 10:14:48 +1000</pubDate>
+    </item>
+  </channel>
+</rss>

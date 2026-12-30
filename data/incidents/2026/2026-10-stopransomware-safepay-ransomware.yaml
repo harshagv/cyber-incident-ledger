@@ -46,5 +46,10 @@ sources:
   tier: 1
   kind: government-advisory
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: '#StopRansomware: SafePay Ransomware'
+  url: https://www.ic3.gov/CSA/2026/261020.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:16:03Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T21:16:03Z'

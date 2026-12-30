@@ -4,6 +4,9 @@ The RSS feed only holds the latest ~10 advisories. For a backfill
 (context["backfill"] is true) we also read CISA's sitemap, pick the joint
 advisory pages (/news-events/cybersecurity-advisories/aaYY-DDDx) whose id date
 falls inside the lookback window, and read each page's title and text.
+
+CISA's robots.txt asks for 60 seconds between requests, so a backfill reads a few pages at a time;
+run it again for the next ones.
 """
 
 from __future__ import annotations
@@ -18,7 +21,7 @@ from .gov_feed import GovFeedCollector
 
 SITEMAP = "https://www.cisa.gov/default/sitemap.xml"
 AA_URL = re.compile(r"^https://www\.cisa\.gov/news-events/cybersecurity-advisories/aa(\d{2})-(\d{3})[a-z]$")
-MAX_PAGES = 80
+MAX_PAGES = 7  # one a minute, within the time a source is given
 
 
 def date_from_aa(url: str) -> date | None:

@@ -175,7 +175,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           NUMBER: ${{ steps.existing.outputs.number }}
-        run: gh issue close "$NUMBER" --repo "$REPO" --comment "Every source worked in the latest run, or has failed fewer than three times in a row."
+        run: gh issue close "$NUMBER" --repo "$REPO" --comment "Every source worked in the latest run or has failed fewer than three times in a row, and those read by hand are up to date."
 
       - name: List the leads that are ready to check
         id: leads

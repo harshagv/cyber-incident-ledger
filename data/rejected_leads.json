@@ -1,6 +1,6 @@
 {
   "note": "Reports the pipeline turned away, with the reason, so that a missed incident can be traced. Unverified, chosen automatically and often not incidents at all. Not findings about anyone.",
-  "generated_at": "2026-12-30T20:49:47Z",
+  "generated_at": "2026-12-30T21:16:03Z",
   "kept_days": 14,
   "reasons": {
     "no organisation recognised in the headline": 214,

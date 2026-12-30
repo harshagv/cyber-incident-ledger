@@ -15,7 +15,9 @@ Two records describe the same incident when any of these holds:
 4. **Two US regulators**: one is a filing with the SEC and the other the same
    company's report to the health regulator (HHS), up to 200 days later.
 5. **Same title**: normalised titles match (token-sort ratio >= 90) within
-   +/-7 days, and the victims do not contradict each other.
+   +/-7 days, and the victims do not contradict each other. The FBI lists an
+   advisory again when it updates it, so there the same title (>= 97) counts
+   for up to 400 days.
 
 Merging adds sources, keeps the earliest disclosure date, fills gaps, unions
 lists and upgrades `alleged` to `confirmed` when a confirming record arrives.
@@ -27,6 +29,7 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
@@ -37,6 +40,8 @@ from .normalise import Record, clamp, iso, name_variants, norm_name, norm_title,
 
 VICTIM_THRESHOLD = 90
 TITLE_THRESHOLD = 90
+REISSUED_THRESHOLD = 97
+_UPDATE = re.compile(r"^Updated?(?: on| to)?:?\s+", re.I)
 CVE_WINDOW_DAYS = 30
 # Later news about a known incident. Matches DUPLICATE_WINDOW_DAYS in validate.py: a second
 # entry for the same victim and type inside it would be refused as a duplicate anyway.
@@ -78,6 +83,24 @@ def victim_similarity(a: dict, b: dict) -> int:
 def types_compatible(a: dict, b: dict) -> bool:
     ta, tb = set(a.get("incident_types", [])), set(b.get("incident_types", []))
     return bool(ta & tb) or "other" in ta or "other" in tb
+
+
+def _advisory(inc: dict) -> bool:
+    return any(s["kind"] == "government-advisory" for s in inc["sources"])
+
+
+def same_title(old: dict, new: dict, window: int) -> bool:
+    """Titles that agree, within a week or, for an advisory listed again when updated, the window."""
+    gap = days_apart(old, new)
+    if not (_advisory(old) and _advisory(new)):
+        alike = fuzz.token_sort_ratio(norm_title(old["title"]), norm_title(new["title"]))
+        return gap <= 7 and alike >= TITLE_THRESHOLD
+    a, b = (norm_title(_UPDATE.sub("", inc["title"])) for inc in (old, new))
+    # "#StopRansomware: Akira Ransomware" and "#StopRansomware: Gunra Ransomware" are 90% alike
+    strict = gap > 7 or a.startswith("stopransomware")
+    return gap <= window and fuzz.token_sort_ratio(a, b) >= (
+        REISSUED_THRESHOLD if strict else TITLE_THRESHOLD
+    )
 
 
 def _filed_with(inc: dict) -> set[str]:
@@ -178,11 +201,8 @@ class Index:
             late = f", follow-up {-closeness} days later" if -closeness > window else ""
             return eid, f"same victim ({sim}){late}"
 
-        nt = norm_title(new["title"])
         for eid, old in self.entries.items():
-            if days_apart(old, new) > 7:
-                continue
-            if fuzz.token_sort_ratio(nt, norm_title(old["title"])) < TITLE_THRESHOLD:
+            if not same_title(old, new, window):
                 continue
             if old.get("victims") and new.get("victims") and victim_similarity(old, new) < 70:
                 continue

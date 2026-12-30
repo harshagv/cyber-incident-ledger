@@ -1,6 +1,6 @@
 {
   "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
-  "generated_at": "2026-12-30T20:49:47Z",
+  "generated_at": "2026-12-30T21:16:03Z",
   "kept_days": 60,
   "items": [
     {
@@ -458,20 +458,20 @@
       "official_pages": [],
       "reports": [
         {
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null,
           "outlet": "irishtimes.com",
           "date": "2026-12-29",
-          "url": "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/",
-          "origin": "the organisation's own statement",
-          "records_claimed": null,
-          "country": null
+          "url": "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/"
         },
         {
-          "outlet": "thejournal.ie",
-          "date": "2026-12-29",
-          "url": "https://www.thejournal.ie/dunnes-stores-card-details-data-breach-7270994-Dec2026/",
           "origin": "the organisation's own statement",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "thejournal.ie",
+          "date": "2026-12-29",
+          "url": "https://www.thejournal.ie/dunnes-stores-card-details-data-breach-7270994-Dec2026/"
         }
       ],
       "verification": "confirmed by the organisation, according to a report",
@@ -919,12 +919,12 @@
           "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
         },
         {
-          "outlet": "el-balad.com",
-          "date": "2026-12-30",
-          "url": "https://www.el-balad.com/17081156",
           "origin": "not stated",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "el-balad.com",
+          "date": "2026-12-30",
+          "url": "https://www.el-balad.com/17081156"
         }
       ],
       "verification": "reported",
@@ -1189,12 +1189,12 @@
           "url": "https://www.electric949.com/twra-warns-license-holders-about-data-breach/"
         },
         {
-          "outlet": "herald-citizen.com",
-          "date": "2026-12-30",
-          "url": "https://www.herald-citizen.com/news/twra-reports-data-breach/article_132b4162-916c-5c66-a8ae-c01bb435465a.html",
           "origin": "not stated",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "herald-citizen.com",
+          "date": "2026-12-30",
+          "url": "https://www.herald-citizen.com/news/twra-reports-data-breach/article_132b4162-916c-5c66-a8ae-c01bb435465a.html"
         }
       ],
       "verification": "reported",
@@ -1221,12 +1221,12 @@
           "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
         },
         {
-          "outlet": "rte.ie",
-          "date": "2026-12-29",
-          "url": "https://www.rte.ie/news/business/2026/1229/1604203-vodafone-cyber-attack/",
           "origin": "not stated",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "rte.ie",
+          "date": "2026-12-29",
+          "url": "https://www.rte.ie/news/business/2026/1229/1604203-vodafone-cyber-attack/"
         }
       ],
       "verification": "reported",
@@ -1515,12 +1515,12 @@
       "official_pages": [],
       "reports": [
         {
-          "outlet": "leparisien.fr",
-          "date": "2026-12-30",
-          "url": "https://www.leparisien.fr/high-tech/le-parquet-de-paris-ouvre-une-enquete-apres-la-cyberattaque-contre-isoskele-filiale-de-la-poste-et-prestataire-de-canal-30-12-2026-M5ZXIWBYZVBIVIV4UPXIMDPHCA.php",
           "origin": "not stated",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "leparisien.fr",
+          "date": "2026-12-30",
+          "url": "https://www.leparisien.fr/high-tech/le-parquet-de-paris-ouvre-une-enquete-apres-la-cyberattaque-contre-isoskele-filiale-de-la-poste-et-prestataire-de-canal-30-12-2026-M5ZXIWBYZVBIVIV4UPXIMDPHCA.php"
         }
       ],
       "verification": "reported",
@@ -1742,12 +1742,12 @@
       "official_pages": [],
       "reports": [
         {
-          "outlet": "wftv.com",
-          "date": "2026-12-29",
-          "url": "https://www.wftv.com/news/local/southern-farm-bureau-life-insurance-investigates-recent-data-breach/UCXHNF3NHVCULINCENGYNCTEFM/",
           "origin": "not stated",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "wftv.com",
+          "date": "2026-12-29",
+          "url": "https://www.wftv.com/news/local/southern-farm-bureau-life-insurance-investigates-recent-data-breach/UCXHNF3NHVCULINCENGYNCTEFM/"
         }
       ],
       "verification": "reported",

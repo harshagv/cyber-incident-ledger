@@ -1,25 +1,24 @@
 {
-  "generated_at": "2026-12-30T20:49:47Z",
+  "generated_at": "2026-12-30T21:16:03Z",
   "summary": {
-    "failed": 2,
-    "ok": 34,
+    "ok": 37,
     "disabled": 4
   },
   "sources": [
     {
       "source": "acsc",
       "tier": 1,
-      "status": "failed",
-      "error": "SourceError: ReadTimeout talking to www.cyber.gov.au",
-      "candidates": 0,
-      "items_seen": 0,
+      "status": "ok",
+      "error": null,
+      "candidates": 3,
+      "items_seen": 13,
       "bytes_fetched": 0,
-      "duration_seconds": 134.41,
-      "requests": 4,
-      "retries": 3,
+      "duration_seconds": 0.0,
+      "requests": 0,
+      "retries": 0,
       "warnings": [],
-      "consecutive_failures": 10,
-      "last_ok": null
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-30T21:15:59Z"
     },
     {
       "source": "cert_eu",
@@ -39,17 +38,17 @@
     {
       "source": "cisa_advisories",
       "tier": 1,
-      "status": "failed",
-      "error": "SourceError: HTTP 403 from www.cisa.gov",
-      "candidates": 0,
-      "items_seen": 0,
-      "bytes_fetched": 435,
-      "duration_seconds": 0.11,
+      "status": "ok",
+      "error": null,
+      "candidates": 8,
+      "items_seen": 10,
+      "bytes_fetched": 1370400,
+      "duration_seconds": 0.34,
       "requests": 1,
       "retries": 0,
       "warnings": [],
-      "consecutive_failures": 7,
-      "last_ok": "2026-12-18T07:14:34Z"
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-30T21:16:01Z"
     },
     {
       "source": "cisa_kev",
@@ -95,6 +94,21 @@
       "warnings": [],
       "consecutive_failures": 0,
       "last_ok": "2026-12-30T20:49:47Z"
+    },
+    {
+      "source": "fbi_ic3",
+      "tier": 1,
+      "status": "ok",
+      "error": null,
+      "candidates": 32,
+      "items_seen": 123,
+      "bytes_fetched": 170413,
+      "duration_seconds": 20.68,
+      "requests": 3,
+      "retries": 0,
+      "warnings": [],
+      "consecutive_failures": 0,
+      "last_ok": "2026-12-30T21:16:03Z"
     },
     {
       "source": "github_advisories",

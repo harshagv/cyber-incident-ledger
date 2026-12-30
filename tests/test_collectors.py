@@ -10,7 +10,7 @@ import pytest
 from conftest import CONFIGS, FIX, SINCE, make, sec_filings
 
 from collectors import signals as sig
-from collectors.base import Candidate, FormatMismatch
+from collectors.base import Candidate, FormatMismatch, SourceError
 
 
 # How to load each source's fixture as the payload its parse() expects.
@@ -35,6 +35,7 @@ PAYLOADS = {
         ],
     },
     "acsc": lambda: _feeds("acsc"),
+    "fbi_ic3": lambda: [(FIX / f"fbi_ic3/csa_{year}.html").read_bytes() for year in (2026, 2025)],
     "ncsc_uk": lambda: _feeds("ncsc_uk"),
     "cert_eu": lambda: _feeds("cert_eu"),
     "enisa": lambda: (FIX / "enisa/sitemap.xml").read_bytes(),
@@ -163,13 +164,54 @@ def test_date_from_aa_id():
     assert date_from_aa("https://example.org/aa25-022a") is None
 
 
-def test_acsc_synthetic_feed():
+def test_acsc_alerts_as_a_browser_showed_them():
     c, out = parse("acsc")
-    assert c.items_seen == 4
-    roles = {x.title: x.role for x in out}
-    assert roles["PRC state-sponsored actors exploiting edge devices in Australian networks"] == "primary"
-    assert roles["Critical vulnerability in Example Gateway"] == "corroboration"
-    assert not any("annual cyber threat report" in t for t in roles), "routine items are ignored"
+    assert c.items_seen == 13
+    roles = {x.title[:50]: x.role for x in out}
+    assert roles == {
+        "Australian businesses targeted with fake IT suppor": "primary",
+        # names its CVE, so it can join the entry that CISA's catalogue created
+        "Critical vulnerability in Microsoft .NET Framework": "corroboration",
+        # exploited, but without a CVE it would list NCSC-UK's and CISA's incident a second time
+        "Critical vulnerabilities in Citrix NetScaler ADC a": "corroboration",
+    }
+
+
+def test_fbi_list_is_read_with_dates_and_links():
+    c, out = parse("fbi_ic3")
+    assert c.items_seen == 19
+    found = {x.title: x for x in out}
+    router = found["Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting"]
+    assert router.url == "https://www.ic3.gov/CSA/2026/260713.pdf"
+    assert router.date_disclosed == date(2026, 7, 13) and router.signals["nation_state"] == "Russia"
+    assert router.summary.startswith("FBI published an advisory on 13 July 2026")
+    assert not any("FBI Cyber Strategy" in t for t in found), "a strategy is not an advisory"
+    with pytest.raises(FormatMismatch):
+        c.parse([b"<!doctype html><html><body><p>Checking your browser</p></body></html>"])
+
+
+class Years:
+    """Answers for some of the FBI's yearly lists and refuses the others."""
+
+    def __init__(self, *years):
+        self.years, self.asked = years, []
+
+    def get(self, url):
+        self.asked.append(url)
+        if url[-4:] not in self.years:
+            raise SourceError("HTTP 500 from www.ic3.gov")
+        page = (FIX / f"fbi_ic3/csa_{url[-4:]}.html").read_bytes()
+        return type("Response", (), {"content": page})
+
+
+def test_fbi_reads_each_year_and_says_which_one_failed():
+    c = make("fbi_ic3", since=date(2025, 12, 17))
+    site = Years("2026", "2025")
+    assert len(c.fetch(site)) == 2 and c.warnings == []
+    assert site.asked == ["https://www.ic3.gov/CSA/2026", "https://www.ic3.gov/CSA/2025"]
+    assert len(c.fetch(Years("2026"))) == 1 and "the 2025 list could not be read" in c.warnings[0]
+    with pytest.raises(SourceError):
+        c.fetch(Years())
 
 
 def test_ncsc_skips_speeches():

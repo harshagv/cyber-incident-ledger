@@ -3,7 +3,7 @@
 ```mermaid
 flowchart LR
   subgraph S[Sources: config/sources.yaml]
-    T1[Tier 1<br/>CISA KEV, NVD, GitHub Advisories, OSV, EPSS,<br/>CISA / ACSC / NCSC-UK / CERT-EU / ENISA / JPCERT,<br/>MITRE ATT&CK]
+    T1[Tier 1<br/>CISA KEV, NVD, GitHub Advisories, OSV, EPSS,<br/>CISA† / ACSC† / FBI / NCSC-UK / CERT-EU / ENISA / JPCERT,<br/>MITRE ATT&CK]
     T2[Tier 2<br/>HIBP, SEC EDGAR, HHS OCR, VCDB,<br/>Maine AG*, OAIC*, ransomware.live*]
     T3[Tier 3, leads only<br/>news RSS and Atom, GDELT search]
   end
@@ -24,7 +24,8 @@ flowchart LR
   G --> P[deploy-pages: Astro + Pagefind → GitHub Pages]
 ```
 
-\* disabled in `config/sources.yaml`, with the reason recorded there.
+\* disabled in `config/sources.yaml`, with the reason recorded there.<br/>
+† read by hand, because the site refuses the scheduled run ([how](SOURCES.md#sources-read-by-hand)).
 
 ## Collectors
 
@@ -97,7 +98,7 @@ Two options in `config/sources.yaml` control what is read from an outlet: `gener
 | Shared CVE | At least one CVE in common and disclosure dates within 30 days (or the record's own wider window). |
 | Same victim | A normalised victim name matches: an exact match on a name variant (for example the brand in `Helpfeel Inc. (Gyazo)`, or either side of `d/b/a`), or a rapidfuzz `token_sort_ratio` ≥ **90**. The records must also share an incident type (or one is `other`) and be disclosed within **±7 days**. A news report may follow an entry by up to **30 days** (the closest entry wins, and `late_follow_ups` in the run report lists each one past 7 days). SEC 8-K/A amendments and VCDB records use a 400-day window, and an original SEC filing reaches the same company's other filings about the same event or within 60 days. |
 | Two US regulators | One record is a filing with the SEC and the other the same company's report to the health regulator (HHS), made up to 200 days later. Words for a unit (`Business`, `Services`, `Technologies` …) are ignored, because the parent files with the SEC and a unit often reports to HHS. |
-| Same title | Normalised titles (stop words removed) with `token_sort_ratio` ≥ **90**, within ±7 days, and victim names that do not contradict each other (similarity ≥ 70 when both sides name victims). |
+| Same title | Normalised titles (stop words removed) with `token_sort_ratio` ≥ **90**, within ±7 days, and victim names that do not contradict each other (similarity ≥ 70 when both sides name victims). The FBI lists an advisory again when it updates it, so an advisory on its list also joins one up to 400 days away, with a ratio ≥ **97** (two `#StopRansomware` titles can differ by one word, the name of the group). |
 
 Victim names are normalised by folding to ASCII and lower case, removing punctuation and dropping legal suffixes (`Inc`, `Ltd`, `LLC`, `plc`, `GmbH`, `Holdings` …). Placeholder names such as "Multiple organisations" never match.
 
@@ -139,6 +140,8 @@ Primary records are processed by tier, then oldest first. A primary record that 
 ## Failing sources and thin runs
 
 A source that stops working leaves a blind spot without breaking the run. `data/source_health.json` counts how many runs in a row each source has failed or been skipped. After each run, the workflow's `alert` job (`pipeline/health_alert.py`) opens or updates one GitHub issue, labelled `source-failing`, when any source reaches three in a row (three days), and closes it when they all recover.
+
+Two official sites, CISA's advisories and the ACSC, refuse the scheduled run. They have a `by_hand` reason in `config/sources.yaml`: a full run leaves them alone and records them as `by-hand`, and `python -m pipeline.run --only <name>` reads one, from the site or from pages saved in a browser (`--saved`). When nobody has done so for 14 days, the same issue says so. [Sources read by hand](SOURCES.md#sources-read-by-hand) has the steps. Such a run does not touch `data/.last_run`, so the daily run is not put off.
 
 A green run does not prove that discovery worked, so `pipeline/metrics.py` marks each one `complete` or `partial` and writes warnings and a table to the run's page on GitHub. It warns when:
 

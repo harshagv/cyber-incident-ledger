@@ -29,8 +29,9 @@ the run carries on without it. Live results of every run are in `data/source_hea
 | GitHub Advisory Database (REST /advisories)<br>`https://api.github.com/advisories` | creates entries | C2, C4 | 60 per 3600 s | `GITHUB_TOKEN` | enabled | [terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) |
 | OSV.dev vulnerability API<br>`https://api.osv.dev/v1` | adds data to existing entries | C4 | 5 per 1 s | nothing | enabled | [terms](https://google.github.io/osv.dev/faq/) |
 | FIRST Exploit Prediction Scoring System API<br>`https://api.first.org/data/v1/epss` | adds data to existing entries | none | 1 per 1 s | nothing | enabled | [terms](https://www.first.org/about/policies/terms) |
-| CISA cybersecurity advisories (RSS)<br>`https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml` | creates entries | C3, C6 | 1 per 10 s | nothing | enabled | [terms](https://www.cisa.gov/privacy-policy) |
-| ACSC / cyber.gov.au alerts and advisories (RSS)<br>`https://www.cyber.gov.au/rss/alerts` | creates entries | C3, C6 | 1 per 10 s | nothing | enabled | [terms](https://www.cyber.gov.au/copyright) |
+| CISA cybersecurity advisories (RSS)<br>`https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml` | creates entries | C3, C6 | 1 per 60 s | nothing | [read by hand](#sources-read-by-hand) | [terms](https://www.cisa.gov/privacy-policy) |
+| ACSC / cyber.gov.au alerts and advisories (RSS)<br>`https://www.cyber.gov.au/rss/alerts` | creates entries | C3, C6 | 1 per 10 s | nothing | [read by hand](#sources-read-by-hand) | [terms](https://www.cyber.gov.au/copyright) |
+| FBI cybersecurity advisories (IC3 industry alerts)<br>`https://www.ic3.gov/CSA` | creates entries | C6 | 1 per 10 s | nothing | enabled | [terms](https://www.ic3.gov/Home/Privacy) |
 | NCSC-UK news and reports (RSS)<br>`https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml` | creates entries | C3, C6 | 1 per 10 s | nothing | enabled | [terms](https://www.ncsc.gov.uk/section/about-this-website/terms-and-conditions) |
 | CERT-EU security advisories and threat intelligence (RSS)<br>`https://cert.europa.eu/publications/security-advisories-rss` | creates entries | C3, C6 | 1 per 10 s | nothing | enabled | [terms](https://cert.europa.eu/legal-notice) |
 | ENISA publications and news (sitemap)<br>`https://www.enisa.europa.eu/sitemap.xml` | adds sources, can confirm status | C3 | 1 per 10 s | nothing | enabled | [terms](https://www.enisa.europa.eu/about-enisa/legal-notice) |
@@ -74,6 +75,18 @@ the run carries on without it. Live results of every run are in `data/source_hea
 | Security NEXT (Japanese)<br>`https://www.security-next.com/feed` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://www.security-next.com/copyright) |
 | Convergência Digital (Portuguese)<br>`https://convergenciadigital.com.br/feed/` | leads for the review list; never creates entries | none | 1 per 10 s | nothing | enabled | [terms](https://convergenciadigital.com.br/politica-de-privacidade-2/) |
 | GDELT news search<br>`https://api.gdeltproject.org/api/v2/doc/doc` | leads for the review list; never creates entries | none | 1 per 8 s | nothing | enabled | [terms](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) |
+
+## Sources read by hand
+
+These sites refuse the scheduled run. We do not disguise the requests to get past that, so a
+maintainer reads them on their own computer every two weeks. Their feeds go back about three months,
+so nothing is lost in between, and an issue on GitHub says when a check is due. Pull first, look at
+the result with `git diff`, then commit it. Reading one source leaves the daily run's timing alone.
+
+| Source | Why | How |
+|---|---|---|
+| CISA cybersecurity advisories (RSS) | The site answers GitHub's servers with 403 Forbidden on every run and accepts the same request from other networks. The FBI list below covers most joint advisories in between. | Run `python -m pipeline.run --only cisa_advisories`. |
+| ACSC / cyber.gov.au alerts and advisories (RSS) | The site drops every connection from a script, on any network, although its robots.txt allows the feeds. They open normally in a browser. | Open [alerts](https://www.cyber.gov.au/rss/alerts) and [advisories](https://www.cyber.gov.au/rss/advisories) in a browser and save each page as a file, then run `python -m pipeline.run --only acsc` with `--saved alerts.xml --saved advisories.xml`. |
 
 ## Read and not used
 

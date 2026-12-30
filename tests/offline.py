@@ -23,7 +23,8 @@ def offline_run(skip: set[str] = frozenset(), news_extra: bytes | None = None) -
         c = make(name)
         assert c.enrichment == (name in ENRICHERS)
         # everything but the download runs as it does in a real run, counters included
-        c.config = replace(cfg, enabled=True)  # parsers of disabled sources are tested too
+        # parsers of disabled sources, and of those read by hand, are tested too
+        c.config = replace(cfg, enabled=True, by_hand=None)
         c.fetch = lambda fetcher, payload=payload: payload
         c.extra_headers = dict
         run.results[name] = res = c.collect(c.context)

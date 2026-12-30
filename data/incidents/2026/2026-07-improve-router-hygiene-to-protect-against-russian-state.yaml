@@ -24,6 +24,10 @@ threat_actors:
   - BROMINE
   attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a
   confidence: high
+- name: Russia state-sponsored actors
+  aliases: []
+  attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a
+  confidence: high
 cves:
 - CVE-2018-0171
 - CVE-2008-4128
@@ -65,5 +69,10 @@ sources:
   tier: 1
   kind: vulnerability-database
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting
+  url: https://www.ic3.gov/CSA/2026/260713.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:16:03Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T21:16:03Z'

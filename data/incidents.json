@@ -1,7 +1,7 @@
 {
  "title": "Cyber Incident Ledger",
  "generated_at": "2026-12-30T20:49:47Z",
- "count": 401,
+ "count": 405,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
  "schema": "https://github.com/harshagv/cyber-incident-ledger/blob/main/schema/incident.schema.json",
@@ -3656,10 +3656,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "#StopRansomware: Ghost (Cring) Ransomware",
+     "url": "https://www.ic3.gov/CSA/2025/250219.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2025-02-exploited-microsoft-power-pages-improper-access-control",
@@ -3982,7 +3989,7 @@
    ],
    "records_affected": null,
    "impact_summary": "CISA published an advisory on 12 March 2025 about ransomware activity: “#StopRansomware: Medusa Ransomware”.",
-   "severity": "notable",
+   "severity": "high",
    "status": "confirmed",
    "criteria_met": [
     "C3"
@@ -3994,10 +4001,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "#StopRansomware: Medusa Ransomware",
+     "url": "https://www.ic3.gov/CSA/2025/250312.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2025-03-exploited-apple-multiple-products-webkit-out-of-bounds-write",
@@ -5263,6 +5277,12 @@
      ],
      "attribution_source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-141a",
      "confidence": "high"
+    },
+    {
+     "name": "Russia state-sponsored actors",
+     "aliases": [],
+     "attribution_source_url": "https://www.ic3.gov/CSA/2025/250521.pdf",
+     "confidence": "high"
     }
    ],
    "cves": [
@@ -5301,7 +5321,7 @@
    ],
    "records_affected": null,
    "impact_summary": "CISA published an advisory on 21 May 2025 about a state-linked intrusion campaign: “Russian GRU Targeting Western Logistics Entities and Technology Companies”. The advisory attributes the activity to Russia-linked actors.",
-   "severity": "notable",
+   "severity": "high",
    "status": "confirmed",
    "criteria_met": [
     "C3",
@@ -5314,10 +5334,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Russian GRU Targeting Western Logistics Entities and Technology Companies",
+     "url": "https://www.ic3.gov/CSA/2025/250521.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2025-05-threat-actors-deploy-lummac2-malware-to-exfiltrate-sensitive",
@@ -5345,10 +5372,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Threat Actors Deploy LummaC2 Malware to Exfiltrate Sensitive Data from Organizations",
+     "url": "https://www.ic3.gov/CSA/2025/250521-2.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2025-05-free-data-breach",
@@ -6145,7 +6179,7 @@
    "cves": [],
    "records_affected": null,
    "impact_summary": "CISA published an advisory on 22 July 2025 about ransomware activity: “#StopRansomware: Interlock”.",
-   "severity": "notable",
+   "severity": "high",
    "status": "confirmed",
    "criteria_met": [
     "C3",
@@ -6158,10 +6192,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "#StopRansomware: Interlock",
+     "url": "https://www.ic3.gov/CSA/2025/250722.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2025-07-exploited-cisco-identity-services-engine-vulnerabilities-cve",
@@ -6728,6 +6769,12 @@
      "aliases": [],
      "attribution_source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a",
      "confidence": "high"
+    },
+    {
+     "name": "China state-sponsored actors",
+     "aliases": [],
+     "attribution_source_url": "https://www.ic3.gov/CSA/2025/250827.pdf",
+     "confidence": "high"
     }
    ],
    "cves": [
@@ -6772,7 +6819,7 @@
    ],
    "records_affected": null,
    "impact_summary": "CISA published an advisory on 27 August 2025 about a state-linked intrusion campaign: “Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage System”. The advisory attributes the activity to China-linked actors.",
-   "severity": "notable",
+   "severity": "high",
    "status": "confirmed",
    "criteria_met": [
     "C3",
@@ -6785,10 +6832,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage System",
+     "url": "https://www.ic3.gov/CSA/2025/250827.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2025-08-wytec-international-inc-discloses-material-cybersecurity",
@@ -9254,6 +9308,44 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-01-north-korean-kimsuky-actors-leverage-malicious-qr-codes-in",
+   "title": "North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities",
+   "date_disclosed": "2026-01-08",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "incident_types": [
+    "espionage"
+   ],
+   "threat_actors": [
+    {
+     "name": "North Korea state-sponsored actors",
+     "aliases": [],
+     "attribution_source_url": "https://www.ic3.gov/CSA/2026/260108.pdf",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "FBI published an advisory on 8 January 2026 about a state-linked intrusion campaign: “North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities”. The advisory attributes the activity to North Korea-linked actors.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C6"
+   ],
+   "sources": [
+    {
+     "name": "North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities",
+     "url": "https://www.ic3.gov/CSA/2026/260108.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
+    }
+   ],
+   "first_seen": "2026-12-30T21:16:03Z",
+   "last_updated": "2026-12-30T21:16:03Z"
+  },
+  {
    "id": "2026-01-instagram-data-breach",
    "title": "Instagram data breach",
    "date_disclosed": "2026-01-11",
@@ -10882,6 +10974,51 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-03-government-of-iran-cyber-actors-deploy-telegram-c2-to-push",
+   "title": "Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets",
+   "date_disclosed": "2026-03-20",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "incident_types": [
+    "espionage"
+   ],
+   "threat_actors": [
+    {
+     "name": "Iran state-sponsored actors",
+     "aliases": [],
+     "attribution_source_url": "https://www.ic3.gov/CSA/2026/260320.pdf",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "FBI published an advisory on 20 March 2026 about a state-linked intrusion campaign: “Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets”. The advisory attributes the activity to Iran-linked actors.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C6"
+   ],
+   "sources": [
+    {
+     "name": "Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets",
+     "url": "https://www.ic3.gov/CSA/2026/260320.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
+    },
+    {
+     "name": "Update on Government of Iran Cyber Actors' Deployment of Telegram C2 to Push Malware to Identified Targets",
+     "url": "https://www.ic3.gov/CSA/2026/260915.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
+    }
+   ],
+   "first_seen": "2026-12-30T21:16:03Z",
+   "last_updated": "2026-12-30T21:16:03Z"
+  },
+  {
    "id": "2026-03-trio-tech-international-discloses-cybersecurity-incident",
    "title": "Trio-Tech International discloses cybersecurity incident",
    "date_disclosed": "2026-03-20",
@@ -11383,10 +11520,24 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure",
+     "url": "https://www.ic3.gov/CSA/2026/260407.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
+    },
+    {
+     "name": "Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure",
+     "url": "https://www.ic3.gov/CSA/2026/260722.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2026-04-bitcoin-depot-inc-discloses-cybersecurity-incident",
@@ -11765,10 +11916,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Defending Against China-nexus Covert Networks of Compromised Devices",
+     "url": "https://www.ic3.gov/CSA/2026/260423.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2026-04-international-cyber-agencies-share-fresh-advice-to-defend",
@@ -13958,6 +14116,12 @@
      ],
      "attribution_source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a",
      "confidence": "high"
+    },
+    {
+     "name": "Russia state-sponsored actors",
+     "aliases": [],
+     "attribution_source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a",
+     "confidence": "high"
     }
    ],
    "cves": [
@@ -14010,10 +14174,17 @@
      "tier": 1,
      "kind": "vulnerability-database",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Improve Router Hygiene to Protect Against Russian State-Sponsored Targeting",
+     "url": "https://www.ic3.gov/CSA/2026/260713.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2026-07-uk-and-allies-urge-critical-sectors-to-improve-defences",
@@ -14683,10 +14854,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration Suite",
+     "url": "https://www.ic3.gov/CSA/2026/260723.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2026-07-unlimited-technology-systems-llc-health-data-breach",
@@ -15068,10 +15246,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "#StopRansomware: Gunra Ransomware",
+     "url": "https://www.ic3.gov/CSA/2026/260810.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2026-08-ringcentral-data-breach",
@@ -15588,6 +15773,44 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-08-china-linked-hacking-group-qtfy-targets-military-and",
+   "title": "China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems",
+   "date_disclosed": "2026-08-26",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "incident_types": [
+    "espionage"
+   ],
+   "threat_actors": [
+    {
+     "name": "China state-sponsored actors",
+     "aliases": [],
+     "attribution_source_url": "https://www.ic3.gov/CSA/2026/260826.pdf",
+     "confidence": "high"
+    }
+   ],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "FBI published an advisory on 26 August 2026 about a state-linked intrusion campaign: “China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems”. The advisory attributes the activity to China-linked actors.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C6"
+   ],
+   "sources": [
+    {
+     "name": "China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems",
+     "url": "https://www.ic3.gov/CSA/2026/260826.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
+    }
+   ],
+   "first_seen": "2026-12-30T21:16:03Z",
+   "last_updated": "2026-12-30T21:16:03Z"
+  },
+  {
    "id": "2026-08-exploited-papercut-ng-mf-vulnerabilities-cve-2026-81578-cve",
    "title": "Exploited PaperCut NG/MF vulnerabilities (CVE-2026-81578, CVE-2026-82078)",
    "date_disclosed": "2026-08-31",
@@ -16000,10 +16223,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI…",
+     "url": "https://www.ic3.gov/CSA/2026/260908.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2026-09-boston-scientific-corp-discloses-cybersecurity-incident",
@@ -16653,10 +16883,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Iranian Cyber Targeting of Dissidents, Activists and Journalists",
+     "url": "https://www.ic3.gov/CSA/2026/260915-2.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2026-09-exploited-cisco-identity-services-engine-incorrect-use-of",
@@ -17697,10 +17934,17 @@
      "tier": 1,
      "kind": "government-advisory",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "#StopRansomware: SafePay Ransomware",
+     "url": "https://www.ic3.gov/CSA/2026/261020.pdf",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:16:03Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:16:03Z"
   },
   {
    "id": "2026-10-exploited-php-group-php-vulnerabilities-cve-2026-109618-cve",
@@ -19484,10 +19728,48 @@
      "tier": 3,
      "kind": "news",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "Critical vulnerability in Microsoft .NET Framework",
+     "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:15:59Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-30T21:15:59Z"
+  },
+  {
+   "id": "2026-12-australian-businesses-targeted-with-fake-it-support-calls",
+   "title": "Australian businesses targeted with fake IT support calls",
+   "date_disclosed": "2026-12-10",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "ACSC published an advisory on 10 December 2026 about malicious cyber activity: “Australian businesses targeted with fake IT support calls”.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C3"
+   ],
+   "sources": [
+    {
+     "name": "Australian businesses targeted with fake IT support calls",
+     "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+     "tier": 1,
+     "kind": "government-advisory",
+     "retrieved_at": "2026-12-30T21:15:59Z"
+    }
+   ],
+   "first_seen": "2026-12-30T21:15:59Z",
+   "last_updated": "2026-12-30T21:15:59Z"
   },
   {
    "id": "2026-12-bunnings-customer-and-supplier-data-breach",

@@ -11,6 +11,51 @@
     <name>Cyber Incident Ledger</name>
   </author>
   <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-08-china-linked-hacking-group-qtfy-targets-military-and</id>
+    <title type="text">China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems</title>
+    <published>2026-12-30T21:16:03Z</published>
+    <updated>2026-12-30T21:16:03Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-08-china-linked-hacking-group-qtfy-targets-military-and/" type="text/html" />
+    <link rel="related" href="https://www.ic3.gov/CSA/2026/260826.pdf" title="China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems" />
+    <category term="espionage" />
+    <category term="severity:notable" />
+    <summary type="text">2026-08-26 · notable · confirmed. FBI published an advisory on 26 August 2026 about a state-linked intrusion campaign: “China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems”. The advisory attributes the activity to China-linked actors.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-03-government-of-iran-cyber-actors-deploy-telegram-c2-to-push</id>
+    <title type="text">Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets</title>
+    <published>2026-12-30T21:16:03Z</published>
+    <updated>2026-12-30T21:16:03Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-03-government-of-iran-cyber-actors-deploy-telegram-c2-to-push/" type="text/html" />
+    <link rel="related" href="https://www.ic3.gov/CSA/2026/260320.pdf" title="Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets" />
+    <link rel="related" href="https://www.ic3.gov/CSA/2026/260915.pdf" title="Update on Government of Iran Cyber Actors' Deployment of Telegram C2 to Push Malware to Identified Targets" />
+    <category term="espionage" />
+    <category term="severity:notable" />
+    <summary type="text">2026-03-20 · notable · confirmed. FBI published an advisory on 20 March 2026 about a state-linked intrusion campaign: “Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets”. The advisory attributes the activity to Iran-linked actors.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-01-north-korean-kimsuky-actors-leverage-malicious-qr-codes-in</id>
+    <title type="text">North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities</title>
+    <published>2026-12-30T21:16:03Z</published>
+    <updated>2026-12-30T21:16:03Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-01-north-korean-kimsuky-actors-leverage-malicious-qr-codes-in/" type="text/html" />
+    <link rel="related" href="https://www.ic3.gov/CSA/2026/260108.pdf" title="North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities" />
+    <category term="espionage" />
+    <category term="severity:notable" />
+    <summary type="text">2026-01-08 · notable · confirmed. FBI published an advisory on 8 January 2026 about a state-linked intrusion campaign: “North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities”. The advisory attributes the activity to North Korea-linked actors.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-australian-businesses-targeted-with-fake-it-support-calls</id>
+    <title type="text">Australian businesses targeted with fake IT support calls</title>
+    <published>2026-12-30T21:15:59Z</published>
+    <updated>2026-12-30T21:15:59Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-australian-businesses-targeted-with-fake-it-support-calls/" type="text/html" />
+    <link rel="related" href="https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls" title="Australian businesses targeted with fake IT support calls" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-10 · notable · confirmed. ACSC published an advisory on 10 December 2026 about malicious cyber activity: “Australian businesses targeted with fake IT support calls”.</summary>
+  </entry>
+  <entry>
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-alphabet-inc-google-discloses-cybersecurity-incident</id>
     <title type="text">Alphabet Inc. (Google) discloses cybersecurity incident</title>
     <published>2026-12-30T20:49:47Z</published>
@@ -539,55 +584,5 @@
     <category term="data-breach" />
     <category term="severity:notable" />
     <summary type="text">2026-12-08 · notable · confirmed. Australia Post found unauthorised access to customer and staff data on 4 December 2026 and began notifying people on 8 December. It says about five million customers and 335,000 current and former staff are affected, notified the OAIC, and later won court injunctions against use of the data.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-woolworths-group-cyber-incidents</id>
-    <title type="text">Woolworths Group customer database breach and systems shutdown</title>
-    <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-22T23:54:00Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-woolworths-group-cyber-incidents/" type="text/html" />
-    <link rel="related" href="https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf" title="Woolworths Group ASX announcement (4 December 2026)" />
-    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf" title="Woolworths Group ASX announcement (8 December 2026)" />
-    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf" title="Woolworths Group ASX announcement (14 December 2026)" />
-    <link rel="related" href="https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/" title="Australian Cyber Security Magazine: Woolworths cyber breach escalates as hackers advertise millions of customer…" />
-    <link rel="related" href="https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/" title="DataBreaches.net: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit" />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-12-04 · notable · confirmed. Woolworths Group said on 4 December 2026 that criminals had reached a customer database holding about 14 million Australian rewards records. A second intrusion on 8 December forced it to shut online shopping in Australia and New Zealand, costing about A$180 million in sales by 13 December.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-flight-centre-accommodation-booking-system-breach</id>
-    <title type="text">Flight Centre third-party accommodation booking system breach</title>
-    <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-flight-centre-accommodation-booking-system-breach/" type="text/html" />
-    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf" title="Flight Centre Travel Group ASX statement (26 November 2026)" />
-    <category term="data-breach" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-26 · notable · confirmed. Flight Centre Travel Group told the ASX on 26 November 2026 that it was investigating unusual activity in a third-party accommodation booking system used by several leisure brands. Many customer records may have been accessed, mostly names, with a small share including limited passport details.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-fincen-systems-unauthorized-access</id>
-    <title type="text">FinCEN systems accessed in cybersecurity incident</title>
-    <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-fincen-systems-unauthorized-access/" type="text/html" />
-    <link rel="related" href="https://bsaefiling.fincen.gov/newsroom" title="FinCEN BSA E-Filing newsroom: service disruption alert" />
-    <link rel="related" href="https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf" title="FinCEN Order FIN-2026-R002 (24 November 2026)" />
-    <category term="other" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-24 · notable · confirmed. FinCEN, the US Treasury's financial intelligence unit, said intruders gained access to a limited subset of its systems and it took some systems offline. It extended deadlines for Bank Secrecy Act and beneficial ownership filings due from 18 November to 30 December 2026.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-french-supermarket-refrigeration-sabotage</id>
-    <title type="text">Sabotage of refrigeration controls at about 700 French retail sites</title>
-    <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-french-supermarket-refrigeration-sabotage/" type="text/html" />
-    <link rel="related" href="https://us.diplomatie.gouv.fr/en/declaration-attribution-iran-cyber-attacks-against-france" title="France: Declaration on the attribution of cyber attacks against France to Iran" />
-    <link rel="related" href="https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf" title="CERT-FR: CERTFR-2026-CTI-009 report on Iranian offensive cyber activity" />
-    <category term="other" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-10 · notable · confirmed. On the night of 11 to 12 October 2026, attackers changed settings on refrigeration controllers at about 700 French retail sites, spoiling stock and causing at least 15 fires. France attributed the attack to Shahid Kaveh, an offensive cyber unit of Iran's Revolutionary Guard Corps.</summary>
   </entry>
 </feed>

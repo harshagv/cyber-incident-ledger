@@ -63,7 +63,7 @@ def build(
 ) -> dict:
     """This run's figures and warnings, as stored in the history."""
     results = sorted(run.results.values(), key=lambda r: (r.tier, r.source))
-    active = [r for r in results if r.status != "disabled"]
+    active = [r for r in results if r.status not in {"disabled", "by-hand"}]
     before = [r for r in (history or {}).get("runs", []) if not r.get("only_some_sources")]
     skipped = Counter()
     for r in results:

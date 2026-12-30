@@ -140,6 +140,7 @@ python3.12 -m venv .venv
 | `.venv/bin/python -m pytest -q` | Tests. They run offline against recorded fixtures. |
 | `.venv/bin/python -m pipeline.validate` | Validate every entry against the schema and the rules. |
 | `.venv/bin/python -m pipeline.run --dry-run` | Collect from live sources and report, without writing. |
+| `.venv/bin/python -m pipeline.run --only cisa_advisories` | Read one source that refuses the daily run ([when and how](docs/SOURCES.md#sources-read-by-hand)). |
 | `.venv/bin/python -m pipeline.run` | A full update. Set `SEC_USER_AGENT` (and optionally `NVD_API_KEY`, `GITHUB_TOKEN`) first. |
 | `.venv/bin/python -m pipeline.review` | Show the leads to check. Record the result with `decide <id> added\|rejected\|waiting --reason "..."`. |
 | `.venv/bin/python -m pipeline.seed` | Import edits to `data/seed/landmarks.yaml` without collecting. |

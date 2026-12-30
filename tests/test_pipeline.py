@@ -247,6 +247,45 @@ def test_unrelated_filings_with_two_regulators_stay_apart(victim, hhs_day):
     assert Index({"sec": old}).match(rec(filing("HHS", hhs_day, victim, "hhs"))) is None
 
 
+def test_an_advisory_that_is_published_again_joins_its_entry():
+    # the FBI lists an updated advisory under the same title and a new date
+    def advisory(day, title, url):
+        source = {"name": "FBI", "url": url, "tier": 1, "kind": "government-advisory"}
+        return base_incident(
+            id=f"{day[:7]}-x",
+            title=title,
+            date_disclosed=day,
+            victims=[],
+            incident_types=["espionage"],
+            sources=[{**source, "retrieved_at": "2026-11-20T00:00:00Z"}],
+        )
+
+    def joined(first, second, days, window=400):
+        when = (date(2026, 4, 7) + timedelta(days=days)).isoformat()
+        old = advisory("2026-04-07", first, "https://www.cisa.gov/news-events/cybersecurity-advisories/a")
+        new = advisory(when, second, "https://www.ic3.gov/CSA/2026/n.pdf")
+        return Index({"a": old}).match(rec(new, window=window)) is not None
+
+    # two criminal groups, whose advisories differ by one word, on any two dates
+    akira, gunra = "#StopRansomware: Akira Ransomware", "#StopRansomware: Gunra Ransomware"
+    assert not joined(akira, gunra, 270) and not joined(akira, gunra, 2)
+    assert joined(akira, akira, 270) and not joined(akira, akira, 401)
+    iran = "Government of Iran Cyber Actors Deploy Telegram C2 to Push Malware to Identified Targets"
+    update = iran.replace("Actors Deploy", "Actors' Deployment of").replace("Gov", "Update on Gov")
+    assert joined(iran, update, 179)
+
+    title = "Example State Cyber Actors Exploit Programmable Logic Controllers"
+    old = advisory("2026-04-07", title, "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a")
+    again = advisory("2026-07-22", title, "https://www.ic3.gov/CSA/2026/260722.pdf")
+    other = advisory("2026-07-22", "Example State Cyber Actors Target Email", "https://www.ic3.gov/CSA/2.pdf")
+    index = Index({"a": old})
+    assert index.match(rec(again, window=400)) == ("a", "same title")
+    assert index.match(rec(again)) is None  # other agencies do not repeat a title for an update
+    assert index.match(rec(other, window=400)) is None
+    again["sources"][0]["kind"] = "regulatory-filing"  # nor is it so for other kinds of source
+    assert index.match(rec(again, window=400)) is None
+
+
 NEWS_SOURCE = {
     "name": "Example News",
     "url": "https://news.example.org/n",

@@ -39,5 +39,12 @@ sources:
   tier: 1
   kind: government-advisory
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: >-
+    Russian State-Supported Cyber Actors Conduct Phishing Campaign Targeting Users of Zimbra Collaboration
+    Suite
+  url: https://www.ic3.gov/CSA/2026/260723.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:16:03Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T21:16:03Z'

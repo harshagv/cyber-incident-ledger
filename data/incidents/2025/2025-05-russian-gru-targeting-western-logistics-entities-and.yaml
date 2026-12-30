@@ -26,6 +26,10 @@ threat_actors:
   - GruesomeLarch
   attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-141a
   confidence: high
+- name: Russia state-sponsored actors
+  aliases: []
+  attribution_source_url: https://www.ic3.gov/CSA/2025/250521.pdf
+  confidence: high
 cves:
 - CVE-2023-23397
 - CVE-2020-12641
@@ -53,7 +57,7 @@ impact_summary: >-
   CISA published an advisory on 21 May 2025 about a state-linked intrusion campaign: “Russian GRU Targeting
   Western Logistics Entities and Technology Companies”. The advisory attributes the activity to Russia-linked
   actors.
-severity: notable
+severity: high
 status: confirmed
 criteria_met:
 - C3
@@ -64,5 +68,10 @@ sources:
   tier: 1
   kind: government-advisory
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: Russian GRU Targeting Western Logistics Entities and Technology Companies
+  url: https://www.ic3.gov/CSA/2025/250521.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:16:03Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T21:16:03Z'

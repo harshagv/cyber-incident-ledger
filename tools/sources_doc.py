@@ -52,6 +52,15 @@ A source that moves, changes format or starts needing a paid key is disabled wit
 the run carries on without it. Live results of every run are in `data/source_health.json`.
 """
 
+BY_HAND = """
+## Sources read by hand
+
+These sites refuse the scheduled run. We do not disguise the requests to get past that, so a
+maintainer reads them on their own computer every two weeks. Their feeds go back about three months,
+so nothing is lost in between, and an issue on GitHub says when a check is due. Pull first, look at
+the result with `git diff`, then commit it. Reading one source leaves the daily run's timing alone.
+"""
+
 ADDING = """
 ## Adding a source
 
@@ -92,7 +101,9 @@ def render(registry: dict) -> str:
             rl = s["rate_limit"]
             rate = f"{rl['requests']} per {rl['per_seconds']} s"
             needs = f"`{s['key_env']}`" if s.get("key_env") else ("key" if s["needs_key"] else "nothing")
-            if s["enabled"]:
+            if s.get("by_hand"):
+                status = "[read by hand](#sources-read-by-hand)"
+            elif s["enabled"]:
                 status = "enabled"
             else:
                 status = f"disabled: {cell(s.get('disabled_reason', 'no reason given'))}"
@@ -103,6 +114,13 @@ def render(registry: dict) -> str:
             out.append(
                 f"| {name} | {role} | {crit} | {rate} | {needs} | {status} | [terms]({s['terms_url']}) |"
             )
+        out.append("")
+    by_hand = [s for s in sources if s.get("by_hand")]
+    if by_hand:
+        out += [BY_HAND.strip("\n"), "", "| Source | Why | How |", "|---|---|---|"]
+        for s in by_hand:
+            how = cell(s["by_hand_steps"]).format(command=f"`python -m pipeline.run --only {s['name']}`")
+            out.append(f"| {cell(s['title'])} | {cell(s['by_hand'])} | {how} |")
         out.append("")
     if registry.get("not_used"):
         out += ["## Read and not used", "", "| Source | Why |", "|---|---|"]

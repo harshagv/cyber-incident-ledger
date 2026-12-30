@@ -15,6 +15,8 @@
 #   needs_key     true if the source needs a key or a contact header to work
 #   key_env       name of the environment variable / GitHub secret, if any
 #   enabled       false turns the source off; disabled_reason says why
+#   by_hand       why the scheduled run leaves this source alone; it is read only when named with
+#                 --only. by_hand_steps says how, and {command} stands for that command
 #   terms_url     where the terms of use live
 #   general_news  true: covers more than security, so only reports of an incident are read
 #   store_headline  false: keep the link and derived facts, never the headline
@@ -125,9 +127,11 @@ sources:
     parser: collectors.cisa_advisories
     role: primary
     criteria: [C3, C6]
-    rate_limit: { requests: 1, per_seconds: 10 }
+    rate_limit: { requests: 1, per_seconds: 60 }  # crawl-delay in robots.txt
     needs_key: false
     enabled: true
+    by_hand: "The site answers GitHub's servers with 403 Forbidden on every run and accepts the same request from other networks. The FBI list below covers most joint advisories in between."
+    by_hand_steps: "Run {command}."
     terms_url: https://www.cisa.gov/privacy-policy
     probe: { date: 2026-12-17, result: "200 application/rss+xml (all.xml also live; this feed excludes ICS bulletins)" }
 
@@ -145,8 +149,25 @@ sources:
     rate_limit: { requests: 1, per_seconds: 10 }
     needs_key: false
     enabled: true
+    by_hand: "The site drops every connection from a script, on any network, although its robots.txt allows the feeds. They open normally in a browser."
+    by_hand_steps: "Open [alerts](https://www.cyber.gov.au/rss/alerts) and [advisories](https://www.cyber.gov.au/rss/advisories) in a browser and save each page as a file, then run {command} with `--saved alerts.xml --saved advisories.xml`."
     terms_url: https://www.cyber.gov.au/copyright
-    probe: { date: 2026-12-17, result: "TIMEOUT from the build machine (HTTP/2 stream reset, homepage too). Kept enabled; the runtime health check decides." }
+    probe: { date: 2026-12-17, result: "TIMEOUT from the build machine (HTTP/2 stream reset, homepage too). Same on 2026-12-31, and in every run on GitHub." }
+
+  - name: fbi_ic3
+    title: FBI cybersecurity advisories (IC3 industry alerts)
+    tier: 1
+    url: https://www.ic3.gov/CSA
+    type: html
+    format: html
+    parser: collectors.fbi_ic3
+    role: primary
+    criteria: [C6]
+    rate_limit: { requests: 1, per_seconds: 10 }
+    needs_key: false
+    enabled: true
+    terms_url: https://www.ic3.gov/Home/Privacy
+    probe: { date: 2026-12-31, result: "200 text/html for 2024 to 2026; robots.txt allows /CSA. The RSS feed holds five items only, so the yearly lists are read." }
 
   - name: ncsc_uk
     title: NCSC-UK news and reports (RSS)

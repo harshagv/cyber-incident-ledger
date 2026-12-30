@@ -13,6 +13,10 @@ threat_actors:
   aliases: []
   attribution_source_url: https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a
   confidence: high
+- name: China state-sponsored actors
+  aliases: []
+  attribution_source_url: https://www.ic3.gov/CSA/2025/250827.pdf
+  confidence: high
 cves:
 - CVE-2024-21887
 - CVE-2023-46805
@@ -44,7 +48,7 @@ impact_summary: >-
   CISA published an advisory on 27 August 2025 about a state-linked intrusion campaign: “Countering Chinese
   State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage System”. The advisory
   attributes the activity to China-linked actors.
-severity: notable
+severity: high
 status: confirmed
 criteria_met:
 - C3
@@ -57,5 +61,12 @@ sources:
   tier: 1
   kind: government-advisory
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: >-
+    Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage
+    System
+  url: https://www.ic3.gov/CSA/2025/250827.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:16:03Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T21:16:03Z'

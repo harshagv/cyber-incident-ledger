@@ -98,7 +98,11 @@ these, and leads already on the list are now checked against new rules on every 
   would be recognised if a source carried them, but nothing guarantees that one will.
 - **GDELT is unreliable.** It often refuses requests. The run then goes on without it and says so.
 - **Australian exchange filings.** The ASX terms forbid automated access.
-- **Two official feeds.** The ACSC and CISA advisory feeds fail from GitHub's servers.
+- **Two official feeds.** CISA refuses GitHub's servers and the ACSC refuses every script, so a
+  maintainer reads both every two weeks ([how](SOURCES.md#sources-read-by-hand)). When first read
+  that way, on 31 December, CISA's feed held nothing new and the ACSC's gave one entry. The FBI's
+  list, read every day, has most of CISA's joint advisories, but creates an entry only when the
+  title names the state behind a campaign.
 - **Names.** Some headlines name nobody, or in a shape the code does not know. These are in the
   rejection log, and the optional AI second look, which has not been tried on live data, can go
   through them.

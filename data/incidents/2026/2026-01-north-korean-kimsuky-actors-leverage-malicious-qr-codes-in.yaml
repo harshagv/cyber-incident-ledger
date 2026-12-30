@@ -1,0 +1,34 @@
+id: 2026-01-north-korean-kimsuky-actors-leverage-malicious-qr-codes-in
+title: >-
+  North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities
+date_disclosed: '2026-01-08'
+date_occurred: null
+date_precision: day
+victims: []
+incident_types:
+- espionage
+threat_actors:
+- name: North Korea state-sponsored actors
+  aliases: []
+  attribution_source_url: https://www.ic3.gov/CSA/2026/260108.pdf
+  confidence: high
+cves: []
+records_affected: null
+impact_summary: >-
+  FBI published an advisory on 8 January 2026 about a state-linked intrusion campaign: “North Korean Kimsuky
+  Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S. Entities”. The advisory
+  attributes the activity to North Korea-linked actors.
+severity: notable
+status: confirmed
+criteria_met:
+- C6
+sources:
+- name: >-
+    North Korean Kimsuky Actors Leverage Malicious QR Codes in Spearphishing Campaigns Targeting U.S.
+    Entities
+  url: https://www.ic3.gov/CSA/2026/260108.pdf
+  tier: 1
+  kind: government-advisory
+  retrieved_at: '2026-12-30T21:16:03Z'
+first_seen: '2026-12-30T21:16:03Z'
+last_updated: '2026-12-30T21:16:03Z'

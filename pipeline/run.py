@@ -441,6 +441,8 @@ def health(run: RunOutput, now: datetime, previous: dict | None = None, partial:
         elif r["status"] in {"failed", "skipped"}:
             r["consecutive_failures"] = old.get("consecutive_failures", 0) + 1
             r["last_ok"] = old.get("last_ok")
+        elif r["status"] == "by-hand":  # not contacted: neither a failure nor a success
+            r["consecutive_failures"], r["last_ok"] = 0, old.get("last_ok")
     if partial:
         ran = {r["source"] for r in rows}
         rows += [r for name, r in before.items() if name not in ran]
@@ -452,12 +454,22 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--lookback-months", type=int, default=DEFAULT_LOOKBACK_MONTHS)
     ap.add_argument("--only", help="comma-separated source names")
+    ap.add_argument(
+        "--saved",
+        type=Path,
+        action="append",
+        metavar="FILE",
+        help="read this copy, saved from a browser, instead of the site (needs --only with one source)",
+    )
     ap.add_argument("--backfill", action="store_true", help="also read archives beyond the RSS feeds")
     ap.add_argument("--dry-run", action="store_true", help="collect and report, write nothing")
     ap.add_argument("--data", type=Path, default=store.DATA)
     ap.add_argument("--report", type=Path, help="with --dry-run, write the run report here")
     ap.add_argument("--no-render", action="store_true", help="skip INCIDENTS.md, incidents.json and feed.xml")
     args = ap.parse_args(argv)
+    only = set(args.only.split(",")) if args.only else None
+    if args.saved and len(only or ()) != 1:
+        ap.error("--saved needs --only with one source")
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 
     started = time.monotonic()
@@ -476,8 +488,10 @@ def main(argv: list[str] | None = None) -> int:
     run = run_collectors(
         since=since,
         now=now,
-        only=set(args.only.split(",")) if args.only else None,
+        only=only,
         context={
+            "named": only,
+            "saved": args.saved,
             "backfill": args.backfill,
             "known_urls": known_urls,
             "extra_cves": seed.seed_cves(),
@@ -581,7 +595,8 @@ def main(argv: list[str] | None = None) -> int:
     store.write_json(args.data / "run_report.json", rep)
     store.write_json(args.data / NEWS_PENDING, pending)
     store.write_json(args.data / review.REVIEW_LIST, listed)
-    (args.data / ".last_run").write_text(iso(now) + "\n")
+    if not only:  # reading one source by hand must not make the gate skip the next full run
+        (args.data / ".last_run").write_text(iso(now) + "\n")
     print(rep["commit_message"])
     metrics.publish(rep["metrics"])
     root = args.data.parent
