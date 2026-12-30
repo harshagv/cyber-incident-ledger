@@ -371,7 +371,8 @@ _LEAD = re.compile(
     r"Data Breach|Cyber Breach|Cyber Incident|Cyber Attack|Cyberattack|Ransomware Attack)\b"
 )
 _AFTER = re.compile(
-    r"\b(?i:attack on|breach at|breach of|attack at|hack of|hack at|incident at|hits|hit|disrupts|"
+    r"\b(?i:(?:cyber-?)?attack on|breach at|breach of|attack at|hack of|hack at|incident at|hits|hit|"
+    r"disrupts|"
     r"disrupts access to|cripples|targets|knocks|"
     r"shuts down)\s+(?P<org>[A-Z][\w&.'\-]*(?:\s+(?:[A-Z][\w&.'\-]*|of|and|&|the)){0,5})"
 )
@@ -418,7 +419,7 @@ _THEIR_DATA = re.compile(
 _PLURAL = re.compile(
     r"^(?P<orgs>[A-Z][\w&.'\-]*(?:(?:,|\s+and|\s+&)?\s+[A-Z][\w&.'\-]*){1,8})\s+"
     r"(?:confirm|disclose|reveal|investigate|suffer|say|face|report|detect|among|Face|Among|Confirm|"
-    r"Disclose)\s"
+    r"Disclose|Investigate)\s"
 )
 # Place words that mark a two-word name as an organisation's local arm ("Aldi Australia",
 # "Australia Post"). Words that are also given names (Jordan, Georgia, India) are left out.
@@ -443,8 +444,7 @@ _ORG_WORDS = re.compile(
 )
 # Subjects that report on incidents elsewhere: "Huntress says ..." is not about Huntress.
 _REPORTERS = re.compile(
-    r"^(CISA|FBI|NCSC|ACSC|ASD|NSA|BSI|ANSSI|ENISA|Europol|Interpol|INCIBE|CERT-\w+|Huntress|Mandiant|"
-    r"Kaspersky|ESET|"
+    r"^(Huntress|Mandiant|Kaspersky|ESET|"
     r"Sophos|Proofpoint|Trend Micro|Palo Alto Networks|Unit 42|CrowdStrike|Cisco Talos|Check Point|Rapid7|"
     r"Arctic Wolf|Wiz|Cloudflare|Symantec|SentinelOne|Zscaler|Recorded Future|Group-IB|Malwarebytes|"
     r"Bitdefender|"
@@ -458,6 +458,33 @@ _OWN = re.compile(
     r"intrusion)",
     re.I,
 )
+# Bodies that look into attacks on others: "FBI investigates breach at Example Bank" is about the
+# bank. The agencies also announce and confirm what happened elsewhere.
+_AGENCIES = re.compile(
+    r"^(?:US |UK )?(?:CISA|FBI|NCSC|ACSC|ASD|NSA|BSI|ANSSI|ENISA|Europol|Interpol|INCIBE|CERT-\w+|NCA|"
+    r"National Crime Agency|Secret Service)$"
+)
+_INVESTIGATORS = re.compile(
+    r"^(?:ICO|OAIC|CNIL|AFP|Guardia Civil|Polic[ií]a Nacional|"
+    r"(?:[A-Z][\w.\-]*\s+){0,3}(?:Police|Prosecutors?|Attorneys? General|"
+    r"(?:Privacy|Information) Commissioner)(?:'s Office)?)$"
+)
+_INVESTIGATES = re.compile(
+    r"^\s*(?:investigat\w+|prob(?:e|es|ing)|(?:launch|open)\w* (?:an? )?(?:\w+ )?(?:investigation|probe|"
+    r"inquiry))\b",
+    re.I,
+)
+_ANNOUNCES = re.compile(r"^\s*(?:warns?|reports?|reveals?|says?|said|detects?|detected|confirms?)\b", re.I)
+# ... unless the incident is their own: "FBI confirms cyberattack", "CISA says breach hit its tool"
+_THEIR_OWN = re.compile(
+    r"\b(?i:its|their) own\b|\b(?i:on|of|at|in|into|from|to|hit|hits|stole|exposed|accessed|breached|"
+    r"affecting) (?i:its)\b|"
+    r"^\s*(?i:confirms?|reports?|reveals?|says?|said|detects?|detected) (?i:an? )?"
+    r"(?i:(?:major|recent|possible|potential|internal) )?"
+    r"(?i:cyber[\w-]*|security|data|breach|incident|intrusion|hack)\b"
+    r"(?!.*\b(?:at|of|on|against) [A-Z])"
+)
+_AND = re.compile(r",\s*(?:and\s+)?|\s+and\s+")
 # Criminal groups lead headlines too: they are never the victim
 _GANGS = re.compile(
     r"^(ShinyHunters|Scattered|LockBit|Akira|Qilin|Cl0p|Clop|Lazarus|RansomHub|Medusa|Play|BlackCat|ALPHV|"
@@ -484,6 +511,7 @@ _EVENT = re.compile(r"^\s+(?:[a-z][\w-]*\s+){0,2}(?:conference|congress|summit|f
 _NAME_ENDS_AT = re.compile(
     r"(?:^|\s+)(?:Takes?|Taken|Taking|Took|Hits?|Behind|Stolen|Stole|Exposed|Exposes?|Settles?|Settlement|"
     r"Records?|Following|After|Amid|Over|Fears|Website|Websites|Suspected|Alleged|Permit|Sector|Lawmaker|"
+    r"Affects?|Might|Could|"
     r"Monthly|"
     r"Most|Offline|Data(?= Stolen)|Customers?|Users?|Shuts?|Suspends?|Pauses?|Investigation|From|In|"
     r"Through|Via|With|Reportedly)(?=\s|$).*$"
@@ -572,6 +600,16 @@ def _may_be_a_person(org: str, context: str, rest: str) -> bool:
     return len(org.split()) == 2 and not (_HAPPENS_TO_ORG.match(rest) or _ORG_ONLY.search(context))
 
 
+def _only_describes(org: str) -> bool:
+    """True for a phrase that says what kind of thing was hit: "Finance Software", "Hospital"."""
+    words = org.lower().removeprefix("the ").split()
+    if not words:
+        return False
+    if len(words) == 1:
+        return words[0] in _KINDS or words[0] in _TOPICS
+    return words[-1] in _KINDS and all(w in _KINDS or w in _TOPICS or w in _COMMON_WORDS for w in words)
+
+
 def names_nobody(org: str) -> bool:
     """True for words that are never an organisation: a country or a common noun, in any language.
 
@@ -581,6 +619,8 @@ def names_nobody(org: str) -> bool:
     return bool(
         word in _COUNTRIES
         or word in _COMMON_WORDS
+        or _only_describes(org)
+        or _WHEN.match(org)
         or languages.NOT_A_NAME.match(word)
         or _NOT_A_NAME.search(org)
     )
@@ -627,6 +667,16 @@ def _acceptable(org: str, context: str = "", rest: str = "") -> str | None:
     return None if _may_be_a_person(org, context, rest) else org
 
 
+def _about_others(org: str, rest: str) -> bool:
+    """True when the headline's subject only investigates or reports what happened elsewhere."""
+    if _AGENCIES.match(org):
+        speaks = _INVESTIGATES.match(rest) or _ANNOUNCES.match(rest)
+        return bool(speaks and not _THEIR_OWN.search(rest))
+    if _INVESTIGATORS.match(org):
+        return bool(_INVESTIGATES.match(rest) and not _THEIR_OWN.search(rest))
+    return bool(_REPORTERS.match(org) and _SPEAKS.match(rest) and not _OWN.search(rest))
+
+
 def organisation_name(name: str, headline: str) -> str | None:
     """`name`, tidied, if it can be an organisation's. For names a model picked from a headline.
 
@@ -645,11 +695,16 @@ def victims_from_headline(headline: str, body: str = "") -> list[str]:
     text = text.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
     m = _PLURAL.search(text)
     # "&" is left alone: it is usually part of one name ("Marks & Spencer")
-    names = re.split(r",\s*(?:and\s+)?|\s+and\s+", m["orgs"]) if m else []
-    known = [o for o in map(_acceptable, names) if o]
-    if known or len(names) > 1:  # keep the names we recognise; never join them into one
-        return known
     context = f"{text}. {body[:600]}"
+    if m:
+        names, rest = _AND.split(m["orgs"]), text[m.end("orgs") :]
+        known = [o for o in map(_acceptable, names) if o]
+        involved = [o for o in known if not _about_others(o, rest)]
+        # keep the names we recognise; never join them into one
+        if involved or (len(names) > 1 and not known):
+            return involved
+        if known:  # "FBI and CISA investigate breach at Example Bank": look for the bank
+            text = known[0] + rest
     text = _WHAT_IT_IS.sub("", text)
     if languages.is_incident(text):
         found = (_acceptable(n, context) for n in languages.names(text))
@@ -668,9 +723,12 @@ def victims_from_headline(headline: str, body: str = "") -> list[str]:
             org = _acceptable(m["org"], context, rest)
             if not org:
                 continue
-            if _REPORTERS.match(org) and _SPEAKS.match(rest) and not _OWN.search(rest):
-                continue
-            return [org]
+            subjects = _AND.split(org)  # "Google and FBI investigating cyberattack"
+            others = [s for s in subjects if _about_others(s, rest)]
+            if others:
+                org = next((s for s in subjects if s not in others and _acceptable(s, context, rest)), None)
+            if org:
+                return [org]
     return []
 
 
@@ -753,7 +811,49 @@ def may_name_a_person(headline: str) -> bool:
     return any(m[1].lower() in _GIVEN_NAMES for m in re.finditer(r"\b([A-Z][a-z]+)\s+[A-Z][a-z]+", headline))
 
 
+# "Cyberattack on Monday", "attack on Christmas Day": when, not who. "Monday.com" is a company.
+_WHEN = re.compile(
+    r"^(?:(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day|January|February|March|April|May|June|July|August|"
+    r"September|October|November|December|Christmas (?:Day|Eve)|Boxing Day|New Year(?:'s)?(?: (?:Day|Eve))?)"
+    r"(?:\s+(?:Morning|Afternoon|Evening|Night|\d+))?$",
+    re.I,
+)
+# What was hit, when a headline does not say whose it is: a phrase made only of these words, ending
+# in one of _KINDS. Words that end real names (Group, Bank, Ministry, "Indian Health Service") are
+# left out.
+_KINDS = frozenset(
+    """
+    account accounts app apps application applications chain company companies data database databases
+    device devices ecosystem firm firms industry infrastructure institution institutions maker
+    network networks operator operators organisation organisations organization organizations platform
+    platforms portal portals product products provider providers records sector server servers
+    services site sites software supplier suppliers systems tool tools vendor vendors
+    """.split()  # noqa: SIM905
+)
+_TOPICS = frozenset(
+    """
+    accounting airline airport automotive banking billing business car city cloud computer corporate
+    council county credit crypto customer defence defense digital education electricity email employee
+    energy enterprise finance financial fintech food gas government grocery health healthcare hospital
+    hotel hr industrial insurance internet it law legal local logistics management manufacturing
+    medical military mobile oil online patient payment payments payroll pharmacy phone police power
+    private public rail retail school security shipping student supply tax telecom telecommunications
+    third-party train transport transportation travel university water web
+    """.split()  # noqa: SIM905
+)
 _COMMON_WORDS = {
+    "israeli",
+    "israelis",
+    "ukrainian",
+    "ukrainians",
+    "taiwanese",
+    "americans",
+    "australians",
+    "canadians",
+    "germans",
+    "iranians",
+    "italians",
+    "russians",
     "this",
     "that",
     "these",

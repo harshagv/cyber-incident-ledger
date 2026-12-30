@@ -13,6 +13,7 @@ from collectors import gdelt, languages
 from collectors import signals as sig
 from collectors.base import SourceError
 from collectors.news_rss import official_link
+from pipeline import store
 
 NEWS = sorted(n for n, c in CONFIGS.items() if c.parser == "collectors.news_rss" and c.enabled)
 
@@ -339,6 +340,83 @@ def test_a_link_to_the_organisation_or_a_regulator_is_offered_as_a_starting_poin
 )
 def test_common_words_and_adverts_are_not_taken_for_victims(headline, names):
     assert sig.victims_from_headline(headline) == names
+
+
+@pytest.mark.parametrize(
+    ("headline", "names"),
+    [
+        # who was attacked, not who looks into it
+        ("Example Corp and FBI investigate cyberattack", ["Example Corp"]),
+        ("Example Corp and FBI investigating cyberattack", ["Example Corp"]),
+        ("Example Corp, FBI Investigate Cyberattack", ["Example Corp"]),
+        ("FBI investigates cyberattack on Example Health", ["Example Health"]),
+        ("FBI and CISA investigate breach at Example Bank", ["Example Bank"]),
+        ("FBI and CISA say hackers breached Example Telecom", ["Example Telecom"]),
+        ("FBI, CISA investigate breach of telecom networks", []),
+        ("Police investigate cyberattack on Example School", ["Example School"]),
+        ("NSW Police investigating data breach at Example Clinic", ["Example Clinic"]),
+        ("OAIC launches investigation into Example Bank data breach", ["Example Bank"]),
+        ("Attorney General investigates Example Health breach", ["Example Health"]),
+        ("CISA confirms ExampleVPN flaw now exploited in attacks", []),
+        # they are attacked too
+        ("FBI confirms cyberattack", ["FBI"]),
+        ("FBI hit by data breach", ["FBI"]),
+        ("FBI investigating suspicious activity on its own network after breach", ["FBI"]),
+        ("CISA Confirms Security Incident Affecting Its Example Tool", ["CISA"]),
+        ("NSW Police takes online services offline following suspected data breach", ["NSW Police"]),
+        # an organisation looking into its own incident is still the victim
+        ("Example Health Group Investigates Cyberattack", ["Example Health Group"]),
+        ("City of Example investigating claimed cyberattack", ["City of Example"]),
+        ("Marks & Spencer say hackers stole data", ["Marks & Spencer"]),
+    ],
+)
+def test_an_investigator_is_not_taken_for_the_victim(headline, names):
+    assert sig.victims_from_headline(headline) == names
+
+
+@pytest.mark.parametrize(
+    "headline",
+    [
+        "Police Warn AI-Assisted Hackers Broke Into Finance Software, Stole Company Accounts",
+        "Hackers Breach Cloud Services",
+        "Cyberattack Hits Hospital Systems",
+        "Cyberattack on Energy Company",
+        "Health Insurance Provider Hacked",
+        "Hospital hit by cyberattack",
+        "Company confirms data breach",
+        "Cyberattack on Monday knocks out phones",
+        "Example Wiper Targets Israeli Security Ecosystem",
+        "' hacked",  # nothing is left once the punctuation is gone
+    ],
+)
+def test_a_description_is_not_a_name(headline):
+    assert sig.victims_from_headline(headline) == []
+
+
+@pytest.mark.parametrize(
+    "name",
+    [
+        # bodies in the ledger's own sources whose names are made of common words
+        "Government Digital Service",
+        "Indian Health Service",
+        "University Health System",
+        "Cloud Software Group",
+        "Network Solutions",
+        "Monday.com",
+        "US Justice Department",
+        "Home Affairs",
+    ],
+)
+def test_real_names_made_of_common_words_are_kept(name):
+    assert not sig.names_nobody(name)
+    assert sig.victims_from_headline(f"{name} hit by data breach") == [name]
+
+
+def test_no_victim_in_the_ledger_would_be_refused():
+    names = {v["name"] for i in store.load_all().values() for v in i["victims"]}
+    # two entries describe their victims ("... companies") because the sources name none
+    refused = [n for n in names if sig.names_nobody(n) and not n.endswith((" agencies", " companies"))]
+    assert len(names) > 200 and refused == []
 
 
 @pytest.mark.parametrize(

@@ -1500,57 +1500,6 @@
       "figures_differ": false
     },
     {
-      "id": "fbi",
-      "organisation": "FBI",
-      "first_reported": "2026-12-30",
-      "last_reported": "2026-12-30",
-      "country": null,
-      "check": [],
-      "reasons": [],
-      "how": [],
-      "official_pages": [],
-      "reports": [
-        {
-          "outlet": "enca.com",
-          "date": "2026-12-30",
-          "url": "https://www.enca.com/news/google-and-fbi-investigate-cyberattack",
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": null
-        }
-      ],
-      "verification": "reported",
-      "separate_origins": 1,
-      "figures_differ": false
-    },
-    {
-      "id": "finance-software",
-      "organisation": "Finance Software",
-      "first_reported": "2026-12-30",
-      "last_reported": "2026-12-30",
-      "country": "CN",
-      "check": [],
-      "reasons": [],
-      "how": [
-        "data theft",
-        "unauthorised access"
-      ],
-      "official_pages": [],
-      "reports": [
-        {
-          "outlet": "techtimes.com",
-          "date": "2026-12-30",
-          "url": "https://www.techtimes.com/articles/333164/20261230/china-police-warn-ai-assisted-hackers-broke-finance-software-stole-company-accounts.htm",
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": "CN"
-        }
-      ],
-      "verification": "reported",
-      "separate_origins": 1,
-      "figures_differ": false
-    },
-    {
       "id": "hotel-adler",
       "organisation": "Hotel Adler",
       "first_reported": "2026-12-30",

@@ -3,7 +3,7 @@
   "generated_at": "2026-12-30T21:51:20Z",
   "kept_days": 14,
   "reasons": {
-    "no organisation recognised in the headline": 239,
+    "no organisation recognised in the headline": 241,
     "meets no inclusion criterion": 28,
     "the headline describes no incident": 25,
     "corroborating item with no matching entry": 3,
@@ -234,6 +234,22 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://www.sondakika.com/guncel/haber-fransa-basbakani-lecornu-siber-saldiri-dalgasini-20576573/"
+    },
+    {
+      "source": "enca.com",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "FBI",
+      "url": "https://www.enca.com/news/google-and-fbi-investigate-cyberattack"
+    },
+    {
+      "source": "techtimes.com",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "Finance Software",
+      "url": "https://www.techtimes.com/articles/333164/20261230/china-police-warn-ai-assisted-hackers-broke-finance-software-stole-company-accounts.htm"
     },
     {
       "source": "sn.at",
