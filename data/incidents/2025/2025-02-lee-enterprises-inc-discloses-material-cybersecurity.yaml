@@ -1,6 +1,6 @@
-id: 2025-03-lee-enterprises-inc-discloses-material-cybersecurity
+id: 2025-02-lee-enterprises-inc-discloses-material-cybersecurity
 title: LEE ENTERPRISES, Inc discloses material cybersecurity incident
-date_disclosed: '2025-03-06'
+date_disclosed: '2025-02-18'
 date_occurred: null
 date_precision: day
 victims:
@@ -25,5 +25,10 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): Lee Enterprises, Inc'
+  url: https://www.sec.gov/Archives/edgar/data/58361/000162828025005855/lee-20250212.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T20:49:47Z'

@@ -1,75 +1,8 @@
 {
   "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
-  "generated_at": "2026-12-30T20:03:34Z",
+  "generated_at": "2026-12-30T20:49:47Z",
   "kept_days": 60,
   "items": [
-    {
-      "id": "google",
-      "organisation": "Google",
-      "first_reported": "2026-12-29",
-      "last_reported": "2026-12-30",
-      "country": null,
-      "check": [
-        "C7"
-      ],
-      "reasons": [
-        "no official source for AU can be read automatically",
-        "the report mentions a regulator or a market announcement"
-      ],
-      "how": [
-        "credential attack",
-        "data theft",
-        "unauthorised access"
-      ],
-      "official_pages": [
-        "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
-      ],
-      "reports": [
-        {
-          "origin": "the organisation's own statement",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "BleepingComputer",
-          "date": "2026-12-29",
-          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-        },
-        {
-          "origin": "the organisation's own statement",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "The Hacker News",
-          "date": "2026-12-29",
-          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-        },
-        {
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "iTnews",
-          "date": "2026-12-29",
-          "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291"
-        },
-        {
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "CyberScoop",
-          "date": "2026-12-29",
-          "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
-        },
-        {
-          "origin": "the organisation's own statement",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "Security Affairs",
-          "date": "2026-12-29",
-          "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html"
-        }
-      ],
-      "verification": "official page linked",
-      "separate_origins": 3,
-      "figures_differ": false
-    },
     {
       "id": "yazio",
       "organisation": "Yazio",
@@ -512,6 +445,40 @@
       "figures_differ": false
     },
     {
+      "id": "dunnes-stores",
+      "organisation": "Dunnes Stores",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "irishtimes.com",
+          "date": "2026-12-29",
+          "url": "https://www.irishtimes.com/business/2026/12/29/dunnes-stores-customers-warned-of-data-breach-as-retailer-hit-by-cyberattack/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null
+        },
+        {
+          "outlet": "thejournal.ie",
+          "date": "2026-12-29",
+          "url": "https://www.thejournal.ie/dunnes-stores-card-details-data-breach-7270994-Dec2026/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
       "id": "halo",
       "organisation": "Halo",
       "first_reported": "2026-12-29",
@@ -917,6 +884,54 @@
       "figures_differ": false
     },
     {
+      "id": "orlando-health",
+      "organisation": "Orlando Health",
+      "first_reported": "2026-12-26",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null,
+          "outlet": "fox13news.com",
+          "date": "2026-12-30",
+          "url": "https://www.fox13news.com/news/orlando-health-cyberattack-mychart-patient-portals-set-return-thursday-amid-federal-lawsuit"
+        },
+        {
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null,
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-27",
+          "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/"
+        },
+        {
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null,
+          "outlet": "BleepingComputer",
+          "date": "2026-12-26",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        },
+        {
+          "outlet": "el-balad.com",
+          "date": "2026-12-30",
+          "url": "https://www.el-balad.com/17081156",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 4,
+      "figures_differ": false
+    },
+    {
       "id": "citrix",
       "organisation": "Citrix",
       "first_reported": "2026-12-29",
@@ -966,46 +981,6 @@
       ],
       "verification": "reported",
       "separate_origins": 4,
-      "figures_differ": false
-    },
-    {
-      "id": "orlando-health",
-      "organisation": "Orlando Health",
-      "first_reported": "2026-12-26",
-      "last_reported": "2026-12-30",
-      "country": null,
-      "check": [],
-      "reasons": [],
-      "how": [],
-      "official_pages": [],
-      "reports": [
-        {
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "fox13news.com",
-          "date": "2026-12-30",
-          "url": "https://www.fox13news.com/news/orlando-health-cyberattack-mychart-patient-portals-set-return-thursday-amid-federal-lawsuit"
-        },
-        {
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "DataBreaches.net",
-          "date": "2026-12-27",
-          "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/"
-        },
-        {
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "BleepingComputer",
-          "date": "2026-12-26",
-          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-        }
-      ],
-      "verification": "reported",
-      "separate_origins": 3,
       "figures_differ": false
     },
     {
@@ -1188,6 +1163,70 @@
           "outlet": "watson.ch",
           "date": "2026-12-30",
           "url": "https://www.watson.ch/schweiz/digital/786504144-cyberangriff-auf-mobiliar-schlimmer-als-befuerchtet-700-000-kunden-betroffen"
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "twra",
+      "organisation": "TWRA",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null,
+          "outlet": "electric949.com",
+          "date": "2026-12-30",
+          "url": "https://www.electric949.com/twra-warns-license-holders-about-data-breach/"
+        },
+        {
+          "outlet": "herald-citizen.com",
+          "date": "2026-12-30",
+          "url": "https://www.herald-citizen.com/news/twra-reports-data-breach/article_132b4162-916c-5c66-a8ae-c01bb435465a.html",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 2,
+      "figures_differ": false
+    },
+    {
+      "id": "vodafone",
+      "organisation": "Vodafone",
+      "first_reported": "2026-12-27",
+      "last_reported": "2026-12-29",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null,
+          "outlet": "BleepingComputer",
+          "date": "2026-12-27",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+        },
+        {
+          "outlet": "rte.ie",
+          "date": "2026-12-29",
+          "url": "https://www.rte.ie/news/business/2026/1229/1604203-vodafone-cyber-attack/",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
         }
       ],
       "verification": "reported",
@@ -1463,6 +1502,32 @@
       "figures_differ": false
     },
     {
+      "id": "isoskele",
+      "organisation": "Isoskele",
+      "first_reported": "2026-12-30",
+      "last_reported": "2026-12-30",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "third party"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "leparisien.fr",
+          "date": "2026-12-30",
+          "url": "https://www.leparisien.fr/high-tech/le-parquet-de-paris-ouvre-une-enquete-apres-la-cyberattaque-contre-isoskele-filiale-de-la-poste-et-prestataire-de-canal-30-12-2026-M5ZXIWBYZVBIVIV4UPXIMDPHCA.php",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
       "id": "landesvermessungsamt",
       "organisation": "Landesvermessungsamt",
       "first_reported": "2026-12-30",
@@ -1554,30 +1619,6 @@
           "outlet": "bmmagazine.co.uk",
           "date": "2026-12-30",
           "url": "https://bmmagazine.co.uk/news/rs-group-cyber-incident-100m-revenue/"
-        }
-      ],
-      "verification": "reported",
-      "separate_origins": 1,
-      "figures_differ": false
-    },
-    {
-      "id": "twra",
-      "organisation": "TWRA",
-      "first_reported": "2026-12-30",
-      "last_reported": "2026-12-30",
-      "country": null,
-      "check": [],
-      "reasons": [],
-      "how": [],
-      "official_pages": [],
-      "reports": [
-        {
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "electric949.com",
-          "date": "2026-12-30",
-          "url": "https://www.electric949.com/twra-warns-license-holders-about-data-breach/"
         }
       ],
       "verification": "reported",
@@ -1683,6 +1724,30 @@
           "outlet": "BleepingComputer",
           "date": "2026-12-29",
           "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "southern-farm-bureau-life-insurance",
+      "organisation": "Southern Farm Bureau Life Insurance",
+      "first_reported": "2026-12-29",
+      "last_reported": "2026-12-29",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "wftv.com",
+          "date": "2026-12-29",
+          "url": "https://www.wftv.com/news/local/southern-farm-bureau-life-insurance-investigates-recent-data-breach/UCXHNF3NHVCULINCENGYNCTEFM/",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
         }
       ],
       "verification": "reported",
@@ -1930,30 +1995,6 @@
           "outlet": "BleepingComputer",
           "date": "2026-12-27",
           "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
-        }
-      ],
-      "verification": "reported",
-      "separate_origins": 1,
-      "figures_differ": false
-    },
-    {
-      "id": "vodafone",
-      "organisation": "Vodafone",
-      "first_reported": "2026-12-27",
-      "last_reported": "2026-12-27",
-      "country": null,
-      "check": [],
-      "reasons": [],
-      "how": [],
-      "official_pages": [],
-      "reports": [
-        {
-          "origin": "not stated",
-          "records_claimed": null,
-          "country": null,
-          "outlet": "BleepingComputer",
-          "date": "2026-12-27",
-          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
         }
       ],
       "verification": "reported",

@@ -1,20 +1,66 @@
 {
-  "generated_at": "2026-12-30T20:03:34Z",
+  "generated_at": "2026-12-30T20:49:47Z",
   "lookback_since": "2024-12-28",
-  "commit_message": "data: +2 new, 5 updated (sources ok 34/36)",
+  "commit_message": "data: +23 new, 11 updated (sources ok 34/36)",
   "created": [
-    "2026-12-exploited-papercut-papercut-ng-mf-vulnerabilities-cve-2026",
-    "2026-12-vail-resorts-data-breach"
+    "2025-03-national-presto-industries-inc-discloses-cybersecurity",
+    "2025-04-sensata-technologies-holding-plc-discloses-cybersecurity",
+    "2025-05-coinbase-global-inc-discloses-cybersecurity-incident",
+    "2025-06-zoomcar-holdings-inc-discloses-cybersecurity-incident",
+    "2025-06-united-natural-foods-inc-discloses-cybersecurity-incident",
+    "2025-08-data-i-o-corp-discloses-cybersecurity-incident",
+    "2025-10-f5-inc-discloses-cybersecurity-incident",
+    "2025-10-jewett-cameron-trading-co-ltd-discloses-cybersecurity",
+    "2025-10-bayfirst-financial-corp-discloses-cybersecurity-incident",
+    "2026-02-ufp-technologies-inc-discloses-cybersecurity-incident",
+    "2026-03-trio-tech-international-discloses-cybersecurity-incident",
+    "2026-04-bitcoin-depot-inc-discloses-cybersecurity-incident",
+    "2026-05-cb-financial-services-inc-discloses-cybersecurity-incident",
+    "2026-05-oncology-institute-inc-discloses-cybersecurity-incident",
+    "2026-06-8x8-inc-discloses-cybersecurity-incident",
+    "2026-07-navient-corp-discloses-cybersecurity-incident",
+    "2026-07-amgen-inc-discloses-cybersecurity-incident",
+    "2026-08-nutex-health-inc-discloses-cybersecurity-incident",
+    "2026-09-boston-scientific-corp-discloses-cybersecurity-incident",
+    "2026-09-astrana-health-inc-discloses-cybersecurity-incident",
+    "2026-12-agco-corp-discloses-cybersecurity-incident",
+    "2026-12-international-bancshares-corp-discloses-cybersecurity",
+    "2026-12-alphabet-inc-google-discloses-cybersecurity-incident"
   ],
   "updated": [
-    "2001-01-code-red-worm-iis",
-    "2003-01-sql-slammer-sapphire-worm",
-    "2010-07-stuxnet",
-    "2021-03-proxylogon-exchange-hafnium",
-    "2023-06-moveit-transfer-cl0p-mass-exploitation"
+    "2025-02-lee-enterprises-inc-discloses-material-cybersecurity",
+    "2025-04-conduent-business-services-llc-health-data-breach",
+    "2025-05-nucor-corp-discloses-material-cybersecurity-incident",
+    "2025-08-wytec-international-inc-discloses-material-cybersecurity",
+    "2025-12-coupang-inc-discloses-material-cybersecurity-incident",
+    "2026-03-carecloud-inc-health-data-breach",
+    "2026-05-west-pharmaceutical-services-inc-discloses-material",
+    "2026-06-irhythm-technologies-inc-health-data-breach",
+    "2026-06-river-financial-corp-discloses-material-cybersecurity",
+    "2026-07-adapthealth-llc-health-data-breach",
+    "2026-09-park-dental-partners-inc-health-data-breach"
   ],
-  "renamed": {},
-  "updated_fields": {},
+  "renamed": {
+    "2025-03-lee-enterprises-inc-discloses-material-cybersecurity": "2025-02-lee-enterprises-inc-discloses-material-cybersecurity",
+    "2025-06-nucor-corp-discloses-material-cybersecurity-incident": "2025-05-nucor-corp-discloses-material-cybersecurity-incident",
+    "2025-10-conduent-business-services-llc-health-data-breach": "2025-04-conduent-business-services-llc-health-data-breach",
+    "2026-02-wytec-international-inc-discloses-material-cybersecurity": "2025-08-wytec-international-inc-discloses-material-cybersecurity",
+    "2026-07-carecloud-inc-health-data-breach": "2026-03-carecloud-inc-health-data-breach",
+    "2026-07-river-financial-corp-discloses-material-cybersecurity": "2026-06-river-financial-corp-discloses-material-cybersecurity",
+    "2026-08-adapthealth-llc-health-data-breach": "2026-07-adapthealth-llc-health-data-breach",
+    "2026-10-irhythm-technologies-inc-health-data-breach": "2026-06-irhythm-technologies-inc-health-data-breach",
+    "2026-11-park-dental-partners-inc-health-data-breach": "2026-09-park-dental-partners-inc-health-data-breach"
+  },
+  "updated_fields": {
+    "2025-12-coupang-inc-discloses-material-cybersecurity-incident": [
+      "date_disclosed",
+      "sources"
+    ],
+    "2026-05-west-pharmaceutical-services-inc-discloses-material": [
+      "date_disclosed",
+      "sources"
+    ]
+  },
   "per_source": {
     "aus_cyber_security_magazine": {
       "candidates": 8,
@@ -24,7 +70,8 @@
     "bleepingcomputer": {
       "candidates": 36,
       "excluded": 1,
-      "unmatched": 35
+      "unmatched": 34,
+      "merged": 1
     },
     "cert_eu": {
       "candidates": 8,
@@ -33,13 +80,13 @@
     },
     "cisa_kev": {
       "candidates": 542,
-      "merged": 155,
-      "created": 1,
+      "merged": 156,
       "excluded": 386
     },
     "cyberscoop": {
       "candidates": 2,
-      "unmatched": 2
+      "merged": 1,
+      "unmatched": 1
     },
     "dark_reading": {
       "candidates": 9,
@@ -58,8 +105,9 @@
       "unmatched": 4
     },
     "gdelt": {
-      "candidates": 39,
-      "unmatched": 39
+      "candidates": 21,
+      "unmatched": 17,
+      "duplicates": 4
     },
     "github_advisories": {
       "candidates": 25,
@@ -75,13 +123,12 @@
     },
     "hibp": {
       "candidates": 69,
-      "merged": 68,
-      "created": 1
+      "merged": 69
     },
     "itnews": {
       "candidates": 5,
-      "unmatched": 3,
-      "merged": 2
+      "merged": 3,
+      "unmatched": 2
     },
     "jpcert": {
       "candidates": 2,
@@ -98,15 +145,18 @@
     },
     "next_ink": {
       "candidates": 3,
-      "unmatched": 3
+      "merged": 1,
+      "unmatched": 2
     },
     "sec_edgar": {
-      "candidates": 11,
-      "merged": 11
+      "candidates": 47,
+      "merged": 24,
+      "created": 23
     },
     "security_affairs": {
       "candidates": 3,
-      "unmatched": 3
+      "unmatched": 2,
+      "merged": 1
     },
     "security_next": {
       "candidates": 7,
@@ -114,16 +164,14 @@
     },
     "security_nl": {
       "candidates": 6,
-      "unmatched": 6
-    },
-    "seed": {
-      "created": 0,
-      "updated": 5
+      "unmatched": 5,
+      "merged": 1
     },
     "the_hacker_news": {
       "candidates": 31,
       "excluded": 1,
-      "unmatched": 30
+      "unmatched": 29,
+      "merged": 1
     },
     "the_record": {
       "candidates": 6,
@@ -2250,11 +2298,9 @@
   "validation_errors": {},
   "news_pending": {
     "carried_in": 59,
-    "kept": 127
+    "kept": 120
   },
   "review_list": [
-    "google",
-    "leaked-cx",
     "yazio",
     "amp-bank",
     "kfc-japan",
@@ -2270,6 +2316,7 @@
     "lausanne",
     "synlab",
     "action-for-aids-singapore",
+    "dunnes-stores",
     "halo",
     "samsung",
     "singapore-pools",
@@ -2277,7 +2324,6 @@
     "adesso",
     "nexi",
     "colombia-tax-agency",
-    "edelson-lechtzin",
     "singapore-health",
     "hmrc",
     "konami",
@@ -2286,49 +2332,45 @@
     "us-justice-department",
     "nab",
     "report-03939c13",
-    "citrix",
     "orlando-health",
+    "citrix",
     "usps",
     "bank-of-india",
     "coinbase",
     "fondazione-torino-musei",
     "mobiliar",
+    "twra",
+    "vodafone",
     "blackboard",
     "redis",
     "deloitte",
-    "beispiellose-welle",
     "citta-di-losanna",
     "datasport",
     "dgt",
     "efteling",
     "el-colegio-de-abogados-de-valencia",
     "empower-federal-credit-union",
-    "groe-welle",
     "hotel-adler",
-    "japon",
+    "isoskele",
     "landesvermessungsamt",
-    "navidad",
-    "neue-welle",
+    "leaked-cx",
     "point32health",
     "rs",
-    "twra",
-    "welle",
     "ansible-galaxy",
     "france-alumni",
     "matilda-hospital",
     "red-hat",
+    "southern-farm-bureau-life-insurance",
     "springer-nature",
     "visma-cash",
     "bastion-hotels",
     "bercy",
-    "hamburg",
     "mistral",
     "my-number-portal",
     "national-anti-corruption-bureau-of-ukraine",
     "org-bf8a030f",
     "org-2a0b2b67",
     "rogers",
-    "vodafone",
     "b-league",
     "org-42fd3edf",
     "org-ef1f5f7c",
@@ -2355,95 +2397,16 @@
     "nsw-police"
   ],
   "new_leads": [
-    "google",
-    "leaked-cx",
-    "apache-software-foundation",
-    "fwc",
-    "gobierno-de-chile",
-    "lausanne",
-    "synlab",
-    "action-for-aids-singapore",
-    "halo",
-    "samsung",
-    "singapore-pools",
-    "mistral-ai",
-    "adesso",
-    "nexi",
-    "colombia-tax-agency",
-    "edelson-lechtzin",
-    "us-justice-department",
-    "citrix",
-    "orlando-health",
-    "usps",
-    "bank-of-india",
-    "coinbase",
-    "fondazione-torino-musei",
-    "mobiliar",
-    "blackboard",
-    "redis",
-    "deloitte",
-    "beispiellose-welle",
-    "citta-di-losanna",
-    "datasport",
-    "dgt",
-    "efteling",
-    "el-colegio-de-abogados-de-valencia",
-    "empower-federal-credit-union",
-    "groe-welle",
-    "hotel-adler",
-    "japon",
-    "landesvermessungsamt",
-    "navidad",
-    "neue-welle",
-    "point32health",
-    "rs",
-    "twra",
-    "welle",
-    "ansible-galaxy",
-    "france-alumni",
-    "matilda-hospital",
-    "red-hat",
-    "springer-nature",
-    "visma-cash",
-    "bastion-hotels",
-    "bercy",
-    "hamburg",
-    "mistral",
-    "my-number-portal",
-    "national-anti-corruption-bureau-of-ukraine",
-    "org-bf8a030f",
-    "org-2a0b2b67",
-    "rogers",
-    "vodafone",
-    "b-league",
-    "org-42fd3edf",
-    "org-ef1f5f7c",
-    "org-6100245d",
-    "org-734d18f5",
-    "moneygram",
-    "city-of-omaha",
-    "duke",
-    "voya",
-    "ivanti",
-    "queensland-health",
-    "1password",
-    "lastpass",
-    "evolve-bank",
-    "abbott",
-    "booking-com",
-    "city-of-moraine",
-    "hostelworld",
-    "omega",
-    "intellexa",
-    "navient",
-    "phoenix-contact"
+    "dunnes-stores",
+    "isoskele",
+    "southern-farm-bureau-life-insurance"
   ],
   "metrics": {
-    "at": "2026-12-30T20:03:34Z",
+    "at": "2026-12-30T20:49:47Z",
     "status": "partial",
     "only_some_sources": false,
-    "hours_since_last_run": 41.5,
-    "duration_seconds": 421.8,
+    "hours_since_last_run": 0.8,
+    "duration_seconds": 319.1,
     "sources_ok": 34,
     "sources_failed": [
       "acsc",
@@ -2451,13 +2414,11 @@
     ],
     "sources_skipped": [],
     "sources_incomplete": [
-      "bleepingcomputer",
-      "gdelt",
-      "the_record"
+      "gdelt"
     ],
-    "requests": 92,
-    "retries": 11,
-    "items_read": 19900,
+    "requests": 90,
+    "retries": 9,
+    "items_read": 19758,
     "items_by_source": {
       "cert_eu": 20,
       "cisa_kev": 1882,
@@ -2471,7 +2432,7 @@
       "osv": 25,
       "hhs_ocr": 679,
       "hibp": 1068,
-      "sec_edgar": 11,
+      "sec_edgar": 59,
       "vcdb": 11158,
       "aus_cyber_security_magazine": 20,
       "bleepingcomputer": 15,
@@ -2480,7 +2441,7 @@
       "dark_reading": 50,
       "databreaches_net": 10,
       "escudo_digital": 20,
-      "gdelt": 500,
+      "gdelt": 310,
       "heise_security": 20,
       "help_net_security": 10,
       "itnews": 20,
@@ -2494,25 +2455,22 @@
       "the_record": 5,
       "zataz": 10
     },
-    "news_reports_read": 900,
-    "news_candidates": 122,
-    "candidates": 918,
-    "attached_to_entries": 335,
-    "duplicates": 206,
-    "new_entries": 2,
-    "updated_entries": 5,
-    "new_leads": 82,
-    "leads_listed": 100,
-    "rejected": 228,
+    "news_reports_read": 710,
+    "news_candidates": 104,
+    "candidates": 936,
+    "attached_to_entries": 357,
+    "duplicates": 100,
+    "new_entries": 23,
+    "updated_entries": 11,
+    "new_leads": 3,
+    "leads_listed": 94,
+    "rejected": 35,
     "rejected_by_reason": {
-      "no organisation recognised in the headline": 172,
-      "meets no inclusion criterion": 28,
-      "the headline describes no incident": 25,
-      "corroborating item with no matching entry": 3
+      "no organisation recognised in the headline": 35
     },
-    "not_candidates": 419,
+    "not_candidates": 392,
     "not_candidates_by_reason": {
-      "not about an incident": 404,
+      "not about an incident": 377,
       "flagged by Have I Been Pwned: sensitive": 6,
       "flagged by Have I Been Pwned: stealerlog": 5,
       "flagged by Have I Been Pwned: malware": 3,
@@ -2522,12 +2480,8 @@
     "warnings": [
       "acsc failed: SourceError: ReadTimeout talking to www.cyber.gov.au",
       "cisa_advisories failed: SourceError: HTTP 403 from www.cisa.gov",
-      "bleepingcomputer: the feed starts 7 h after the last successful run",
-      "gdelt: search 'suppliers and shutdowns' failed: HTTP 429 from api.gdeltproject.org",
-      "gdelt: search 'incidents' failed: HTTP 429 from api.gdeltproject.org",
-      "gdelt: search 'access and data theft' stopped early: nothing read before 30 Dec 11:00 UTC",
-      "the_record: the feed starts 19 h after the last successful run",
-      "the last run was 42 hours ago; one a day is expected"
+      "gdelt: search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
+      "gdelt: search 'incidents' failed: HTTP 429 from api.gdeltproject.org"
     ]
   }
 }

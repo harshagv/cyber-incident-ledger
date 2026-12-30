@@ -1,0 +1,29 @@
+id: 2025-06-united-natural-foods-inc-discloses-cybersecurity-incident
+title: United Natural Foods Inc discloses cybersecurity incident
+date_disclosed: '2025-06-26'
+date_occurred: null
+date_precision: day
+victims:
+- name: United Natural Foods Inc
+  sector: retail
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  United Natural Foods Inc told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 26 June 2025 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): United Natural Foods Inc'
+  url: https://www.sec.gov/Archives/edgar/data/1020859/000102085925000036/unfi-20250621.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

@@ -1,0 +1,58 @@
+id: 2026-12-alphabet-inc-google-discloses-cybersecurity-incident
+title: Alphabet Inc. (Google) discloses cybersecurity incident
+date_disclosed: '2026-12-29'
+date_occurred: null
+date_precision: day
+victims:
+- name: Alphabet Inc. (Google)
+  sector: technology
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Alphabet Inc. (Google) told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 29 December 2026 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): Alphabet Inc. (Google)'
+  url: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+- name: 'BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach'
+  url: >-
+    https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-30T20:49:47Z'
+- name: >-
+    The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
+  url: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-30T20:49:47Z'
+- name: iTnews report (29 December 2026)
+  url: >-
+    https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-30T20:49:47Z'
+- name: CyberScoop report (29 December 2026)
+  url: https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-30T20:49:47Z'
+- name: Security Affairs report (29 December 2026)
+  url: >-
+    https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html
+  tier: 3
+  kind: news
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

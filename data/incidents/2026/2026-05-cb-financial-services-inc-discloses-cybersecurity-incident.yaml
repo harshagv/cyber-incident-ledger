@@ -1,0 +1,29 @@
+id: 2026-05-cb-financial-services-inc-discloses-cybersecurity-incident
+title: CB Financial Services, Inc. discloses cybersecurity incident
+date_disclosed: '2026-05-11'
+date_occurred: null
+date_precision: day
+victims:
+- name: CB Financial Services, Inc.
+  sector: finance
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  CB Financial Services, Inc. told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 11 May 2026 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): CB Financial Services, Inc.'
+  url: https://www.sec.gov/Archives/edgar/data/1605301/000160530126000021/cbfv-20260507.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

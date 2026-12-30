@@ -1,7 +1,7 @@
 {
  "title": "Cyber Incident Ledger",
- "generated_at": "2026-12-30T20:03:34Z",
- "count": 378,
+ "generated_at": "2026-12-30T20:49:47Z",
+ "count": 401,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
  "schema": "https://github.com/harshagv/cyber-incident-ledger/blob/main/schema/incident.schema.json",
@@ -3518,6 +3518,50 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-02-lee-enterprises-inc-discloses-material-cybersecurity",
+   "title": "LEE ENTERPRISES, Inc discloses material cybersecurity incident",
+   "date_disclosed": "2025-02-18",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "LEE ENTERPRISES, Inc",
+     "sector": "manufacturing",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "LEE ENTERPRISES, Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 6 March 2025 under Item 1.05, the rule for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): LEE ENTERPRISES, Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/58361/000162828025010944/lee-20250212.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): Lee Enterprises, Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/58361/000162828025005855/lee-20250212.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2025-02-stopransomware-ghost-cring-ransomware",
    "title": "#StopRansomware: Ghost (Cring) Ransomware",
    "date_disclosed": "2025-02-19",
@@ -3850,14 +3894,14 @@
    "last_updated": "2026-12-18T07:02:09Z"
   },
   {
-   "id": "2025-03-lee-enterprises-inc-discloses-material-cybersecurity",
-   "title": "LEE ENTERPRISES, Inc discloses material cybersecurity incident",
+   "id": "2025-03-national-presto-industries-inc-discloses-cybersecurity",
+   "title": "National Presto Industries Inc discloses cybersecurity incident",
    "date_disclosed": "2025-03-06",
    "date_occurred": null,
    "date_precision": "day",
    "victims": [
     {
-     "name": "LEE ENTERPRISES, Inc",
+     "name": "National Presto Industries Inc",
      "sector": "manufacturing",
      "country_iso2": "US"
     }
@@ -3868,7 +3912,7 @@
    "threat_actors": [],
    "cves": [],
    "records_affected": null,
-   "impact_summary": "LEE ENTERPRISES, Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 6 March 2025 under Item 1.05, the rule for material incidents.",
+   "impact_summary": "National Presto Industries Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 6 March 2025 under Item 1.05, the item for material incidents.",
    "severity": "notable",
    "status": "confirmed",
    "criteria_met": [
@@ -3876,15 +3920,15 @@
    ],
    "sources": [
     {
-     "name": "SEC Form 8-K/A (Item 1.05): LEE ENTERPRISES, Inc",
-     "url": "https://www.sec.gov/Archives/edgar/data/58361/000162828025010944/lee-20250212.htm",
+     "name": "SEC Form 8-K (Item 1.05): National Presto Industries Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm",
      "tier": 2,
      "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
+     "retrieved_at": "2026-12-30T20:49:47Z"
     }
    ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2025-03-stopransomware-medusa-ransomware",
@@ -4435,6 +4479,95 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-04-sensata-technologies-holding-plc-discloses-cybersecurity",
+   "title": "Sensata Technologies Holding plc discloses cybersecurity incident",
+   "date_disclosed": "2025-04-09",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Sensata Technologies Holding plc",
+     "sector": "manufacturing",
+     "country_iso2": null
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Sensata Technologies Holding plc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 9 April 2025 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Sensata Technologies Holding plc",
+     "url": "https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
+   "id": "2025-04-conduent-business-services-llc-health-data-breach",
+   "title": "Conduent Business Services LLC health data breach",
+   "date_disclosed": "2025-04-14",
+   "date_occurred": "2024-10",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Conduent Business Services LLC",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 62224658,
+   "impact_summary": "Conduent Business Services LLC, a business associate, reported a breach affecting 62,224,658 people to the US health regulator (HHS OCR) on 8 October 2025. The report lists the breach type as hacking/it incident.",
+   "severity": "high",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "HHS OCR breach report: Conduent Business Services LLC",
+     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "VCDB incident d8979bb8: Conduent Business Services",
+     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D8979BB8-55A3-4C00-9514-38CA4F9CC389.json",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): Conduent Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/cndt-20250409.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2025-04-exploited-apple-multiple-products-vulnerabilities-cve-2025",
    "title": "Exploited Apple Multiple Products vulnerabilities (CVE-2025-31200, CVE-2025-31201)",
    "date_disclosed": "2025-04-17",
@@ -4959,6 +5092,87 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2025-05-nucor-corp-discloses-material-cybersecurity-incident",
+   "title": "Nucor Corp discloses material cybersecurity incident",
+   "date_disclosed": "2025-05-14",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Nucor Corp",
+     "sector": "manufacturing",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Nucor Corp told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 June 2025 under Item 1.05, the rule for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): Nucor Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312525143135/d926586d8ka.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): Nucor Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
+   "id": "2025-05-coinbase-global-inc-discloses-cybersecurity-incident",
+   "title": "Coinbase Global, Inc. discloses cybersecurity incident",
+   "date_disclosed": "2025-05-15",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Coinbase Global, Inc.",
+     "sector": "finance",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Coinbase Global, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 15 May 2025 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Coinbase Global, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2025-05-exploited-sap-netweaver-deserialization-vulnerability-cve",
    "title": "Exploited SAP NetWeaver Deserialization Vulnerability (CVE-2025-42999)",
    "date_disclosed": "2025-05-15",
@@ -5314,15 +5528,52 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
-   "id": "2025-06-nucor-corp-discloses-material-cybersecurity-incident",
-   "title": "Nucor Corp discloses material cybersecurity incident",
-   "date_disclosed": "2025-06-20",
+   "id": "2025-06-zoomcar-holdings-inc-discloses-cybersecurity-incident",
+   "title": "Zoomcar Holdings, Inc. discloses cybersecurity incident",
+   "date_disclosed": "2025-06-13",
    "date_occurred": null,
    "date_precision": "day",
    "victims": [
     {
-     "name": "Nucor Corp",
-     "sector": "manufacturing",
+     "name": "Zoomcar Holdings, Inc.",
+     "sector": "other",
+     "country_iso2": null
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Zoomcar Holdings, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 13 June 2025 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Zoomcar Holdings, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1854275/000121390025054319/ea0245724-8k_zoomcar.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
+   "id": "2025-06-united-natural-foods-inc-discloses-cybersecurity-incident",
+   "title": "United Natural Foods Inc discloses cybersecurity incident",
+   "date_disclosed": "2025-06-26",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "United Natural Foods Inc",
+     "sector": "retail",
      "country_iso2": "US"
     }
    ],
@@ -5332,7 +5583,7 @@
    "threat_actors": [],
    "cves": [],
    "records_affected": null,
-   "impact_summary": "Nucor Corp told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 June 2025 under Item 1.05, the rule for material incidents.",
+   "impact_summary": "United Natural Foods Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 26 June 2025 under Item 1.05, the item for material incidents.",
    "severity": "notable",
    "status": "confirmed",
    "criteria_met": [
@@ -5340,15 +5591,15 @@
    ],
    "sources": [
     {
-     "name": "SEC Form 8-K/A (Item 1.05): Nucor Corp",
-     "url": "https://www.sec.gov/Archives/edgar/data/73309/000119312525143135/d926586d8ka.htm",
+     "name": "SEC Form 8-K (Item 1.05): United Natural Foods Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085925000036/unfi-20250621.htm",
      "tier": 2,
      "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
+     "retrieved_at": "2026-12-30T20:49:47Z"
     }
    ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2025-06-exploited-citrix-netscaler-adc-and-gateway-buffer-overflow",
@@ -6302,6 +6553,50 @@
    "last_updated": "2026-12-18T07:02:09Z"
   },
   {
+   "id": "2025-08-data-i-o-corp-discloses-cybersecurity-incident",
+   "title": "Data I/O Corp discloses cybersecurity incident",
+   "date_disclosed": "2025-08-21",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Data I/O Corp",
+     "sector": "manufacturing",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Data I/O Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 21 August 2025 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Data I/O Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/351998/000165495425009925/daio_8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): Data I/O Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/351998/000165495425010613/daio_8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2025-08-exploited-apple-ios-ipados-and-macos-out-of-bounds-write",
    "title": "Exploited Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability (CVE-2025-43300)",
    "date_disclosed": "2025-08-21",
@@ -6494,6 +6789,50 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-08-wytec-international-inc-discloses-material-cybersecurity",
+   "title": "Wytec International Inc discloses material cybersecurity incident",
+   "date_disclosed": "2025-08-29",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Wytec International Inc",
+     "sector": "telecommunications",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Wytec International Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 3 February 2026 under Item 1.05, the rule for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): Wytec International Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/1560143/000168316826000732/wytec_8ka1.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): Wytec International Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/1560143/000168316825006583/wytec_8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2025-09-giglio-data-breach",
@@ -7802,51 +8141,6 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
-   "id": "2025-10-conduent-business-services-llc-health-data-breach",
-   "title": "Conduent Business Services LLC health data breach",
-   "date_disclosed": "2025-10-08",
-   "date_occurred": "2024-10",
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "Conduent Business Services LLC",
-     "sector": "healthcare",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "data-breach"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": 62224658,
-   "impact_summary": "Conduent Business Services LLC, a business associate, reported a breach affecting 62,224,658 people to the US health regulator (HHS OCR) on 8 October 2025. The report lists the breach type as hacking/it incident.",
-   "severity": "high",
-   "status": "confirmed",
-   "criteria_met": [
-    "C1",
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "HHS OCR breach report: Conduent Business Services LLC",
-     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    },
-    {
-     "name": "VCDB incident d8979bb8: Conduent Business Services",
-     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D8979BB8-55A3-4C00-9514-38CA4F9CC389.json",
-     "tier": 2,
-     "kind": "breach-dataset",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T18:51:39Z"
-  },
-  {
    "id": "2025-10-vietnam-airlines-data-breach",
    "title": "Vietnam Airlines data breach",
    "date_disclosed": "2025-10-11",
@@ -7949,6 +8243,43 @@
    "last_updated": "2026-12-18T07:02:09Z"
   },
   {
+   "id": "2025-10-f5-inc-discloses-cybersecurity-incident",
+   "title": "F5, Inc. discloses cybersecurity incident",
+   "date_disclosed": "2025-10-15",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "F5, Inc.",
+     "sector": "technology",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "F5, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 15 October 2025 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): F5, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1048695/000104869525000149/ffiv-20251015.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2025-10-prosper-data-breach",
    "title": "Prosper data breach",
    "date_disclosed": "2025-10-16",
@@ -7991,6 +8322,43 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-10-jewett-cameron-trading-co-ltd-discloses-cybersecurity",
+   "title": "Jewett Cameron Trading Co Ltd discloses cybersecurity incident",
+   "date_disclosed": "2025-10-21",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Jewett Cameron Trading Co Ltd",
+     "sector": "retail",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Jewett Cameron Trading Co Ltd told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 21 October 2025 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Jewett Cameron Trading Co Ltd",
+     "url": "https://www.sec.gov/Archives/edgar/data/885307/000107997325001631/jctc_8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2025-10-exploited-adobe-commerce-and-magento-improper-input",
@@ -8144,6 +8512,43 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2025-10-bayfirst-financial-corp-discloses-cybersecurity-incident",
+   "title": "BayFirst Financial Corp. discloses cybersecurity incident",
+   "date_disclosed": "2025-10-30",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "BayFirst Financial Corp.",
+     "sector": "finance",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "BayFirst Financial Corp. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 30 October 2025 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): BayFirst Financial Corp.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1649739/000164973925000246/bafn-20251028.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2025-11-synthient-credential-stuffing-threat-data-data-breach",
@@ -8585,6 +8990,58 @@
    "last_updated": "2026-12-18T07:02:09Z"
   },
   {
+   "id": "2025-12-coupang-inc-discloses-material-cybersecurity-incident",
+   "title": "Coupang, Inc. discloses material cybersecurity incident",
+   "date_disclosed": "2025-12-16",
+   "date_occurred": "2025-06-24",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Coupang, Inc.",
+     "sector": "retail",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 37550000,
+   "impact_summary": "Coupang, Inc. told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 29 December 2025 under Item 1.05, the rule for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): Coupang, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000202/cpng-20251215.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "VCDB incident 2b460d2d: Coupang",
+     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/2B460D2D-2964-4A64-82E3-A73681DC9A1B.json",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): Coupang, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/cpng-20251215.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2025-12-exploited-fortinet-multiple-products-improper-verification",
    "title": "Exploited Fortinet Multiple Products Improper Verification of Cryptographic Signature Vulnerability (CVE-2025-59718)",
    "date_disclosed": "2025-12-16",
@@ -8788,51 +9245,6 @@
     {
      "name": "Have I Been Pwned: WIRED",
      "url": "https://haveibeenpwned.com/Breach/WIRED",
-     "tier": 2,
-     "kind": "breach-dataset",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
-  },
-  {
-   "id": "2025-12-coupang-inc-discloses-material-cybersecurity-incident",
-   "title": "Coupang, Inc. discloses material cybersecurity incident",
-   "date_disclosed": "2025-12-29",
-   "date_occurred": "2025-06-24",
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "Coupang, Inc.",
-     "sector": "retail",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "other"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": 37550000,
-   "impact_summary": "Coupang, Inc. told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 29 December 2025 under Item 1.05, the rule for material incidents.",
-   "severity": "notable",
-   "status": "confirmed",
-   "criteria_met": [
-    "C1",
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "SEC Form 8-K/A (Item 1.05): Coupang, Inc.",
-     "url": "https://www.sec.gov/Archives/edgar/data/1834584/000183458425000202/cpng-20251215.htm",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    },
-    {
-     "name": "VCDB incident 2b460d2d: Coupang",
-     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/2B460D2D-2964-4A64-82E3-A73681DC9A1B.json",
      "tier": 2,
      "kind": "breach-dataset",
      "retrieved_at": "2026-12-17T16:55:09Z"
@@ -9434,43 +9846,6 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
-   "id": "2026-02-wytec-international-inc-discloses-material-cybersecurity",
-   "title": "Wytec International Inc discloses material cybersecurity incident",
-   "date_disclosed": "2026-02-03",
-   "date_occurred": null,
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "Wytec International Inc",
-     "sector": "telecommunications",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "other"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": null,
-   "impact_summary": "Wytec International Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 3 February 2026 under Item 1.05, the rule for material incidents.",
-   "severity": "notable",
-   "status": "confirmed",
-   "criteria_met": [
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "SEC Form 8-K/A (Item 1.05): Wytec International Inc",
-     "url": "https://www.sec.gov/Archives/edgar/data/1560143/000168316826000732/wytec_8ka1.htm",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
-  },
-  {
    "id": "2026-02-betterment-data-breach",
    "title": "Betterment data breach",
    "date_disclosed": "2026-02-05",
@@ -9931,6 +10306,43 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-02-ufp-technologies-inc-discloses-cybersecurity-incident",
+   "title": "UFP Technologies Inc discloses cybersecurity incident",
+   "date_disclosed": "2026-02-24",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "UFP Technologies Inc",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "UFP Technologies Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 24 February 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): UFP Technologies Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-02-canadian-tire-data-breach",
@@ -10470,6 +10882,43 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-03-trio-tech-international-discloses-cybersecurity-incident",
+   "title": "Trio-Tech International discloses cybersecurity incident",
+   "date_disclosed": "2026-03-20",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Trio-Tech International",
+     "sector": "manufacturing",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Trio-Tech International told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 20 March 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Trio-Tech International",
+     "url": "https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/trt20260320_8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2026-03-trivy-ecosystem-supply-chain-was-briefly-compromised",
    "title": "Trivy ecosystem supply chain was briefly compromised",
    "date_disclosed": "2026-03-24",
@@ -10555,6 +11004,51 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-03-carecloud-inc-health-data-breach",
+   "title": "CareCloud, Inc. health data breach",
+   "date_disclosed": "2026-03-27",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "CareCloud, Inc.",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 3756469,
+   "impact_summary": "CareCloud, Inc., a business associate, reported a breach affecting 3,756,469 people to the US health regulator (HHS OCR) on 24 July 2026. The report lists the breach type as hacking/it incident.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "HHS OCR breach report: CareCloud, Inc.",
+     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): CareCloud, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1582982/000149315226013239/form8-k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-03-exploited-f5-big-ip-stack-based-buffer-overflow",
@@ -10893,6 +11387,43 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-04-bitcoin-depot-inc-discloses-cybersecurity-incident",
+   "title": "Bitcoin Depot Inc. discloses cybersecurity incident",
+   "date_disclosed": "2026-04-08",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Bitcoin Depot Inc.",
+     "sector": "finance",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Bitcoin Depot Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 April 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Bitcoin Depot Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/btm-20260406.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-04-exploited-ivanti-endpoint-manager-mobile-epmm-code-injection",
@@ -11696,6 +12227,87 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-05-cb-financial-services-inc-discloses-cybersecurity-incident",
+   "title": "CB Financial Services, Inc. discloses cybersecurity incident",
+   "date_disclosed": "2026-05-11",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "CB Financial Services, Inc.",
+     "sector": "finance",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "CB Financial Services, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 11 May 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): CB Financial Services, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1605301/000160530126000021/cbfv-20260507.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
+   "id": "2026-05-west-pharmaceutical-services-inc-discloses-material",
+   "title": "West Pharmaceutical Services Inc discloses material cybersecurity incident",
+   "date_disclosed": "2026-05-11",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "West Pharmaceutical Services Inc",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "West Pharmaceutical Services Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 May 2026 under Item 1.05, the rule for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): West Pharmaceutical Services Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): West Pharmaceutical Services Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/wst-20260507.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2026-05-malware-in-tanstack-packages-exfiltrates-cloud-credentials",
    "title": "Malware in @tanstack/* packages exfiltrates cloud credentials, GitHub tokens, and SSH keys",
    "date_disclosed": "2026-05-12",
@@ -12270,43 +12882,6 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
-   "id": "2026-05-west-pharmaceutical-services-inc-discloses-material",
-   "title": "West Pharmaceutical Services Inc discloses material cybersecurity incident",
-   "date_disclosed": "2026-05-20",
-   "date_occurred": null,
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "West Pharmaceutical Services Inc",
-     "sector": "healthcare",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "other"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": null,
-   "impact_summary": "West Pharmaceutical Services Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 May 2026 under Item 1.05, the rule for material incidents.",
-   "severity": "notable",
-   "status": "confirmed",
-   "criteria_met": [
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "SEC Form 8-K/A (Item 1.05): West Pharmaceutical Services Inc",
-     "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
-  },
-  {
    "id": "2026-05-exploited-drupal-core-sql-injection-vulnerability-cve-2026",
    "title": "Exploited Drupal Core SQL Injection Vulnerability (CVE-2026-9082)",
    "date_disclosed": "2026-05-22",
@@ -12363,6 +12938,43 @@
    ],
    "first_seen": "2026-12-18T07:02:09Z",
    "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-05-oncology-institute-inc-discloses-cybersecurity-incident",
+   "title": "Oncology Institute, Inc. discloses cybersecurity incident",
+   "date_disclosed": "2026-05-22",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Oncology Institute, Inc.",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Oncology Institute, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 22 May 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Oncology Institute, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-05-charter-data-breach",
@@ -12667,6 +13279,58 @@
    "last_updated": "2026-12-18T07:02:09Z"
   },
   {
+   "id": "2026-06-irhythm-technologies-inc-health-data-breach",
+   "title": "iRhythm Technologies, Inc. health data breach",
+   "date_disclosed": "2026-06-15",
+   "date_occurred": "2026-06",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "iRhythm Technologies, Inc.",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 8179772,
+   "impact_summary": "iRhythm Technologies, Inc., a healthcare provider, reported a breach affecting 8,179,772 people to the US health regulator (HHS OCR) on 3 October 2026. The report lists the breach type as hacking/it incident.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "HHS OCR breach report: iRhythm Technologies, Inc.",
+     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "VCDB incident 17418a2c: iRhythm Technologies, Inc.",
+     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/17418A2C-85E4-4A4E-A3D4-5633AFA4B2B4.json",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): iRhythm Holdings, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/irtc-20260610.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2026-06-alert-ncsc-issues-advice-following-global-targeting-of",
    "title": "Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways",
    "date_disclosed": "2026-06-18",
@@ -12754,6 +13418,43 @@
    ],
    "first_seen": "2026-12-18T07:02:09Z",
    "last_updated": "2026-12-18T07:02:09Z"
+  },
+  {
+   "id": "2026-06-8x8-inc-discloses-cybersecurity-incident",
+   "title": "8x8 Inc discloses cybersecurity incident",
+   "date_disclosed": "2026-06-23",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "8x8 Inc",
+     "sector": "technology",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "8x8 Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 23 June 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): 8x8 Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000084/eght-20260617.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-06-exploited-ubiquiti-unifi-os-vulnerabilities-cve-2026-34908",
@@ -12887,6 +13588,71 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-06-river-financial-corp-discloses-material-cybersecurity",
+   "title": "River Financial Corp discloses material cybersecurity incident",
+   "date_disclosed": "2026-06-25",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "River Financial Corp",
+     "sector": "finance",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "River Financial Corp told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 6 July 2026 under Item 1.05, the rule for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): River Financial Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526295704/ck0001641601-20260619.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): River Financial Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526300763/ck0001641601-20260619.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): River Financial Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526307288/ck0001641601-20260619.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K/A (Item 1.05): River Financial Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526325324/ck0001641601-20260619.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): River Financial Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526282946/ck0001641601-20260619.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2026-06-mcbs-llc-health-data-breach",
    "title": "MCBS, LLC health data breach",
    "date_disclosed": "2026-06-26",
@@ -12969,6 +13735,95 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-07-adapthealth-llc-health-data-breach",
+   "title": "AdaptHealth, LLC health data breach",
+   "date_disclosed": "2026-07-02",
+   "date_occurred": "2026-06-05",
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "AdaptHealth, LLC",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 4115802,
+   "impact_summary": "AdaptHealth, LLC, a healthcare provider, reported a breach affecting 4,115,802 people to the US health regulator (HHS OCR) on 14 August 2026. The report lists the breach type as hacking/it incident.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "HHS OCR breach report: AdaptHealth, LLC",
+     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "VCDB incident d4185d97: AdaptHealth",
+     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D4185D97-1E1B-473F-BC9D-D28C56B63AB4.json",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): AdaptHealth Corp.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/ahco-20260627x8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
+   "id": "2026-07-navient-corp-discloses-cybersecurity-incident",
+   "title": "Navient Corp discloses cybersecurity incident",
+   "date_disclosed": "2026-07-02",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Navient Corp",
+     "sector": "finance",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Navient Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 2 July 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Navient Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/1593538/000114036126027441/ef20077249_8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2026-07-moody-bible-institute-data-breach",
    "title": "Moody Bible Institute data breach",
    "date_disclosed": "2026-07-03",
@@ -13006,64 +13861,6 @@
      "url": "https://www.moodybible.org/news/2026/data-investigation/",
      "tier": 3,
      "kind": "news",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
-  },
-  {
-   "id": "2026-07-river-financial-corp-discloses-material-cybersecurity",
-   "title": "River Financial Corp discloses material cybersecurity incident",
-   "date_disclosed": "2026-07-06",
-   "date_occurred": null,
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "River Financial Corp",
-     "sector": "finance",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "other"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": null,
-   "impact_summary": "River Financial Corp told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 6 July 2026 under Item 1.05, the rule for material incidents.",
-   "severity": "notable",
-   "status": "confirmed",
-   "criteria_met": [
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "SEC Form 8-K/A (Item 1.05): River Financial Corp",
-     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526295704/ck0001641601-20260619.htm",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    },
-    {
-     "name": "SEC Form 8-K/A (Item 1.05): River Financial Corp",
-     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526300763/ck0001641601-20260619.htm",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    },
-    {
-     "name": "SEC Form 8-K/A (Item 1.05): River Financial Corp",
-     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526307288/ck0001641601-20260619.htm",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    },
-    {
-     "name": "SEC Form 8-K/A (Item 1.05): River Financial Corp",
-     "url": "https://www.sec.gov/Archives/edgar/data/1641601/000119312526325324/ck0001641601-20260619.htm",
-     "tier": 2,
-     "kind": "regulatory-filing",
      "retrieved_at": "2026-12-17T16:55:09Z"
     }
    ],
@@ -14085,44 +14882,6 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
-   "id": "2026-07-carecloud-inc-health-data-breach",
-   "title": "CareCloud, Inc. health data breach",
-   "date_disclosed": "2026-07-24",
-   "date_occurred": null,
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "CareCloud, Inc.",
-     "sector": "healthcare",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "data-breach"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": 3756469,
-   "impact_summary": "CareCloud, Inc., a business associate, reported a breach affecting 3,756,469 people to the US health regulator (HHS OCR) on 24 July 2026. The report lists the breach type as hacking/it incident.",
-   "severity": "notable",
-   "status": "confirmed",
-   "criteria_met": [
-    "C1",
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "HHS OCR breach report: CareCloud, Inc.",
-     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
-  },
-  {
    "id": "2026-07-aesto-llc-health-data-breach",
    "title": "Aesto, LLC health data breach",
    "date_disclosed": "2026-07-31",
@@ -14159,6 +14918,43 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-07-amgen-inc-discloses-cybersecurity-incident",
+   "title": "Amgen Inc discloses cybersecurity incident",
+   "date_disclosed": "2026-07-31",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Amgen Inc",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Amgen Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 July 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Amgen Inc",
+     "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-08-exploited-jetbrains-teamcity-deserialization-of-untrusted",
@@ -14320,51 +15116,6 @@
     {
      "name": "VCDB incident 32588938: RingCentral, Inc.",
      "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/32588938-F26F-4CCE-85A8-6B986FFA6517.json",
-     "tier": 2,
-     "kind": "breach-dataset",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
-  },
-  {
-   "id": "2026-08-adapthealth-llc-health-data-breach",
-   "title": "AdaptHealth, LLC health data breach",
-   "date_disclosed": "2026-08-14",
-   "date_occurred": "2026-06-05",
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "AdaptHealth, LLC",
-     "sector": "healthcare",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "data-breach"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": 4115802,
-   "impact_summary": "AdaptHealth, LLC, a healthcare provider, reported a breach affecting 4,115,802 people to the US health regulator (HHS OCR) on 14 August 2026. The report lists the breach type as hacking/it incident.",
-   "severity": "notable",
-   "status": "confirmed",
-   "criteria_met": [
-    "C1",
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "HHS OCR breach report: AdaptHealth, LLC",
-     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    },
-    {
-     "name": "VCDB incident d4185d97: AdaptHealth",
-     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D4185D97-1E1B-473F-BC9D-D28C56B63AB4.json",
      "tier": 2,
      "kind": "breach-dataset",
      "retrieved_at": "2026-12-17T16:55:09Z"
@@ -14913,6 +15664,95 @@
    "last_updated": "2026-12-18T07:02:09Z"
   },
   {
+   "id": "2026-08-nutex-health-inc-discloses-cybersecurity-incident",
+   "title": "Nutex Health Inc. discloses cybersecurity incident",
+   "date_disclosed": "2026-08-31",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Nutex Health Inc.",
+     "sector": "other",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Nutex Health Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 August 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Nutex Health Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
+   "id": "2026-09-park-dental-partners-inc-health-data-breach",
+   "title": "Park Dental Partners, Inc. health data breach",
+   "date_disclosed": "2026-09-01",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Park Dental Partners, Inc.",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "data-breach"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": 1276335,
+   "impact_summary": "Park Dental Partners, Inc., a business associate, reported a breach affecting 1,276,335 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C1",
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "HHS OCR breach report: Park Dental Partners, Inc.",
+     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): Park Dental Partners, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926104300/park-20260828x8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "SEC Form 8-K (Item 1.05): Park Dental Partners, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/2069604/000110465926115541/park-20261007x8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-17T16:55:09Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2026-09-questel-data-breach",
    "title": "Questel data breach",
    "date_disclosed": "2026-09-01",
@@ -15164,6 +16004,43 @@
    ],
    "first_seen": "2026-12-17T16:55:09Z",
    "last_updated": "2026-12-17T16:55:09Z"
+  },
+  {
+   "id": "2026-09-boston-scientific-corp-discloses-cybersecurity-incident",
+   "title": "Boston Scientific Corp discloses cybersecurity incident",
+   "date_disclosed": "2026-09-08",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Boston Scientific Corp",
+     "sector": "healthcare",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Boston Scientific Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 September 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Boston Scientific Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-09-exploited-adobe-commerce-and-magento-improper-neutralization",
@@ -16142,6 +17019,43 @@
    "last_updated": "2026-12-17T16:55:09Z"
   },
   {
+   "id": "2026-09-astrana-health-inc-discloses-cybersecurity-incident",
+   "title": "Astrana Health, Inc. discloses cybersecurity incident",
+   "date_disclosed": "2026-09-23",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Astrana Health, Inc.",
+     "sector": "other",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Astrana Health, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 23 September 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Astrana Health, Inc.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2026-09-exploited-adobe-commerce-and-magento-incorrect-authorization",
    "title": "Exploited Adobe Commerce and Magento Incorrect Authorization Vulnerability (CVE-2026-71362)",
    "date_disclosed": "2026-09-24",
@@ -16416,51 +17330,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104286",
      "tier": 1,
      "kind": "vulnerability-database",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
-  },
-  {
-   "id": "2026-10-irhythm-technologies-inc-health-data-breach",
-   "title": "iRhythm Technologies, Inc. health data breach",
-   "date_disclosed": "2026-10-03",
-   "date_occurred": "2026-06",
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "iRhythm Technologies, Inc.",
-     "sector": "healthcare",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "data-breach"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": 8179772,
-   "impact_summary": "iRhythm Technologies, Inc., a healthcare provider, reported a breach affecting 8,179,772 people to the US health regulator (HHS OCR) on 3 October 2026. The report lists the breach type as hacking/it incident.",
-   "severity": "notable",
-   "status": "confirmed",
-   "criteria_met": [
-    "C1",
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "HHS OCR breach report: iRhythm Technologies, Inc.",
-     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    },
-    {
-     "name": "VCDB incident 17418a2c: iRhythm Technologies, Inc.",
-     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/17418A2C-85E4-4A4E-A3D4-5633AFA4B2B4.json",
-     "tier": 2,
-     "kind": "breach-dataset",
      "retrieved_at": "2026-12-17T16:55:09Z"
     }
    ],
@@ -17206,44 +18075,6 @@
    "sources": [
     {
      "name": "HHS OCR breach report: RevSpring, Inc.",
-     "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
-     "tier": 2,
-     "kind": "regulatory-filing",
-     "retrieved_at": "2026-12-17T16:55:09Z"
-    }
-   ],
-   "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
-  },
-  {
-   "id": "2026-11-park-dental-partners-inc-health-data-breach",
-   "title": "Park Dental Partners, Inc. health data breach",
-   "date_disclosed": "2026-11-05",
-   "date_occurred": null,
-   "date_precision": "day",
-   "victims": [
-    {
-     "name": "Park Dental Partners, Inc.",
-     "sector": "healthcare",
-     "country_iso2": "US"
-    }
-   ],
-   "incident_types": [
-    "data-breach"
-   ],
-   "threat_actors": [],
-   "cves": [],
-   "records_affected": 1276335,
-   "impact_summary": "Park Dental Partners, Inc., a business associate, reported a breach affecting 1,276,335 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.",
-   "severity": "notable",
-   "status": "confirmed",
-   "criteria_met": [
-    "C1",
-    "C7"
-   ],
-   "sources": [
-    {
-     "name": "HHS OCR breach report: Park Dental Partners, Inc.",
      "url": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
      "tier": 2,
      "kind": "regulatory-filing",
@@ -18216,6 +19047,43 @@
    "last_updated": "2026-12-22T23:54:00Z"
   },
   {
+   "id": "2026-12-agco-corp-discloses-cybersecurity-incident",
+   "title": "AGCO Corp discloses cybersecurity incident",
+   "date_disclosed": "2026-12-07",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "AGCO Corp",
+     "sector": "manufacturing",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "AGCO Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 7 December 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): AGCO Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
+  },
+  {
    "id": "2026-12-doordash-data-breach",
    "title": "DoorDash data breach",
    "date_disclosed": "2026-12-07",
@@ -18375,6 +19243,43 @@
    ],
    "first_seen": "2026-12-18T12:00:00Z",
    "last_updated": "2026-12-22T23:54:00Z"
+  },
+  {
+   "id": "2026-12-international-bancshares-corp-discloses-cybersecurity",
+   "title": "International Bancshares Corp discloses cybersecurity incident",
+   "date_disclosed": "2026-12-08",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "International Bancshares Corp",
+     "sector": "finance",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "International Bancshares Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 December 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): International Bancshares Corp",
+     "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-12-exploited-f5-big-ip-apm-improper-neutralization-of",
@@ -20071,6 +20976,78 @@
    ],
    "first_seen": "2026-12-29T02:32:01Z",
    "last_updated": "2026-12-29T02:32:01Z"
+  },
+  {
+   "id": "2026-12-alphabet-inc-google-discloses-cybersecurity-incident",
+   "title": "Alphabet Inc. (Google) discloses cybersecurity incident",
+   "date_disclosed": "2026-12-29",
+   "date_occurred": null,
+   "date_precision": "day",
+   "victims": [
+    {
+     "name": "Alphabet Inc. (Google)",
+     "sector": "technology",
+     "country_iso2": "US"
+    }
+   ],
+   "incident_types": [
+    "other"
+   ],
+   "threat_actors": [],
+   "cves": [],
+   "records_affected": null,
+   "impact_summary": "Alphabet Inc. (Google) told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 29 December 2026 under Item 1.05, the item for material incidents.",
+   "severity": "notable",
+   "status": "confirmed",
+   "criteria_met": [
+    "C7"
+   ],
+   "sources": [
+    {
+     "name": "SEC Form 8-K (Item 1.05): Alphabet Inc. (Google)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+     "tier": 2,
+     "kind": "regulatory-filing",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "iTnews report (29 December 2026)",
+     "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "CyberScoop report (29 December 2026)",
+     "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "Security Affairs report (29 December 2026)",
+     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2026-12-30T20:49:47Z"
+    }
+   ],
+   "first_seen": "2026-12-30T20:49:47Z",
+   "last_updated": "2026-12-30T20:49:47Z"
   },
   {
    "id": "2026-12-exploited-papercut-papercut-ng-mf-vulnerabilities-cve-2026",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:03:34Z",
+  "generated_at": "2026-12-30T20:49:47Z",
   "summary": {
     "failed": 2,
     "ok": 34,
@@ -14,11 +14,11 @@
       "candidates": 0,
       "items_seen": 0,
       "bytes_fetched": 0,
-      "duration_seconds": 134.67,
+      "duration_seconds": 134.41,
       "requests": 4,
       "retries": 3,
       "warnings": [],
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "last_ok": null
     },
     {
@@ -29,12 +29,12 @@
       "candidates": 8,
       "items_seen": 20,
       "bytes_fetched": 17792,
-      "duration_seconds": 10.76,
+      "duration_seconds": 10.5,
       "requests": 2,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "cisa_advisories",
@@ -48,7 +48,7 @@
       "requests": 1,
       "retries": 0,
       "warnings": [],
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "last_ok": "2026-12-18T07:14:34Z"
     },
     {
@@ -59,12 +59,12 @@
       "candidates": 542,
       "items_seen": 1882,
       "bytes_fetched": 2039865,
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.22,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "enisa",
@@ -74,12 +74,12 @@
       "candidates": 4,
       "items_seen": 2734,
       "bytes_fetched": 504325,
-      "duration_seconds": 0.54,
+      "duration_seconds": 0.21,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "epss",
@@ -89,12 +89,12 @@
       "candidates": 0,
       "items_seen": 684,
       "bytes_fetched": 64372,
-      "duration_seconds": 6.21,
+      "duration_seconds": 6.13,
       "requests": 7,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "github_advisories",
@@ -104,12 +104,12 @@
       "candidates": 25,
       "items_seen": 50,
       "bytes_fetched": 217086,
-      "duration_seconds": 1.15,
+      "duration_seconds": 1.07,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "jpcert",
@@ -119,12 +119,12 @@
       "candidates": 2,
       "items_seen": 6,
       "bytes_fetched": 3303,
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.81,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "mitre_attack",
@@ -134,12 +134,12 @@
       "candidates": 0,
       "items_seen": 2,
       "bytes_fetched": 55674127,
-      "duration_seconds": 0.68,
+      "duration_seconds": 0.75,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "ncsc_uk",
@@ -154,7 +154,7 @@
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "nvd",
@@ -164,12 +164,12 @@
       "candidates": 0,
       "items_seen": 641,
       "bytes_fetched": 6150041,
-      "duration_seconds": 32.85,
+      "duration_seconds": 31.07,
       "requests": 9,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "osv",
@@ -179,12 +179,12 @@
       "candidates": 0,
       "items_seen": 25,
       "bytes_fetched": 149811,
-      "duration_seconds": 4.8,
+      "duration_seconds": 4.64,
       "requests": 25,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "hhs_ocr",
@@ -193,13 +193,13 @@
       "error": null,
       "candidates": 31,
       "items_seen": 679,
-      "bytes_fetched": 220798,
-      "duration_seconds": 21.78,
+      "bytes_fetched": 220795,
+      "duration_seconds": 21.35,
       "requests": 3,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "hibp",
@@ -209,12 +209,12 @@
       "candidates": 69,
       "items_seen": 1068,
       "bytes_fetched": 1155495,
-      "duration_seconds": 0.77,
+      "duration_seconds": 0.73,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "maine_ag",
@@ -260,15 +260,15 @@
       "tier": 2,
       "status": "ok",
       "error": null,
-      "candidates": 11,
-      "items_seen": 11,
-      "bytes_fetched": 8040,
-      "duration_seconds": 1.17,
+      "candidates": 47,
+      "items_seen": 59,
+      "bytes_fetched": 37268,
+      "duration_seconds": 0.84,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "vcdb",
@@ -278,12 +278,12 @@
       "candidates": 95,
       "items_seen": 11158,
       "bytes_fetched": 5625721,
-      "duration_seconds": 0.65,
+      "duration_seconds": 0.52,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "aus_cyber_security_magazine",
@@ -293,12 +293,12 @@
       "candidates": 8,
       "items_seen": 20,
       "bytes_fetched": 29901,
-      "duration_seconds": 0.74,
+      "duration_seconds": 1.0,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "bleepingcomputer",
@@ -308,14 +308,12 @@
       "candidates": 7,
       "items_seen": 15,
       "bytes_fetched": 12806,
-      "duration_seconds": 0.11,
+      "duration_seconds": 0.08,
       "requests": 1,
       "retries": 0,
-      "warnings": [
-        "the feed starts 7 h after the last successful run"
-      ],
+      "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "convergencia_digital",
@@ -324,13 +322,13 @@
       "error": null,
       "candidates": 0,
       "items_seen": 10,
-      "bytes_fetched": 41321,
-      "duration_seconds": 0.18,
+      "bytes_fetched": 36498,
+      "duration_seconds": 0.24,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "cyberscoop",
@@ -345,7 +343,7 @@
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "dark_reading",
@@ -355,12 +353,12 @@
       "candidates": 9,
       "items_seen": 50,
       "bytes_fetched": 76846,
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.23,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "databreaches_net",
@@ -370,12 +368,12 @@
       "candidates": 6,
       "items_seen": 10,
       "bytes_fetched": 15009,
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.16,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "escudo_digital",
@@ -385,31 +383,30 @@
       "candidates": 4,
       "items_seen": 20,
       "bytes_fetched": 14880,
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.14,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "gdelt",
       "tier": 3,
       "status": "ok",
       "error": null,
-      "candidates": 39,
-      "items_seen": 500,
-      "bytes_fetched": 252628,
-      "duration_seconds": 409.15,
-      "requests": 12,
-      "retries": 8,
+      "candidates": 21,
+      "items_seen": 310,
+      "bytes_fetched": 150425,
+      "duration_seconds": 307.06,
+      "requests": 10,
+      "retries": 6,
       "warnings": [
-        "search 'suppliers and shutdowns' failed: HTTP 429 from api.gdeltproject.org",
-        "search 'incidents' failed: HTTP 429 from api.gdeltproject.org",
-        "search 'access and data theft' stopped early: nothing read before 30 Dec 11:00 UTC"
+        "search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
+        "search 'incidents' failed: HTTP 429 from api.gdeltproject.org"
       ],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "heise_security",
@@ -419,12 +416,12 @@
       "candidates": 2,
       "items_seen": 20,
       "bytes_fetched": 23896,
-      "duration_seconds": 0.53,
+      "duration_seconds": 0.33,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "help_net_security",
@@ -434,12 +431,12 @@
       "candidates": 0,
       "items_seen": 10,
       "bytes_fetched": 19096,
-      "duration_seconds": 0.09,
+      "duration_seconds": 0.08,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "itnews",
@@ -449,12 +446,12 @@
       "candidates": 5,
       "items_seen": 20,
       "bytes_fetched": 10198,
-      "duration_seconds": 0.89,
+      "duration_seconds": 0.84,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "krebsonsecurity",
@@ -463,13 +460,13 @@
       "error": null,
       "candidates": 2,
       "items_seen": 10,
-      "bytes_fetched": 146912,
-      "duration_seconds": 0.19,
+      "bytes_fetched": 146937,
+      "duration_seconds": 0.42,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "next_ink",
@@ -479,12 +476,12 @@
       "candidates": 3,
       "items_seen": 50,
       "bytes_fetched": 344409,
-      "duration_seconds": 1.71,
+      "duration_seconds": 1.19,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "sans_isc",
@@ -494,12 +491,12 @@
       "candidates": 0,
       "items_seen": 10,
       "bytes_fetched": 51461,
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.35,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "security_affairs",
@@ -508,13 +505,13 @@
       "error": null,
       "candidates": 3,
       "items_seen": 10,
-      "bytes_fetched": 101176,
-      "duration_seconds": 0.87,
+      "bytes_fetched": 101177,
+      "duration_seconds": 0.64,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "security_next",
@@ -524,12 +521,12 @@
       "candidates": 7,
       "items_seen": 20,
       "bytes_fetched": 15370,
-      "duration_seconds": 0.49,
+      "duration_seconds": 0.78,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "security_nl",
@@ -539,12 +536,12 @@
       "candidates": 6,
       "items_seen": 50,
       "bytes_fetched": 32057,
-      "duration_seconds": 0.8,
+      "duration_seconds": 0.45,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "securityweek",
@@ -567,12 +564,12 @@
       "candidates": 18,
       "items_seen": 50,
       "bytes_fetched": 59800,
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.4,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "the_record",
@@ -582,14 +579,12 @@
       "candidates": 0,
       "items_seen": 5,
       "bytes_fetched": 5275,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.08,
       "requests": 1,
       "retries": 0,
-      "warnings": [
-        "the feed starts 19 h after the last successful run"
-      ],
+      "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     },
     {
       "source": "zataz",
@@ -599,12 +594,12 @@
       "candidates": 1,
       "items_seen": 10,
       "bytes_fetched": 19626,
-      "duration_seconds": 0.65,
+      "duration_seconds": 0.54,
       "requests": 1,
       "retries": 0,
       "warnings": [],
       "consecutive_failures": 0,
-      "last_ok": "2026-12-30T20:03:34Z"
+      "last_ok": "2026-12-30T20:49:47Z"
     }
   ]
 }

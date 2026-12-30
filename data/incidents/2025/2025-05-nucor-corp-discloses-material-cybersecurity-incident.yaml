@@ -1,6 +1,6 @@
-id: 2025-06-nucor-corp-discloses-material-cybersecurity-incident
+id: 2025-05-nucor-corp-discloses-material-cybersecurity-incident
 title: Nucor Corp discloses material cybersecurity incident
-date_disclosed: '2025-06-20'
+date_disclosed: '2025-05-14'
 date_occurred: null
 date_precision: day
 victims:
@@ -25,5 +25,10 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): Nucor Corp'
+  url: https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T20:49:47Z'

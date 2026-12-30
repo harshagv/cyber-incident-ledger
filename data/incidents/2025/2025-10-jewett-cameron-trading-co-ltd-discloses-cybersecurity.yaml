@@ -1,0 +1,29 @@
+id: 2025-10-jewett-cameron-trading-co-ltd-discloses-cybersecurity
+title: Jewett Cameron Trading Co Ltd discloses cybersecurity incident
+date_disclosed: '2025-10-21'
+date_occurred: null
+date_precision: day
+victims:
+- name: Jewett Cameron Trading Co Ltd
+  sector: retail
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Jewett Cameron Trading Co Ltd told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 21 October 2025 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): Jewett Cameron Trading Co Ltd'
+  url: https://www.sec.gov/Archives/edgar/data/885307/000107997325001631/jctc_8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

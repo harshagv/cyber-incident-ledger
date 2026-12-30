@@ -620,46 +620,6 @@
       "source": "security_nl",
       "tier": 3,
       "kind": "news",
-      "url": "https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen?channel=rss",
-      "source_title": "Security.NL (Dutch) report (29 December 2026)",
-      "title": "Google data breach",
-      "date_disclosed": "2026-12-29",
-      "summary": "Security.NL (Dutch) reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Google",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.security.nl/posting/967854/Google+getroffen+door+hack%3A+code+Gemini+AI-modellen+gestolen?channel=rss",
-      "signals": {
-        "outlet": "Security.NL (Dutch)",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "",
-        "incident": true,
-        "origin": "not stated",
-        "disclosed": false,
-        "region": null,
-        "how": [],
-        "country": null,
-        "official_url": null
-      }
-    },
-    {
-      "source": "security_nl",
-      "tier": 3,
-      "kind": "news",
       "url": "https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen?channel=rss",
       "source_title": "Security.NL (Dutch) report (29 December 2026)",
       "title": "Citrix cyberattack",
@@ -693,48 +653,6 @@
         "region": null,
         "how": [
           "credential attack"
-        ],
-        "country": null,
-        "official_url": null
-      }
-    },
-    {
-      "source": "itnews",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
-      "source_title": "iTnews report (29 December 2026)",
-      "title": "Google data breach",
-      "date_disclosed": "2026-12-29",
-      "summary": "iTnews reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Google",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
-      "signals": {
-        "outlet": "iTnews",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "",
-        "incident": true,
-        "origin": "not stated",
-        "disclosed": false,
-        "region": "AU",
-        "how": [
-          "data theft"
         ],
         "country": null,
         "official_url": null
@@ -854,48 +772,6 @@
         "disclosed": false,
         "region": null,
         "how": [],
-        "country": null,
-        "official_url": null
-      }
-    },
-    {
-      "source": "bleepingcomputer",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "source_title": "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach",
-      "title": "Google data breach",
-      "date_disclosed": "2026-12-29",
-      "summary": "BleepingComputer reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Google",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "signals": {
-        "outlet": "BleepingComputer",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
-        "incident": true,
-        "origin": "the organisation's own statement",
-        "disclosed": false,
-        "region": null,
-        "how": [
-          "data theft"
-        ],
         "country": null,
         "official_url": null
       }
@@ -1101,51 +977,6 @@
       "source": "the_hacker_news",
       "tier": 3,
       "kind": "news",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source_title": "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "title": "Google data breach",
-      "date_disclosed": "2026-12-29",
-      "summary": "The Hacker News reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Google",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "exploited-vulnerability",
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "signals": {
-        "outlet": "The Hacker News",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-        "incident": true,
-        "origin": "the organisation's own statement",
-        "disclosed": false,
-        "region": null,
-        "how": [
-          "credential attack",
-          "unauthorised access",
-          "data theft"
-        ],
-        "country": null,
-        "official_url": null
-      }
-    },
-    {
-      "source": "the_hacker_news",
-      "tier": 3,
-      "kind": "news",
       "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
       "source_title": "The Hacker News: Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
       "title": "Citrix data breach",
@@ -1179,49 +1010,6 @@
         "region": null,
         "how": [
           "credential attack",
-          "unauthorised access",
-          "data theft"
-        ],
-        "country": null,
-        "official_url": null
-      }
-    },
-    {
-      "source": "security_affairs",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
-      "source_title": "Security Affairs report (29 December 2026)",
-      "title": "Google data breach",
-      "date_disclosed": "2026-12-29",
-      "summary": "Security Affairs reported on 29 December 2026 a data breach at Google. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Google",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
-      "signals": {
-        "outlet": "Security Affairs",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "",
-        "incident": true,
-        "origin": "the organisation's own statement",
-        "disclosed": false,
-        "region": null,
-        "how": [
           "unauthorised access",
           "data theft"
         ],
@@ -1270,48 +1058,6 @@
           "third party"
         ],
         "country": "KR",
-        "official_url": null
-      }
-    },
-    {
-      "source": "next_ink",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-      "source_title": "Next (French) report (29 December 2026)",
-      "title": "Google cyberattack",
-      "date_disclosed": "2026-12-29",
-      "summary": "Next (French) reported on 29 December 2026 a security incident involving Google. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Google",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "exploited-vulnerability"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-      "signals": {
-        "outlet": "Next (French)",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "",
-        "incident": true,
-        "origin": "not stated",
-        "disclosed": false,
-        "region": null,
-        "how": [
-          "unauthorised access"
-        ],
-        "country": null,
         "official_url": null
       }
     },
@@ -1479,46 +1225,6 @@
         "how": [],
         "country": "SG",
         "official_url": null
-      }
-    },
-    {
-      "source": "cyberscoop",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
-      "source_title": "CyberScoop report (29 December 2026)",
-      "title": "Google cyberattack",
-      "date_disclosed": "2026-12-29",
-      "summary": "CyberScoop reported on 29 December 2026 a security incident involving Google. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Google",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "other"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
-      "signals": {
-        "outlet": "CyberScoop",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "",
-        "incident": true,
-        "origin": "not stated",
-        "disclosed": true,
-        "region": null,
-        "how": [],
-        "country": null,
-        "official_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
       }
     },
     {
@@ -1760,7 +1466,8 @@
         ],
         "nation_state": null,
         "headline": "Japan suspends some online services after My Number Portal breach",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -1794,7 +1501,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Blackboard confirms security breach behind global LMS outage",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -1828,7 +1536,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -1862,7 +1571,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2099,7 +1809,8 @@
         ],
         "nation_state": null,
         "headline": "Vodafone data breach exposes banking details of some UK customers",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2135,7 +1846,8 @@
         ],
         "nation_state": null,
         "headline": "Rogers warns of data breach impacting internet and TV customers",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2171,7 +1883,8 @@
         ],
         "nation_state": null,
         "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2207,7 +1920,8 @@
         ],
         "nation_state": null,
         "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2241,7 +1955,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2320,7 +2035,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2639,7 +2355,8 @@
         ],
         "nation_state": null,
         "headline": "Singapore healthcare data breach impacts 1.1 million people",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2673,7 +2390,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2707,7 +2425,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "MongoDB warns of critical flaw enabling admin password resets",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -2743,7 +2462,8 @@
         ],
         "nation_state": null,
         "headline": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -2856,7 +2576,8 @@
         ],
         "nation_state": null,
         "headline": "Singapore Health Group Investigates Cyberattack",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2932,7 +2653,8 @@
         ],
         "nation_state": null,
         "headline": "Financial services giant Voya discloses data breach affecting advisors",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -2966,7 +2688,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -3000,7 +2723,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -3034,7 +2758,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Casio says Yotpo breach exposed 1.35 million customer records",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3070,7 +2795,8 @@
         ],
         "nation_state": null,
         "headline": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3104,7 +2830,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3133,7 +2860,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3163,7 +2891,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -3239,7 +2968,8 @@
         ],
         "nation_state": null,
         "headline": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3276,7 +3006,8 @@
         ],
         "nation_state": null,
         "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3310,7 +3041,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3346,7 +3078,8 @@
         ],
         "nation_state": null,
         "headline": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3380,7 +3113,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "USPS says it contained cyberattack after finding suspicious activity on servers",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3410,7 +3144,8 @@
         ],
         "nation_state": null,
         "headline": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3440,7 +3175,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -3474,7 +3210,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Yazio data breach exposes personal data of 26.5 million users",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3511,7 +3248,8 @@
         ],
         "nation_state": null,
         "headline": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3547,7 +3285,8 @@
         ],
         "nation_state": null,
         "headline": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3584,7 +3323,8 @@
         ],
         "nation_state": null,
         "headline": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3658,7 +3398,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Yazio data breach exposes personal data of 26.5 million users",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3692,7 +3433,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "LastPass warns of new phishing attacks targeting master passwords",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3726,7 +3468,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Coinbase discloses vendor data breach exposing KYC verification info",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3754,7 +3497,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -3835,7 +3579,8 @@
         ],
         "nation_state": null,
         "headline": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3869,7 +3614,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -3903,7 +3649,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4017,7 +3764,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -4051,7 +3799,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Side-channel attack could leak 1Password vault data to any site",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -4087,7 +3836,8 @@
         ],
         "nation_state": null,
         "headline": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4121,7 +3871,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4154,7 +3905,8 @@
         ],
         "nation_state": null,
         "headline": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4184,7 +3936,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4214,7 +3967,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -4244,7 +3998,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -4276,7 +4031,8 @@
         ],
         "nation_state": null,
         "headline": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -4397,7 +4153,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "US Justice Department confirms cyberattack amid AI hacking wave",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4431,7 +4188,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Redis suffers security breach exposing customer database backups",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4465,7 +4223,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Booking.com warns of third-party breach exposing ID verification data",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4493,7 +4252,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -4529,7 +4289,8 @@
         ],
         "nation_state": null,
         "headline": "OH: City of Moraine investigating claimed cyberattack",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4648,7 +4409,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4683,7 +4445,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "Hostelworld data breach exposes guest bookings, contact details",
-        "incident": true
+        "incident": true,
+        "official_url": null
       }
     },
     {
@@ -4713,7 +4476,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {
@@ -4743,7 +4507,8 @@
         "sectors": [],
         "nation_state": null,
         "headline": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-        "incident": false
+        "incident": false,
+        "official_url": null
       }
     },
     {

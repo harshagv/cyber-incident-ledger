@@ -1,0 +1,29 @@
+id: 2026-05-oncology-institute-inc-discloses-cybersecurity-incident
+title: Oncology Institute, Inc. discloses cybersecurity incident
+date_disclosed: '2026-05-22'
+date_occurred: null
+date_precision: day
+victims:
+- name: Oncology Institute, Inc.
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Oncology Institute, Inc. told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 22 May 2026 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): Oncology Institute, Inc.'
+  url: https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

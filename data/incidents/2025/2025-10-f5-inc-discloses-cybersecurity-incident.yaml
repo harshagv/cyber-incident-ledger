@@ -1,0 +1,29 @@
+id: 2025-10-f5-inc-discloses-cybersecurity-incident
+title: F5, Inc. discloses cybersecurity incident
+date_disclosed: '2025-10-15'
+date_occurred: null
+date_precision: day
+victims:
+- name: F5, Inc.
+  sector: technology
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  F5, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K
+  filed on 15 October 2025 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): F5, Inc.'
+  url: https://www.sec.gov/Archives/edgar/data/1048695/000104869525000149/ffiv-20251015.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

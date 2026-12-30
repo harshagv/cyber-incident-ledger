@@ -7,7 +7,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**378 incidents** · last updated 2026-12-30 20:03 UTC (2026-12-31 07:03 AEDT)
+**401 incidents** · last updated 2026-12-30 20:49 UTC (2026-12-31 07:49 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
@@ -15,17 +15,17 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 |---|---:|
 | critical | 7 |
 | high | 210 |
-| notable | 161 |
+| notable | 184 |
 
 | Type | Entries |
 |---|---:|
 | exploited-vulnerability | 170 |
 | data-breach | 143 |
+| other | 40 |
 | ransomware | 39 |
 | malware | 34 |
 | supply-chain | 30 |
 | espionage | 17 |
-| other | 17 |
 | financial-theft | 5 |
 | zero-day-exploitation | 4 |
 | wiper | 3 |
@@ -54,21 +54,84 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 | 2022 | 4 |
 | 2023 | 5 |
 | 2024 | 10 |
-| 2025 | 117 |
-| 2026 | 215 |
+| 2025 | 127 |
+| 2026 | 228 |
 
 </details>
 
 ## Latest additions
 
-2 incident(s) added in the most recent run, newest first.
+23 incident(s) added in the most recent run, newest first.
 
-- **2026-12-30** · **Vail Resorts data breach** · `data-breach` · severity: **notable** · confirmed · 8,945,406 records\
-  Have I Been Pwned added a breach of Vail Resorts covering 8,945,406 accounts on 30 December 2026; exposed data included dates of birth, email addresses and family members' names. The breach dates from 1 December 2026.\
-  Sources: [1](https://haveibeenpwned.com/Breach/Vail "Have I Been Pwned: Vail Resorts")
-- **2026-12-30** · **Exploited PaperCut PaperCut NG/MF vulnerabilities (CVE-2026-160616, CVE-2026-94182)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-160616, CVE-2026-94182\
-  CISA added 2 vulnerabilities (CVE-2026-160616, CVE-2026-94182) in PaperCut PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 30 December 2026, citing evidence of active exploitation.\
-  Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160616 "CISA KEV: CVE-2026-160616, CVE-2026-94182") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-160616 "NVD: CVE-2026-160616") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-94182 "NVD: CVE-2026-94182")
+- **2026-12-29** · **Alphabet Inc. (Google) discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Alphabet Inc. (Google) told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 29 December 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm "SEC Form 8-K Item 1.05: Alphabet Inc. Google") [2](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/ "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach") [3](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack") [4](https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291 "iTnews report 29 December 2026") [5](https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/ "CyberScoop report 29 December 2026") [6](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html "Security Affairs report 29 December 2026")
+- **2026-12-08** · **International Bancshares Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  International Bancshares Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 December 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm "SEC Form 8-K Item 1.05: International Bancshares Corp")
+- **2026-12-07** · **AGCO Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  AGCO Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 7 December 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm "SEC Form 8-K Item 1.05: AGCO Corp")
+- **2026-09-23** · **Astrana Health, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Astrana Health, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 23 September 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm "SEC Form 8-K Item 1.05: Astrana Health, Inc.")
+- **2026-09-08** · **Boston Scientific Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Boston Scientific Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 September 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm "SEC Form 8-K Item 1.05: Boston Scientific Corp")
+- **2026-08-31** · **Nutex Health Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Nutex Health Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 August 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm "SEC Form 8-K Item 1.05: Nutex Health Inc.")
+- **2026-07-31** · **Amgen Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Amgen Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 July 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm "SEC Form 8-K Item 1.05: Amgen Inc")
+- **2026-07-02** · **Navient Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Navient Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 2 July 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1593538/000114036126027441/ef20077249_8k.htm "SEC Form 8-K Item 1.05: Navient Corp")
+- **2026-06-23** · **8x8 Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  8x8 Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 23 June 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1023731/000102373126000084/eght-20260617.htm "SEC Form 8-K Item 1.05: 8x8 Inc")
+- **2026-05-22** · **Oncology Institute, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Oncology Institute, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 22 May 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm "SEC Form 8-K Item 1.05: Oncology Institute, Inc.")
+- **2026-05-11** · **CB Financial Services, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  CB Financial Services, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 11 May 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1605301/000160530126000021/cbfv-20260507.htm "SEC Form 8-K Item 1.05: CB Financial Services, Inc.")
+- **2026-04-08** · **Bitcoin Depot Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Bitcoin Depot Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 April 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/btm-20260406.htm "SEC Form 8-K Item 1.05: Bitcoin Depot Inc.")
+- **2026-03-20** · **Trio-Tech International discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Trio-Tech International told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 20 March 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/trt20260320_8k.htm "SEC Form 8-K Item 1.05: Trio-Tech International")
+- **2026-02-24** · **UFP Technologies Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  UFP Technologies Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 24 February 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm "SEC Form 8-K Item 1.05: UFP Technologies Inc")
+- **2025-10-30** · **BayFirst Financial Corp. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  BayFirst Financial Corp. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 30 October 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1649739/000164973925000246/bafn-20251028.htm "SEC Form 8-K Item 1.05: BayFirst Financial Corp.")
+- **2025-10-21** · **Jewett Cameron Trading Co Ltd discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Jewett Cameron Trading Co Ltd told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 21 October 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/885307/000107997325001631/jctc_8k.htm "SEC Form 8-K Item 1.05: Jewett Cameron Trading Co Ltd")
+- **2025-10-15** · **F5, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  F5, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 15 October 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1048695/000104869525000149/ffiv-20251015.htm "SEC Form 8-K Item 1.05: F5, Inc.")
+- **2025-08-21** · **Data I/O Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Data I/O Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 21 August 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/351998/000165495425009925/daio_8k.htm "SEC Form 8-K Item 1.05: Data I/O Corp") [2](https://www.sec.gov/Archives/edgar/data/351998/000165495425010613/daio_8k.htm "SEC Form 8-K Item 1.05: Data I/O Corp")
+- **2025-06-26** · **United Natural Foods Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  United Natural Foods Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 26 June 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1020859/000102085925000036/unfi-20250621.htm "SEC Form 8-K Item 1.05: United Natural Foods Inc")
+- **2025-06-13** · **Zoomcar Holdings, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Zoomcar Holdings, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 13 June 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1854275/000121390025054319/ea0245724-8k_zoomcar.htm "SEC Form 8-K Item 1.05: Zoomcar Holdings, Inc.")
+- **2025-05-15** · **Coinbase Global, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Coinbase Global, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 15 May 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm "SEC Form 8-K Item 1.05: Coinbase Global, Inc.")
+- **2025-04-09** · **Sensata Technologies Holding plc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Sensata Technologies Holding plc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 9 April 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm "SEC Form 8-K Item 1.05: Sensata Technologies Holding plc")
+- **2025-03-06** · **National Presto Industries Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  National Presto Industries Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 6 March 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm "SEC Form 8-K Item 1.05: National Presto Industries Inc")
 
 ## Contents (oldest first)
 
@@ -92,8 +155,8 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - [2022](#2022) (4): [March](#march-2022), [September](#september-2022), [October](#october-2022)
 - [2023](#2023) (5): [March](#march-2023), [June](#june-2023), [September](#september-2023)
 - [2024](#2024) (10): [February](#february-2024), [March](#march-2024), [May](#may-2024), [June](#june-2024), [July](#july-2024), [August](#august-2024), [December](#december-2024)
-- [2025](#2025) (117): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
-- [2026](#2026) (215): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
+- [2025](#2025) (127): [January](#january-2025), [February](#february-2025), [March](#march-2025), [April](#april-2025), [May](#may-2025), [June](#june-2025), [July](#july-2025), [August](#august-2025), [September](#september-2025), [October](#october-2025), [November](#november-2025), [December](#december-2025)
+- [2026](#2026) (228): [January](#january-2026), [February](#february-2026), [March](#march-2026), [April](#april-2026), [May](#may-2026), [June](#june-2026), [July](#july-2026), [August](#august-2026), [September](#september-2026), [October](#october-2026), [November](#november-2026), [December](#december-2026)
 
 ## 1988
 
@@ -454,6 +517,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-02-18** · **Exploited SonicWall SonicOS SSLVPN Improper Authentication Vulnerability (CVE-2024-53704)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2024-53704\
   CISA added CVE-2024-53704 in SonicWall SonicOS to its Known Exploited Vulnerabilities catalog on 18 February 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-53704 "CISA KEV: CVE-2024-53704") [2](https://nvd.nist.gov/vuln/detail/CVE-2024-53704 "NVD: CVE-2024-53704")
+- **2025-02-18** · **LEE ENTERPRISES, Inc discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  LEE ENTERPRISES, Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 6 March 2025 under Item 1.05, the rule for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/58361/000162828025010944/lee-20250212.htm "SEC Form 8-K/A Item 1.05: LEE ENTERPRISES, Inc") [2](https://www.sec.gov/Archives/edgar/data/58361/000162828025005855/lee-20250212.htm "SEC Form 8-K Item 1.05: Lee Enterprises, Inc")
 - **2025-02-19** · **\#StopRansomware: Ghost (Cring) Ransomware** · `ransomware` · severity: **notable** · confirmed · CVE-2018-13379, CVE-2010-2861, CVE-2009-3960, CVE-2021-34473, CVE-2021-34523 \+6 more\
   CISA published an advisory on 19 February 2025 about ransomware activity: “#StopRansomware: Ghost (Cring) Ransomware”.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-050a "#StopRansomware: Ghost Cring Ransomware")
@@ -472,9 +538,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 
 ### March 2025
 
-- **2025-03-06** · **LEE ENTERPRISES, Inc discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
-  LEE ENTERPRISES, Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 6 March 2025 under Item 1.05, the rule for material incidents.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/58361/000162828025010944/lee-20250212.htm "SEC Form 8-K/A Item 1.05: LEE ENTERPRISES, Inc")
+- **2025-03-06** · **National Presto Industries Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  National Presto Industries Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 6 March 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm "SEC Form 8-K Item 1.05: National Presto Industries Inc")
 - **2025-03-12** · **\#StopRansomware: Medusa Ransomware** · `ransomware` · severity: **notable** · confirmed · CVE-2024-1709, CVE-2023-48788, CVE-2025-10035, CVE-2026-1731\
   CISA published an advisory on 12 March 2025 about ransomware activity: “#StopRansomware: Medusa Ransomware”.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-071a "#StopRansomware: Medusa Ransomware")
@@ -505,6 +571,12 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-04-08** · **Boulanger data breach** · `data-breach` · severity: **notable** · confirmed · 2,077,078 records\
   Have I Been Pwned added a breach of Boulanger covering 2,077,078 accounts on 8 April 2025; exposed data included email addresses, geographic locations and latitude and longitude pairs. The breach dates from 6 September 2024.\
   Sources: [1](https://haveibeenpwned.com/Breach/Boulanger "Have I Been Pwned: Boulanger")
+- **2025-04-09** · **Sensata Technologies Holding plc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Sensata Technologies Holding plc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 9 April 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm "SEC Form 8-K Item 1.05: Sensata Technologies Holding plc")
+- **2025-04-14** · **Conduent Business Services LLC health data breach** · `data-breach` · severity: **high** · confirmed · 62,224,658 records\
+  Conduent Business Services LLC, a business associate, reported a breach affecting 62,224,658 people to the US health regulator (HHS OCR) on 8 October 2025. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Conduent Business Services LLC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D8979BB8-55A3-4C00-9514-38CA4F9CC389.json "VCDB incident d8979bb8: Conduent Business Services") [3](https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/cndt-20250409.htm "SEC Form 8-K Item 1.05: Conduent Inc")
 - **2025-04-17** · **Exploited Apple Multiple Products vulnerabilities (CVE-2025-31200, CVE-2025-31201)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-31200, CVE-2025-31201\
   CISA added 2 vulnerabilities (CVE-2025-31200, CVE-2025-31201) in Apple Multiple Products to its Known Exploited Vulnerabilities catalog on 17 April 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-31200 "CISA KEV: CVE-2025-31200, CVE-2025-31201") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-31200 "NVD: CVE-2025-31200") [3](https://nvd.nist.gov/vuln/detail/CVE-2025-31201 "NVD: CVE-2025-31201")
@@ -535,6 +607,12 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-05-14** · **Exploited Fortinet Multiple Products Stack-Based Buffer Overflow Vulnerability (CVE-2025-32756)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-32756\
   CISA added CVE-2025-32756 in Fortinet Multiple Products to its Known Exploited Vulnerabilities catalog on 14 May 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-32756 "CISA KEV: CVE-2025-32756") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-32756 "NVD: CVE-2025-32756")
+- **2025-05-14** · **Nucor Corp discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Nucor Corp told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 June 2025 under Item 1.05, the rule for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/73309/000119312525143135/d926586d8ka.htm "SEC Form 8-K/A Item 1.05: Nucor Corp") [2](https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm "SEC Form 8-K Item 1.05: Nucor Corp")
+- **2025-05-15** · **Coinbase Global, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Coinbase Global, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 15 May 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm "SEC Form 8-K Item 1.05: Coinbase Global, Inc.")
 - **2025-05-15** · **Exploited SAP NetWeaver Deserialization Vulnerability (CVE-2025-42999)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-42999\
   CISA added CVE-2025-42999 in SAP NetWeaver to its Known Exploited Vulnerabilities catalog on 15 May 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-42999 "CISA KEV: CVE-2025-42999") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-42999 "NVD: CVE-2025-42999")
@@ -559,9 +637,12 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-06-12** · **Ransomware Actors Exploit Unpatched SimpleHelp Remote Monitoring and Management to Compromise Utility Billing Software Provider** · `ransomware` `exploited-vulnerability` · severity: **high** · confirmed · CVE-2024-57727\
   CISA published an advisory on 12 June 2025 about ransomware activity: “Ransomware Actors Exploit Unpatched SimpleHelp Remote Monitoring and Management to Compromise Utility Billing Software Provider”.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-163a "Ransomware Actors Exploit Unpatched SimpleHelp Remote Monitoring and Management to Compromise Utility Billing Software…")
-- **2025-06-20** · **Nucor Corp discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
-  Nucor Corp told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 June 2025 under Item 1.05, the rule for material incidents.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/73309/000119312525143135/d926586d8ka.htm "SEC Form 8-K/A Item 1.05: Nucor Corp")
+- **2025-06-13** · **Zoomcar Holdings, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Zoomcar Holdings, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 13 June 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1854275/000121390025054319/ea0245724-8k_zoomcar.htm "SEC Form 8-K Item 1.05: Zoomcar Holdings, Inc.")
+- **2025-06-26** · **United Natural Foods Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  United Natural Foods Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 26 June 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1020859/000102085925000036/unfi-20250621.htm "SEC Form 8-K Item 1.05: United Natural Foods Inc")
 - **2025-06-30** · **Exploited Citrix NetScaler ADC and Gateway Buffer Overflow Vulnerability (CVE-2025-6543)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-6543\
   CISA added CVE-2025-6543 in Citrix NetScaler ADC and Gateway to its Known Exploited Vulnerabilities catalog on 30 June 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-6543 "CISA KEV: CVE-2025-6543") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-6543 "NVD: CVE-2025-6543")
@@ -622,6 +703,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-08-18** · **Exploited Trend Micro Apex One OS Command Injection Vulnerability (CVE-2025-54948)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-54948\
   CISA added CVE-2025-54948 in Trend Micro Apex One to its Known Exploited Vulnerabilities catalog on 18 August 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54948 "CISA KEV: CVE-2025-54948") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-54948 "NVD: CVE-2025-54948")
+- **2025-08-21** · **Data I/O Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Data I/O Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 21 August 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/351998/000165495425009925/daio_8k.htm "SEC Form 8-K Item 1.05: Data I/O Corp") [2](https://www.sec.gov/Archives/edgar/data/351998/000165495425010613/daio_8k.htm "SEC Form 8-K Item 1.05: Data I/O Corp")
 - **2025-08-21** · **Exploited Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability (CVE-2025-43300)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-43300\
   CISA added CVE-2025-43300 in Apple iOS, iPadOS, and macOS to its Known Exploited Vulnerabilities catalog on 21 August 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-43300 "CISA KEV: CVE-2025-43300") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-43300 "NVD: CVE-2025-43300")
@@ -631,6 +715,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-08-27** · **Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage System** · `espionage` · severity: **notable** · confirmed · CVE-2024-21887, CVE-2023-46805, CVE-2024-3400, CVE-2023-20273, CVE-2023-20198 \+1 more\
   CISA published an advisory on 27 August 2025 about a state-linked intrusion campaign: “Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage System”. The advisory attributes the activity to China-linked actors.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a "Countering Chinese State-Sponsored Actors Compromise of Networks Worldwide to Feed Global Espionage System")
+- **2025-08-29** · **Wytec International Inc discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Wytec International Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 3 February 2026 under Item 1.05, the rule for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1560143/000168316826000732/wytec_8ka1.htm "SEC Form 8-K/A Item 1.05: Wytec International Inc") [2](https://www.sec.gov/Archives/edgar/data/1560143/000168316825006583/wytec_8k.htm "SEC Form 8-K Item 1.05: Wytec International Inc")
 
 ### September 2025
 
@@ -712,18 +799,21 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-10-07** · **Adpost data breach** · `data-breach` · severity: **notable** · confirmed · 3,339,512 records\
   Have I Been Pwned added a breach of Adpost covering 3,339,512 accounts on 7 October 2025; exposed data included email addresses, names and usernames. The breach dates from 14 February 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/Adpost "Have I Been Pwned: Adpost") [2](https://www.adpost.com/article/security-update-regarding-the-february-2025-adpost-data-breach "Adpost disclosure")
-- **2025-10-08** · **Conduent Business Services LLC health data breach** · `data-breach` · severity: **high** · confirmed · 62,224,658 records\
-  Conduent Business Services LLC, a business associate, reported a breach affecting 62,224,658 people to the US health regulator (HHS OCR) on 8 October 2025. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Conduent Business Services LLC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D8979BB8-55A3-4C00-9514-38CA4F9CC389.json "VCDB incident d8979bb8: Conduent Business Services")
 - **2025-10-11** · **Vietnam Airlines data breach** · `data-breach` · severity: **notable** · confirmed · 7,316,915 records\
   Have I Been Pwned added a breach of Vietnam Airlines covering 7,316,915 accounts on 11 October 2025; exposed data included dates of birth, email addresses and loyalty program details. The breach dates from 20 June 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/VietnamAirlines "Have I Been Pwned: Vietnam Airlines") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/03C65528-E57E-44DD-988F-B8D7458209E5.json "VCDB incident 03c65528: Vietnam Airlines")
 - **2025-10-15** · **Exploited Adobe Experience Manager Forms Code Execution Vulnerability (CVE-2025-54253)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-54253\
   CISA added CVE-2025-54253 in Adobe Experience Manager (AEM) Forms to its Known Exploited Vulnerabilities catalog on 15 October 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54253 "CISA KEV: CVE-2025-54253") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-54253 "NVD: CVE-2025-54253")
+- **2025-10-15** · **F5, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  F5, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 15 October 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1048695/000104869525000149/ffiv-20251015.htm "SEC Form 8-K Item 1.05: F5, Inc.")
 - **2025-10-16** · **Prosper data breach** · `data-breach` · severity: **notable** · confirmed · 17,605,276 records\
   Have I Been Pwned added a breach of Prosper covering 17,605,276 accounts on 16 October 2025; exposed data included browser user agent details, credit status information and dates of birth. The breach dates from 1 September 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/Prosper "Have I Been Pwned: Prosper") [2](https://www.prosper.com/legal/incident-response "Prosper disclosure")
+- **2025-10-21** · **Jewett Cameron Trading Co Ltd discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Jewett Cameron Trading Co Ltd told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 21 October 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/885307/000107997325001631/jctc_8k.htm "SEC Form 8-K Item 1.05: Jewett Cameron Trading Co Ltd")
 - **2025-10-24** · **Exploited Adobe Commerce and Magento Improper Input Validation Vulnerability (CVE-2025-54236)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-54236\
   CISA added CVE-2025-54236 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 24 October 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54236 "CISA KEV: CVE-2025-54236") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-54236 "NVD: CVE-2025-54236")
@@ -733,6 +823,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-10-27** · **MyVidster data breach** · `data-breach` · severity: **notable** · confirmed · 3,864,364 records\
   Have I Been Pwned added a breach of MyVidster covering 3,864,364 accounts on 27 October 2025; exposed data included email addresses, profile photos and usernames. The breach dates from 24 October 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/MyVidster2025 "Have I Been Pwned: MyVidster")
+- **2025-10-30** · **BayFirst Financial Corp. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  BayFirst Financial Corp. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 30 October 2025 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1649739/000164973925000246/bafn-20251028.htm "SEC Form 8-K Item 1.05: BayFirst Financial Corp.")
 
 ### November 2025
 
@@ -766,6 +859,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-12-05** · **Exploited Meta React Server Components Remote Code Execution Vulnerability (CVE-2025-55182)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2025-55182\
   CISA added CVE-2025-55182 in Meta React Server Components to its Known Exploited Vulnerabilities catalog on 5 December 2025, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-55182 "CISA KEV: CVE-2025-55182") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-55182 "NVD: CVE-2025-55182")
+- **2025-12-16** · **Coupang, Inc. discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed · 37,550,000 records\
+  Coupang, Inc. told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 29 December 2025 under Item 1.05, the rule for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000202/cpng-20251215.htm "SEC Form 8-K/A Item 1.05: Coupang, Inc.") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/2B460D2D-2964-4A64-82E3-A73681DC9A1B.json "VCDB incident 2b460d2d: Coupang") [3](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000196/cpng-20251215.htm "SEC Form 8-K Item 1.05: Coupang, Inc.")
 - **2025-12-16** · **Exploited Fortinet Multiple Products Improper Verification of Cryptographic Signature Vulnerability (CVE-2025-59718)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-59718\
   CISA added CVE-2025-59718 in Fortinet Multiple Products to its Known Exploited Vulnerabilities catalog on 16 December 2025, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-59718 "CISA KEV: CVE-2025-59718") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-59718 "NVD: CVE-2025-59718")
@@ -778,9 +874,6 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2025-12-27** · **WIRED data breach** · `data-breach` · severity: **notable** · confirmed · 2,364,431 records\
   Have I Been Pwned added a breach of WIRED covering 2,364,431 accounts on 27 December 2025; exposed data included dates of birth, display names and email addresses. The breach dates from 8 September 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/WIRED "Have I Been Pwned: WIRED")
-- **2025-12-29** · **Coupang, Inc. discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed · 37,550,000 records\
-  Coupang, Inc. told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 29 December 2025 under Item 1.05, the rule for material incidents.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/1834584/000183458425000202/cpng-20251215.htm "SEC Form 8-K/A Item 1.05: Coupang, Inc.") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/2B460D2D-2964-4A64-82E3-A73681DC9A1B.json "VCDB incident 2b460d2d: Coupang")
 
 ## 2026
 
@@ -825,9 +918,6 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-02-03** · **Exploited SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability (CVE-2025-40551)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-40551\
   CISA added CVE-2025-40551 in SolarWinds Web Help Desk to its Known Exploited Vulnerabilities catalog on 3 February 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-40551 "CISA KEV: CVE-2025-40551") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-40551 "NVD: CVE-2025-40551")
-- **2026-02-03** · **Wytec International Inc discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
-  Wytec International Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 3 February 2026 under Item 1.05, the rule for material incidents.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/1560143/000168316826000732/wytec_8ka1.htm "SEC Form 8-K/A Item 1.05: Wytec International Inc")
 - **2026-02-05** · **Betterment data breach** · `data-breach` · severity: **notable** · confirmed · 1,435,174 records\
   Have I Been Pwned added a breach of Betterment covering 1,435,174 accounts on 5 February 2026; exposed data included dates of birth, device information and email addresses. The breach dates from 9 January 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Betterment "Have I Been Pwned: Betterment") [2](https://www.betterment.com/customer-update "Betterment disclosure")
@@ -855,6 +945,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-02-22** · **QualDerm Partners, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 2,951,318 records\
   QualDerm Partners, LLC, a healthcare provider, reported a breach affecting 2,951,318 people to the US health regulator (HHS OCR) on 22 February 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: QualDerm Partners, LLC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/80ED8727-3A48-45D2-95DF-2D275CEF32EE.json "VCDB incident 80ed8727: QualDerm Partners, LLC")
+- **2026-02-24** · **UFP Technologies Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  UFP Technologies Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 24 February 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm "SEC Form 8-K Item 1.05: UFP Technologies Inc")
 - **2026-02-25** · **Canadian Tire data breach** · `data-breach` · severity: **notable** · confirmed · 38,306,562 records\
   Have I Been Pwned added a breach of Canadian Tire covering 38,306,562 accounts on 25 February 2026; exposed data included dates of birth, email addresses and genders. The breach dates from 2 October 2025.\
   Sources: [1](https://haveibeenpwned.com/Breach/CanadianTire "Have I Been Pwned: Canadian Tire") [2](https://corp.canadiantire.ca/English/Cyber-Incident/default.aspx "Canadian Tire disclosure")
@@ -891,9 +984,15 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-03-19** · **Exploited Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall... (CVE-2026-20131)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-20131\
   CISA added CVE-2026-20131 in Cisco Secure Firewall Management Center (FMC) to its Known Exploited Vulnerabilities catalog on 19 March 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20131 "CISA KEV: CVE-2026-20131") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-20131 "NVD: CVE-2026-20131")
+- **2026-03-20** · **Trio-Tech International discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Trio-Tech International told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 20 March 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/trt20260320_8k.htm "SEC Form 8-K Item 1.05: Trio-Tech International")
 - **2026-03-24** · **Trivy ecosystem supply chain was briefly compromised** · `supply-chain` `malware` `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-33634\
   GitHub's advisory database recorded malicious code inserted into github.com/aquasecurity/trivy, aquasecurity/trivy-action, aquasecurity/setup-trivy on go (CVE-2026-33634), published 24 March 2026. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
   Sources: [1](https://github.com/advisories/GHSA-69fq-xp46-6x23 "GHSA-69fq-xp46-6x23: Trivy ecosystem supply chain was briefly compromised") [2](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-33634 "CISA KEV: CVE-2026-33634") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-33634 "NVD: CVE-2026-33634")
+- **2026-03-27** · **CareCloud, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 3,756,469 records\
+  CareCloud, Inc., a business associate, reported a breach affecting 3,756,469 people to the US health regulator (HHS OCR) on 24 July 2026. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: CareCloud, Inc.") [2](https://www.sec.gov/Archives/edgar/data/1582982/000149315226013239/form8-k.htm "SEC Form 8-K Item 1.05: CareCloud, Inc.")
 - **2026-03-27** · **Exploited F5 BIG-IP Stack-Based Buffer Overflow Vulnerability (CVE-2025-53521)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-53521\
   CISA added CVE-2025-53521 in F5 BIG-IP to its Known Exploited Vulnerabilities catalog on 27 March 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-53521 "CISA KEV: CVE-2025-53521") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-53521 "NVD: CVE-2025-53521")
@@ -918,6 +1017,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-04-06** · **Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure** · `exploited-vulnerability` `espionage` · severity: **notable** · confirmed\
   CISA published an advisory on 6 April 2026 about active exploitation of a vulnerability: “Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure”. The advisory attributes the activity to Iran-linked actors.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a "Iranian-Affiliated Cyber Actors Exploit Programmable Logic Controllers Across US Critical Infrastructure")
+- **2026-04-08** · **Bitcoin Depot Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Bitcoin Depot Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 April 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/btm-20260406.htm "SEC Form 8-K Item 1.05: Bitcoin Depot Inc.")
 - **2026-04-08** · **Exploited Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability (CVE-2026-1340)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-1340\
   CISA added CVE-2026-1340 in Ivanti Endpoint Manager Mobile (EPMM) to its Known Exploited Vulnerabilities catalog on 8 April 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-1340 "CISA KEV: CVE-2026-1340") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-1340 "NVD: CVE-2026-1340")
@@ -972,6 +1074,12 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-05-07** · **Compromise of PyTorch Lightning PyPi Package Versions** · `supply-chain` `malware` · severity: **high** · confirmed · CVE-2026-44484\
   GitHub's advisory database recorded malicious code inserted into pytorch-lightning on pip (CVE-2026-44484), published 7 May 2026. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
   Sources: [1](https://github.com/advisories/GHSA-w37p-236h-pfx3 "GHSA-w37p-236h-pfx3: Compromise of PyTorch Lightning PyPi Package Versions")
+- **2026-05-11** · **CB Financial Services, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  CB Financial Services, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 11 May 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1605301/000160530126000021/cbfv-20260507.htm "SEC Form 8-K Item 1.05: CB Financial Services, Inc.")
+- **2026-05-11** · **West Pharmaceutical Services Inc discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  West Pharmaceutical Services Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 May 2026 under Item 1.05, the rule for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm "SEC Form 8-K/A Item 1.05: West Pharmaceutical Services Inc") [2](https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/wst-20260507.htm "SEC Form 8-K Item 1.05: West Pharmaceutical Services Inc")
 - **2026-05-12** · **Malware in \@tanstack/\* packages exfiltrates cloud credentials, GitHub tokens, and SSH keys** · `supply-chain` `malware` `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-45321\
   GitHub's advisory database recorded malicious code inserted into \@tanstack/arktype-adapter, \@tanstack/eslint-plugin-router, \@tanstack/eslint-plugin-start on npm (CVE-2026-45321), published 12 May 2026. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
   Sources: [1](https://github.com/advisories/GHSA-g7cv-rxg3-hmpx "GHSA-g7cv-rxg3-hmpx: Malware in @tanstack/* packages exfiltrates cloud credentials, GitHub tokens, and SSH keys") [2](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-45321 "CISA KEV: CVE-2026-45321") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-45321 "NVD: CVE-2026-45321")
@@ -993,12 +1101,12 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-05-20** · **Supply chain compromise via malicious package versions (\@cap-js/sqlite, \@cap-js/postgres, \@cap-js/db-service)** · `supply-chain` `malware` · severity: **notable** · confirmed · CVE-2026-46421\
   GitHub's advisory database recorded malicious code inserted into \@cap-js/sqlite, \@cap-js/postgres, \@cap-js/db-service on npm (CVE-2026-46421), published 20 May 2026. Anyone who installed the affected versions should treat the host and its credentials as compromised.\
   Sources: [1](https://github.com/advisories/GHSA-pvw4-cvr4-97p8 "GHSA-pvw4-cvr4-97p8: Supply chain compromise via malicious package versions @cap-js/sqlite, @cap-js/postgres…")
-- **2026-05-20** · **West Pharmaceutical Services Inc discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
-  West Pharmaceutical Services Inc told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 20 May 2026 under Item 1.05, the rule for material incidents.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/105770/000010577026000077/wst-20260507.htm "SEC Form 8-K/A Item 1.05: West Pharmaceutical Services Inc")
 - **2026-05-22** · **Exploited Drupal Core SQL Injection Vulnerability (CVE-2026-9082)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-9082\
   CISA added CVE-2026-9082 in Drupal Core to its Known Exploited Vulnerabilities catalog on 22 May 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-9082 "CISA KEV: CVE-2026-9082") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-9082 "NVD: CVE-2026-9082")
+- **2026-05-22** · **Oncology Institute, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Oncology Institute, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 22 May 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm "SEC Form 8-K Item 1.05: Oncology Institute, Inc.")
 - **2026-05-28** · **Charter data breach** · `data-breach` · severity: **notable** · confirmed · 4,851,517 records\
   Have I Been Pwned added a breach of Charter covering 4,851,517 accounts on 28 May 2026; exposed data included email addresses, job titles and names. The breach dates from 23 May 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Charter "Have I Been Pwned: Charter")
@@ -1020,18 +1128,27 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-06-12** · **Exploited Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability (CVE-2026-35273)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-35273\
   CISA added CVE-2026-35273 in Oracle PeopleSoft Enterprise PeopleTools to its Known Exploited Vulnerabilities catalog on 12 June 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-35273 "CISA KEV: CVE-2026-35273") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-35273 "NVD: CVE-2026-35273")
+- **2026-06-15** · **iRhythm Technologies, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 8,179,772 records\
+  iRhythm Technologies, Inc., a healthcare provider, reported a breach affecting 8,179,772 people to the US health regulator (HHS OCR) on 3 October 2026. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: iRhythm Technologies, Inc.") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/17418A2C-85E4-4A4E-A3D4-5633AFA4B2B4.json "VCDB incident 17418a2c: iRhythm Technologies, Inc.") [3](https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/irtc-20260610.htm "SEC Form 8-K Item 1.05: iRhythm Holdings, Inc.")
 - **2026-06-18** · **Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways** · `other` · severity: **notable** · confirmed\
   NCSC-UK published an advisory on 18 June 2026 about malicious cyber activity: “Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways”.\
   Sources: [1](https://www.ncsc.gov.uk/news/advice-following-global-targeting-of-fortinet-firewalls-and-vpn-gateways "Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways")
 - **2026-06-18** · **Exploited Splunk Enterprise Missing Authentication for Critical Function Vulnerability (CVE-2026-20253)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-20253\
   CISA added CVE-2026-20253 in Splunk Enterprise to its Known Exploited Vulnerabilities catalog on 18 June 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20253 "CISA KEV: CVE-2026-20253") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-20253 "NVD: CVE-2026-20253")
+- **2026-06-23** · **8x8 Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  8x8 Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 23 June 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1023731/000102373126000084/eght-20260617.htm "SEC Form 8-K Item 1.05: 8x8 Inc")
 - **2026-06-23** · **Exploited Ubiquiti UniFi OS vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-34908, CVE-2026-34909, CVE-2026-34910\
   CISA added 3 vulnerabilities (CVE-2026-34908, CVE-2026-34909, CVE-2026-34910) in Ubiquiti UniFi OS to its Known Exploited Vulnerabilities catalog on 23 June 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-34908 "CISA KEV: CVE-2026-34908, CVE-2026-34909, CVE-2026-34910") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-34908 "NVD: CVE-2026-34908") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-34909 "NVD: CVE-2026-34909") [4](https://nvd.nist.gov/vuln/detail/CVE-2026-34910 "NVD: CVE-2026-34910")
 - **2026-06-24** · **Madison Square Garden Sports data breach** · `data-breach` · severity: **notable** · confirmed · 9,796,738 records\
   Have I Been Pwned added a breach of Madison Square Garden Sports covering 9,796,738 accounts on 24 June 2026; exposed data included customer service records, email addresses and names. The breach dates from 5 June 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/MadisonSquareGardenSports "Have I Been Pwned: Madison Square Garden Sports")
+- **2026-06-25** · **River Financial Corp discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  River Financial Corp told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 6 July 2026 under Item 1.05, the rule for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1641601/000119312526295704/ck0001641601-20260619.htm "SEC Form 8-K/A Item 1.05: River Financial Corp") [2](https://www.sec.gov/Archives/edgar/data/1641601/000119312526300763/ck0001641601-20260619.htm "SEC Form 8-K/A Item 1.05: River Financial Corp") [3](https://www.sec.gov/Archives/edgar/data/1641601/000119312526307288/ck0001641601-20260619.htm "SEC Form 8-K/A Item 1.05: River Financial Corp") [4](https://www.sec.gov/Archives/edgar/data/1641601/000119312526325324/ck0001641601-20260619.htm "SEC Form 8-K/A Item 1.05: River Financial Corp") [5](https://www.sec.gov/Archives/edgar/data/1641601/000119312526282946/ck0001641601-20260619.htm "SEC Form 8-K Item 1.05: River Financial Corp")
 - **2026-06-26** · **MCBS, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 1,261,464 records\
   MCBS, LLC, a business associate, reported a breach affecting 1,261,464 people to the US health regulator (HHS OCR) on 26 June 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: MCBS, LLC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/0621F58C-F018-4D9E-AC97-BCBE8C5C462C.json "VCDB incident 0621f58c: MCBS, LLC")
@@ -1041,12 +1158,15 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 
 ### July 2026
 
+- **2026-07-02** · **AdaptHealth, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 4,115,802 records\
+  AdaptHealth, LLC, a healthcare provider, reported a breach affecting 4,115,802 people to the US health regulator (HHS OCR) on 14 August 2026. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: AdaptHealth, LLC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D4185D97-1E1B-473F-BC9D-D28C56B63AB4.json "VCDB incident d4185d97: AdaptHealth") [3](https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/ahco-20260627x8k.htm "SEC Form 8-K Item 1.05: AdaptHealth Corp.")
+- **2026-07-02** · **Navient Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Navient Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 2 July 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1593538/000114036126027441/ef20077249_8k.htm "SEC Form 8-K Item 1.05: Navient Corp")
 - **2026-07-03** · **Moody Bible Institute data breach** · `data-breach` · severity: **notable** · confirmed · 2,303,416 records\
   Have I Been Pwned added a breach of Moody Bible Institute covering 2,303,416 accounts on 3 July 2026; exposed data included dates of birth, email addresses and genders. The breach dates from 15 June 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/MoodyBibleInstitute "Have I Been Pwned: Moody Bible Institute") [2](https://www.moodybible.org/news/2026/data-investigation/ "Disclosure report: Moody Bible Institute")
-- **2026-07-06** · **River Financial Corp discloses material cybersecurity incident** · `other` · severity: **notable** · confirmed\
-  River Financial Corp told the US Securities and Exchange Commission about a material cybersecurity incident in a Form 8-K/A filed 6 July 2026 under Item 1.05, the rule for material incidents.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/1641601/000119312526295704/ck0001641601-20260619.htm "SEC Form 8-K/A Item 1.05: River Financial Corp") [2](https://www.sec.gov/Archives/edgar/data/1641601/000119312526300763/ck0001641601-20260619.htm "SEC Form 8-K/A Item 1.05: River Financial Corp") [3](https://www.sec.gov/Archives/edgar/data/1641601/000119312526307288/ck0001641601-20260619.htm "SEC Form 8-K/A Item 1.05: River Financial Corp") [4](https://www.sec.gov/Archives/edgar/data/1641601/000119312526325324/ck0001641601-20260619.htm "SEC Form 8-K/A Item 1.05: River Financial Corp")
 - **2026-07-07** · **Exploited Adobe ColdFusion Path Traversal Vulnerability (CVE-2026-48282)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-48282\
   CISA added CVE-2026-48282 in Adobe ColdFusion to its Known Exploited Vulnerabilities catalog on 7 July 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-48282 "CISA KEV: CVE-2026-48282") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-48282 "NVD: CVE-2026-48282")
@@ -1101,12 +1221,12 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-07-23** · **UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations** · `espionage` · severity: **notable** · confirmed\
   NCSC-UK published an advisory on 23 July 2026 about a state-linked intrusion campaign: “UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations”. The advisory attributes the activity to Russia-linked actors.\
   Sources: [1](https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western…")
-- **2026-07-24** · **CareCloud, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 3,756,469 records\
-  CareCloud, Inc., a business associate, reported a breach affecting 3,756,469 people to the US health regulator (HHS OCR) on 24 July 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: CareCloud, Inc.")
 - **2026-07-31** · **Aesto, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 9,540,683 records\
   Aesto, LLC, a business associate, reported a breach affecting 9,540,683 people to the US health regulator (HHS OCR) on 31 July 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Aesto, LLC")
+- **2026-07-31** · **Amgen Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Amgen Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 July 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm "SEC Form 8-K Item 1.05: Amgen Inc")
 
 ### August 2026
 
@@ -1119,9 +1239,6 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-08-13** · **RingCentral data breach** · `data-breach` · severity: **notable** · confirmed · 1,596,490 records\
   Have I Been Pwned added a breach of RingCentral covering 1,596,490 accounts on 13 August 2026; exposed data included email addresses, names and phone numbers. The breach dates from 27 July 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/RingCentral "Have I Been Pwned: RingCentral") [2](https://www.ringcentral.com/trust-center/security-bulletin.html "RingCentral disclosure") [3](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/32588938-F26F-4CCE-85A8-6B986FFA6517.json "VCDB incident 32588938: RingCentral, Inc.")
-- **2026-08-14** · **AdaptHealth, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 4,115,802 records\
-  AdaptHealth, LLC, a healthcare provider, reported a breach affecting 4,115,802 people to the US health regulator (HHS OCR) on 14 August 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: AdaptHealth, LLC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/D4185D97-1E1B-473F-BC9D-D28C56B63AB4.json "VCDB incident d4185d97: AdaptHealth")
 - **2026-08-14** · **Baylor Genetics health data breach** · `data-breach` · severity: **notable** · confirmed · 2,810,878 records\
   Baylor Genetics, a healthcare provider, reported a breach affecting 2,810,878 people to the US health regulator (HHS OCR) on 14 August 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Baylor Genetics")
@@ -1152,9 +1269,15 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-08-31** · **Exploited PaperCut NG/MF vulnerabilities (CVE-2026-81578, CVE-2026-82078)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-81578, CVE-2026-82078\
   CISA added 2 vulnerabilities (CVE-2026-81578, CVE-2026-82078) in PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 31 August 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-81578 "CISA KEV: CVE-2026-81578, CVE-2026-82078") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-81578 "NVD: CVE-2026-81578") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-82078 "NVD: CVE-2026-82078")
+- **2026-08-31** · **Nutex Health Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Nutex Health Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 August 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm "SEC Form 8-K Item 1.05: Nutex Health Inc.")
 
 ### September 2026
 
+- **2026-09-01** · **Park Dental Partners, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 1,276,335 records\
+  Park Dental Partners, Inc., a business associate, reported a breach affecting 1,276,335 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.\
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Park Dental Partners, Inc.") [2](https://www.sec.gov/Archives/edgar/data/2069604/000110465926104300/park-20260828x8k.htm "SEC Form 8-K Item 1.05: Park Dental Partners, Inc.") [3](https://www.sec.gov/Archives/edgar/data/2069604/000110465926115541/park-20261007x8k.htm "SEC Form 8-K Item 1.05: Park Dental Partners, Inc.")
 - **2026-09-01** · **Questel data breach** · `data-breach` · severity: **notable** · confirmed · 1,226,209 records\
   Have I Been Pwned added a breach of Questel covering 1,226,209 accounts on 1 September 2026; exposed data included email addresses, employers and job titles. The breach dates from 1 August 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/Questel "Have I Been Pwned: Questel")
@@ -1170,6 +1293,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-09-04** · **China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies** · `data-breach` · severity: **notable** · confirmed\
   CISA published an advisory on 4 September 2026 about a compromise involving data theft: “China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies”.\
   Sources: [1](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a "China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI…")
+- **2026-09-08** · **Boston Scientific Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Boston Scientific Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 September 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm "SEC Form 8-K Item 1.05: Boston Scientific Corp")
 - **2026-09-08** · **Exploited Adobe Commerce and Magento Improper Neutralization of Special Elements Used in a Template Engine Vulnerability (CVE-2026-75650)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-75650\
   CISA added CVE-2026-75650 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 8 September 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-75650 "CISA KEV: CVE-2026-75650") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-75650 "NVD: CVE-2026-75650")
@@ -1221,6 +1347,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-09-22** · **LimeLeads data breach** · `data-breach` · severity: **notable** · confirmed · 17,838,396 records\
   Have I Been Pwned added a breach of LimeLeads covering 17,838,396 accounts on 22 September 2026; exposed data included email addresses, employers and geographic locations. The breach dates from 1 August 2019.\
   Sources: [1](https://haveibeenpwned.com/Breach/LimeLeads "Have I Been Pwned: LimeLeads")
+- **2026-09-23** · **Astrana Health, Inc. discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Astrana Health, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 23 September 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm "SEC Form 8-K Item 1.05: Astrana Health, Inc.")
 - **2026-09-24** · **Exploited Adobe Commerce and Magento Incorrect Authorization Vulnerability (CVE-2026-71362)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-71362\
   CISA added CVE-2026-71362 in Adobe Commerce and Magento to its Known Exploited Vulnerabilities catalog on 24 September 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-71362 "CISA KEV: CVE-2026-71362") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-71362 "NVD: CVE-2026-71362")
@@ -1239,9 +1368,6 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-10-01** · **Exploited Fortinet FortiMail Path Traversal Vulnerability (CVE-2026-104286)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-104286\
   CISA added CVE-2026-104286 in Fortinet FortiMail to its Known Exploited Vulnerabilities catalog on 1 October 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-104286 "CISA KEV: CVE-2026-104286") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-104286 "NVD: CVE-2026-104286")
-- **2026-10-03** · **iRhythm Technologies, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 8,179,772 records\
-  iRhythm Technologies, Inc., a healthcare provider, reported a breach affecting 8,179,772 people to the US health regulator (HHS OCR) on 3 October 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: iRhythm Technologies, Inc.") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/17418A2C-85E4-4A4E-A3D4-5633AFA4B2B4.json "VCDB incident 17418a2c: iRhythm Technologies, Inc.")
 - **2026-10-07** · **Angel One data breach** · `data-breach` · severity: **notable** · confirmed · 6,765,054 records\
   Have I Been Pwned added a breach of Angel One covering 6,765,054 accounts on 7 October 2026; exposed data included bank account numbers, dates of birth and email addresses. The breach dates from 1 April 2023.\
   Sources: [1](https://haveibeenpwned.com/Breach/AngelOne "Have I Been Pwned: Angel One")
@@ -1287,9 +1413,6 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-11-04** · **RevSpring, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 2,231,237 records\
   RevSpring, Inc., a business associate, reported a breach affecting 2,231,237 people to the US health regulator (HHS OCR) on 4 November 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: RevSpring, Inc.")
-- **2026-11-05** · **Park Dental Partners, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 1,276,335 records\
-  Park Dental Partners, Inc., a business associate, reported a breach affecting 1,276,335 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Park Dental Partners, Inc.")
 - **2026-11-05** · **Proliance Surgeons Inc., P.S. health data breach** · `data-breach` · severity: **notable** · confirmed · 1,950,798 records\
   Proliance Surgeons Inc., P.S., a healthcare provider, reported a breach affecting 1,950,798 people to the US health regulator (HHS OCR) on 5 November 2026. The report lists the breach type as hacking/it incident.\
   Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Proliance Surgeons Inc., P.S.")
@@ -1353,6 +1476,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-12-04** · **Woolworths Group customer database breach and systems shutdown** · `data-breach` · severity: **notable** · confirmed\
   Woolworths Group said on 4 December 2026 that criminals had reached a customer database holding about 14 million Australian rewards records. A second intrusion on 8 December forced it to shut online shopping in Australia and New Zealand, costing about A$180 million in sales by 13 December.\
   Sources: [1](https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf "Woolworths Group ASX announcement 4 December 2026") [2](https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf "Woolworths Group ASX announcement 8 December 2026") [3](https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf "Woolworths Group ASX announcement 14 December 2026") [4](https://australiancybersecuritymagazine.com.au/woolworths-cyber-breach-escalates-as-hackers-advertise-millions-of-customer-records-for-sale/ "Australian Cyber Security Magazine: Woolworths cyber breach escalates as hackers advertise millions of customer…") [5](https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/ "DataBreaches.net: Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit")
+- **2026-12-07** · **AGCO Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  AGCO Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 7 December 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm "SEC Form 8-K Item 1.05: AGCO Corp")
 - **2026-12-07** · **DoorDash data breach** · `data-breach` · severity: **high** · confirmed · 273,905,108 records\
   Have I Been Pwned added a breach of DoorDash covering 273,905,108 accounts on 7 December 2026; exposed data included email addresses, names and phone numbers. The breach dates from 22 October 2026.\
   Sources: [1](https://haveibeenpwned.com/Breach/DoorDash2026 "Have I Been Pwned: DoorDash") [2](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident "DoorDash disclosure")
@@ -1362,6 +1488,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-12-08** · **Australia Post customer and staff data breach** · `data-breach` · severity: **notable** · confirmed · 5,335,000 records\
   Australia Post found unauthorised access to customer and staff data on 4 December 2026 and began notifying people on 8 December. It says about five million customers and 335,000 current and former staff are affected, notified the OAIC, and later won court injunctions against use of the data.\
   Sources: [1](https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident "Australia Post: Cyber security incident") [2](https://auspost.com.au/help/products-services/accounts-and-settings/australia-post-account "Australia Post help centre: Australia Post account") [3](https://australiancybersecuritymagazine.com.au/australia-post-acknowledges-reports-of-stolen-records-advertised-on-dark-web/ "Australian Cyber Security Magazine: Australia Post acknowledges reports of stolen records advertised on dark web")
+- **2026-12-08** · **International Bancshares Corp discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  International Bancshares Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 December 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm "SEC Form 8-K Item 1.05: International Bancshares Corp")
 - **2026-12-09** · **Exploited F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')... (CVE-2026-145717)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-145717\
   CISA added CVE-2026-145717 in F5 BIG-IP APM to its Known Exploited Vulnerabilities catalog on 9 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-145717 "CISA KEV: CVE-2026-145717") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-145717 "NVD: CVE-2026-145717")
@@ -1458,6 +1587,9 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 - **2026-12-28** · **Exploited SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-152654\
   CISA added CVE-2026-152654 in SonicWall SMA1000 Appliances to its Known Exploited Vulnerabilities catalog on 28 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152654 "CISA KEV: CVE-2026-152654") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-152654 "NVD: CVE-2026-152654") [3](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html "The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability")
+- **2026-12-29** · **Alphabet Inc. (Google) discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
+  Alphabet Inc. (Google) told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 29 December 2026 under Item 1.05, the item for material incidents.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm "SEC Form 8-K Item 1.05: Alphabet Inc. Google") [2](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/ "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach") [3](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack") [4](https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291 "iTnews report 29 December 2026") [5](https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/ "CyberScoop report 29 December 2026") [6](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html "Security Affairs report 29 December 2026")
 - **2026-12-30** · **Exploited PaperCut PaperCut NG/MF vulnerabilities (CVE-2026-160616, CVE-2026-94182)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-160616, CVE-2026-94182\
   CISA added 2 vulnerabilities (CVE-2026-160616, CVE-2026-94182) in PaperCut PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 30 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160616 "CISA KEV: CVE-2026-160616, CVE-2026-94182") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-160616 "NVD: CVE-2026-160616") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-94182 "NVD: CVE-2026-94182")

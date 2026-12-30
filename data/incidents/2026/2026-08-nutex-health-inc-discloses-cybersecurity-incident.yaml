@@ -1,0 +1,29 @@
+id: 2026-08-nutex-health-inc-discloses-cybersecurity-incident
+title: Nutex Health Inc. discloses cybersecurity incident
+date_disclosed: '2026-08-31'
+date_occurred: null
+date_precision: day
+victims:
+- name: Nutex Health Inc.
+  sector: other
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Nutex Health Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a
+  Form 8-K filed on 31 August 2026 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): Nutex Health Inc.'
+  url: https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

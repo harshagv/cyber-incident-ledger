@@ -3,13 +3,271 @@
   <id>https://cyber-incident-ledger.harshagv.me/feed.xml</id>
   <title>Cyber Incident Ledger: new additions</title>
   <subtitle>Major cybersecurity incidents, each with sources. Data licensed CC BY 4.0.</subtitle>
-  <updated>2026-12-30T20:03:34Z</updated>
+  <updated>2026-12-30T20:49:47Z</updated>
   <link rel="self" href="https://cyber-incident-ledger.harshagv.me/feed.xml" type="application/atom+xml" />
   <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/" type="text/html" />
   <rights>Dataset CC BY 4.0. Linked sources keep their own rights.</rights>
   <author>
     <name>Cyber Incident Ledger</name>
   </author>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-alphabet-inc-google-discloses-cybersecurity-incident</id>
+    <title type="text">Alphabet Inc. (Google) discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-alphabet-inc-google-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm" title="SEC Form 8-K (Item 1.05): Alphabet Inc. (Google)" />
+    <link rel="related" href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/" title="BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach" />
+    <link rel="related" href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" title="The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack" />
+    <link rel="related" href="https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291" title="iTnews report (29 December 2026)" />
+    <link rel="related" href="https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/" title="CyberScoop report (29 December 2026)" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-29 · notable · confirmed. Alphabet Inc. (Google) told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 29 December 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-international-bancshares-corp-discloses-cybersecurity</id>
+    <title type="text">International Bancshares Corp discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-international-bancshares-corp-discloses-cybersecurity/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm" title="SEC Form 8-K (Item 1.05): International Bancshares Corp" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-08 · notable · confirmed. International Bancshares Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 December 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-agco-corp-discloses-cybersecurity-incident</id>
+    <title type="text">AGCO Corp discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-agco-corp-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm" title="SEC Form 8-K (Item 1.05): AGCO Corp" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-12-07 · notable · confirmed. AGCO Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 7 December 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-astrana-health-inc-discloses-cybersecurity-incident</id>
+    <title type="text">Astrana Health, Inc. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-astrana-health-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1083446/000110465926109813/asth-20260922x8k.htm" title="SEC Form 8-K (Item 1.05): Astrana Health, Inc." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-09-23 · notable · confirmed. Astrana Health, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 23 September 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-09-boston-scientific-corp-discloses-cybersecurity-incident</id>
+    <title type="text">Boston Scientific Corp discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-09-boston-scientific-corp-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm" title="SEC Form 8-K (Item 1.05): Boston Scientific Corp" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-09-08 · notable · confirmed. Boston Scientific Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 September 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-08-nutex-health-inc-discloses-cybersecurity-incident</id>
+    <title type="text">Nutex Health Inc. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-08-nutex-health-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1479681/000162828026059602/nutx-20260831.htm" title="SEC Form 8-K (Item 1.05): Nutex Health Inc." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-08-31 · notable · confirmed. Nutex Health Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 August 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-07-amgen-inc-discloses-cybersecurity-incident</id>
+    <title type="text">Amgen Inc discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-07-amgen-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm" title="SEC Form 8-K (Item 1.05): Amgen Inc" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-07-31 · notable · confirmed. Amgen Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 July 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-07-navient-corp-discloses-cybersecurity-incident</id>
+    <title type="text">Navient Corp discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-07-navient-corp-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1593538/000114036126027441/ef20077249_8k.htm" title="SEC Form 8-K (Item 1.05): Navient Corp" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-07-02 · notable · confirmed. Navient Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 2 July 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-06-8x8-inc-discloses-cybersecurity-incident</id>
+    <title type="text">8x8 Inc discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-06-8x8-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1023731/000102373126000084/eght-20260617.htm" title="SEC Form 8-K (Item 1.05): 8x8 Inc" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-06-23 · notable · confirmed. 8x8 Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 23 June 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-05-oncology-institute-inc-discloses-cybersecurity-incident</id>
+    <title type="text">Oncology Institute, Inc. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-05-oncology-institute-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1799191/000107997326000721/toi_8k.htm" title="SEC Form 8-K (Item 1.05): Oncology Institute, Inc." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-05-22 · notable · confirmed. Oncology Institute, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 22 May 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-05-cb-financial-services-inc-discloses-cybersecurity-incident</id>
+    <title type="text">CB Financial Services, Inc. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-05-cb-financial-services-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1605301/000160530126000021/cbfv-20260507.htm" title="SEC Form 8-K (Item 1.05): CB Financial Services, Inc." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-05-11 · notable · confirmed. CB Financial Services, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 11 May 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-04-bitcoin-depot-inc-discloses-cybersecurity-incident</id>
+    <title type="text">Bitcoin Depot Inc. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-04-bitcoin-depot-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1901799/000119312526147772/btm-20260406.htm" title="SEC Form 8-K (Item 1.05): Bitcoin Depot Inc." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-04-08 · notable · confirmed. Bitcoin Depot Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 8 April 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-03-trio-tech-international-discloses-cybersecurity-incident</id>
+    <title type="text">Trio-Tech International discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-03-trio-tech-international-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/trt20260320_8k.htm" title="SEC Form 8-K (Item 1.05): Trio-Tech International" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-03-20 · notable · confirmed. Trio-Tech International told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 20 March 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-02-ufp-technologies-inc-discloses-cybersecurity-incident</id>
+    <title type="text">UFP Technologies Inc discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-02-ufp-technologies-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/ufpt-20260219.htm" title="SEC Form 8-K (Item 1.05): UFP Technologies Inc" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2026-02-24 · notable · confirmed. UFP Technologies Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 24 February 2026 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-10-bayfirst-financial-corp-discloses-cybersecurity-incident</id>
+    <title type="text">BayFirst Financial Corp. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-10-bayfirst-financial-corp-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1649739/000164973925000246/bafn-20251028.htm" title="SEC Form 8-K (Item 1.05): BayFirst Financial Corp." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-10-30 · notable · confirmed. BayFirst Financial Corp. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 30 October 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-10-jewett-cameron-trading-co-ltd-discloses-cybersecurity</id>
+    <title type="text">Jewett Cameron Trading Co Ltd discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-10-jewett-cameron-trading-co-ltd-discloses-cybersecurity/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/885307/000107997325001631/jctc_8k.htm" title="SEC Form 8-K (Item 1.05): Jewett Cameron Trading Co Ltd" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-10-21 · notable · confirmed. Jewett Cameron Trading Co Ltd told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 21 October 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-10-f5-inc-discloses-cybersecurity-incident</id>
+    <title type="text">F5, Inc. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-10-f5-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1048695/000104869525000149/ffiv-20251015.htm" title="SEC Form 8-K (Item 1.05): F5, Inc." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-10-15 · notable · confirmed. F5, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 15 October 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-08-data-i-o-corp-discloses-cybersecurity-incident</id>
+    <title type="text">Data I/O Corp discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-08-data-i-o-corp-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/351998/000165495425009925/daio_8k.htm" title="SEC Form 8-K (Item 1.05): Data I/O Corp" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/351998/000165495425010613/daio_8k.htm" title="SEC Form 8-K (Item 1.05): Data I/O Corp" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-08-21 · notable · confirmed. Data I/O Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 21 August 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-06-united-natural-foods-inc-discloses-cybersecurity-incident</id>
+    <title type="text">United Natural Foods Inc discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-06-united-natural-foods-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1020859/000102085925000036/unfi-20250621.htm" title="SEC Form 8-K (Item 1.05): United Natural Foods Inc" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-06-26 · notable · confirmed. United Natural Foods Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 26 June 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-06-zoomcar-holdings-inc-discloses-cybersecurity-incident</id>
+    <title type="text">Zoomcar Holdings, Inc. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-06-zoomcar-holdings-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1854275/000121390025054319/ea0245724-8k_zoomcar.htm" title="SEC Form 8-K (Item 1.05): Zoomcar Holdings, Inc." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-06-13 · notable · confirmed. Zoomcar Holdings, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 13 June 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-05-coinbase-global-inc-discloses-cybersecurity-incident</id>
+    <title type="text">Coinbase Global, Inc. discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-05-coinbase-global-inc-discloses-cybersecurity-incident/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1679788/000167978825000094/coin-20250514.htm" title="SEC Form 8-K (Item 1.05): Coinbase Global, Inc." />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-05-15 · notable · confirmed. Coinbase Global, Inc. told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 15 May 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-04-sensata-technologies-holding-plc-discloses-cybersecurity</id>
+    <title type="text">Sensata Technologies Holding plc discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-04-sensata-technologies-holding-plc-discloses-cybersecurity/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm" title="SEC Form 8-K (Item 1.05): Sensata Technologies Holding plc" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-04-09 · notable · confirmed. Sensata Technologies Holding plc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 9 April 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
+  <entry>
+    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-03-national-presto-industries-inc-discloses-cybersecurity</id>
+    <title type="text">National Presto Industries Inc discloses cybersecurity incident</title>
+    <published>2026-12-30T20:49:47Z</published>
+    <updated>2026-12-30T20:49:47Z</updated>
+    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-03-national-presto-industries-inc-discloses-cybersecurity/" type="text/html" />
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm" title="SEC Form 8-K (Item 1.05): National Presto Industries Inc" />
+    <category term="other" />
+    <category term="severity:notable" />
+    <summary type="text">2025-03-06 · notable · confirmed. National Presto Industries Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 6 March 2025 under Item 1.05, the item for material incidents.</summary>
+  </entry>
   <entry>
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-vail-resorts-data-breach</id>
     <title type="text">Vail Resorts data breach</title>
@@ -331,288 +589,5 @@
     <category term="other" />
     <category term="severity:notable" />
     <summary type="text">2026-11-10 · notable · confirmed. On the night of 11 to 12 October 2026, attackers changed settings on refrigeration controllers at about 700 French retail sites, spoiling stock and causing at least 15 fires. France attributed the attack to Shahid Kaveh, an offensive cyber unit of Iran's Revolutionary Guard Corps.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-credit-mutuel-arkea-fraudulent-transfers</id>
-    <title type="text">Crédit Mutuel Arkéa cyberattack and fraudulent transfers</title>
-    <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-credit-mutuel-arkea-fraudulent-transfers/" type="text/html" />
-    <link rel="related" href="https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/press_release_-_additional_information_following_the_cyberattack_on_credit_mutuel_arkea.docx.pdf" title="Crédit Mutuel Arkéa press release: additional information (4 November 2026)" />
-    <link rel="related" href="https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/04112026_-_communique_-_le_credit_mutuel_arkea_annonce_avoir_ete_victime_dune_cyberattaque_.pdf" title="Crédit Mutuel Arkéa communiqué (4 November 2026, French)" />
-    <category term="financial-theft" />
-    <category term="severity:notable" />
-    <summary type="text">2026-11-04 · notable · confirmed. Attackers reached Crédit Mutuel Arkéa through a service provider's platform on 4 November 2026 and sent money from the bank's own account to other banks. The bank would not confirm a reported €118 million (about US$133 million) but accepted that order of magnitude.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-binance-exchange-theft-tradertraitor</id>
-    <title type="text">Binance theft of about US$6.3 billion (TraderTraitor)</title>
-    <published>2026-12-18T12:00:00Z</published>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-binance-exchange-theft-tradertraitor/" type="text/html" />
-    <link rel="related" href="https://www.binance.com/en/support/announcement/detail/c5a8729a97ac486d963784d96c5642d7" title="Binance: Security incident update (30 October 2026)" />
-    <link rel="related" href="https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack" title="FBI: North Korea responsible for $6 billion+ Binance attack" />
-    <category term="financial-theft" />
-    <category term="severity:high" />
-    <summary type="text">2026-10-30 · high · confirmed. Binance said on 30 October 2026 that an attacker used a compromised engineer's laptop to submit unauthorised withdrawals, putting losses at about US$6.3 billion with roughly US$3 billion frozen. The FBI attributed the theft to North Korea's TraderTraitor activity.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-09-jaguar-land-rover-cyberattack</id>
-    <title type="text">Jaguar Land Rover cyberattack and production shutdown</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-09-jaguar-land-rover-cyberattack/" type="text/html" />
-    <link rel="related" href="https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident" title="JLR: Statement on cyber incident (2 September 2025)" />
-    <link rel="related" href="https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2025/09/NSEBSEJLRUPDATE-290925.pdf" title="Tata Motors stock exchange filing: update on JLR cyber incident (29 September 2025)" />
-    <link rel="related" href="https://www.gov.uk/government/news/government-backs-jaguar-land-rover-with-15-billion-loan-guarantee" title="GOV.UK: Government backs Jaguar Land Rover with £1.5 billion loan guarantee" />
-    <link rel="related" href="https://media.jaguarlandrover.com/news/2025/11/jlr-performance-impacted-challenging-quarter" title="JLR Q2 FY26 results: performance impacted in challenging quarter" />
-    <category term="other" />
-    <category term="severity:high" />
-    <summary type="text">2025-09-02 · high · confirmed. Jaguar Land Rover shut down its systems after a cyber incident in early September 2025, halting vehicle production for several weeks. The UK government backed a loan guarantee of up to £1.5 billion to support its supply chain, and JLR booked £196 million of cyber-related costs in the quarter.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-08-salesloft-drift-oauth-token-theft</id>
-    <title type="text">Salesloft Drift OAuth token theft and Salesforce data exports (UNC6395)</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-08-salesloft-drift-oauth-token-theft/" type="text/html" />
-    <link rel="related" href="https://www.fbi.gov/file-repository/cyber-alerts/cybercriminal-groups-unc6040-and-unc6395-compromising-salesforce-instances-for-data-theft-and-extortion-091225.pdf" title="FBI FLASH-20250912-001: UNC6040 and UNC6395 compromising Salesforce instances" />
-    <link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift" title="Google Threat Intelligence: Widespread data theft targets Salesforce instances via Salesloft Drift" />
-    <category term="supply-chain" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2025-08-01 · high · confirmed. In August 2025 a criminal group tracked as UNC6395 used stolen OAuth tokens for the Salesloft Drift chatbot integration to break into many organisations' Salesforce instances and export their data. Salesloft and Salesforce revoked every Drift token on 20 August.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-07-qantas-customer-data-breach</id>
-    <title type="text">Qantas customer data breach</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-07-qantas-customer-data-breach/" type="text/html" />
-    <link rel="related" href="https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf" title="Qantas ASX announcement: Qantas cyber incident (2 July 2025)" />
-    <link rel="related" href="https://investor.qantas.com/FormBuilder/_Resource/_module/doLLG5ufYkCyEPjF1tpgyw/file/2025FY/QAN_FY25_ASX_Media_Release.pdf" title="Qantas FY25 results ASX media release" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2025-07-02 · high · confirmed. Qantas told the ASX on 2 July 2025 that a criminal targeting an airline contact centre had reached a third-party customer servicing platform. It later said 5.7 million customers were affected, with data such as names, email addresses, phone numbers, birth dates and frequent flyer numbers; flights were unaffected.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-05-co-op-group-cyberattack</id>
-    <title type="text">Co-op Group cyberattack (DragonForce)</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-05-co-op-group-cyberattack/" type="text/html" />
-    <link rel="related" href="https://www.co-operative.coop/media/news-releases/cyber-incident-update" title="Co-op: Cyber incident update (2 May 2025)" />
-    <link rel="related" href="https://www.co-operative.coop/media/news-releases/cyber-incident-further-update" title="Co-op: Cyber incident further update (14 May 2025)" />
-    <link rel="related" href="https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk" title="NCSC Annual Review 2025: the cyber threat to the UK" />
-    <category term="ransomware" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2025-05-02 · high · confirmed. The Co-op said on 2 May 2025 that hackers had extracted names and contact details of current and past members; restricting its systems hit store stock and payments. The NCSC attributed the attack to the DragonForce ransomware group and said data on all 6.5 million members was stolen.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-04-marks-and-spencer-cyberattack</id>
-    <title type="text">Marks &amp; Spencer cyberattack</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-04-marks-and-spencer-cyberattack/" type="text/html" />
-    <link rel="related" href="https://www.londonstockexchange.com/en/news/article/MKS/cyber-incident-update/16999905" title="Marks and Spencer Group RNS: Cyber incident update (22 April 2025)" />
-    <link rel="related" href="https://corporate.marksandspencer.com/newsroom/press-releases/cyber-incident-further-update" title="Marks and Spencer: Cyber incident further update" />
-    <link rel="related" href="https://corporate.marksandspencer.com/cyber-update" title="Marks and Spencer: Cyber update for customers" />
-    <link rel="related" href="https://corporate.marksandspencer.com/sites/marksandspencer/files/2025-11/marks-and-spencer-hy-2526-rns.pdf" title="Marks and Spencer Group half-year results 2025/26" />
-    <link rel="related" href="https://www.ncsc.gov.uk/collection/ncsc-annual-review-2025/chapter-01-cyber-threat-to-the-uk" title="NCSC Annual Review 2025: the cyber threat to the UK" />
-    <category term="ransomware" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2025-04-22 · high · confirmed. Marks &amp; Spencer disclosed a cyber incident on 22 April 2025 and suspended contactless payments and click-and-collect while moving some processes offline. Customer contact details, birth dates and order history were taken. The NCSC called it a ransomware attack; M&amp;S booked £101.6 million of direct costs.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2025-02-bybit-exchange-theft-tradertraitor</id>
-    <title type="text">Bybit exchange theft of about US$1.5 billion (TraderTraitor)</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2025-02-bybit-exchange-theft-tradertraitor/" type="text/html" />
-    <link rel="related" href="https://www.ic3.gov/PSA/2025/PSA250226" title="FBI PSA I-022625-PSA: North Korea responsible for $1.5 billion Bybit hack" />
-    <category term="financial-theft" />
-    <category term="severity:high" />
-    <summary type="text">2025-02-01 · high · confirmed. About US$1.5 billion in virtual assets was stolen from the Bybit cryptocurrency exchange on or about 21 February 2025. The FBI attributed the theft to North Korea's TraderTraitor activity and asked exchanges and other services to block addresses used to launder it.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2024-08-national-public-data-breach</id>
-    <title type="text">National Public Data breach</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2024-08-national-public-data-breach/" type="text/html" />
-    <link rel="related" href="https://oag.ca.gov/system/files/NPD%20Breach%20Notification%20Letter%208_10.pdf" title="National Public Data breach notice (copy filed with the California Attorney General)" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2024-08-01 · high · confirmed. National Public Data, a US background-check data broker, told affected people in 2024 that an attacker had tried to reach its data in late December 2023, with leaks following during 2024. The exposed records held names, email and postal addresses, phone numbers and Social Security numbers.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2024-07-att-call-and-text-records-theft</id>
-    <title type="text">AT&amp;T call and text records theft</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2024-07-att-call-and-text-records-theft/" type="text/html" />
-    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/732717/000073271724000046/t-20240506.htm" title="AT&amp;T SEC Form 8-K, Item 1.05 (12 July 2024)" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2024-07-12 · high · confirmed. AT&amp;T disclosed on 12 July 2024 that attackers had copied, from its workspace on a third-party cloud platform, records of calls and texts made by nearly all its wireless customers in mid-2022. The records held phone numbers and call counts, not call content or names.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2024-05-ticketmaster-customer-data-theft</id>
-    <title type="text">Ticketmaster customer data theft</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2024-05-ticketmaster-customer-data-theft/" type="text/html" />
-    <link rel="related" href="https://investors.livenationentertainment.com/sec-filings/all-sec-filings/content/0001335258-24-000081/0001335258-24-000081.pdf" title="Live Nation Entertainment SEC Form 8-K (31 May 2024)" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2024-05-31 · high · confirmed. Live Nation said on 31 May 2024 that on 20 May it had found unauthorised activity in a third-party cloud database holding mostly Ticketmaster data, after a criminal offered alleged user data for sale. It notified law enforcement and began notifying regulators and affected users.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2023-09-caesars-entertainment-loyalty-database-theft</id>
-    <title type="text">Caesars Entertainment loyalty program database theft</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2023-09-caesars-entertainment-loyalty-database-theft/" type="text/html" />
-    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm" title="Caesars Entertainment SEC Form 8-K (14 September 2023)" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2023-09-14 · high · confirmed. Caesars Entertainment told the SEC in September 2023 that a social-engineering attack on an outsourced IT support vendor let an intruder copy its loyalty program database, including driver's licence or Social Security numbers for many members. Its casinos and online gaming were not disrupted.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2022-09-uber-internal-systems-breach</id>
-    <title type="text">Uber internal systems breach (Lapsus$)</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2022-09-uber-internal-systems-breach/" type="text/html" />
-    <link rel="related" href="https://www.uber.com/newsroom/security-update/" title="Uber newsroom: Security update (from 15 September 2022)" />
-    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1543151/000155278122000558/e22427_ex99-1.htm" title="Uber SEC Form 8-K, exhibit 99.1 (19 September 2022)" />
-    <category term="data-breach" />
-    <category term="severity:high" />
-    <summary type="text">2022-09-15 · high · confirmed. In September 2022 an attacker using a contractor's stolen password, after the contractor accepted a repeated two-factor prompt, reached Uber's internal tools, posted in company Slack and downloaded some internal messages. Uber linked the attacker to the Lapsus$ group and found no access to its public-facing production systems.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2022-03-ronin-network-bridge-theft</id>
-    <title type="text">Ronin network bridge theft (Lazarus Group)</title>
-    <published>2026-12-18T07:14:34Z</published>
-    <updated>2026-12-18T07:14:34Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2022-03-ronin-network-bridge-theft/" type="text/html" />
-    <link rel="related" href="https://www.fbi.gov/news/press-releases/fbi-statement-on-attribution-of-malicious-cyber-activity-posed-by-the-democratic-peoples-republic-of-korea" title="FBI statement on attribution of malicious cyber activity posed by the DPRK (14 April 2022)" />
-    <link rel="related" href="https://home.treasury.gov/news/press-releases/jy1702" title="US Treasury: designation of a Tornado Cash co-founder (Ronin bridge proceeds)" />
-    <category term="financial-theft" />
-    <category term="severity:high" />
-    <summary type="text">2022-03-29 · high · confirmed. Attackers drained about US$620 million in cryptocurrency from the Ronin network bridge behind the Axie Infinity game, a theft reported on 29 March 2022. The FBI attributed it to North Korea's Lazarus Group; the US Treasury later traced part of the proceeds through the Tornado Cash mixer.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-barracuda-email-security-gateway-os-command</id>
-    <title type="text">Exploited Barracuda Email Security Gateway OS Command Injection Vulnerability (CVE-2026-151754)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-barracuda-email-security-gateway-os-command/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-151754" title="CISA KEV: CVE-2026-151754" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754" title="NVD: CVE-2026-151754" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-17 · high · confirmed. CISA added CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 17 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-vercel-next-js-improper-authorization</id>
-    <title type="text">Exploited Vercel Next.js Improper Authorization Vulnerability (CVE-2025-29927)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-vercel-next-js-improper-authorization/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-29927" title="CISA KEV: CVE-2025-29927" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927" title="NVD: CVE-2025-29927" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-16 · high · confirmed. CISA added CVE-2025-29927 in Vercel Next.js to its Known Exploited Vulnerabilities catalog on 16 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-exploited-jetbrains-teamcity-authorization-bypass-through</id>
-    <title type="text">Exploited JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-exploited-jetbrains-teamcity-authorization-bypass-through/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136858" title="CISA KEV: CVE-2026-136858" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858" title="NVD: CVE-2026-136858" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-12-10 · high · confirmed. CISA added CVE-2026-136858 in JetBrains TeamCity to its Known Exploited Vulnerabilities catalog on 10 December 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-drupal-core-improper-check-for-unusual-or</id>
-    <title type="text">Exploited Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-drupal-core-improper-check-for-unusual-or/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136716" title="CISA KEV: CVE-2026-136716" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-136716" title="NVD: CVE-2026-136716" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-11-27 · high · confirmed. CISA added CVE-2026-136716 in Drupal Core to its Known Exploited Vulnerabilities catalog on 27 November 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-hewlett-packard-enterprise-hpe-juniper-session</id>
-    <title type="text">Exploited Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command... (CVE-2026-103406)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-hewlett-packard-enterprise-hpe-juniper-session/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-103406" title="CISA KEV: CVE-2026-103406" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-103406" title="NVD: CVE-2026-103406" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-11-25 · high · confirmed. CISA added CVE-2026-103406 in Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router to its Known Exploited Vulnerabilities catalog on 25 November 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-drupal-core-remote-code-execution-vulnerability</id>
-    <title type="text">Exploited Drupal Core Remote Code Execution Vulnerability (CVE-2026-132165)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-drupal-core-remote-code-execution-vulnerability/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-132165" title="CISA KEV: CVE-2026-132165" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-132165" title="NVD: CVE-2026-132165" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-11-24 · high · confirmed. CISA added CVE-2026-132165 in Drupal Core to its Known Exploited Vulnerabilities catalog on 24 November 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-synology-diskstation-manager-dsm-improper-encoding</id>
-    <title type="text">Exploited Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-synology-diskstation-manager-dsm-improper-encoding/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-10441" title="CISA KEV: CVE-2024-10441" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2024-10441" title="NVD: CVE-2024-10441" />
-    <category term="exploited-vulnerability" />
-    <category term="ransomware" />
-    <category term="severity:high" />
-    <summary type="text">2026-11-18 · high · confirmed. CISA added CVE-2024-10441 in Synology DiskStation Manager (DSM) to its Known Exploited Vulnerabilities catalog on 18 November 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-11-exploited-barracuda-networks-email-security-gateway-esg</id>
-    <title type="text">Exploited Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel... (CVE-2026-116606)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-11-exploited-barracuda-networks-email-security-gateway-esg/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-116606" title="CISA KEV: CVE-2026-116606" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-116606" title="NVD: CVE-2026-116606" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-11-10 · high · confirmed. CISA added CVE-2026-116606 in Barracuda Networks Barracuda Email Security Gateway (ESG) to its Known Exploited Vulnerabilities catalog on 10 November 2026, citing evidence of active exploitation.</summary>
-  </entry>
-  <entry>
-    <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-10-exploited-php-group-php-vulnerabilities-cve-2026-109618-cve</id>
-    <title type="text">Exploited PHP Group PHP vulnerabilities (CVE-2026-109618, CVE-2026-109619)</title>
-    <published>2026-12-18T07:02:09Z</published>
-    <updated>2026-12-18T07:02:09Z</updated>
-    <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-10-exploited-php-group-php-vulnerabilities-cve-2026-109618-cve/" type="text/html" />
-    <link rel="related" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-109618" title="CISA KEV: CVE-2026-109618, CVE-2026-109619" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-109618" title="NVD: CVE-2026-109618" />
-    <link rel="related" href="https://nvd.nist.gov/vuln/detail/CVE-2026-109619" title="NVD: CVE-2026-109619" />
-    <link rel="related" href="https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php" title="Critical security issue affecting PHP" />
-    <category term="exploited-vulnerability" />
-    <category term="severity:high" />
-    <summary type="text">2026-10-26 · high · confirmed. CISA added 2 vulnerabilities (CVE-2026-109618, CVE-2026-109619) in PHP Group PHP to its Known Exploited Vulnerabilities catalog on 26 October 2026, citing evidence of active exploitation.</summary>
   </entry>
 </feed>

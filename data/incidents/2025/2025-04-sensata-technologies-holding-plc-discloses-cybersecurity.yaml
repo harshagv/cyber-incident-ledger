@@ -1,0 +1,29 @@
+id: 2025-04-sensata-technologies-holding-plc-discloses-cybersecurity
+title: Sensata Technologies Holding plc discloses cybersecurity incident
+date_disclosed: '2025-04-09'
+date_occurred: null
+date_precision: day
+victims:
+- name: Sensata Technologies Holding plc
+  sector: manufacturing
+  country_iso2: null
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Sensata Technologies Holding plc told the US Securities and Exchange Commission about a cybersecurity
+  incident in a Form 8-K filed on 9 April 2025 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): Sensata Technologies Holding plc'
+  url: https://www.sec.gov/Archives/edgar/data/1477294/000147729425000047/st-20250406.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

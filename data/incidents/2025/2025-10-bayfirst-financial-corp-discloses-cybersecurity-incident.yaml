@@ -1,0 +1,29 @@
+id: 2025-10-bayfirst-financial-corp-discloses-cybersecurity-incident
+title: BayFirst Financial Corp. discloses cybersecurity incident
+date_disclosed: '2025-10-30'
+date_occurred: null
+date_precision: day
+victims:
+- name: BayFirst Financial Corp.
+  sector: finance
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  BayFirst Financial Corp. told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 30 October 2025 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): BayFirst Financial Corp.'
+  url: https://www.sec.gov/Archives/edgar/data/1649739/000164973925000246/bafn-20251028.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

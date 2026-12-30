@@ -1,6 +1,6 @@
-id: 2026-02-wytec-international-inc-discloses-material-cybersecurity
+id: 2025-08-wytec-international-inc-discloses-material-cybersecurity
 title: Wytec International Inc discloses material cybersecurity incident
-date_disclosed: '2026-02-03'
+date_disclosed: '2025-08-29'
 date_occurred: null
 date_precision: day
 victims:
@@ -25,5 +25,10 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): Wytec International Inc'
+  url: https://www.sec.gov/Archives/edgar/data/1560143/000168316825006583/wytec_8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T20:49:47Z'

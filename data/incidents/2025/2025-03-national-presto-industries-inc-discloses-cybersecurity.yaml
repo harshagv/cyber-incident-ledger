@@ -1,0 +1,29 @@
+id: 2025-03-national-presto-industries-inc-discloses-cybersecurity
+title: National Presto Industries Inc discloses cybersecurity incident
+date_disclosed: '2025-03-06'
+date_occurred: null
+date_precision: day
+victims:
+- name: National Presto Industries Inc
+  sector: manufacturing
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  National Presto Industries Inc told the US Securities and Exchange Commission about a cybersecurity
+  incident in a Form 8-K filed on 6 March 2025 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): National Presto Industries Inc'
+  url: https://www.sec.gov/Archives/edgar/data/80172/000143774925006475/npk20250306_8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

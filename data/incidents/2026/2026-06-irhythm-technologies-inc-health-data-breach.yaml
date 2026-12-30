@@ -1,6 +1,6 @@
-id: 2026-10-irhythm-technologies-inc-health-data-breach
+id: 2026-06-irhythm-technologies-inc-health-data-breach
 title: iRhythm Technologies, Inc. health data breach
-date_disclosed: '2026-10-03'
+date_disclosed: '2026-06-15'
 date_occurred: 2026-06
 date_precision: day
 victims:
@@ -32,5 +32,10 @@ sources:
   tier: 2
   kind: breach-dataset
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): iRhythm Holdings, Inc.'
+  url: https://www.sec.gov/Archives/edgar/data/1388658/000138865826000055/irtc-20260610.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T20:49:47Z'

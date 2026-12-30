@@ -1,0 +1,29 @@
+id: 2026-03-trio-tech-international-discloses-cybersecurity-incident
+title: Trio-Tech International discloses cybersecurity incident
+date_disclosed: '2026-03-20'
+date_occurred: null
+date_precision: day
+victims:
+- name: Trio-Tech International
+  sector: manufacturing
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Trio-Tech International told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 20 March 2026 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): Trio-Tech International'
+  url: https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/trt20260320_8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

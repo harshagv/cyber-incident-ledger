@@ -1,6 +1,6 @@
-id: 2026-07-river-financial-corp-discloses-material-cybersecurity
+id: 2026-06-river-financial-corp-discloses-material-cybersecurity
 title: River Financial Corp discloses material cybersecurity incident
-date_disclosed: '2026-07-06'
+date_disclosed: '2026-06-25'
 date_occurred: null
 date_precision: day
 victims:
@@ -44,5 +44,11 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): River Financial Corp'
+  url: >-
+    https://www.sec.gov/Archives/edgar/data/1641601/000119312526282946/ck0001641601-20260619.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T20:49:47Z'

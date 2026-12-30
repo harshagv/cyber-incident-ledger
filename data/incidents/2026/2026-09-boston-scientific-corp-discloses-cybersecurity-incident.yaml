@@ -1,0 +1,29 @@
+id: 2026-09-boston-scientific-corp-discloses-cybersecurity-incident
+title: Boston Scientific Corp discloses cybersecurity incident
+date_disclosed: '2026-09-08'
+date_occurred: null
+date_precision: day
+victims:
+- name: Boston Scientific Corp
+  sector: healthcare
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Boston Scientific Corp told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 8 September 2026 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): Boston Scientific Corp'
+  url: https://www.sec.gov/Archives/edgar/data/885725/000088572526000059/bsx-20260907.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

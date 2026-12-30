@@ -1,6 +1,6 @@
 id: 2026-05-west-pharmaceutical-services-inc-discloses-material
 title: West Pharmaceutical Services Inc discloses material cybersecurity incident
-date_disclosed: '2026-05-20'
+date_disclosed: '2026-05-11'
 date_occurred: null
 date_precision: day
 victims:
@@ -25,5 +25,10 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): West Pharmaceutical Services Inc'
+  url: https://www.sec.gov/Archives/edgar/data/105770/000010577026000068/wst-20260507.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T20:49:47Z'

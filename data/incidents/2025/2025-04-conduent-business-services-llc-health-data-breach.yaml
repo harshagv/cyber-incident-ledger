@@ -1,6 +1,6 @@
-id: 2025-10-conduent-business-services-llc-health-data-breach
+id: 2025-04-conduent-business-services-llc-health-data-breach
 title: Conduent Business Services LLC health data breach
-date_disclosed: '2025-10-08'
+date_disclosed: '2025-04-14'
 date_occurred: 2024-10
 date_precision: day
 victims:
@@ -33,5 +33,10 @@ sources:
   tier: 2
   kind: breach-dataset
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): Conduent Inc'
+  url: https://www.sec.gov/Archives/edgar/data/1677703/000167770325000067/cndt-20250409.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T18:51:39Z'
+last_updated: '2026-12-30T20:49:47Z'

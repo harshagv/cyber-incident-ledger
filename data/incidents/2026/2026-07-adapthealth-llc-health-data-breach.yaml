@@ -1,6 +1,6 @@
-id: 2026-08-adapthealth-llc-health-data-breach
+id: 2026-07-adapthealth-llc-health-data-breach
 title: AdaptHealth, LLC health data breach
-date_disclosed: '2026-08-14'
+date_disclosed: '2026-07-02'
 date_occurred: '2026-06-05'
 date_precision: day
 victims:
@@ -32,5 +32,10 @@ sources:
   tier: 2
   kind: breach-dataset
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): AdaptHealth Corp.'
+  url: https://www.sec.gov/Archives/edgar/data/1725255/000110465926080297/ahco-20260627x8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T20:49:47Z'

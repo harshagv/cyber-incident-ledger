@@ -1,0 +1,34 @@
+id: 2025-08-data-i-o-corp-discloses-cybersecurity-incident
+title: Data I/O Corp discloses cybersecurity incident
+date_disclosed: '2025-08-21'
+date_occurred: null
+date_precision: day
+victims:
+- name: Data I/O Corp
+  sector: manufacturing
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  Data I/O Corp told the US Securities and Exchange Commission about a cybersecurity incident in a Form
+  8-K filed on 21 August 2025 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): Data I/O Corp'
+  url: https://www.sec.gov/Archives/edgar/data/351998/000165495425009925/daio_8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+- name: 'SEC Form 8-K (Item 1.05): Data I/O Corp'
+  url: https://www.sec.gov/Archives/edgar/data/351998/000165495425010613/daio_8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

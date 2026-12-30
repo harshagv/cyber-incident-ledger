@@ -1,0 +1,29 @@
+id: 2026-12-international-bancshares-corp-discloses-cybersecurity
+title: International Bancshares Corp discloses cybersecurity incident
+date_disclosed: '2026-12-08'
+date_occurred: null
+date_precision: day
+victims:
+- name: International Bancshares Corp
+  sector: finance
+  country_iso2: US
+incident_types:
+- other
+threat_actors: []
+cves: []
+records_affected: null
+impact_summary: >-
+  International Bancshares Corp told the US Securities and Exchange Commission about a cybersecurity incident
+  in a Form 8-K filed on 8 December 2026 under Item 1.05, the item for material incidents.
+severity: notable
+status: confirmed
+criteria_met:
+- C7
+sources:
+- name: 'SEC Form 8-K (Item 1.05): International Bancshares Corp'
+  url: https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
+first_seen: '2026-12-30T20:49:47Z'
+last_updated: '2026-12-30T20:49:47Z'

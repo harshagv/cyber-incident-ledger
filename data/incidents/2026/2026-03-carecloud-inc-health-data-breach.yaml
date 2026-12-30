@@ -1,6 +1,6 @@
-id: 2026-07-carecloud-inc-health-data-breach
+id: 2026-03-carecloud-inc-health-data-breach
 title: CareCloud, Inc. health data breach
-date_disclosed: '2026-07-24'
+date_disclosed: '2026-03-27'
 date_occurred: null
 date_precision: day
 victims:
@@ -26,5 +26,10 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'SEC Form 8-K (Item 1.05): CareCloud, Inc.'
+  url: https://www.sec.gov/Archives/edgar/data/1582982/000149315226013239/form8-k.htm
+  tier: 2
+  kind: regulatory-filing
+  retrieved_at: '2026-12-30T20:49:47Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-30T20:49:47Z'
