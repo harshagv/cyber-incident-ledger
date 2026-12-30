@@ -21279,7 +21279,7 @@
    "id": "2026-12-alphabet-inc-google-discloses-cybersecurity-incident",
    "title": "Alphabet Inc. (Google) discloses cybersecurity incident",
    "date_disclosed": "2026-12-29",
-   "date_occurred": null,
+   "date_occurred": "2026-12-24",
    "date_precision": "day",
    "victims": [
     {
@@ -21289,12 +21289,12 @@
     }
    ],
    "incident_types": [
-    "other"
+    "data-breach"
    ],
    "threat_actors": [],
    "cves": [],
    "records_affected": null,
-   "impact_summary": "Alphabet Inc. (Google) told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 29 December 2026 under Item 1.05, the item for material incidents.",
+   "impact_summary": "An attacker exploited a weakness involving an employee credential to enter a Google test environment on 24 and 25 December 2026 and copy code for two Gemini AI models. Google says it found no sign of access to customer or user data and reported the incident to the SEC.",
    "severity": "notable",
    "status": "confirmed",
    "criteria_met": [
@@ -21307,6 +21307,13 @@
      "tier": 2,
      "kind": "regulatory-filing",
      "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "Google: Unauthorized exfiltration from a testing environment",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "tier": 2,
+     "kind": "victim-statement",
+     "retrieved_at": "2026-12-30T22:18:49Z"
     },
     {
      "name": "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -21345,7 +21352,7 @@
     }
    ],
    "first_seen": "2026-12-30T20:49:47Z",
-   "last_updated": "2026-12-30T20:49:47Z"
+   "last_updated": "2026-12-30T22:20:05Z"
   },
   {
    "id": "2026-12-exploited-papercut-papercut-ng-mf-vulnerabilities-cve-2026",

@@ -59,16 +59,16 @@
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-alphabet-inc-google-discloses-cybersecurity-incident</id>
     <title type="text">Alphabet Inc. (Google) discloses cybersecurity incident</title>
     <published>2026-12-30T20:49:47Z</published>
-    <updated>2026-12-30T20:49:47Z</updated>
+    <updated>2026-12-30T22:20:05Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-alphabet-inc-google-discloses-cybersecurity-incident/" type="text/html" />
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm" title="SEC Form 8-K (Item 1.05): Alphabet Inc. (Google)" />
+    <link rel="related" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" title="Google: Unauthorized exfiltration from a testing environment" />
     <link rel="related" href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/" title="BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach" />
     <link rel="related" href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" title="The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack" />
     <link rel="related" href="https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291" title="iTnews report (29 December 2026)" />
-    <link rel="related" href="https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/" title="CyberScoop report (29 December 2026)" />
-    <category term="other" />
+    <category term="data-breach" />
     <category term="severity:notable" />
-    <summary type="text">2026-12-29 · notable · confirmed. Alphabet Inc. (Google) told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 29 December 2026 under Item 1.05, the item for material incidents.</summary>
+    <summary type="text">2026-12-29 · notable · confirmed. An attacker exploited a weakness involving an employee credential to enter a Google test environment on 24 and 25 December 2026 and copy code for two Gemini AI models. Google says it found no sign of access to customer or user data and reported the incident to the SEC.</summary>
   </entry>
   <entry>
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-international-bancshares-corp-discloses-cybersecurity</id>

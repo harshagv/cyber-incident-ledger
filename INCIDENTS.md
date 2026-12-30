@@ -20,8 +20,8 @@ listed is not a finding of fault. See the [disclaimer](https://github.com/harsha
 | Type | Entries |
 |---|---:|
 | exploited-vulnerability | 170 |
-| data-breach | 143 |
-| other | 41 |
+| data-breach | 144 |
+| other | 40 |
 | ransomware | 39 |
 | malware | 34 |
 | supply-chain | 30 |
@@ -1529,9 +1529,9 @@ No new incidents in the most recent run.
 - **2026-12-28** · **Exploited SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-152654)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-152654\
   CISA added CVE-2026-152654 in SonicWall SMA1000 Appliances to its Known Exploited Vulnerabilities catalog on 28 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-152654 "CISA KEV: CVE-2026-152654") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-152654 "NVD: CVE-2026-152654") [3](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html "The Hacker News: SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability")
-- **2026-12-29** · **Alphabet Inc. (Google) discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
-  Alphabet Inc. (Google) told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 29 December 2026 under Item 1.05, the item for material incidents.\
-  Sources: [1](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm "SEC Form 8-K Item 1.05: Alphabet Inc. Google") [2](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/ "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach") [3](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack") [4](https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291 "iTnews report 29 December 2026") [5](https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/ "CyberScoop report 29 December 2026") [6](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html "Security Affairs report 29 December 2026")
+- **2026-12-29** · **Alphabet Inc. (Google) discloses cybersecurity incident** · `data-breach` · severity: **notable** · confirmed\
+  An attacker exploited a weakness involving an employee credential to enter a Google test environment on 24 and 25 December 2026 and copy code for two Gemini AI models. Google says it found no sign of access to customer or user data and reported the incident to the SEC.\
+  Sources: [1](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm "SEC Form 8-K Item 1.05: Alphabet Inc. Google") [2](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ "Google: Unauthorized exfiltration from a testing environment") [3](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/ "BleepingComputer: Google confirms hackers stole Gemini 4 AI model code in breach") [4](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html "The Hacker News: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack") [5](https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291 "iTnews report 29 December 2026") [6](https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/ "CyberScoop report 29 December 2026") [7](https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html "Security Affairs report 29 December 2026")
 - **2026-12-30** · **Exploited PaperCut PaperCut NG/MF vulnerabilities (CVE-2026-160616, CVE-2026-94182)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2026-160616, CVE-2026-94182\
   CISA added 2 vulnerabilities (CVE-2026-160616, CVE-2026-94182) in PaperCut PaperCut NG/MF to its Known Exploited Vulnerabilities catalog on 30 December 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160616 "CISA KEV: CVE-2026-160616, CVE-2026-94182") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-160616 "NVD: CVE-2026-160616") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-94182 "NVD: CVE-2026-94182")
