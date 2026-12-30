@@ -19,6 +19,7 @@ sources that support it. The data is open (CC BY 4.0) and updates itself from of
 | `data/incidents.json` | All entries in one JSON file, with licence information. Generated. |
 | `INCIDENTS.md`, `feed.xml` | Human-readable ledger and Atom feed. Generated. |
 | `data/seed/landmarks.yaml` | Hand-curated landmark incidents (criterion C8). |
+| `data/moved_incidents.json` | The old address of every entry that moved to another month. The site forwards each one to the current page. |
 | `data/merge_log.jsonl` | Every create, merge, upgrade and correction the pipeline made, and why. |
 | `data/run_report.json`, `data/source_health.json` | What the last run found, and the state of each source. |
 | `data/news_pending.json` | News reports that match no entry yet, held for up to 14 days in case an official source creates one (link and derived facts only, never article text). |
@@ -172,6 +173,8 @@ Found a mistake, a dead link or a missing source? Corrections are welcome as pul
 2. Edit the YAML. **Every changed fact needs a source**: add it to `sources` with its `url`,
    `title`, `publisher`, `tier`, `kind` and `retrieved_at`. Keep the summary at most 50 words, in
    your own words.
+   If you change the month in `date_disclosed`, the `id` and the file name must change with it. Add
+   the old id and the new one to `data/moved_incidents.json`, so that links to the entry still work.
 3. Run `python -m pipeline.validate` and `python -m pipeline.render`, and commit the regenerated
    files with your change. CI checks that they match.
 4. Open a pull request saying what was wrong and how the new source shows it.

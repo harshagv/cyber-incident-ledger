@@ -1,0 +1,28 @@
+---
+// The old address of an entry that moved to another month: forwards to its page.
+// GitHub Pages cannot send a redirect status, so the page itself does it.
+import Base from "../../layouts/Base.astro";
+import { incidents, moved, type Incident } from "../../lib/data";
+
+export function getStaticPaths() {
+  const byId = new Map(incidents.map((inc) => [inc.id, inc]));
+  return Object.entries(moved).map(([old, id]) => {
+    const inc = byId.get(id);
+    if (!inc) throw new Error(`data/moved_incidents.json: there is no entry ${id}`);
+    return { params: { moved: old }, props: { inc } };
+  });
+}
+
+interface Props { inc: Incident }
+const { inc } = Astro.props;
+const href = `/incidents/${inc.id}/`;
+---
+<Base title={inc.title} description={inc.impact_summary} forwardTo={href}>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>This entry has moved</h1>
+      <p class="lede">An earlier disclosure date was found, so the entry has a new address.</p>
+      <p><a class="btn btn-primary" href={href}>{inc.title}</a></p>
+    </header>
+  </div>
+</Base>

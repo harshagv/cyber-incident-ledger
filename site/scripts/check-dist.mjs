@@ -1,6 +1,6 @@
 // Fail the build if any page breaks the Content Security Policy's assumptions (no inline scripts,
-// no inline styles, no style attributes, nothing loaded off-site), or links to a page, file or
-// #anchor on this site that does not exist.
+// no inline styles, no style attributes, nothing loaded off-site), links to a page, file or
+// #anchor on this site that does not exist, or if an old incident address does not forward.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 
@@ -55,12 +55,22 @@ for (const file of pages) {
     if (!idsOf(file).has(decodeURIComponent(m[1]))) problems.push(`${rel}: missing anchor #${m[1]}`);
   }
 }
+// every incident address that changed must lead straight to the entry's own page
+const movedFile = new URL("../../data/moved_incidents.json", import.meta.url);
+const moved = Object.entries(JSON.parse(readFileSync(movedFile, "utf8")).moved);
+const forwards = (html) => /<meta http-equiv="refresh" content="0;url=([^"]+)"/.exec(html)?.[1];
+for (const [old, id] of moved) {
+  const [from, to] = [old, id].map((i) => join(dist, "incidents", i, "index.html"));
+  if (!existsSync(from) || forwards(readFileSync(from, "utf8")) !== `/incidents/${id}/`)
+    problems.push(`incidents/${old}: does not forward to /incidents/${id}/`);
+  if (!existsSync(to) || forwards(readFileSync(to, "utf8"))) problems.push(`incidents/${id}: not an entry's page`);
+}
 if (problems.length) {
   console.error(problems.slice(0, 40).join("\n"));
   console.error(`${problems.length} problem(s)`);
   process.exit(1);
 }
 console.log(
-  `dist check: ${pages.length} pages, ${internalLinks} internal links resolve; ` +
+  `dist check: ${pages.length} pages, ${internalLinks} internal links resolve, ${moved.length} old addresses forward; ` +
     "no inline scripts or styles, no off-site resources, CSP on every page",
 );

@@ -9,8 +9,10 @@ import { meta } from "../lib/data";
 interface Props {
   title: string;
   description?: string;
+  /** Send the reader to this address at once: the page has moved there. */
+  forwardTo?: string;
 }
-const { title, description = "A curated, sourced ledger of major cybersecurity incidents, from the Morris Worm to today." } = Astro.props;
+const { title, description = "A curated, sourced ledger of major cybersecurity incidents, from the Morris Worm to today.", forwardTo } = Astro.props;
 const fullTitle = title === "Cyber Incident Ledger" ? title : `${title} · Cyber Incident Ledger`;
 const repo = "https://github.com/harshagv/cyber-incident-ledger";
 
@@ -38,7 +40,7 @@ const nav = [
 ];
 const path = Astro.url.pathname;
 const current = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
-const canonical = new URL(path, Astro.site);
+const canonical = new URL(forwardTo ?? path, Astro.site);
 const updated = new Date(meta.generatedAt);
 const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: "UTC" }) + " UTC";
 ---
@@ -47,6 +49,7 @@ const updatedText = updated.toLocaleString("en-GB", { dateStyle: "medium", timeS
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="Content-Security-Policy" content={csp} />
+    {forwardTo && <meta http-equiv="refresh" content={`0;url=${forwardTo}`} />}
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />

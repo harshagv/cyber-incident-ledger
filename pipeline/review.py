@@ -177,8 +177,13 @@ def load_decisions(path: Path) -> dict[str, dict]:
     return out
 
 
-def decision_problems(path: Path, entries: dict[str, dict]) -> list[str]:
-    """What is wrong with the decisions file, for python -m pipeline.validate."""
+def decision_problems(
+    path: Path, entries: dict[str, dict], old_ids: dict[str, str] | None = None
+) -> list[str]:
+    """What is wrong with the decisions file, for python -m pipeline.validate.
+
+    old_ids lets a decision name an entry by an id it had before it moved.
+    """
     try:
         decisions = load_decisions(path)
     except (ValueError, yaml.YAMLError) as exc:
@@ -189,7 +194,7 @@ def decision_problems(path: Path, entries: dict[str, dict]) -> list[str]:
             problems.append(f"{d['id']}: checked_on is in the future")
         if d["decision"] != "added":
             continue
-        inc = entries.get(d["entry"])
+        inc = entries.get((old_ids or {}).get(d["entry"], d["entry"]))
         if inc is None:
             problems.append(f"{d['id']}: there is no entry {d['entry']}")
         elif d["official_url"] not in {

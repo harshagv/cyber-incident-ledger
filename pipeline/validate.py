@@ -27,7 +27,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 from collectors.base import safe_url
 
-from . import criteria, review, scoring, store
+from . import criteria, moved, review, scoring, store
 from .normalise import name_variants
 
 SCHEMA_PATH = store.ROOT / "schema" / "incident.schema.json"
@@ -185,7 +185,9 @@ def validate_all(root: Path = store.INCIDENTS) -> dict[str, list[str]]:
             loaded[inc["id"]] = (inc, key)
         if errs:
             problems[key] = errs
-    for eid, errs in duplicates([inc for inc, _ in loaded.values()], reviewed_distinct()).items():
+    old_ids = moved.load(root.parent / moved.MOVED)
+    distinct = {frozenset(old_ids.get(i, i) for i in pair) for pair in reviewed_distinct()}
+    for eid, errs in duplicates([inc for inc, _ in loaded.values()], distinct).items():
         problems.setdefault(loaded[eid][1], []).extend(errs)
     return problems
 
@@ -200,7 +202,12 @@ def main(argv: list[str]) -> int:
         count = len(argv)
     else:
         problems = validate_all()
-        errs = review.decision_problems(store.DATA / review.DECISIONS, store.load_all())
+        entries = store.load_all()
+        old_ids = moved.load(store.DATA / moved.MOVED)
+        errs = moved.problems(old_ids, entries)
+        if errs:
+            problems[f"data/{moved.MOVED}"] = errs
+        errs = review.decision_problems(store.DATA / review.DECISIONS, entries, old_ids)
         if errs:
             problems[f"data/{review.DECISIONS}"] = errs
         count = len(list(store.INCIDENTS.glob("*/*.yaml")))

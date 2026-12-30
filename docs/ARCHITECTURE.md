@@ -103,6 +103,10 @@ Victim names are normalised by folding to ASCII and lower case, removing punctua
 
 **Merging** adds new sources (at most 30 per entry, at most 5 of them news), keeps the earliest disclosure date (except for curated landmark entries), fills empty fields, unions CVEs, victims, products, actors and types, and upgrades `alleged → confirmed` when a confirming record arrives. It never downgrades and never changes a `disputed` entry. News adds links only: it never sets a figure or a date, and its wording never earns an entry a criterion. When the disclosure date moves to another month the entry id is renamed to match. Every create, merge, upgrade and rename is appended to `data/merge_log.jsonl`.
 
+### Entries that move
+
+An entry's id starts with its disclosure month and is its address on the site. When a merge finds an earlier month, the entry gets a new id, and the run records the old one in `data/moved_incidents.json` (`pipeline/moved.py`). The site builds a page at every old address that forwards to the entry at once, or shows a link where forwarding is turned off. If an entry moves twice, both old addresses lead straight to the current one. No other incident is ever given an old id.
+
 ### Dataset checks before publication
 
 The pipeline's merge rules decide what happens to new records. `python -m pipeline.validate` then checks the whole dataset, and CI and the update workflow refuse to publish if it reports anything:
@@ -110,6 +114,7 @@ The pipeline's merge rules decide what happens to new records. `python -m pipeli
 - every entry against the JSON schema, plus rules the schema cannot express: the id matches the disclosure month, no future dates, `date_occurred` is not after `date_disclosed`, `first_seen` is not after `last_updated`, sources are unique, use safe URLs and are not third-party trackers (`config/tracker_sites.yaml`), at least one source is official (not news or a leak-site tracker), the severity matches the computed score, and the criteria are consistent;
 - no two files share an id;
 - every decision in `data/review_decisions.yaml` is complete, and an `added` one names a real entry that cites its official source;
+- every old id in `data/moved_incidents.json` leads to a real entry, and no entry has that id;
 - **possible duplicates across files**: the same normalised title and date; the same set of CVEs and an overlapping incident type within 30 days; or a matching victim name variant and an overlapping incident type within 30 days.
 
 When a flagged pair really is two incidents (for example, a second, separate breach at the same company), add it to `data/distinct_incidents.yaml` with the reason, and the check stops reporting it. Entries that share a CVE but are years apart, such as a worm and a later KEV listing of the flaw it used, are not flagged.
@@ -147,6 +152,7 @@ A green run does not prove that discovery worked, so `pipeline/metrics.py` marks
 | File | Content |
 |------|---------|
 | `data/incidents/YYYY/<id>.yaml` | one file per incident |
+| `data/moved_incidents.json` | old id → current id of every entry that moved |
 | `data/merge_log.jsonl` | append-only log of creates, merges, upgrades, renames |
 | `data/source_health.json` | per-source status, error, item counts, bytes and timing, plus how many runs in a row each has failed and when it last worked |
 | `data/run_report.json` | created and updated ids, per-source counts, exclusions with reasons, news that joined an entry late, the leads to check, the run's metrics, and the commit message |

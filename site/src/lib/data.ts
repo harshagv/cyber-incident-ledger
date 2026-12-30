@@ -1,5 +1,6 @@
 // Build-time access to the dataset. Nothing here ships to the browser.
 import dataset from "../../../data/incidents.json";
+import movedFile from "../../../data/moved_incidents.json";
 
 export type Victim = { name: string; sector: string; country_iso2: string | null };
 export type Actor = { name: string; aliases: string[]; attribution_source_url: string; confidence: string };
@@ -49,6 +50,9 @@ export const meta = {
 export const incidents: Incident[] = (dataset.incidents as Incident[])
   .slice()
   .sort((a, b) => a.date_disclosed.localeCompare(b.date_disclosed) || a.id.localeCompare(b.id));
+
+/** Old incident ids and where each entry is now. */
+export const moved: Record<string, string> = movedFile.moved;
 
 const MONTHS = [
   "January", "February", "March", "April", "May", "June",

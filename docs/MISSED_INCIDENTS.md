@@ -84,7 +84,8 @@ filings come back.
 On a copy of the dataset the corrected search adds 23 entries and improves 11. The 36 originals are
 not 36 entries because several describe an incident already listed: an amended filing, a second
 filing by the same company, or its later report to the US health regulator. A second run changes
-nothing. Nine existing entries move to the month of the original filing, so their addresses change.
+nothing. Nine existing entries move to the month of the original filing. Their old addresses forward to
+the new ones ([how it works](ARCHITECTURE.md#entries-that-move)).
 
 The same run listed leads that were not organisations ("Navidad", "Große Welle"), put Google in India
 because of one headline, and linked to a forum that trades in leaked music. New rules cover each of

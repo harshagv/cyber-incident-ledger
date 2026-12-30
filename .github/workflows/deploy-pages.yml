@@ -6,6 +6,7 @@ on:
     paths:
       - "site/**"
       - "data/incidents.json"
+      - "data/moved_incidents.json"
       - "INCIDENTS.md"
       - "feed.xml"
       - "CNAME"

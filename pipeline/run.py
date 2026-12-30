@@ -39,6 +39,7 @@ from . import (
     gate,
     llm_summary,
     metrics,
+    moved,
     rejections,
     review,
     scoring,
@@ -122,10 +123,19 @@ def _exclude(out: Outcome, rec: Record, reason: str) -> None:
 
 
 def process(
-    existing: dict[str, dict], records: list[Record], now: datetime, merge_log: MergeLog
+    existing: dict[str, dict],
+    records: list[Record],
+    now: datetime,
+    merge_log: MergeLog,
+    old_ids: dict[str, str] | None = None,
 ) -> tuple[dict[str, dict], Outcome]:
-    """Fold records into the existing entries. Returns (entries, outcome)."""
+    """Fold records into the existing entries. Returns (entries, outcome).
+
+    old_ids are the ids that entries once had. No other entry may take one, or links to the old
+    address would open the wrong incident.
+    """
     entries = dict(existing)
+    old_ids = old_ids or {}
     index = Index(entries)
     out = Outcome()
     signals: dict[str, dict] = defaultdict(dict)
@@ -164,7 +174,7 @@ def process(
 
     def do_create(rec: Record, met: set[str]) -> None:
         inc = rec.incident
-        inc["id"] = make_id(inc["date_disclosed"], inc["title"], set(entries))
+        inc["id"] = make_id(inc["date_disclosed"], inc["title"], set(entries) | set(old_ids))
         inc["criteria_met"] = sorted(met)
         entries[inc["id"]] = inc
         index.add(inc)
@@ -242,7 +252,8 @@ def process(
         if not inc.get("severity_override_reason"):
             inc["severity"] = scoring.severity(inc)
         if inc["id"][:7] != inc["date_disclosed"][:7]:
-            new_id = make_id(inc["date_disclosed"], inc["title"], set(entries) - {eid})
+            others = {old for old, current in old_ids.items() if current != eid}  # it may move back
+            new_id = make_id(inc["date_disclosed"], inc["title"], (set(entries) - {eid}) | others)
             merge_log.write("rename", eid, to=new_id)
             out.renamed[eid] = new_id
             inc["id"] = new_id
@@ -490,7 +501,8 @@ def main(argv: list[str] | None = None) -> int:
     carried = load_pending(args.data / NEWS_PENDING, now, known_urls | {c.url for c in fresh})
     cands = fresh + carried
     records = build_records(run, now, set(existing), cands)
-    entries, out = process(existing, records, now, merge_log)
+    old_ids = moved.load(args.data / moved.MOVED)
+    entries, out = process(existing, records, now, merge_log, old_ids)
     pending = held_news(cands, records, now)
     fold_seed(out, entries, seed_created, seed_updated, now)
     llm = {}
@@ -559,6 +571,7 @@ def main(argv: list[str] | None = None) -> int:
         store.remove(old, incidents_dir)
     for eid in set(out.created) | set(out.updated):
         store.write(entries[eid], incidents_dir)
+    moved.write(args.data / moved.MOVED, moved.update(old_ids, out.renamed, entries))
     merge_log.flush()
     store.write_json(
         args.data / "source_health.json", health(run, now, previous_health, partial=bool(args.only))

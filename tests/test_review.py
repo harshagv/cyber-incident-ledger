@@ -7,7 +7,7 @@ import pytest
 
 from collectors.base import Candidate
 from collectors.runner import RunOutput
-from pipeline import review, run, store
+from pipeline import moved, review, run, store
 from pipeline.dedupe import MergeLog
 
 NOW = datetime(2026, 12, 22, 9, tzinfo=UTC)
@@ -203,7 +203,8 @@ def test_command_records_a_decision_and_keeps_the_file_comments(tmp_path, capsys
 
 
 def test_the_repository_decisions_are_valid():
-    assert review.decision_problems(store.DATA / review.DECISIONS, store.load_all()) == []
+    old_ids = moved.load(store.DATA / moved.MOVED)
+    assert review.decision_problems(store.DATA / review.DECISIONS, store.load_all(), old_ids) == []
 
 
 def test_listing_never_creates_an_entry():
