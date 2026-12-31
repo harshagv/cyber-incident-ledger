@@ -1,6 +1,6 @@
 {
  "title": "Cyber Incident Ledger",
- "generated_at": "2026-12-30T21:51:20Z",
+ "generated_at": "2026-12-31T20:24:43Z",
  "count": 405,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
@@ -2198,7 +2198,7 @@
      "cvss_version": "3.1",
      "kev": false,
      "epss": 0.909,
-     "epss_percentile": 0.99809
+     "epss_percentile": 0.9981
     }
    ],
    "records_affected": null,
@@ -2241,7 +2241,7 @@
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-26T22:53:26Z"
+   "last_updated": "2026-12-31T20:24:43Z"
   },
   {
    "id": "2024-05-ticketmaster-customer-data-theft",
@@ -10896,7 +10896,7 @@
    "id": "2026-03-navia-benefit-solutions-inc-health-data-breach",
    "title": "Navia Benefit Solutions, Inc. health data breach",
    "date_disclosed": "2026-03-18",
-   "date_occurred": null,
+   "date_occurred": "2025-12-22",
    "date_precision": "day",
    "victims": [
     {
@@ -10925,10 +10925,17 @@
      "tier": 2,
      "kind": "regulatory-filing",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "VCDB incident 3d11b799: Navia Benefit Solutions",
+     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/3D11B799-2787-4C0D-9077-2E41C80A9B60.json",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-31T20:24:43Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-31T20:24:43Z"
   },
   {
    "id": "2026-03-exploited-cisco-secure-firewall-management-center-fmc",
@@ -11162,7 +11169,7 @@
    "id": "2026-03-carecloud-inc-health-data-breach",
    "title": "CareCloud, Inc. health data breach",
    "date_disclosed": "2026-03-27",
-   "date_occurred": null,
+   "date_occurred": "2026-03-10",
    "date_precision": "day",
    "victims": [
     {
@@ -11198,10 +11205,17 @@
      "tier": 2,
      "kind": "regulatory-filing",
      "retrieved_at": "2026-12-30T20:49:47Z"
+    },
+    {
+     "name": "VCDB incident 0ff45c7e: CareCloud",
+     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/0FF45C7E-6A29-4C4C-A54E-49DC78C69B13.json",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-31T20:24:43Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-30T20:49:47Z"
+   "last_updated": "2026-12-31T20:24:43Z"
   },
   {
    "id": "2026-03-exploited-f5-big-ip-stack-based-buffer-overflow",
@@ -13242,7 +13256,7 @@
    "id": "2026-06-xsolis-inc-health-data-breach",
    "title": "Xsolis, Inc. health data breach",
    "date_disclosed": "2026-06-05",
-   "date_occurred": null,
+   "date_occurred": "2026-01-20",
    "date_precision": "day",
    "victims": [
     {
@@ -13271,10 +13285,17 @@
      "tier": 2,
      "kind": "regulatory-filing",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "VCDB incident 8ea71793: Xsolis",
+     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/8EA71793-3BFE-4B19-BBA9-87CAAC684AFC.json",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-31T20:24:43Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-31T20:24:43Z"
   },
   {
    "id": "2026-06-exploited-check-point-security-gateway-improper",
@@ -15079,7 +15100,7 @@
    "id": "2026-07-aesto-llc-health-data-breach",
    "title": "Aesto, LLC health data breach",
    "date_disclosed": "2026-07-31",
-   "date_occurred": null,
+   "date_occurred": "2025-12-02",
    "date_precision": "day",
    "victims": [
     {
@@ -15108,10 +15129,17 @@
      "tier": 2,
      "kind": "regulatory-filing",
      "retrieved_at": "2026-12-17T16:55:09Z"
+    },
+    {
+     "name": "VCDB incident 4b0e85ac: Aesto Health (Aesto, LLC)",
+     "url": "https://github.com/vz-risk/VCDB/blob/master/data/json/validated/4B0E85AC-52A5-471F-8BF7-E2FBC2481EAB.json",
+     "tier": 2,
+     "kind": "breach-dataset",
+     "retrieved_at": "2026-12-31T20:24:43Z"
     }
    ],
    "first_seen": "2026-12-17T16:55:09Z",
-   "last_updated": "2026-12-17T16:55:09Z"
+   "last_updated": "2026-12-31T20:24:43Z"
   },
   {
    "id": "2026-07-amgen-inc-discloses-cybersecurity-incident",

@@ -1,6 +1,6 @@
 {
   "disclaimer": "Unverified leads for editors, not findings. Being listed does not mean that an organisation had an incident, was at fault or disclosed anything. Each item is a link to a news report and facts derived from it automatically, which may be wrong. Nothing here is part of the ledger until an official source confirms it.",
-  "generated_at": "2026-12-30T21:51:20Z",
+  "generated_at": "2026-12-31T20:24:43Z",
   "kept_days": 60,
   "items": [
     {
@@ -269,6 +269,170 @@
           "outlet": "Australian Cyber Security Magazine",
           "date": "2026-12-11",
           "url": "https://australiancybersecuritymagazine.com.au/attorney-generals-department-confirms-cyber-breach-of-family-dispute-resolution-register/"
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "anthropic",
+      "organisation": "Anthropic",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-31",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "anthropic-also-faced",
+      "organisation": "Anthropic Also Faced",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-31",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "brunello-cucinelli",
+      "organisation": "Brunello Cucinelli",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": "IT",
+      "check": [],
+      "reasons": [],
+      "how": [
+        "data theft"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Record (Recorded Future News)",
+          "date": "2026-12-31",
+          "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": "IT"
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "franse",
+      "organisation": "Franse",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-31",
+          "url": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+gestolen%27?channel=rss",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "zerotier",
+      "organisation": "ZeroTier",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "unauthorised access"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-31",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "confirmed by the organisation, according to a report",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "zoho",
+      "organisation": "Zoho",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "credential attack",
+        "data theft",
+        "social engineering"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "BleepingComputer",
+          "date": "2026-12-31",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null
+        },
+        {
+          "outlet": "The Hacker News",
+          "date": "2026-12-31",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+          "origin": "the organisation's own statement",
+          "records_claimed": null,
+          "country": null
         }
       ],
       "verification": "confirmed by the organisation, according to a report",
@@ -1330,6 +1494,152 @@
       "figures_differ": false
     },
     {
+      "id": "artex",
+      "organisation": "ARTEX",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [
+        "precautionary shutdown"
+      ],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "DataBreaches.net",
+          "date": "2026-12-31",
+          "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "fujifilm",
+      "organisation": "Fujifilm",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Escudo Digital (Spanish)",
+          "date": "2026-12-31",
+          "url": "https://www.escudodigital.com/ciberseguridad/climax-inc-reclama-un-ciberataque-a-fujifilm-y-amenaza-con-publicar-175-gb-de-informacion-robada.html",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "goudwisselkantoor",
+      "organisation": "Goudwisselkantoor",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-31",
+          "url": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten?channel=rss",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "maxima",
+      "organisation": "Máxima",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Escudo Digital (Spanish)",
+          "date": "2026-12-31",
+          "url": "https://www.escudodigital.com/vigilancia/maxima-alerta-en-el-sector-de-la-videovigilancia-una-brecha-de-seguridad-en-visiotech-compromete-datos-de-clientes.html",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "ns",
+      "organisation": "NS",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-31",
+          "url": "https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek?channel=rss",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
+      "id": "odido",
+      "organisation": "Odido",
+      "first_reported": "2026-12-31",
+      "last_reported": "2026-12-31",
+      "country": null,
+      "check": [],
+      "reasons": [],
+      "how": [],
+      "official_pages": [],
+      "reports": [
+        {
+          "outlet": "Security.NL (Dutch)",
+          "date": "2026-12-31",
+          "url": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
+          "origin": "not stated",
+          "records_claimed": null,
+          "country": null
+        }
+      ],
+      "verification": "reported",
+      "separate_origins": 1,
+      "figures_differ": false
+    },
+    {
       "id": "alberta",
       "organisation": "Alberta",
       "first_reported": "2026-12-30",
@@ -1341,12 +1651,12 @@
       "official_pages": [],
       "reports": [
         {
-          "outlet": "bnnbloomberg.ca",
-          "date": "2026-12-30",
-          "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/30/alberta-says-half-of-platforms-taken-offline-for-security-upgrades-are-running-again/",
           "origin": "not stated",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "bnnbloomberg.ca",
+          "date": "2026-12-30",
+          "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/30/alberta-says-half-of-platforms-taken-offline-for-security-upgrades-are-running-again/"
         }
       ],
       "verification": "reported",
@@ -1565,12 +1875,12 @@
       "official_pages": [],
       "reports": [
         {
-          "outlet": "ibtimes.co.in",
-          "date": "2026-12-30",
-          "url": "https://www.ibtimes.co.in/jio-payments-bank-reports-cyber-incident-involving-third-party-vendor-system-909632",
           "origin": "not stated",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "ibtimes.co.in",
+          "date": "2026-12-30",
+          "url": "https://www.ibtimes.co.in/jio-payments-bank-reports-cyber-incident-involving-third-party-vendor-system-909632"
         }
       ],
       "verification": "reported",
@@ -1639,12 +1949,12 @@
       "official_pages": [],
       "reports": [
         {
-          "outlet": "watson.ch",
-          "date": "2026-12-30",
-          "url": "https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen",
           "origin": "not stated",
           "records_claimed": null,
-          "country": null
+          "country": null,
+          "outlet": "watson.ch",
+          "date": "2026-12-30",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen"
         }
       ],
       "verification": "reported",

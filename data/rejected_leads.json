@@ -1,16 +1,133 @@
 {
   "note": "Reports the pipeline turned away, with the reason, so that a missed incident can be traced. Unverified, chosen automatically and often not incidents at all. Not findings about anyone.",
-  "generated_at": "2026-12-30T21:51:20Z",
+  "generated_at": "2026-12-31T20:24:43Z",
   "kept_days": 14,
   "reasons": {
-    "no organisation recognised in the headline": 241,
-    "meets no inclusion criterion": 28,
-    "the headline describes no incident": 25,
+    "no organisation recognised in the headline": 253,
+    "the headline describes no incident": 22,
+    "meets no inclusion criterion": 20,
     "corroborating item with no matching entry": 3,
     "an editor turned it down (data/review_decisions.yaml)": 1
   },
   "not_shown": 0,
   "items": [
+    {
+      "source": "itnews",
+      "outlet": "iTnews",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298"
+    },
+    {
+      "source": "escudo_digital",
+      "outlet": "Escudo Digital (Spanish)",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.escudodigital.com/opinion/oleada-de-ciberataques-contra-espana-es-culpa-de-los-diputados.html"
+    },
+    {
+      "source": "escudo_digital",
+      "outlet": "Escudo Digital (Spanish)",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.escudodigital.com/ciberseguridad/un-ciberataque-expone-los-pedidos-intimos-de-clientes-de-la-tienda-erotica-platanomelon.html"
+    },
+    {
+      "source": "escudo_digital",
+      "outlet": "Escudo Digital (Spanish)",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.escudodigital.com/ciberseguridad/los-hackers-se-ceban-con-milanuncios-dos-ataques-este-mes-de-diciembre.html"
+    },
+    {
+      "source": "cisa_kev",
+      "date": "2026-12-31",
+      "stage": "criteria",
+      "reason": "meets no inclusion criterion",
+      "headline": "Exploited Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-160777)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160777"
+    },
+    {
+      "source": "the_record",
+      "outlet": "The Record (Recorded Future News)",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "headline": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack"
+    },
+    {
+      "source": "the_record",
+      "outlet": "The Record (Recorded Future News)",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "headline": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "url": "https://therecord.media/france-cyberattacks-website-offline"
+    },
+    {
+      "source": "the_record",
+      "outlet": "The Record (Recorded Future News)",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "headline": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+      "source": "the_hacker_news",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "the headline describes no incident",
+      "headline": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+      "source": "the_hacker_news",
+      "outlet": "The Hacker News",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "headline": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    },
+    {
+      "source": "next_ink",
+      "outlet": "Next (French)",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/"
+    },
+    {
+      "source": "next_ink",
+      "outlet": "Next (French)",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+    },
+    {
+      "source": "databreaches_net",
+      "outlet": "DataBreaches.net",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "headline": "France prosecutors say suspect same hacker behind holiday cyberattacks",
+      "url": "https://databreaches.net/2026/12/31/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/"
+    },
+    {
+      "source": "databreaches_net",
+      "outlet": "DataBreaches.net",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://databreaches.net/2026/12/31/attorney-general-james-secures-1-2-million-from-powerschool-after-2024-data-breach/"
+    },
     {
       "source": "gdelt",
       "outlet": "zoomsud.it",
@@ -148,6 +265,14 @@
       "url": "https://www.terra.com.br/noticias/mundo/europa/site-da-assembleia-nacional-da-franca-fica-fora-do-ar-apos-sofrer-ciberataque,7be5db6a41372afbaa57b310e41a0faaob3zz7gy.html"
     },
     {
+      "source": "techtimes.com",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "Finance Software",
+      "url": "https://www.techtimes.com/articles/333164/20261230/china-police-warn-ai-assisted-hackers-broke-finance-software-stole-company-accounts.htm"
+    },
+    {
       "source": "gdelt",
       "outlet": "techradar.com",
       "date": "2026-12-30",
@@ -234,22 +359,6 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://www.sondakika.com/guncel/haber-fransa-basbakani-lecornu-siber-saldiri-dalgasini-20576573/"
-    },
-    {
-      "source": "enca.com",
-      "date": "2026-12-30",
-      "stage": "review",
-      "reason": "no organisation recognised in the headline",
-      "organisation": "FBI",
-      "url": "https://www.enca.com/news/google-and-fbi-investigate-cyberattack"
-    },
-    {
-      "source": "techtimes.com",
-      "date": "2026-12-30",
-      "stage": "review",
-      "reason": "no organisation recognised in the headline",
-      "organisation": "Finance Software",
-      "url": "https://www.techtimes.com/articles/333164/20261230/china-police-warn-ai-assisted-hackers-broke-finance-software-stole-company-accounts.htm"
     },
     {
       "source": "sn.at",
@@ -676,6 +785,14 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://www.epochtimes.de/politik/ausland/hacker-erbeuten-codes-von-zwei-ki-modellen-von-google-2-a5701991.html"
+    },
+    {
+      "source": "enca.com",
+      "date": "2026-12-30",
+      "stage": "review",
+      "reason": "no organisation recognised in the headline",
+      "organisation": "FBI",
+      "url": "https://www.enca.com/news/google-and-fbi-investigate-cyberattack"
     },
     {
       "source": "gdelt",
@@ -2322,112 +2439,6 @@
       "reason": "the headline describes no incident",
       "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
       "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
-    },
-    {
-      "source": "dark_reading",
-      "date": "2026-12-16",
-      "stage": "extraction",
-      "reason": "the headline describes no incident",
-      "organisation": "Israeli Security Ecosystem",
-      "headline": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
-    },
-    {
-      "source": "dark_reading",
-      "date": "2026-12-16",
-      "stage": "extraction",
-      "reason": "the headline describes no incident",
-      "organisation": "Israelis",
-      "headline": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-86934)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-86934"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability (CVE-2026-41225)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-41225"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Adobe Experience Manager Server-Side Request Forgery Vulnerability (CVE-2025-54249)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-54249"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited ADOdb SQL Injection Vulnerability (CVE-2025-46337)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-46337"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Grafana Cross-Site Scripting and Open Redirect Vulnerability (CVE-2025-4123)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-4123"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Argo Project Argo CD Improper Authentication Vulnerability (CVE-2024-37152)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-37152"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Liferay Portal and DXP vulnerabilities (CVE-2024-25608, CVE-2025-4388, CVE-2025-4576)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-25608"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Apache Tomcat Improper Input Validation Vulnerability (CVE-2023-45648)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2023-45648"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-16",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Apple Multiple Products vulnerabilities (CVE-2022-26771, CVE-2022-32793)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2022-26771"
-    },
-    {
-      "source": "the_hacker_news",
-      "date": "2026-12-16",
-      "stage": "extraction",
-      "reason": "the headline describes no incident",
-      "headline": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-    },
-    {
-      "source": "the_hacker_news",
-      "date": "2026-12-16",
-      "stage": "extraction",
-      "reason": "the headline describes no incident",
-      "headline": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
     }
   ]
 }

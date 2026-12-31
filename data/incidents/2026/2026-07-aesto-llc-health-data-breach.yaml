@@ -1,7 +1,7 @@
 id: 2026-07-aesto-llc-health-data-breach
 title: Aesto, LLC health data breach
 date_disclosed: '2026-07-31'
-date_occurred: null
+date_occurred: '2025-12-02'
 date_precision: day
 victims:
 - name: Aesto, LLC
@@ -26,5 +26,11 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 4b0e85ac: Aesto Health (Aesto, LLC)'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/4B0E85AC-52A5-471F-8BF7-E2FBC2481EAB.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-31T20:24:43Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-31T20:24:43Z'

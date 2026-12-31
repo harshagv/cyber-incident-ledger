@@ -350,6 +350,88 @@
         "gdelt: search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
         "gdelt: search 'incidents' stopped early: nothing read before 30 Dec 18:00 UTC"
       ]
+    },
+    {
+      "at": "2026-12-31T20:24:43Z",
+      "status": "partial",
+      "only_some_sources": false,
+      "hours_since_last_run": 22.6,
+      "duration_seconds": 457.1,
+      "sources_ok": 34,
+      "sources_failed": [
+        "gdelt"
+      ],
+      "sources_skipped": [],
+      "sources_incomplete": [],
+      "requests": 91,
+      "retries": 10,
+      "items_read": 19800,
+      "items_by_source": {
+        "cert_eu": 20,
+        "cisa_kev": 1883,
+        "enisa": 2734,
+        "epss": 685,
+        "fbi_ic3": 123,
+        "github_advisories": 50,
+        "jpcert": 6,
+        "mitre_attack": 2,
+        "ncsc_uk": 40,
+        "nvd": 642,
+        "osv": 25,
+        "hhs_ocr": 682,
+        "hibp": 1068,
+        "sec_edgar": 59,
+        "vcdb": 11381,
+        "aus_cyber_security_magazine": 20,
+        "bleepingcomputer": 15,
+        "convergencia_digital": 10,
+        "cyberscoop": 10,
+        "dark_reading": 50,
+        "databreaches_net": 10,
+        "escudo_digital": 20,
+        "heise_security": 20,
+        "help_net_security": 10,
+        "itnews": 20,
+        "krebsonsecurity": 10,
+        "next_ink": 50,
+        "sans_isc": 10,
+        "security_affairs": 10,
+        "security_next": 20,
+        "security_nl": 50,
+        "the_hacker_news": 50,
+        "the_record": 5,
+        "zataz": 10
+      },
+      "news_reports_read": 400,
+      "news_candidates": 79,
+      "candidates": 955,
+      "attached_to_entries": 401,
+      "duplicates": 0,
+      "new_entries": 0,
+      "updated_entries": 5,
+      "new_leads": 12,
+      "leads_listed": 109,
+      "rejected": 14,
+      "rejected_by_reason": {
+        "no organisation recognised in the headline": 12,
+        "meets no inclusion criterion": 1,
+        "the headline describes no incident": 1
+      },
+      "not_candidates": 279,
+      "not_candidates_by_reason": {
+        "not about an incident": 264,
+        "flagged by Have I Been Pwned: sensitive": 6,
+        "flagged by Have I Been Pwned: stealerlog": 5,
+        "flagged by Have I Been Pwned: malware": 3,
+        "outside the date window": 1
+      },
+      "ai_second_look": null,
+      "warnings": [
+        "gdelt failed: SourceError: HTTP 429 from api.gdeltproject.org",
+        "gdelt: search 'incidents' failed: HTTP 429 from api.gdeltproject.org",
+        "gdelt: search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
+        "gdelt: search 'suppliers and shutdowns' failed: ConnectTimeout talking to api.gdeltproject.org"
+      ]
     }
   ]
 }

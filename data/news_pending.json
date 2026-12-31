@@ -5,6 +5,627 @@
       "source": "security_nl",
       "tier": 3,
       "kind": "news",
+      "url": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
+      "source_title": "Security.NL (Dutch) report (31 December 2026)",
+      "title": "Odido data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "Security.NL (Dutch) reported on 31 December 2026 a data breach at Odido. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Odido",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+gestolen%27?channel=rss",
+      "source_title": "Security.NL (Dutch) report (31 December 2026)",
+      "title": "Franse data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "Security.NL (Dutch) reported on 31 December 2026 a data breach at Franse. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Franse",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+gestolen%27?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten?channel=rss",
+      "source_title": "Security.NL (Dutch) report (31 December 2026)",
+      "title": "Goudwisselkantoor data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "Security.NL (Dutch) reported on 31 December 2026 a data breach at Goudwisselkantoor. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Goudwisselkantoor",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek?channel=rss",
+      "source_title": "Security.NL (Dutch) report (31 December 2026)",
+      "title": "NS data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "Security.NL (Dutch) reported on 31 December 2026 a data breach at NS. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "NS",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "escudo_digital",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.escudodigital.com/vigilancia/maxima-alerta-en-el-sector-de-la-videovigilancia-una-brecha-de-seguridad-en-visiotech-compromete-datos-de-clientes.html",
+      "source_title": "Escudo Digital (Spanish) report (31 December 2026)",
+      "title": "Máxima data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "Escudo Digital (Spanish) reported on 31 December 2026 a data breach at Máxima. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Máxima",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.escudodigital.com/vigilancia/maxima-alerta-en-el-sector-de-la-videovigilancia-una-brecha-de-seguridad-en-visiotech-compromete-datos-de-clientes.html",
+      "signals": {
+        "outlet": "Escudo Digital (Spanish)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "escudo_digital",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.escudodigital.com/ciberseguridad/climax-inc-reclama-un-ciberataque-a-fujifilm-y-amenaza-con-publicar-175-gb-de-informacion-robada.html",
+      "source_title": "Escudo Digital (Spanish) report (31 December 2026)",
+      "title": "Fujifilm cyberattack",
+      "date_disclosed": "2026-12-31",
+      "summary": "Escudo Digital (Spanish) reported on 31 December 2026 a security incident involving Fujifilm. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Fujifilm",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.escudodigital.com/ciberseguridad/climax-inc-reclama-un-ciberataque-a-fujifilm-y-amenaza-con-publicar-175-gb-de-informacion-robada.html",
+      "signals": {
+        "outlet": "Escudo Digital (Spanish)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source_title": "BleepingComputer: Zoho confirms data breach after hackers compromise employee accounts",
+      "title": "Zoho data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "BleepingComputer reported on 31 December 2026 a data breach at Zoho. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Zoho",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Zoho confirms data breach after hackers compromise employee accounts",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "social engineering"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source_title": "BleepingComputer: Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "title": "Vail Resorts ransomware attack",
+      "date_disclosed": "2026-12-31",
+      "summary": "BleepingComputer reported on 31 December 2026 a ransomware attack on Vail Resorts. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Vail Resorts",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "ransomware"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "bleepingcomputer",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source_title": "BleepingComputer: Anthropic confirms failed cyberattacks amid Google AI breach",
+      "title": "Anthropic data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "BleepingComputer reported on 31 December 2026 a data breach at Anthropic. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Anthropic",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "signals": {
+        "outlet": "BleepingComputer",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_record",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "source_title": "The Record (Recorded Future News): Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "title": "Brunello Cucinelli ransomware attack",
+      "date_disclosed": "2026-12-31",
+      "summary": "The Record (Recorded Future News) reported on 31 December 2026 a ransomware attack on Brunello Cucinelli. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Brunello Cucinelli",
+          "sector": "other",
+          "country_iso2": "IT"
+        }
+      ],
+      "incident_types": [
+        "ransomware"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "signals": {
+        "outlet": "The Record (Recorded Future News)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": "IT",
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source_title": "The Hacker News: Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "title": "Zoho cyberattack",
+      "date_disclosed": "2026-12-31",
+      "summary": "The Hacker News reported on 31 December 2026 a security incident involving Zoho. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Zoho",
+          "sector": "finance",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "finance"
+        ],
+        "nation_state": null,
+        "headline": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack",
+          "social engineering",
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source_title": "The Hacker News: ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "title": "ZeroTier data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "The Hacker News reported on 31 December 2026 a data breach at ZeroTier. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "ZeroTier",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability",
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source_title": "The Hacker News: CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "date_disclosed": "2026-12-31",
+      "summary": "The Hacker News reported on 31 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "incident": false,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source_title": "The Hacker News: Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "title": "Anthropic Also Faced data breach",
+      "date_disclosed": "2026-12-31",
+      "summary": "The Hacker News reported on 31 December 2026 a data breach at Anthropic Also Faced. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Anthropic Also Faced",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
+      "source_title": "DataBreaches.net: ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+      "title": "ARTEX cyberattack",
+      "date_disclosed": "2026-12-31",
+      "summary": "DataBreaches.net reported on 31 December 2026 a cyberattack that disrupted services at ARTEX. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "ARTEX",
+          "sector": "healthcare",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": true,
+        "sectors": [
+          "healthcare"
+        ],
+        "nation_state": null,
+        "headline": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "precautionary shutdown"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
       "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
       "source_title": "Security.NL (Dutch) report (30 December 2026)",
       "title": "Efteling data breach",
@@ -1058,6 +1679,48 @@
           "third party"
         ],
         "country": "KR",
+        "official_url": null
+      }
+    },
+    {
+      "source": "next_ink",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+      "source_title": "Next (French) report (29 December 2026)",
+      "title": "Google cyberattack",
+      "date_disclosed": "2026-12-29",
+      "summary": "Next (French) reported on 29 December 2026 a security incident involving Google. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Google",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+      "signals": {
+        "outlet": "Next (French)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
+        ],
+        "country": null,
         "official_url": null
       }
     },
@@ -4290,269 +4953,6 @@
         "nation_state": null,
         "headline": "OH: City of Moraine investigating claimed cyberattack",
         "incident": true,
-        "official_url": null
-      }
-    },
-    {
-      "source": "dark_reading",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "source_title": "Dark Reading: RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "title": "Israeli Security Ecosystem destructive attack",
-      "date_disclosed": "2026-12-16",
-      "summary": "Dark Reading reported on 16 December 2026 a destructive attack on Israeli Security Ecosystem. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Israeli Security Ecosystem",
-          "sector": "other",
-          "country_iso2": "IL"
-        }
-      ],
-      "incident_types": [
-        "wiper"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "signals": {
-        "outlet": "Dark Reading",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-        "incident": false,
-        "origin": "not stated",
-        "disclosed": false,
-        "region": null,
-        "how": [],
-        "country": "IL",
-        "official_url": null
-      }
-    },
-    {
-      "source": "dark_reading",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-      "source_title": "Dark Reading: 'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "title": "Israelis cyberattack",
-      "date_disclosed": "2026-12-16",
-      "summary": "Dark Reading reported on 16 December 2026 a security incident involving Israelis. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Israelis",
-          "sector": "government",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "other"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-      "signals": {
-        "outlet": "Dark Reading",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [
-          "government"
-        ],
-        "nation_state": null,
-        "headline": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-        "incident": false,
-        "origin": "not stated",
-        "disclosed": false,
-        "region": null,
-        "how": [
-          "social engineering"
-        ],
-        "country": null,
-        "official_url": null
-      }
-    },
-    {
-      "source": "bleepingcomputer",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "source_title": "BleepingComputer: Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "title": "OMEGA data breach",
-      "date_disclosed": "2026-12-16",
-      "summary": "BleepingComputer reported on 16 December 2026 a data breach at OMEGA. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "OMEGA",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "exploited-vulnerability",
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "signals": {
-        "outlet": "BleepingComputer",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-        "incident": true,
-        "official_url": null
-      }
-    },
-    {
-      "source": "bleepingcomputer",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source_title": "BleepingComputer: Hostelworld data breach exposes guest bookings, contact details",
-      "title": "Hostelworld data breach",
-      "date_disclosed": "2026-12-16",
-      "summary": "BleepingComputer reported on 16 December 2026 a data breach at Hostelworld. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Hostelworld",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "exploited-vulnerability",
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "signals": {
-        "outlet": "BleepingComputer",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Hostelworld data breach exposes guest bookings, contact details",
-        "incident": true,
-        "official_url": null
-      }
-    },
-    {
-      "source": "the_hacker_news",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source_title": "The Hacker News: New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "date_disclosed": "2026-12-16",
-      "summary": "The Hacker News reported on 16 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "exploited-vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-145930"
-      ],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "signals": {
-        "outlet": "The Hacker News",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-        "incident": false,
-        "official_url": null
-      }
-    },
-    {
-      "source": "the_hacker_news",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "source_title": "The Hacker News: GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "date_disclosed": "2026-12-16",
-      "summary": "The Hacker News reported on 16 December 2026 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "exploited-vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-151084"
-      ],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "signals": {
-        "outlet": "The Hacker News",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-        "incident": false,
-        "official_url": null
-      }
-    },
-    {
-      "source": "aus_cyber_security_magazine",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/",
-      "source_title": "Australian Cyber Security Magazine: NSW Police takes online services offline following suspected third-party data breach",
-      "title": "NSW Police data breach",
-      "date_disclosed": "2026-12-16",
-      "summary": "Australian Cyber Security Magazine reported on 16 December 2026 a data breach at NSW Police. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "NSW Police",
-          "sector": "government",
-          "country_iso2": "AU"
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/",
-      "signals": {
-        "outlet": "Australian Cyber Security Magazine",
-        "records_claimed": null,
-        "outage": true,
-        "sectors": [
-          "government"
-        ],
-        "nation_state": null,
-        "headline": "NSW Police takes online services offline following suspected third-party data breach",
-        "incident": true,
-        "origin": "the organisation's own statement",
-        "disclosed": false,
-        "region": "AU",
-        "how": [
-          "third party",
-          "precautionary shutdown"
-        ],
-        "country": "AU",
         "official_url": null
       }
     }

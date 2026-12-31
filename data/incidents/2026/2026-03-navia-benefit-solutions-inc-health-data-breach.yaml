@@ -1,7 +1,7 @@
 id: 2026-03-navia-benefit-solutions-inc-health-data-breach
 title: Navia Benefit Solutions, Inc. health data breach
 date_disclosed: '2026-03-18'
-date_occurred: null
+date_occurred: '2025-12-22'
 date_precision: day
 victims:
 - name: Navia Benefit Solutions, Inc.
@@ -26,5 +26,11 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 3d11b799: Navia Benefit Solutions'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/3D11B799-2787-4C0D-9077-2E41C80A9B60.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-31T20:24:43Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-31T20:24:43Z'

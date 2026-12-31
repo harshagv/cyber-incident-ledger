@@ -7,7 +7,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**405 incidents** · last updated 2026-12-30 21:51 UTC (2026-12-31 08:51 AEDT)
+**405 incidents** · last updated 2026-12-31 20:24 UTC (2027-01-01 07:24 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
@@ -913,7 +913,7 @@ No new incidents in the most recent run.
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20963 "CISA KEV: CVE-2026-20963") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-20963 "NVD: CVE-2026-20963")
 - **2026-03-18** · **Navia Benefit Solutions, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 2,151,330 records\
   Navia Benefit Solutions, Inc., a business associate, reported a breach affecting 2,151,330 people to the US health regulator (HHS OCR) on 18 March 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Navia Benefit Solutions, Inc.")
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Navia Benefit Solutions, Inc.") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/3D11B799-2787-4C0D-9077-2E41C80A9B60.json "VCDB incident 3d11b799: Navia Benefit Solutions")
 - **2026-03-19** · **Exploited Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall... (CVE-2026-20131)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-20131\
   CISA added CVE-2026-20131 in Cisco Secure Firewall Management Center (FMC) to its Known Exploited Vulnerabilities catalog on 19 March 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-20131 "CISA KEV: CVE-2026-20131") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-20131 "NVD: CVE-2026-20131")
@@ -928,7 +928,7 @@ No new incidents in the most recent run.
   Sources: [1](https://github.com/advisories/GHSA-69fq-xp46-6x23 "GHSA-69fq-xp46-6x23: Trivy ecosystem supply chain was briefly compromised") [2](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-33634 "CISA KEV: CVE-2026-33634") [3](https://nvd.nist.gov/vuln/detail/CVE-2026-33634 "NVD: CVE-2026-33634")
 - **2026-03-27** · **CareCloud, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 3,756,469 records\
   CareCloud, Inc., a business associate, reported a breach affecting 3,756,469 people to the US health regulator (HHS OCR) on 24 July 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: CareCloud, Inc.") [2](https://www.sec.gov/Archives/edgar/data/1582982/000149315226013239/form8-k.htm "SEC Form 8-K Item 1.05: CareCloud, Inc.")
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: CareCloud, Inc.") [2](https://www.sec.gov/Archives/edgar/data/1582982/000149315226013239/form8-k.htm "SEC Form 8-K Item 1.05: CareCloud, Inc.") [3](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/0FF45C7E-6A29-4C4C-A54E-49DC78C69B13.json "VCDB incident 0ff45c7e: CareCloud")
 - **2026-03-27** · **Exploited F5 BIG-IP Stack-Based Buffer Overflow Vulnerability (CVE-2025-53521)** · `exploited-vulnerability` · severity: **high** · confirmed · CVE-2025-53521\
   CISA added CVE-2025-53521 in F5 BIG-IP to its Known Exploited Vulnerabilities catalog on 27 March 2026, citing evidence of active exploitation.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2025-53521 "CISA KEV: CVE-2025-53521") [2](https://nvd.nist.gov/vuln/detail/CVE-2025-53521 "NVD: CVE-2025-53521")
@@ -1054,7 +1054,7 @@ No new incidents in the most recent run.
   Sources: [1](https://haveibeenpwned.com/Breach/DentaQuest "Have I Been Pwned: DentaQuest") [2](https://dentaquest.com/en/security-update-0526 "DentaQuest disclosure") [3](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/71CAE278-653E-4C56-889C-D925E6AFF59E.json "VCDB incident 71cae278: DentaQuest")
 - **2026-06-05** · **Xsolis, Inc. health data breach** · `data-breach` · severity: **notable** · confirmed · 1,396,519 records\
   Xsolis, Inc., a business associate, reported a breach affecting 1,396,519 people to the US health regulator (HHS OCR) on 5 June 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Xsolis, Inc.")
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Xsolis, Inc.") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/8EA71793-3BFE-4B19-BBA9-87CAAC684AFC.json "VCDB incident 8ea71793: Xsolis")
 - **2026-06-08** · **Exploited Check Point Security Gateway Improper Authentication Vulnerability (CVE-2026-50751)** · `exploited-vulnerability` `ransomware` · severity: **high** · confirmed · CVE-2026-50751\
   CISA added CVE-2026-50751 in Check Point Security Gateway to its Known Exploited Vulnerabilities catalog on 8 June 2026, citing evidence of active exploitation. CISA lists known use in ransomware campaigns.\
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-50751 "CISA KEV: CVE-2026-50751") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-50751 "NVD: CVE-2026-50751")
@@ -1159,7 +1159,7 @@ No new incidents in the most recent run.
   Sources: [1](https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western…")
 - **2026-07-31** · **Aesto, LLC health data breach** · `data-breach` · severity: **notable** · confirmed · 9,540,683 records\
   Aesto, LLC, a business associate, reported a breach affecting 9,540,683 people to the US health regulator (HHS OCR) on 31 July 2026. The report lists the breach type as hacking/it incident.\
-  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Aesto, LLC")
+  Sources: [1](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf "HHS OCR breach report: Aesto, LLC") [2](https://github.com/vz-risk/VCDB/blob/master/data/json/validated/4B0E85AC-52A5-471F-8BF7-E2FBC2481EAB.json "VCDB incident 4b0e85ac: Aesto Health Aesto, LLC")
 - **2026-07-31** · **Amgen Inc discloses cybersecurity incident** · `other` · severity: **notable** · confirmed\
   Amgen Inc told the US Securities and Exchange Commission about a cybersecurity incident in a Form 8-K filed on 31 July 2026 under Item 1.05, the item for material incidents.\
   Sources: [1](https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm "SEC Form 8-K Item 1.05: Amgen Inc")

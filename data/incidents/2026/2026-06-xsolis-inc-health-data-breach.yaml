@@ -1,7 +1,7 @@
 id: 2026-06-xsolis-inc-health-data-breach
 title: Xsolis, Inc. health data breach
 date_disclosed: '2026-06-05'
-date_occurred: null
+date_occurred: '2026-01-20'
 date_precision: day
 victims:
 - name: Xsolis, Inc.
@@ -26,5 +26,11 @@ sources:
   tier: 2
   kind: regulatory-filing
   retrieved_at: '2026-12-17T16:55:09Z'
+- name: 'VCDB incident 8ea71793: Xsolis'
+  url: >-
+    https://github.com/vz-risk/VCDB/blob/master/data/json/validated/8EA71793-3BFE-4B19-BBA9-87CAAC684AFC.json
+  tier: 2
+  kind: breach-dataset
+  retrieved_at: '2026-12-31T20:24:43Z'
 first_seen: '2026-12-17T16:55:09Z'
-last_updated: '2026-12-17T16:55:09Z'
+last_updated: '2026-12-31T20:24:43Z'

@@ -1,15 +1,32 @@
 {
-  "generated_at": "2026-12-30T21:51:20Z",
+  "generated_at": "2026-12-31T20:24:43Z",
   "lookback_since": "2024-12-28",
-  "commit_message": "data: +0 new, 1 updated (sources ok 35/35)",
+  "commit_message": "data: +0 new, 5 updated (sources ok 34/35)",
   "created": [],
   "updated": [
-    "2026-01-north-korean-kimsuky-actors-leverage-malicious-qr-codes-in"
+    "2024-03-xz-utils-backdoor",
+    "2026-03-carecloud-inc-health-data-breach",
+    "2026-03-navia-benefit-solutions-inc-health-data-breach",
+    "2026-06-xsolis-inc-health-data-breach",
+    "2026-07-aesto-llc-health-data-breach"
   ],
   "renamed": {},
   "updated_fields": {
-    "2026-01-north-korean-kimsuky-actors-leverage-malicious-qr-codes-in": [
-      "threat_actors"
+    "2026-03-carecloud-inc-health-data-breach": [
+      "date_occurred",
+      "sources"
+    ],
+    "2026-03-navia-benefit-solutions-inc-health-data-breach": [
+      "date_occurred",
+      "sources"
+    ],
+    "2026-06-xsolis-inc-health-data-breach": [
+      "date_occurred",
+      "sources"
+    ],
+    "2026-07-aesto-llc-health-data-breach": [
+      "date_occurred",
+      "sources"
     ]
   },
   "per_source": {
@@ -21,8 +38,7 @@
     "bleepingcomputer": {
       "candidates": 36,
       "excluded": 1,
-      "unmatched": 34,
-      "merged": 1
+      "unmatched": 35
     },
     "cert_eu": {
       "candidates": 8,
@@ -30,9 +46,9 @@
       "excluded": 3
     },
     "cisa_kev": {
-      "candidates": 542,
+      "candidates": 543,
       "merged": 156,
-      "excluded": 386
+      "excluded": 387
     },
     "cyberscoop": {
       "candidates": 2,
@@ -40,30 +56,25 @@
       "unmatched": 1
     },
     "dark_reading": {
-      "candidates": 9,
-      "unmatched": 9
+      "candidates": 7,
+      "unmatched": 7
     },
     "databreaches_net": {
-      "candidates": 17,
-      "unmatched": 17
+      "candidates": 18,
+      "unmatched": 18
     },
     "enisa": {
       "candidates": 4,
       "excluded": 4
     },
     "escudo_digital": {
-      "candidates": 4,
-      "unmatched": 4
+      "candidates": 6,
+      "unmatched": 6
     },
     "fbi_ic3": {
       "candidates": 32,
       "merged": 19,
       "excluded": 13
-    },
-    "gdelt": {
-      "candidates": 20,
-      "unmatched": 17,
-      "duplicates": 3
     },
     "github_advisories": {
       "candidates": 25,
@@ -96,46 +107,48 @@
       "unmatched": 1
     },
     "ncsc_uk": {
-      "candidates": 9,
-      "merged": 9
+      "candidates": 8,
+      "merged": 8
     },
     "next_ink": {
       "candidates": 3,
-      "merged": 1,
-      "unmatched": 2
+      "unmatched": 3
     },
     "sec_edgar": {
       "candidates": 47,
       "merged": 47
     },
     "security_affairs": {
-      "candidates": 3,
-      "unmatched": 2,
-      "merged": 1
+      "candidates": 4,
+      "merged": 2,
+      "unmatched": 2
     },
     "security_next": {
       "candidates": 7,
       "unmatched": 7
     },
     "security_nl": {
-      "candidates": 6,
-      "unmatched": 5,
+      "candidates": 10,
+      "unmatched": 9,
       "merged": 1
     },
+    "seed": {
+      "created": 0,
+      "updated": 1
+    },
     "the_hacker_news": {
-      "candidates": 31,
-      "excluded": 1,
-      "unmatched": 29,
+      "candidates": 32,
+      "unmatched": 31,
       "merged": 1
     },
     "the_record": {
-      "candidates": 6,
-      "unmatched": 6
+      "candidates": 7,
+      "unmatched": 7
     },
     "vcdb": {
-      "candidates": 95,
-      "excluded": 70,
-      "merged": 25
+      "candidates": 107,
+      "excluded": 78,
+      "merged": 29
     },
     "zataz": {
       "candidates": 1,
@@ -143,8 +156,8 @@
     }
   },
   "excluded_reasons": {
-    "meets no inclusion criterion": 399,
-    "corroborating item with no matching entry": 82
+    "meets no inclusion criterion": 400,
+    "corroborating item with no matching entry": 89
   },
   "excluded_examples_capped_at": 300,
   "excluded": [
@@ -2252,8 +2265,8 @@
   "late_follow_ups": [],
   "validation_errors": {},
   "news_pending": {
-    "carried_in": 59,
-    "kept": 120
+    "carried_in": 71,
+    "kept": 129
   },
   "review_list": [
     "yazio",
@@ -2265,6 +2278,12 @@
     "sompo",
     "kmart",
     "attorney-general-s-department",
+    "anthropic",
+    "anthropic-also-faced",
+    "brunello-cucinelli",
+    "franse",
+    "zerotier",
+    "zoho",
     "apache-software-foundation",
     "fwc",
     "gobierno-de-chile",
@@ -2299,6 +2318,12 @@
     "blackboard",
     "redis",
     "deloitte",
+    "artex",
+    "fujifilm",
+    "goudwisselkantoor",
+    "maxima",
+    "ns",
+    "odido",
     "alberta",
     "citta-di-losanna",
     "datasport",
@@ -2306,8 +2331,6 @@
     "efteling",
     "el-colegio-de-abogados-de-valencia",
     "empower-federal-credit-union",
-    "fbi",
-    "finance-software",
     "hotel-adler",
     "isoskele",
     "jio-payments-bank",
@@ -2357,43 +2380,50 @@
     "nsw-police"
   ],
   "new_leads": [
-    "alberta",
-    "fbi",
-    "finance-software",
-    "jio-payments-bank",
-    "magic-pass"
+    "anthropic",
+    "anthropic-also-faced",
+    "brunello-cucinelli",
+    "franse",
+    "zerotier",
+    "zoho",
+    "artex",
+    "fujifilm",
+    "goudwisselkantoor",
+    "maxima",
+    "ns",
+    "odido"
   ],
   "metrics": {
-    "at": "2026-12-30T21:51:20Z",
+    "at": "2026-12-31T20:24:43Z",
     "status": "partial",
     "only_some_sources": false,
-    "hours_since_last_run": 1.0,
-    "duration_seconds": 407.4,
-    "sources_ok": 35,
-    "sources_failed": [],
-    "sources_skipped": [],
-    "sources_incomplete": [
+    "hours_since_last_run": 22.6,
+    "duration_seconds": 457.1,
+    "sources_ok": 34,
+    "sources_failed": [
       "gdelt"
     ],
+    "sources_skipped": [],
+    "sources_incomplete": [],
     "requests": 91,
     "retries": 10,
-    "items_read": 19883,
+    "items_read": 19800,
     "items_by_source": {
       "cert_eu": 20,
-      "cisa_kev": 1882,
+      "cisa_kev": 1883,
       "enisa": 2734,
-      "epss": 684,
+      "epss": 685,
       "fbi_ic3": 123,
       "github_advisories": 50,
       "jpcert": 6,
       "mitre_attack": 2,
       "ncsc_uk": 40,
-      "nvd": 641,
+      "nvd": 642,
       "osv": 25,
-      "hhs_ocr": 679,
+      "hhs_ocr": 682,
       "hibp": 1068,
       "sec_edgar": 59,
-      "vcdb": 11158,
+      "vcdb": 11381,
       "aus_cyber_security_magazine": 20,
       "bleepingcomputer": 15,
       "convergencia_digital": 10,
@@ -2401,7 +2431,6 @@
       "dark_reading": 50,
       "databreaches_net": 10,
       "escudo_digital": 20,
-      "gdelt": 312,
       "heise_security": 20,
       "help_net_security": 10,
       "itnews": 20,
@@ -2415,22 +2444,24 @@
       "the_record": 5,
       "zataz": 10
     },
-    "news_reports_read": 712,
-    "news_candidates": 103,
-    "candidates": 967,
-    "attached_to_entries": 399,
-    "duplicates": 105,
+    "news_reports_read": 400,
+    "news_candidates": 79,
+    "candidates": 955,
+    "attached_to_entries": 401,
+    "duplicates": 0,
     "new_entries": 0,
-    "updated_entries": 1,
-    "new_leads": 5,
-    "leads_listed": 99,
-    "rejected": 25,
+    "updated_entries": 5,
+    "new_leads": 12,
+    "leads_listed": 109,
+    "rejected": 14,
     "rejected_by_reason": {
-      "no organisation recognised in the headline": 25
+      "no organisation recognised in the headline": 12,
+      "meets no inclusion criterion": 1,
+      "the headline describes no incident": 1
     },
-    "not_candidates": 385,
+    "not_candidates": 279,
     "not_candidates_by_reason": {
-      "not about an incident": 370,
+      "not about an incident": 264,
       "flagged by Have I Been Pwned: sensitive": 6,
       "flagged by Have I Been Pwned: stealerlog": 5,
       "flagged by Have I Been Pwned: malware": 3,
@@ -2438,8 +2469,10 @@
     },
     "ai_second_look": null,
     "warnings": [
+      "gdelt failed: SourceError: HTTP 429 from api.gdeltproject.org",
+      "gdelt: search 'incidents' failed: HTTP 429 from api.gdeltproject.org",
       "gdelt: search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
-      "gdelt: search 'incidents' stopped early: nothing read before 30 Dec 18:00 UTC"
+      "gdelt: search 'suppliers and shutdowns' failed: ConnectTimeout talking to api.gdeltproject.org"
     ]
   }
 }
