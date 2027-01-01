@@ -7,7 +7,7 @@ Entries meet at least one of the [inclusion criteria](docs/INCLUSION_CRITERIA.md
 Compiled from public sources on a best-effort basis. It may be incomplete or wrong, and being
 listed is not a finding of fault. See the [disclaimer](https://github.com/harshagv/cyber-incident-ledger#disclaimer).
 
-**405 incidents** · last updated 2026-12-31 20:24 UTC (2027-01-01 07:24 AEDT)
+**405 incidents** · last updated 2027-01-01 20:40 UTC (2027-01-02 07:40 AEDT)
 
 <details><summary>Counts by year, type and severity</summary>
 
@@ -1459,7 +1459,7 @@ No new incidents in the most recent run.
   Sources: [1](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-136858 "CISA KEV: CVE-2026-136858") [2](https://nvd.nist.gov/vuln/detail/CVE-2026-136858 "NVD: CVE-2026-136858")
 - **2026-12-10** · **Yotpo breach exposes shopper data from many online stores** · `supply-chain` `data-breach` · severity: **notable** · confirmed\
   Yotpo, which runs reviews and loyalty tools for online stores, told merchants on 10 December 2026 that intruders had claimed access to its data, then confirmed it. Shopper names, contact details and order information from some stores were taken. IKEA Australia is among the affected retailers.\
-  Sources: [1](https://www.yotpo.com/blog/notice-of-security-incident/ "Yotpo: Notice of Security Incident") [2](https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/ "IKEA Australia: Yotpo data security incident 21 December 2026")
+  Sources: [1](https://www.yotpo.com/blog/notice-of-security-incident/ "Yotpo: Notice of Security Incident") [2](https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/ "IKEA Australia: Yotpo data security incident 21 December 2026") [3](https://www.escudodigital.com/ciberseguridad/guess-se-suma-a-la-lista-de-victimas-del-ciberataque-a-yotpo-que-ha-comprometido-los-datos-de-clientes-de-mas-de-80-marcas.html "Escudo Digital Spanish report 1 January 2027")
 - **2026-12-11** · **Cyberattacks on US state unemployment insurance systems** · `other` · severity: **notable** · confirmed\
   The US Department of Labor said on 11 December 2026 that cyberattacks had targeted unemployment insurance systems run by several states, some of which went offline. Its Office of Inspector General opened a criminal investigation; no federal systems were compromised.\
   Sources: [1](https://www.dol.gov/newsroom/releases/osec/osec20261211-0 "US Department of Labor statement on cyber incident targeting state UI systems")

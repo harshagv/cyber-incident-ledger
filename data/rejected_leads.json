@@ -1,16 +1,1297 @@
 {
   "note": "Reports the pipeline turned away, with the reason, so that a missed incident can be traced. Unverified, chosen automatically and often not incidents at all. Not findings about anyone.",
-  "generated_at": "2026-12-31T20:24:43Z",
+  "generated_at": "2027-01-01T20:40:18Z",
   "kept_days": 14,
   "reasons": {
-    "no organisation recognised in the headline": 253,
+    "no organisation recognised in the headline": 476,
     "the headline describes no incident": 22,
-    "meets no inclusion criterion": 20,
+    "meets no inclusion criterion": 18,
     "corroborating item with no matching entry": 3,
     "an editor turned it down (data/review_decisions.yaml)": 1
   },
   "not_shown": 0,
   "items": [
+    {
+      "source": "gdelt",
+      "outlet": "zdnet.co.kr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://zdnet.co.kr/view/?no=20270101170547"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "zdnet.co.kr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://zdnet.co.kr/view/?no=20270101094029"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "zdnet.co.kr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://zdnet.co.kr/view/?no=20261231144924"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "zonanortediario.com.ar",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.zonanortediario.com.ar/31/12/2026/hackearon-a-prisma-y-bloquearon-miles-de-tarjetas-de-credito-en-todo-el-pais-en-visperas-de-ano-nuevo/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "yenialanya.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.yenialanya.com/abdde-siber-saldiri-dalgasi-5-eyalette-ohal-ilan-edildi"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "wwaytv3.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.wwaytv3.com/virginia-becomes-5th-state-this-month-to-declare-emergency-due-to-escalating-cyberattacks/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "wlwt.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.wlwt.com/article/trihealth-targeted-in-cybersecurity-breach/74824875"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "wirtualnemedia.pl",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.wirtualnemedia.pl/potezny-cyberatak-we-francji-dane-milionow-obywateli-mogly-trafic-w-rece-hakera,7367919529982368a"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "wellandtribune.ca",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.wellandtribune.ca/news/data-breach-settlement-canada-ontario/article_9d993064-cd86-51c2-a609-74d1be3ef54f.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "wcax.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.wcax.com/2026/12/31/vermont-police-records-stolen-cyberattack/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "vetogate.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.vetogate.com/5803390"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "vetogate.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.vetogate.com/5803226"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "turkiyegazetesi.com.tr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.turkiyegazetesi.com.tr/dunya/abdde-siber-saldiri-alarmi-5-eyalette-ohal-ilan-edildi-1839849"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "thestar.com.my",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/france-suspends-id-agency039s-online-services-until-monday-after-data-breach"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "thestar.com.my",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/personal-information-of-s-korean-students-faculty-staff-leaked-in-cyberattack"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "thepiratescove.us",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.thepiratescove.us/2027/01/01/democrat-governors-call-for-controlling-ai/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "thejournal.ie",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "theguardian.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "tgrthaber.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.tgrthaber.com/teknoloji/abdde-siber-saldirilar-yogunlasti-5-eyalette-45-gunluk-ohal-ilan-edildi-3380611"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "techradar.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.techradar.com/computing/cyber-security/your-browser-is-storing-your-passwords-and-metas-muse-ai-wants-your-inbox-this-new-years-privacy-reset-locks-down-both"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "spiegel.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.spiegel.de/politik/cdu-mitgliedernetz-nach-mutmasslichem-hackerangriff-abgeschaltet-a-6def5df6-e042-423f-91aa-0c1ca1596b47"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "sondakika.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.sondakika.com/dunya/haber-merzin-partisine-yilbasi-gecesi-siber-saldiri-uye-20583189/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "segye.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.segye.com:443/newsView/20270101508479"
+    },
+    {
+      "source": "security_nl",
+      "outlet": "Security.NL (Dutch)",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.security.nl/posting/968301/AP+ziet+aantal+gemelde+datalekken+door+cyberaanvallen+verdubbelen+naar+5_000?channel=rss"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "schwarzwaelder-bote.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.schwarzwaelder-bote.de/politik/warum-ist-merz-noch-im-amt-plattform-cdu-plus-offenbar-gehackt-und-mit-merz-kritik-uebersaet-79911702.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "sbs.com.au",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.sbs.com.au/news/article/chemist-warehouse-cyberattack/84gapj1d2"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "sassarinotizie.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.sassarinotizie.com/2027/01/01/a2a-in-recente-attacco-informatico-violati-dati-di-alcuni-clienti-energia/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "rp.pl",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.rp.pl/gospodarka/art45669801-sebastian-a-roy-cyberataki-to-ryzyko-ktorego-ekonomisci-jeszcze-nie-mieli-w-modelach"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "record.pt",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.record.pt/fora-de-campo/detalhe/bpi-deteta-tentativas-de-acesso-nao-autorizado-e-bloqueia-contas-de-empresas"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "radikal.com.tr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.radikal.com.tr/dunya/seul-ulusal-universitesine-siber-saldiri-42559/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "prensalibre.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.prensalibre.com/internacional/ataque-informatico-en-argentina-por-que-bloquearon-miles-de-tarjetas-de-credito-y-que-paso-con-los-datos/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "odt.co.nz",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.odt.co.nz/news/national/personal-details-accessed-in-chemist-warehouse-hack-fr6rq7wy"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "nzherald.co.nz",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.nzherald.co.nz/nz/new-zealand-cybersecurity-breaches-police-commissioner-richard-chambers-on-hunt-for-cyber-criminals/3IJIKGJEWVG43M3GPHSCJKN4NA/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "nordkurier.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.nordkurier.de/regional/brandenburg/mutmasslicher-cyberangriff-landtag-betroffen-5121170"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "newvision.co.ug",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.newvision.co.ug/category/science/north-korea-stole-record-7-billion-in-cryptoc-NV_246497_012027"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "news24.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.news24.com/business/tech/rand-water-says-cyber-attacks-are-a-bigger-risk-than-non-payment-20270101/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "news.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.news.de/politik/860308639/mutmasslicher-cyberangriff-landtag-betroffen-moeglicher-hackerangriff-news-der-dpa-aktuell-zu-landtag-und-datenschutz/1/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "nbcchicago.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.nbcchicago.com/news/national-international/michigan-largest-circuit-court-cyber-attack/4034913/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "mynet.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.mynet.com/haber/kamu-kurumlari-gida-zincileri-internet-bankaciliklari-ve-kan-bankalari-avrupa-da-siber-saldiri-alman-polisi-noname057-16-nin-pesin-110107327457"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "moz.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.moz.de/nachrichten/wirtschaft/goldsilbershopde-hackerattacke-kundendaten-von-online-edelmetallhaendler-gestohlen-79911982.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "montanarightnow.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.montanarightnow.com/montana/sharepoint-outages-due-to-possible-cyber-attack-trigger-enhanced-monitoring-across-montana/article_31e0f9e5-7539-4c21-af55-7e434f179fe8.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "miragenews.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.miragenews.com/woolworths-posts-1-billion-in-cyber-attack-loss-1801354/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "milliyet.com.tr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.milliyet.com.tr/dunya/son-dakika-yuzlerce-noktaya-sizdilar-milyonluk-zararin-perde-arkasi-rus-hacker-her-yerde-araniyor-7837488"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "maravipost.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.maravipost.com/google-still-doesnt-know-who-stole-its-gemini-ai-code-over-christmas/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "malatyaguncel.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.malatyaguncel.com/abd-nin-virginia-eyaletinde-siber-saldirilar-neden-3131461h.htm"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "livemint.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "lefigaro.fr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "lanacion.com.ar",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.lanacion.com.ar/economia/que-se-sabe-del-hackeo-que-obligo-a-bloquear-miles-de-tarjetas-de-credito-en-la-argentina-nid01012027/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "koreatimes.co.kr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20270101/personal-info-of-snu-students-faculty-staff-leaked-in-cyberattack"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "journaldugeek.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.journaldugeek.com/2027/01/01/facestealer-le-hack-nord-coreen-qui-vole-votre-visage-pour-vous-ruiner/"
+    },
+    {
+      "source": "itnews",
+      "outlet": "iTnews",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "indiatimes.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.indiatimes.com/trending/who-is-olga-evstratova-23-yr-old-russian-glamorous-hacker-accused-of-developing-cyberattack-software-used-by-pro-kremlin-hackers-to-target-europe/articleshow/137216796.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ilsole24ore.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ilsole24ore.com/art/michelin-rilevato-attacco-informatico-lavoro-ripristino-graduale-sistemi-AJpzlS2C"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ilfattonisseno.it",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ilfattonisseno.it/2027/01/a2a-in-recente-attacco-informatico-violati-dati-di-alcuni-clienti-energia/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "heraldk.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.heraldk.com/article/2026123115410290603"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "heise.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html"
+    },
+    {
+      "source": "heise_security",
+      "outlet": "heise Security (German)",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "headline": "Cyberangriff auf französische Ausweisbehörde",
+      "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "haberler.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.haberler.com/guncel/seul-ulusal-universitesinde-siber-saldirida-20582565-haberi/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "haberankara.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.haberankara.com/teknoloji/fransada-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-siteye-siber-saldiri-326677"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "haberaktuel.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.haberaktuel.com/abdde-bes-eyalette-siber-saldirilar-nedeniyle-ohal-ilan-edildi-3555399"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "franceinfo.fr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "firenzetoday.it",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.firenzetoday.it/cronaca/attacco-informatico-sistemi-regionali.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "finanznachrichten.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.finanznachrichten.de/nachrichten-2027-01/70501591-verfassungsschutz-warnt-vor-ki-cyberangriffen-003.htm"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "finanzen.ch",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/kuehne-+-nagel-aktie-logistikkonzern-meldet-cyberangriff-1036858474"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "express.co.uk",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.express.co.uk/news/world/2278396/europe-supermarket-freezer-cyber-attack-woman-wanted"
+    },
+    {
+      "source": "escudo_digital",
+      "outlet": "Escudo Digital (Spanish)",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.escudodigital.com/vigilancia/la-seguridad-privada-no-escapa-a-los-ciberataques-adt-alerta-de-un-acceso-no-autorizado-a-datos-de-sus-clientes.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "engadget.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "eluniversal.com.mx",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.eluniversal.com.mx/economia/de-robos-millonarios-a-ciberataques-con-ia-los-10-casos-que-pusieron-en-jaque-a-bancos-y-plataformas-en-2026/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "elesquiu.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.elesquiu.com/nacionales/2026/12/31/bloquearon-miles-de-tarjetas-de-credito-en-el-pais-tras-una-filtracion-de-datos-609341.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "eldiariodelapampa.com.ar",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.eldiariodelapampa.com.ar/pais/85277/hackearon-y-bloquearon-el-uso-de-varias-tarjetas-de-credito--cuales-y-que-hacer"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "eldiariodechihuahua.mx",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.eldiariodechihuahua.mx/economia/2027/jan/01/revela-gnp-seguros-hackeo-870195.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "donga.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.donga.com/news/Inter/article/all/20270101/135302600/1"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "dlahandlu.pl",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.dlahandlu.pl/nonfood/cyberatak-na-znana-marke-wyciekly-dane-klientow,180046.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "digitaljournal.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.digitaljournal.com/article/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "dailymail.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.dailymail.com/news/article-16405709/Russian-woman-hacking-supermarket-freezers.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cnnturk.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.cnnturk.com/dunya/abdde-siber-saldiri-5-eyalette-ohal-ilan-edildi-3519890"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "christianpost.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.christianpost.com/news/cyber-incident-may-have-exposed-personal-data-of-churchgoers.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cdt.ch",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.cdt.ch/news/kuhnenagel-vittima-di-un-attacco-informatico-448663"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cbc.ca",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "canal26.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.canal26.com/economia/2027/01/01/hackearon-a-prisma-y-bloquearon-compras-con-tarjetas-visa-mastercard-y-american-express-como-saber-si-estas-afectado/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "businesstoday.in",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.businesstoday.in/india/story/icici-bank-services-restored-after-technical-glitch-cyberattack-concerns-emerge-576763-2027-01-01"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "businesstimes.com.sg",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.businesstimes.com.sg/singapore/ai-startup-plaud-which-runs-note-taking-platform-hit-cybersecurity-incident-singapore"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "businesstimes.com.sg",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.businesstimes.com.sg/international/wars-hacks-and-ai-race-top-investors-2027-geopolitical-risk-watch-list"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "businesstimes.com.sg",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.businesstimes.com.sg/companies-markets/ransom-impersonation-singapores-recent-cyberattacks-expose-wider-financial-crime-risks"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "businesstimes.com.sg",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.businesstimes.com.sg/companies-markets/pick-network-hit-cyberbreach"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bursahakimiyet.com.tr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.bursahakimiyet.com.tr/dunya/abd-de-siber-saldirilar-nedeniyle-5-eyalette-ohal-ilan-edildi-1787495"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bursadabugun.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.bursadabugun.com/haber/abd-de-siber-saldiri-alarmi-buyuyor-5-eyalette-olaganustu-hal-ilan-edildi-1976753.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "brantfordexpositor.ca",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.brantfordexpositor.ca/news/opinion-are-you-prepared-for-potential-cyberattacks/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bluemountainsgazette.com.au",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.bluemountainsgazette.com.au/story/9416242/chemist-warehouse-shuts-down-website-after-cyberattack/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bild.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.bild.de/politik/inland/cduplus-nach-hackerangriff-offline-beitraege-gegen-merz-veroeffentlicht-6b377a5ba11b8fcd3185135c"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "asiaone.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.asiaone.com/world/plaud-data-leak-cybersecurity-incident"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "asiaone.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.asiaone.com/malaysia/malaysia-banks-compensate-customers-unauthorised-transactions-security-failures"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "arkansasonline.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.arkansasonline.com/news/2027/jan/01/woolworths-to-get-back-online-after-hacks/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "aol.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.aol.com/articles/michigan-largest-circuit-court-disrupted-154457000.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "aol.co.uk",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.aol.co.uk/articles/major-europe-supermarket-freezer-cyber-144900000.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "anroca.com.ar",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.anroca.com.ar/noticias/2026/12/31/239766-hackearon-a-la-empresa-que-gestiona-las-principales-tarjetas-de-credito-del-pais"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ahaber.com.tr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ahaber.com.tr/galeri/dunya/abdde-alarm-siber-saldirilar-nedeniyle-5-eyalette-ohal-ilan-edildi"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "aa.com.tr",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.aa.com.tr/tr/dunya/guney-korede-seul-ulusal-universitesine-yonelik-siber-saldirida-kisisel-veriler-sizdirildi/4177915"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "vneconomy.vn",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://vneconomy.vn/anthropic-phat-hien-tan-cong-mang-bat-thanh-cung-thoi-diem-google-ai-bi-xam-nhap.htm"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "unternehmen-heute.de",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://unternehmen-heute.de/news.php?newsid=6721964"
+    },
+    {
+      "source": "the_hacker_news",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "the headline describes no incident",
+      "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "slippedisc.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://slippedisc.com/2027/01/breaking-music-publisher-is-hacked/"
+    },
+    {
+      "source": "security_affairs",
+      "outlet": "Security Affairs",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html"
+    },
+    {
+      "source": "security_affairs",
+      "outlet": "Security Affairs",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "security.plaud.ai",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://security.plaud.ai/notice"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "sapo.pt",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://sapo.pt/artigo/michelin-alvo-de-ciberataque-que-pode-afetar-servicos-6b37f7aca27590ca0e81af5f"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "rmc.bfmtv.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://rmc.bfmtv.com/actualites/tech/cyberattaques-et-vols-de-donnees-que-deviennent-les-informations-recuperees-par-les-pirates_AV-202701010219.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ria.ru",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://ria.ru/20270101/avstraliya-2142818823.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "redstate.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://redstate.com/kyle-becker/2027/01/01/virginia-gov-calls-for-sweeping-emergency-powers-over-ai-hacks-sends-in-national-guard-n2211124"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "pakobserver.net",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://pakobserver.net/who-will-bear-loss-if-bank-customers-fall-victim-to-cyberattacks-details-inside/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "omaha.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://omaha.com/news/local/government-politics/article_fc054701-e601-46f0-8893-cffc68c7c60e.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "noticiassin.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://noticiassin.com/mundo/america/2027/01/01/ataque-informatico-en-argentina-obliga-a-bloquear-tarjetas-de-credito-2198749/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "newsroomamerica.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://newsroomamerica.com/a/Z4kG08kux5TbHGXyTsnpwRItga/the-invisible-war-datadog-resolves-partner-security-incident-as-analysis.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "news.republika.co.id",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://news.republika.co.id/berita/tqybxd487/cissrec-catat-serangan-siber-ke-indonesia-terjadi-257-juta-kali-sepanjang-2026"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "news.mail.ru",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://news.mail.ru/society/73686504/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "nbcmontana.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://nbcmontana.com/news/local/state-government-servers-victim-of-security-incident"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "maremmanews.it",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://maremmanews.it/cronaca/2027-01-01/regione-disservizi-infrastrutture-digitali-si-tratta-di-un-attacco-informatico"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "littleapplepost.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://littleapplepost.com/posts/ebf714ac-04ae-4213-8433-3748d197517d"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "itwire.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "globalnews.ca",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://globalnews.ca/news/12211591/alberta-cyberattack-nate-glubish/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "executivedigest.sapo.pt",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://executivedigest.sapo.pt/michelin-vitima-de-ciberataque-que-pode-afetar-servicos/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "en.shafaqna.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://en.shafaqna.com/504216/iphone-security-vulnerabilities/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "eldeber.com.bo",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://eldeber.com.bo/mundo/ataque-informatico-obliga-bloquear-tarjetas-credito-argentina_1798823548"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cedarnews.net",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://cedarnews.net/polski/1386213/cyberatak-francuska-agencje-rzadowa-mozliwy-wyciek-danych/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cedarnews.net",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://cedarnews.net/newstasks/1384948/customer-data-stolen-peter-alexander-smiggle-latest/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cedarnews.net",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://cedarnews.net/newstasks/1384158/orlando-health-baptist-restore-epic-records-system/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cedarnews.net",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://cedarnews.net/german/1389452/brandenburg-dienstleister-landtags-offenbar-ziel-cyberangriff/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bocanewsnow.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://bocanewsnow.com/2027/01/01/boynton-beach-restores-services-after-outage-says-no-cybersecurity-breach/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bianet.org",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://bianet.org/haber/iran-medyasi-hanzala-hacker-grubu-israil-ordusuna-ait-gizli-askeri-merkezlerin-goruntulerini-yayimladi-326842"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "americanbazaaronline.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://americanbazaaronline.com/2026/12/31/woolworths-loses-647-million-sales-after-cyberattacks-495787/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "acento.com.do",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://acento.com.do/rfi/francia-sospechan-que-un-mismo-hacker-esta-detras-de-los-ataques-a-los-sitios-de-los-servicios-publicos-9817547.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "indiagazette.com",
+      "date": "2027-01-01",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "http://www.indiagazette.com/news/279536845/rising-cyberattacks-to-drive-cybersecurity-spending-create-growth-opportunities-for-indian-it-sector-report"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "winnipegfreepress.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/31/tech-minister-says-alberta-diligent-on-cyberattacks-but-ai-hacking-swift-and-complex"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "wibw.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.wibw.com/2026/12/31/kansas-dept-wildlife-parks-system-experienced-cybersecurity-incident/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "whec.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.whec.com/top-news/ny-secures-1-2-million-from-powerschool-after-data-breach-affected-millions-of-people/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "wesh.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.wesh.com/article/critical-systems-restored-orlando-health-cyberattack/74823827"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "vol.at",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.vol.at/hackerangriffe-machen-banken-von-belgien-bis-china-zu-schaffen/11710754"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "turktime.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.turktime.com/haber/abd-de-siber-saldiri-alarmi-bir-eyalette-ohal-ilan-edildi/761656"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "theyeshivaworld.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2643751/alarming-claims-iranian-hackers-release-alleged-footage-from-israeli-airbase-threaten-further-security-breaches.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "techenet.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.techenet.com/2026/12/ciberataques-a-woolworths-impacto-vendas/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "rynekzdrowia.pl",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.rynekzdrowia.pl/Polska-i-swiat/Wyciek-danych-medycznych-19-mln-Polakow-i-fala-cyberatakow-rok-2026-pod-znakiem-AI,293096,15.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "pulshr.pl",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.pulshr.pl/zarzadzanie/cyberataki-w-polsce-na-rekordowa-skale-dane-milionow-osob-w-rekach-przestepcow,124373.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "okotoksonline.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.okotoksonline.com/articles/alberta-restores-about-half-of-systems-taken-offline-after-cybersecurity-breach"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ogunhaber.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ogunhaber.com/teknoloji/googlea-siber-saldiri-gemini-4-modellerinin-kodlari-calindi-3005021h.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ntv.com.tr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ntv.com.tr/teknoloji/yapay-zeka-devlerine-siber-saldiri-google-modellerinin-kodu-calindi-anthropic-kurtuldu-1758167"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "notretemps.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.notretemps.com/depeches/sites-suspendus-donnees-volees-les-services-publics-sous-une-vague-de-cyberattaques-145834"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "notretemps.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.notretemps.com/depeches/cyberattaque-le-site-qui-gere-les-papiers-d-identite-suspendu-apres-un-vol-de-donnees-ministere-de-l-interieur-145829"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "newspim.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.newspim.com/news/view/20270101000032"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "newser.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.newser.com/story/402564/virginia-joins-states-declaring-cyber-emergency-after-attacks.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "nbd.com.cn",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.nbd.com.cn/articles/2026-12-31/4692641.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "nayaindia.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.nayaindia.com/news/now-a-cyberattack-on-icici-bank/526743.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "mundiario.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.mundiario.com/tecnologia-ciencia/alerta-anthropic-sufrir-intento-ciberataque-plena-carrera-inteligencia-artificial/20261231194312461789.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "livemint.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "lindependant.fr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.lindependant.fr/2026/12/31/cartes-didentite-passeports-et-permis-de-conduire-une-nouvelle-cyberattaque-frappe-un-site-officiel-france-titres-suspendu-apres-un-vol-de-donnees-13726572.php"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "laprovence.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.laprovence.com/article/faits-divers-justice/2240082147732714/cyberattaques-le-site-france-titres-suspendu-le-site-impots-gouv-fr-debranche-jusqu-au-4-janvier-ce-que-l-on-sait"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ladepeche.fr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ladepeche.fr/2026/12/31/cyberattaque-le-site-qui-gere-les-papiers-didentite-et-les-permis-de-conduire-suspendu-temporairement-quelles-donnees-ont-ete-volees-13726557.php"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ladepeche.fr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ladepeche.fr/2026/12/31/cadastre-assemblee-nationale-parcoursup-permis-de-conduire-pourquoi-les-hackers-semblent-multiplier-les-cyberattaques-en-france-durant-les-vacances-de-13726533.php"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "kwch.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.kwch.com/2026/12/31/system-kansas-fishing-hunting-licenses-impacted-by-cybersecurity-incident/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "koreatimes.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.koreatimes.com/article/11637522"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "kake.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.kake.com/home/go-outdoors-kansas-licensing-system-impacted-by-cybersecurity-incident/article_5d21b704-32dc-4202-84a2-5beab1a16351.html"
+    },
     {
       "source": "itnews",
       "outlet": "iTnews",
@@ -18,6 +1299,94 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "iprofesional.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.iprofesional.com/tecnologia/473738-13-ciberataques-mas-graves-de-2026-en-el-mundo-y-en-argentina"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "iprofesional.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.iprofesional.com/finanzas/473888-hackean-a-prisma-miles-de-tarjetas-de-credito-afectadas-en-argentina"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ilcittadinoonline.it",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ilcittadinoonline.it/nonsolosiena/disservizi-sulle-infrastrutture-digitali-regionali-e-un-attacco-informatico/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ibtimes.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ibtimes.com/crypto-hacks-binance-theft-losses-2026-3811467"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ibtimes.co.in",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ibtimes.co.in/icici-bank-app-down-imobile-net-banking-users-face-login-issues-ddos-attack-detected-alert-909652"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "gruporadioguaymas.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.gruporadioguaymas.com/google-sufre-ciberataque-de-hackers-en-navidad/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "geo.tv",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.geo.tv/latest/697231-france-id-card-website-offline-after-data-breach-ministry"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "fox5dc.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "fnnews.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.fnnews.com/news/202701010713247148"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "firstalert4.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.firstalert4.com/2026/12/31/illinois-behavioral-health-portal-breach-may-have-exposed-personal-information/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "extra.ec",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.extra.ec/noticia/servicios-y-tramites/registro-civil-retoma-servicios-ciberataque-tramites-172402.html"
     },
     {
       "source": "escudo_digital",
@@ -44,12 +1413,237 @@
       "url": "https://www.escudodigital.com/ciberseguridad/los-hackers-se-ceban-con-milanuncios-dos-ataques-este-mes-de-diciembre.html"
     },
     {
+      "source": "gdelt",
+      "outlet": "elsol.com.ar",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.elsol.com.ar/el-pais/cerca-de-un-millon-de-tarjetas-de-credito-fueron-afectadas-por-un-hackeo/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "elmundo.es",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "elliberal.com.ar",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.elliberal.com.ar/nota/102918/2026/12/alerta-bancaria--una-filtracion-de-datos-obligo-a-bloquear-tarjetas-de-credito"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "eleconomista.com.mx",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.eleconomista.com.mx/tecnologia/francia-suspende-web-gestiona-documentos-identidad-robo-datos-20261231-851439.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "eldoradonews.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.eldoradonews.com/news/2026/dec/30/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "eldia.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.eldia.com/informacion-general/ciberataque-en-argentina-filtraron-datos-de-casi-un-millon-de-tarjetas-de-credito-en-prisma-informacion-general_1798748894"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "el-balad.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.el-balad.com/17081845"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "donga.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.donga.com/news/article/all/20270101/135300913/2"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "dimokratiki.gr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.dimokratiki.gr/en/31-12-2026/tui-chaker-apektisan-prosvasi-se-prosopika-ke-trapezika-dedomena-pelaton-ti-prepi-na-prosexoun-i-taxidiotes/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "digitaljournal.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.digitaljournal.com/article/cyberattack-fears-revive-demand-for-cash-in-canada-as-digital-payments-face-a-resilience-test/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "delfi.lt",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.delfi.lt/en/politics/data-of-5-550-sodra-clients-leaked-in-cyber-incident-120355401"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cronica.com.ar",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.cronica.com.ar/sociedad/alerta-bancaria-hackearon-prisma-y-bloquearon-las-compras-online-con-tarjetas-visa-mastercard-y-american-express/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "clarin.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.clarin.com/mundo/ciberataque-robo-datos-francia-suspender-pagina-web-gestionan-dni-pasaportes-licencias-conducir_0_cPBPE4Z39q.html"
+    },
+    {
       "source": "cisa_kev",
       "date": "2026-12-31",
       "stage": "criteria",
       "reason": "meets no inclusion criterion",
       "headline": "Exploited Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-160777)",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-160777"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "charentelibre.fr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.charentelibre.fr:443/societe/cyberattaques-impots-permis-de-conduire-carte-d-identite-plusieurs-services-publics-suspendus-en-urgence-voici-ce-que-l-on-sait-32074459.php"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cbc.ca",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.cbc.ca/news/canada/toronto/stolen-health-data-scams-9.7477488"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cbc.ca",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.cbc.ca/news/canada/manitoba/workers-compensation-board-cyberattack-9.7478538"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "cbc.ca",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.cbc.ca/news/canada/manitoba/cybersecurity-winnipeg-manitoba-preparedness-9.7475886"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "businesstoday.in",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.businesstoday.in/personal-finance/banking/story/after-the-bank-cyber-incidents-five-questions-customers-should-ask-about-their-data-576447-2026-12-31"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "businesstoday.in",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.businesstoday.in/india/story/banking-services-outage-should-you-keep-cash-at-home-amid-rising-cybersecurity-breaches-576599-2026-12-31"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "businesstimes.com.sg",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.businesstimes.com.sg/startups-tech/technology/singapores-cyberattack-swarm-whos-been-hit-and-what-we-know-so-far"
+    },
+    {
+      "source": "bleepingcomputer",
+      "outlet": "BleepingComputer",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bankinfosecurity.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.bankinfosecurity.com/breach-roundup-suspicious-activity-disrupts-dutch-banks-a-33859"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "ahaber.com.tr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.ahaber.com.tr/dunya/2026/12/31/abdde-siber-saldiri-alarmi-virginiada-olaganustu-hal-ilan-edildi"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "aa.com.tr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.aa.com.tr/tr/dunya/italyada-siber-saldiri-endisesiyle-bazi-bankalarin-cevrim-ici-hizmetleri-yilbasi-tatilinde-durduruldu/4177390"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "20minutes.fr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.20minutes.fr/monde/etats-unis/4272945-20261231-etats-unis-soupconnes-avoir-revendu-donnees-volees-deux-hackers-francais-poursuivis"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "20minutes.fr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.20minutes.fr/high-tech/4272956-20261231-cyberattaques-cartes-identite-passeports-site-france-titres-suspendu-tour"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "urgente24.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://urgente24.com/actualidad/hackearon-prisma-bancos-y-financieras-activaron-medidas-seguridad-n639562"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "tribune.com.pk",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://tribune.com.pk/story/2648327/sbp-governor-reiterates-bank-deposits-remain-safe-despite-cyberattacks"
     },
     {
       "source": "the_record",
@@ -96,6 +1690,54 @@
       "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
     },
     {
+      "source": "gdelt",
+      "outlet": "sapo.pt",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://sapo.pt/artigo/bpi-deteta-acesso-nao-autorizado-ao-seu-servico-de-empresas-6b36a7548a37cc8e25e871a4"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "revistaforum.com.br",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://revistaforum.com.br/global/ataque-hacker-reivindica-roubo-de-120-milhoes-de-registros-na-franca/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "pakobserver.net",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://pakobserver.net/lahore-businesses-stop-accepting-jazzcash-easypaisa-payments-over-cyberattack-fears/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "orf.at",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://orf.at/stories/3451399/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "oglobo.globo.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/31/franca-suspende-site-de-emissao-de-documentos-de-identidade-apos-ataque-cibernetico.ghtml"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "nieuws.nl",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://nieuws.nl/buitenland/franse-site-voor-id-bewijzen-offline-gehaald-na-cyberaanval"
+    },
+    {
       "source": "next_ink",
       "outlet": "Next (French)",
       "date": "2026-12-31",
@@ -110,6 +1752,95 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "mignews.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://mignews.com/news/lifestyle/kiberataki-oboshlis-woolworths-v-647-mln-poteryannyh-prodazh.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "mansethaber.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://mansethaber.com/haber/dunya/abdnin-virginia-eyaletinde-siber-saldiri-alarmi-olaganustu-hal-ilan-edildi/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "manager.bg",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://manager.bg/%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8/anthropic-bila-obekt-na-neuspeshni-hakerski-ataki-po-sastoto-vreme-kogato-e-bil-atakuvan-google"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "life.ru",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://life.ru/p/hakery-ne-dayut-pokoya-amerike-esche-odin-shtat-vvel-chrezvychaynoe-polozhenie"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "kulturegeek.fr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://kulturegeek.fr/news-367097/cyberattaques-site-impots-ferme-prevention"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "kdhnews.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://kdhnews.com/news/region/nearly-8-million-texans-had-data-breached-at-baylor-scott-white-health/article_de426182-0df7-543e-8edc-d2a1f70fc658.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "jornal24horas.com.br",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://jornal24horas.com.br/?p=79015"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "jamaica-gleaner.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://jamaica-gleaner.com/article/world-news/20261231/australian-supermarket-chain-expects-resume-online-services-january"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "gizmodo.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "edmontonjournal.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://edmontonjournal.com/news/alberta-minister-nate-glubish-cyberattack/"
+    },
+    {
+      "source": "databreaches_net",
+      "outlet": "DataBreaches.net",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "headline": "Update your Claude install to kill Anthropic’s data theft",
+      "url": "https://databreaches.net/2026/12/31/update-your-claude-install-to-kill-anthropics-data-theft/"
     },
     {
       "source": "databreaches_net",
@@ -127,6 +1858,70 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://databreaches.net/2026/12/31/attorney-general-james-secures-1-2-million-from-powerschool-after-2024-data-breach/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "dailypioneer.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://dailypioneer.com/world/virginia-declares-state-of-emergency-over-escalating-cyberattacks-activates-national-guard"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "biz.heraldcorp.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://biz.heraldcorp.com/article/10985208"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bigfoot99.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://bigfoot99.com/bigfoot99-news/carbon-county-not-affected-by-december-cyberattacks-on-state/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "bdnews24.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://bdnews24.com/technology/z033tsez3i"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "americanbazaaronline.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://americanbazaaronline.com/2026/12/31/chinese-ai-hacking-tool-artex-linked-to-cyberattacks-on-banks-495777/"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "aa.com.tr",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://aa.com.tr/en/europe/year-ender-cyberattacks-expose-vulnerabilities-in-frances-critical-infrastructure/4177444"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "australiannews.net",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "http://www.australiannews.net/news/279533244/hacker-copied-code-for-two-gemini-ai-models-google-says"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "australianherald.com",
+      "date": "2026-12-31",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "http://www.australianherald.com/news/279535095/australian-retailer-woolworths-estimates-1-bln-aud-sales-impact-from-cyber-incident"
     },
     {
       "source": "gdelt",
@@ -447,6 +2242,14 @@
       "stage": "extraction",
       "reason": "no organisation recognised in the headline",
       "url": "https://www.prnewswire.com/news-releases/eztaxreturn-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-and-w-2-tax-information-of-2-6-million-people-are-exposed-302976494.html"
+    },
+    {
+      "source": "gdelt",
+      "outlet": "portageonline.com",
+      "date": "2026-12-30",
+      "stage": "extraction",
+      "reason": "no organisation recognised in the headline",
+      "url": "https://www.portageonline.com/articles/portage-blood-donors-urged-to-answer-national-call-for-help-following-cyberattack"
     },
     {
       "source": "gdelt",
@@ -2406,39 +4209,6 @@
       "reason": "the headline describes no incident",
       "headline": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    },
-    {
-      "source": "dark_reading",
-      "outlet": "Dark Reading",
-      "date": "2026-12-17",
-      "stage": "extraction",
-      "reason": "no organisation recognised in the headline",
-      "headline": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-17",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Drupal Core Missing Authorization Vulnerability (CVE-2026-154269)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-154269"
-    },
-    {
-      "source": "cisa_kev",
-      "date": "2026-12-17",
-      "stage": "criteria",
-      "reason": "meets no inclusion criterion",
-      "headline": "Exploited Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (CVE-2026-133146)",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-133146"
-    },
-    {
-      "source": "the_hacker_news",
-      "date": "2026-12-17",
-      "stage": "extraction",
-      "reason": "the headline describes no incident",
-      "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
     }
   ]
 }

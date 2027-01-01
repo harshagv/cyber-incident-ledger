@@ -5,6 +5,212 @@
       "source": "security_nl",
       "tier": 3,
       "kind": "news",
+      "url": "https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss",
+      "source_title": "Security.NL (Dutch) report (1 January 2027)",
+      "title": "Politie data breach",
+      "date_disclosed": "2027-01-01",
+      "summary": "Security.NL (Dutch) reported on 1 January 2027 a data breach at Politie. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Politie",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://www.security.nl/posting/968302/Politie+getroffen+door+datalek%2C+stopt+tijdelijk+met+verwerken+van+sollicitaties?channel=rss",
+      "signals": {
+        "outlet": "Security.NL (Dutch)",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "third party"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source_title": "The Hacker News: Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "title": "Zapier data breach",
+      "date_disclosed": "2027-01-01",
+      "summary": "The Hacker News reported on 1 January 2027 a data breach at Zapier. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Zapier",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "third party",
+          "unauthorised access"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source_title": "The Hacker News: ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "title": "FBI ransomware attack",
+      "date_disclosed": "2027-01-01",
+      "summary": "The Hacker News reported on 1 January 2027 a ransomware attack on FBI. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "FBI",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "ransomware"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+        "incident": true,
+        "origin": "not stated",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source_title": "The Hacker News: Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "title": "Foxit data breach",
+      "date_disclosed": "2027-01-01",
+      "summary": "The Hacker News reported on 1 January 2027 a data breach at Foxit. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Foxit",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "exploited-vulnerability",
+        "data-breach"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "credential attack"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "the_hacker_news",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source_title": "The Hacker News: CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "date_disclosed": "2027-01-01",
+      "summary": "The Hacker News reported on 1 January 2027 a security incident involving an unnamed organisation. Not yet confirmed by an authoritative source.",
+      "victims": [],
+      "incident_types": [
+        "exploited-vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "signals": {
+        "outlet": "The Hacker News",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [
+          "government"
+        ],
+        "nation_state": null,
+        "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+        "incident": false,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "security_nl",
+      "tier": 3,
+      "kind": "news",
       "url": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
       "source_title": "Security.NL (Dutch) report (31 December 2026)",
       "title": "Odido data breach",
@@ -573,6 +779,48 @@
         "region": null,
         "how": [
           "data theft"
+        ],
+        "country": null,
+        "official_url": null
+      }
+    },
+    {
+      "source": "databreaches_net",
+      "tier": 3,
+      "kind": "news",
+      "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+      "source_title": "DataBreaches.net: Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "title": "Mistral AI cyberattack",
+      "date_disclosed": "2026-12-31",
+      "summary": "DataBreaches.net reported on 31 December 2026 a security incident involving Mistral AI. Not yet confirmed by an authoritative source.",
+      "victims": [
+        {
+          "name": "Mistral AI",
+          "sector": "other",
+          "country_iso2": null
+        }
+      ],
+      "incident_types": [
+        "other"
+      ],
+      "cves": [],
+      "records_affected": null,
+      "status": "alleged",
+      "role": "discovery",
+      "key": "news:https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+      "signals": {
+        "outlet": "DataBreaches.net",
+        "records_claimed": null,
+        "outage": false,
+        "sectors": [],
+        "nation_state": null,
+        "headline": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "incident": true,
+        "origin": "the organisation's own statement",
+        "disclosed": false,
+        "region": null,
+        "how": [
+          "unauthorised access"
         ],
         "country": null,
         "official_url": null
@@ -4739,220 +4987,6 @@
           "third party"
         ],
         "country": null,
-        "official_url": null
-      }
-    },
-    {
-      "source": "dark_reading",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "source_title": "Dark Reading: Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-      "title": "Abbott data breach",
-      "date_disclosed": "2026-12-17",
-      "summary": "Dark Reading reported on 17 December 2026 a data breach at Abbott. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Abbott",
-          "sector": "healthcare",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "signals": {
-        "outlet": "Dark Reading",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [
-          "healthcare"
-        ],
-        "nation_state": null,
-        "headline": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-        "incident": true,
-        "origin": "not stated",
-        "disclosed": false,
-        "region": null,
-        "how": [],
-        "country": null,
-        "official_url": null
-      }
-    },
-    {
-      "source": "bleepingcomputer",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "source_title": "BleepingComputer: US Justice Department confirms cyberattack amid AI hacking wave",
-      "title": "US Justice Department data breach",
-      "date_disclosed": "2026-12-17",
-      "summary": "BleepingComputer reported on 17 December 2026 a data breach at US Justice Department. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "US Justice Department",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "exploited-vulnerability",
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "signals": {
-        "outlet": "BleepingComputer",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "US Justice Department confirms cyberattack amid AI hacking wave",
-        "incident": true,
-        "official_url": null
-      }
-    },
-    {
-      "source": "bleepingcomputer",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source_title": "BleepingComputer: Redis suffers security breach exposing customer database backups",
-      "title": "Redis data breach",
-      "date_disclosed": "2026-12-17",
-      "summary": "BleepingComputer reported on 17 December 2026 a data breach at Redis. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Redis",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "signals": {
-        "outlet": "BleepingComputer",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Redis suffers security breach exposing customer database backups",
-        "incident": true,
-        "official_url": null
-      }
-    },
-    {
-      "source": "bleepingcomputer",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source_title": "BleepingComputer: Booking.com warns of third-party breach exposing ID verification data",
-      "title": "Booking.com data breach",
-      "date_disclosed": "2026-12-17",
-      "summary": "BleepingComputer reported on 17 December 2026 a data breach at Booking.com. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "Booking.com",
-          "sector": "other",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "data-breach"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "signals": {
-        "outlet": "BleepingComputer",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "Booking.com warns of third-party breach exposing ID verification data",
-        "incident": true,
-        "official_url": null
-      }
-    },
-    {
-      "source": "the_hacker_news",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source_title": "The Hacker News: AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "date_disclosed": "2026-12-17",
-      "summary": "The Hacker News reported on 17 December 2026 a supply-chain compromise involving an unnamed organisation. Not yet confirmed by an authoritative source.",
-      "victims": [],
-      "incident_types": [
-        "supply-chain"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "signals": {
-        "outlet": "The Hacker News",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [],
-        "nation_state": null,
-        "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-        "incident": false,
-        "official_url": null
-      }
-    },
-    {
-      "source": "databreaches_net",
-      "tier": 3,
-      "kind": "news",
-      "url": "https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/",
-      "source_title": "DataBreaches.net: OH: City of Moraine investigating claimed cyberattack",
-      "title": "City of Moraine cyberattack",
-      "date_disclosed": "2026-12-17",
-      "summary": "DataBreaches.net reported on 17 December 2026 a security incident involving City of Moraine. Not yet confirmed by an authoritative source.",
-      "victims": [
-        {
-          "name": "City of Moraine",
-          "sector": "government",
-          "country_iso2": null
-        }
-      ],
-      "incident_types": [
-        "other"
-      ],
-      "cves": [],
-      "records_affected": null,
-      "status": "alleged",
-      "role": "discovery",
-      "key": "news:https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/",
-      "signals": {
-        "outlet": "DataBreaches.net",
-        "records_claimed": null,
-        "outage": false,
-        "sectors": [
-          "government"
-        ],
-        "nation_state": null,
-        "headline": "OH: City of Moraine investigating claimed cyberattack",
-        "incident": true,
         "official_url": null
       }
     }

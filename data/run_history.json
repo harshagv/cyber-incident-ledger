@@ -432,6 +432,88 @@
         "gdelt: search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
         "gdelt: search 'suppliers and shutdowns' failed: ConnectTimeout talking to api.gdeltproject.org"
       ]
+    },
+    {
+      "at": "2027-01-01T20:40:18Z",
+      "status": "partial",
+      "only_some_sources": false,
+      "hours_since_last_run": 24.3,
+      "duration_seconds": 390.0,
+      "sources_ok": 35,
+      "sources_failed": [],
+      "sources_skipped": [],
+      "sources_incomplete": [
+        "fbi_ic3",
+        "gdelt"
+      ],
+      "requests": 89,
+      "retries": 7,
+      "items_read": 20534,
+      "items_by_source": {
+        "cert_eu": 20,
+        "cisa_kev": 1883,
+        "enisa": 2734,
+        "epss": 683,
+        "fbi_ic3": 71,
+        "github_advisories": 50,
+        "jpcert": 6,
+        "mitre_attack": 2,
+        "ncsc_uk": 40,
+        "nvd": 638,
+        "osv": 25,
+        "hhs_ocr": 682,
+        "hibp": 1068,
+        "sec_edgar": 59,
+        "vcdb": 11381,
+        "aus_cyber_security_magazine": 20,
+        "bleepingcomputer": 15,
+        "convergencia_digital": 10,
+        "cyberscoop": 10,
+        "dark_reading": 50,
+        "databreaches_net": 10,
+        "escudo_digital": 20,
+        "gdelt": 792,
+        "heise_security": 20,
+        "help_net_security": 10,
+        "itnews": 20,
+        "krebsonsecurity": 10,
+        "next_ink": 50,
+        "sans_isc": 10,
+        "security_affairs": 10,
+        "security_next": 20,
+        "security_nl": 50,
+        "the_hacker_news": 50,
+        "the_record": 5,
+        "zataz": 10
+      },
+      "news_reports_read": 1192,
+      "news_candidates": 134,
+      "candidates": 1003,
+      "attached_to_entries": 399,
+      "duplicates": 227,
+      "new_entries": 0,
+      "updated_entries": 1,
+      "new_leads": 41,
+      "leads_listed": 150,
+      "rejected": 225,
+      "rejected_by_reason": {
+        "no organisation recognised in the headline": 224,
+        "the headline describes no incident": 1
+      },
+      "not_candidates": 575,
+      "not_candidates_by_reason": {
+        "not about an incident": 560,
+        "flagged by Have I Been Pwned: sensitive": 6,
+        "flagged by Have I Been Pwned: stealerlog": 5,
+        "flagged by Have I Been Pwned: malware": 3,
+        "outside the date window": 1
+      },
+      "ai_second_look": null,
+      "warnings": [
+        "fbi_ic3: the 2027 list could not be read: HTTP 404 from www.ic3.gov",
+        "gdelt: search 'access and data theft' stopped early: nothing read before 31 Dec 14:15 UTC",
+        "gdelt: search 'incidents' stopped early: nothing read before 31 Dec 20:00 UTC"
+      ]
     }
   ]
 }

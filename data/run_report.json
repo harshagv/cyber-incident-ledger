@@ -1,31 +1,14 @@
 {
-  "generated_at": "2026-12-31T20:24:43Z",
-  "lookback_since": "2024-12-28",
-  "commit_message": "data: +0 new, 5 updated (sources ok 34/35)",
+  "generated_at": "2027-01-01T20:40:18Z",
+  "lookback_since": "2025-01-01",
+  "commit_message": "data: +0 new, 1 updated (sources ok 35/35)",
   "created": [],
   "updated": [
-    "2024-03-xz-utils-backdoor",
-    "2026-03-carecloud-inc-health-data-breach",
-    "2026-03-navia-benefit-solutions-inc-health-data-breach",
-    "2026-06-xsolis-inc-health-data-breach",
-    "2026-07-aesto-llc-health-data-breach"
+    "2026-12-yotpo-merchant-customer-data-breach"
   ],
   "renamed": {},
   "updated_fields": {
-    "2026-03-carecloud-inc-health-data-breach": [
-      "date_occurred",
-      "sources"
-    ],
-    "2026-03-navia-benefit-solutions-inc-health-data-breach": [
-      "date_occurred",
-      "sources"
-    ],
-    "2026-06-xsolis-inc-health-data-breach": [
-      "date_occurred",
-      "sources"
-    ],
-    "2026-07-aesto-llc-health-data-breach": [
-      "date_occurred",
+    "2026-12-yotpo-merchant-customer-data-breach": [
       "sources"
     ]
   },
@@ -36,9 +19,9 @@
       "unmatched": 4
     },
     "bleepingcomputer": {
-      "candidates": 36,
+      "candidates": 33,
       "excluded": 1,
-      "unmatched": 35
+      "unmatched": 32
     },
     "cert_eu": {
       "candidates": 8,
@@ -46,9 +29,9 @@
       "excluded": 3
     },
     "cisa_kev": {
-      "candidates": 543,
+      "candidates": 542,
       "merged": 156,
-      "excluded": 387
+      "excluded": 386
     },
     "cyberscoop": {
       "candidates": 2,
@@ -68,13 +51,19 @@
       "excluded": 4
     },
     "escudo_digital": {
-      "candidates": 6,
+      "candidates": 7,
+      "merged": 1,
       "unmatched": 6
     },
     "fbi_ic3": {
       "candidates": 32,
       "merged": 19,
       "excluded": 13
+    },
+    "gdelt": {
+      "candidates": 56,
+      "unmatched": 52,
+      "duplicates": 4
     },
     "github_advisories": {
       "candidates": 25,
@@ -93,8 +82,8 @@
       "merged": 69
     },
     "itnews": {
-      "candidates": 5,
-      "merged": 3,
+      "candidates": 4,
+      "merged": 2,
       "unmatched": 2
     },
     "jpcert": {
@@ -119,8 +108,8 @@
       "merged": 47
     },
     "security_affairs": {
-      "candidates": 4,
-      "merged": 2,
+      "candidates": 3,
+      "merged": 1,
       "unmatched": 2
     },
     "security_next": {
@@ -128,17 +117,13 @@
       "unmatched": 7
     },
     "security_nl": {
-      "candidates": 10,
-      "unmatched": 9,
+      "candidates": 11,
+      "unmatched": 10,
       "merged": 1
     },
-    "seed": {
-      "created": 0,
-      "updated": 1
-    },
     "the_hacker_news": {
-      "candidates": 32,
-      "unmatched": 31,
+      "candidates": 35,
+      "unmatched": 34,
       "merged": 1
     },
     "the_record": {
@@ -146,9 +131,9 @@
       "unmatched": 7
     },
     "vcdb": {
-      "candidates": 107,
-      "excluded": 78,
-      "merged": 29
+      "candidates": 101,
+      "excluded": 73,
+      "merged": 28
     },
     "zataz": {
       "candidates": 1,
@@ -156,18 +141,11 @@
     }
   },
   "excluded_reasons": {
-    "meets no inclusion criterion": 400,
-    "corroborating item with no matching entry": 89
+    "meets no inclusion criterion": 399,
+    "corroborating item with no matching entry": 84
   },
   "excluded_examples_capped_at": 300,
   "excluded": [
-    {
-      "source": "cisa_kev",
-      "title": "Exploited Palo Alto Networks PAN-OS Malicious DNS Packet Vulnerability (CVE-2024-3393)",
-      "date": "2024-12-30",
-      "reason": "meets no inclusion criterion",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2024-3393"
-    },
     {
       "source": "cisa_kev",
       "title": "Exploited Mitel MiCollab vulnerabilities (CVE-2024-41713, CVE-2024-55550)",
@@ -2260,12 +2238,25 @@
       "date": "2026-09-16",
       "reason": "meets no inclusion criterion",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-87886"
+    },
+    {
+      "source": "cisa_kev",
+      "title": "Exploited Google Pixel Improper Authorization Vulnerability (CVE-2026-58704)",
+      "date": "2026-09-16",
+      "reason": "meets no inclusion criterion",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search=CVE-2026-58704"
     }
   ],
-  "late_follow_ups": [],
+  "late_follow_ups": [
+    {
+      "entry": "2026-12-yotpo-merchant-customer-data-breach",
+      "reason": "same victim (100), follow-up 22 days later",
+      "url": "https://www.escudodigital.com/ciberseguridad/guess-se-suma-a-la-lista-de-victimas-del-ciberataque-a-yotpo-que-ha-comprometido-los-datos-de-clientes-de-mas-de-80-marcas.html"
+    }
+  ],
   "validation_errors": {},
   "news_pending": {
-    "carried_in": 71,
+    "carried_in": 72,
     "kept": 129
   },
   "review_list": [
@@ -2278,13 +2269,17 @@
     "sompo",
     "kmart",
     "attorney-general-s-department",
+    "brunello-cucinelli",
+    "foxit",
+    "apache-software-foundation",
+    "zoho",
+    "zapier",
     "anthropic",
     "anthropic-also-faced",
-    "brunello-cucinelli",
+    "dcb-bank",
     "franse",
+    "mistral-ai",
     "zerotier",
-    "zoho",
-    "apache-software-foundation",
     "fwc",
     "gobierno-de-chile",
     "lausanne",
@@ -2294,9 +2289,10 @@
     "halo",
     "samsung",
     "singapore-pools",
-    "mistral-ai",
     "adesso",
     "nexi",
+    "baylor-scott-white-health",
+    "virginia-department-of-social-services",
     "colombia-tax-agency",
     "singapore-health",
     "hmrc",
@@ -2306,9 +2302,13 @@
     "us-justice-department",
     "nab",
     "report-03939c13",
+    "prisma",
     "orlando-health",
     "citrix",
     "usps",
+    "alberta",
+    "sbi",
+    "singapore-counselling-centre",
     "bank-of-india",
     "coinbase",
     "fondazione-torino-musei",
@@ -2318,13 +2318,44 @@
     "blackboard",
     "redis",
     "deloitte",
+    "a2a",
+    "australia-woolworths",
+    "baylor-scott-and-white-health",
+    "chemist-warehouse",
+    "dcb-bank-flags",
+    "fbi",
+    "imda-pick-network",
+    "ki",
+    "michelin",
+    "mma",
+    "plaud",
+    "politie",
+    "prisma-medios",
+    "rajasthan",
+    "rdmns-railway-network",
+    "regione",
+    "regione-toscana",
+    "smiggle-and-peter-alexander",
+    "south-korea-seoul-national-university",
+    "trihealth",
+    "ubeeo",
+    "volvo-car-korea",
     "artex",
+    "baylor-scott-white",
+    "brandenburger-landtag",
+    "day-as-unemployment-system-remains",
+    "france-titres",
     "fujifilm",
     "goudwisselkantoor",
+    "icici-bank",
+    "landtag",
+    "mutual-of-omaha",
     "maxima",
     "ns",
     "odido",
-    "alberta",
+    "sc",
+    "tui",
+    "wyoming",
     "citta-di-losanna",
     "datasport",
     "dgt",
@@ -2337,6 +2368,7 @@
     "landesvermessungsamt",
     "leaked-cx",
     "magic-pass",
+    "midstate",
     "point32health",
     "rs",
     "ansible-galaxy",
@@ -2380,45 +2412,75 @@
     "nsw-police"
   ],
   "new_leads": [
-    "anthropic",
-    "anthropic-also-faced",
-    "brunello-cucinelli",
-    "franse",
-    "zerotier",
-    "zoho",
-    "artex",
-    "fujifilm",
-    "goudwisselkantoor",
-    "maxima",
-    "ns",
-    "odido"
+    "foxit",
+    "zapier",
+    "dcb-bank",
+    "baylor-scott-white-health",
+    "virginia-department-of-social-services",
+    "prisma",
+    "sbi",
+    "singapore-counselling-centre",
+    "a2a",
+    "australia-woolworths",
+    "baylor-scott-and-white-health",
+    "chemist-warehouse",
+    "dcb-bank-flags",
+    "fbi",
+    "imda-pick-network",
+    "ki",
+    "michelin",
+    "mma",
+    "plaud",
+    "politie",
+    "prisma-medios",
+    "rajasthan",
+    "rdmns-railway-network",
+    "regione",
+    "regione-toscana",
+    "smiggle-and-peter-alexander",
+    "south-korea-seoul-national-university",
+    "trihealth",
+    "ubeeo",
+    "volvo-car-korea",
+    "baylor-scott-white",
+    "brandenburger-landtag",
+    "day-as-unemployment-system-remains",
+    "france-titres",
+    "icici-bank",
+    "landtag",
+    "mutual-of-omaha",
+    "sc",
+    "tui",
+    "wyoming",
+    "midstate"
   ],
   "metrics": {
-    "at": "2026-12-31T20:24:43Z",
+    "at": "2027-01-01T20:40:18Z",
     "status": "partial",
     "only_some_sources": false,
-    "hours_since_last_run": 22.6,
-    "duration_seconds": 457.1,
-    "sources_ok": 34,
-    "sources_failed": [
+    "hours_since_last_run": 24.3,
+    "duration_seconds": 390.0,
+    "sources_ok": 35,
+    "sources_failed": [],
+    "sources_skipped": [],
+    "sources_incomplete": [
+      "fbi_ic3",
       "gdelt"
     ],
-    "sources_skipped": [],
-    "sources_incomplete": [],
-    "requests": 91,
-    "retries": 10,
-    "items_read": 19800,
+    "requests": 89,
+    "retries": 7,
+    "items_read": 20534,
     "items_by_source": {
       "cert_eu": 20,
       "cisa_kev": 1883,
       "enisa": 2734,
-      "epss": 685,
-      "fbi_ic3": 123,
+      "epss": 683,
+      "fbi_ic3": 71,
       "github_advisories": 50,
       "jpcert": 6,
       "mitre_attack": 2,
       "ncsc_uk": 40,
-      "nvd": 642,
+      "nvd": 638,
       "osv": 25,
       "hhs_ocr": 682,
       "hibp": 1068,
@@ -2431,6 +2493,7 @@
       "dark_reading": 50,
       "databreaches_net": 10,
       "escudo_digital": 20,
+      "gdelt": 792,
       "heise_security": 20,
       "help_net_security": 10,
       "itnews": 20,
@@ -2444,24 +2507,23 @@
       "the_record": 5,
       "zataz": 10
     },
-    "news_reports_read": 400,
-    "news_candidates": 79,
-    "candidates": 955,
-    "attached_to_entries": 401,
-    "duplicates": 0,
+    "news_reports_read": 1192,
+    "news_candidates": 134,
+    "candidates": 1003,
+    "attached_to_entries": 399,
+    "duplicates": 227,
     "new_entries": 0,
-    "updated_entries": 5,
-    "new_leads": 12,
-    "leads_listed": 109,
-    "rejected": 14,
+    "updated_entries": 1,
+    "new_leads": 41,
+    "leads_listed": 150,
+    "rejected": 225,
     "rejected_by_reason": {
-      "no organisation recognised in the headline": 12,
-      "meets no inclusion criterion": 1,
+      "no organisation recognised in the headline": 224,
       "the headline describes no incident": 1
     },
-    "not_candidates": 279,
+    "not_candidates": 575,
     "not_candidates_by_reason": {
-      "not about an incident": 264,
+      "not about an incident": 560,
       "flagged by Have I Been Pwned: sensitive": 6,
       "flagged by Have I Been Pwned: stealerlog": 5,
       "flagged by Have I Been Pwned: malware": 3,
@@ -2469,10 +2531,9 @@
     },
     "ai_second_look": null,
     "warnings": [
-      "gdelt failed: SourceError: HTTP 429 from api.gdeltproject.org",
-      "gdelt: search 'incidents' failed: HTTP 429 from api.gdeltproject.org",
-      "gdelt: search 'access and data theft' failed: HTTP 429 from api.gdeltproject.org",
-      "gdelt: search 'suppliers and shutdowns' failed: ConnectTimeout talking to api.gdeltproject.org"
+      "fbi_ic3: the 2027 list could not be read: HTTP 404 from www.ic3.gov",
+      "gdelt: search 'access and data theft' stopped early: nothing read before 31 Dec 14:15 UTC",
+      "gdelt: search 'incidents' stopped early: nothing read before 31 Dec 20:00 UTC"
     ]
   }
 }

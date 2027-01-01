@@ -3,7 +3,7 @@
   <id>https://cyber-incident-ledger.harshagv.me/feed.xml</id>
   <title>Cyber Incident Ledger: new additions</title>
   <subtitle>Major cybersecurity incidents, each with sources. Data licensed CC BY 4.0.</subtitle>
-  <updated>2026-12-31T20:24:43Z</updated>
+  <updated>2027-01-01T20:40:18Z</updated>
   <link rel="self" href="https://cyber-incident-ledger.harshagv.me/feed.xml" type="application/atom+xml" />
   <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/" type="text/html" />
   <rights>Dataset CC BY 4.0. Linked sources keep their own rights.</rights>
@@ -482,10 +482,11 @@
     <id>tag:cyber-incident-ledger.harshagv.me,2026:incident/2026-12-yotpo-merchant-customer-data-breach</id>
     <title type="text">Yotpo breach exposes shopper data from many online stores</title>
     <published>2026-12-22T11:40:48Z</published>
-    <updated>2026-12-22T11:40:48Z</updated>
+    <updated>2027-01-01T20:40:18Z</updated>
     <link rel="alternate" href="https://cyber-incident-ledger.harshagv.me/incidents/2026-12-yotpo-merchant-customer-data-breach/" type="text/html" />
     <link rel="related" href="https://www.yotpo.com/blog/notice-of-security-incident/" title="Yotpo: Notice of Security Incident" />
     <link rel="related" href="https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/" title="IKEA Australia: Yotpo data security incident (21 December 2026)" />
+    <link rel="related" href="https://www.escudodigital.com/ciberseguridad/guess-se-suma-a-la-lista-de-victimas-del-ciberataque-a-yotpo-que-ha-comprometido-los-datos-de-clientes-de-mas-de-80-marcas.html" title="Escudo Digital (Spanish) report (1 January 2027)" />
     <category term="supply-chain" />
     <category term="data-breach" />
     <category term="severity:notable" />

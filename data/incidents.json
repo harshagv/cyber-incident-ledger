@@ -1,6 +1,6 @@
 {
  "title": "Cyber Incident Ledger",
- "generated_at": "2026-12-31T20:24:43Z",
+ "generated_at": "2027-01-01T20:40:18Z",
  "count": 405,
  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
  "license_note": "Linked sources keep their own rights.",
@@ -20120,10 +20120,17 @@
      "tier": 2,
      "kind": "victim-statement",
      "retrieved_at": "2026-12-22T11:40:48Z"
+    },
+    {
+     "name": "Escudo Digital (Spanish) report (1 January 2027)",
+     "url": "https://www.escudodigital.com/ciberseguridad/guess-se-suma-a-la-lista-de-victimas-del-ciberataque-a-yotpo-que-ha-comprometido-los-datos-de-clientes-de-mas-de-80-marcas.html",
+     "tier": 3,
+     "kind": "news",
+     "retrieved_at": "2027-01-01T20:40:18Z"
     }
    ],
    "first_seen": "2026-12-22T11:40:48Z",
-   "last_updated": "2026-12-22T11:40:48Z"
+   "last_updated": "2027-01-01T20:40:18Z"
   },
   {
    "id": "2026-12-us-state-unemployment-insurance-systems-attacks",

@@ -36,5 +36,11 @@ sources:
   tier: 2
   kind: victim-statement
   retrieved_at: '2026-12-22T11:40:48Z'
+- name: Escudo Digital (Spanish) report (1 January 2027)
+  url: >-
+    https://www.escudodigital.com/ciberseguridad/guess-se-suma-a-la-lista-de-victimas-del-ciberataque-a-yotpo-que-ha-comprometido-los-datos-de-clientes-de-mas-de-80-marcas.html
+  tier: 3
+  kind: news
+  retrieved_at: '2027-01-01T20:40:18Z'
 first_seen: '2026-12-22T11:40:48Z'
-last_updated: '2026-12-22T11:40:48Z'
+last_updated: '2027-01-01T20:40:18Z'
